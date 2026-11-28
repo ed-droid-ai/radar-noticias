@@ -1,6 +1,20 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-11-28 10:26 UTC. 67 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-11-28 18:56 UTC. 54 itens. Formato: data UTC | fonte | score | temas.
 
+- 11-28 18:04 | infomoney | 3 | eleicao  
+  [Milei comenta sobre posse de Lula e diz não querer convite](https://www.infomoney.com.br/mundo/milei-comenta-sobre-posse-de-lula-e-diz-nao-querer-convite/)
+  Em primeira declaração após governo brasileiro descartar chamar presidente argentino para solenidade, líder do país vizinho afirma que relação comercial com Brasil está intacta The post Milei comenta sobre posse de Lula e diz não querer convite appeared first on InfoMoney .
+- 11-28 17:30 | infomoney | 3 | eleicao  
+  [Eleição na Espanha pode destituir um herói da esquerda global](https://www.infomoney.com.br/business/global/eleicao-na-espanha-pode-destituir-um-heroi-da-esquerda-global/)
+  Reputação global pode ter pouca importância nas eleições nacionais espanholas de domingo The post Eleição na Espanha pode destituir um herói da esquerda global appeared first on InfoMoney .
+- 11-28 13:22 | moneytimes | 9 | inflacao_br, fiscal_br, cambio, bolsa_br, cripto_mercado  
+  [Efeito Trabuco, dólar em queda e Vamos (VAMO3) dispara 33%: os destaques do Ibovespa na semana](https://www.moneytimes.com.br/efeito-trabuco-dolar-em-queda-e-acao-disparando-33-os-destaques-do-ibovespa-na-semana-jcav/)
+  O Ibovespa (IBOV) encerrou a semana com alta de 6,1%, aos 176.573 pontos, em meio à melhora da percepção de risco fiscal com a indicação de Luiz Carlos Trabuco para o Ministério da Fazenda e a divulgação de dados de inflação abaixo das expectativas. Em dólares, o desempenho do principal índice da bo
+- 11-28 13:02 | coindesk | 4 | btc, cripto_mercado  
+  [Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value](https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value)
+- 11-28 12:21 | moneytimes | 3 | fiscal_br, bolsa_eua  
+  [S&P corta perspectiva da França para negativa por orçamento e política](https://www.moneytimes.com.br/sp-corta-perspectiva-da-franca-para-negativa-por-orcamento-e-politica/)
+  A S&P revisou a perspectiva do rating de crédito da França de “estável” para “negativa” nesta sexta-feira, citando as crescentes pressões orçamentárias, já que o fraco crescimento econômico e os custos mais elevados com juros tornam mais difícil reduzir o déficit. A agência de classificação de risco
 - 11-28 09:00 | infomoney | 3 | eleicao  
   [Lula I ou Dilma II? Mercado vê ecos dos dois momentos na chegada de Trabuco à Fazenda](https://www.infomoney.com.br/mercados/lula-i-ou-dilma-ii-mercado-ve-ecos-dos-dois-momentos-na-chegada-de-trabuco-a-fazenda/)
   Após forte rali dos ativos brasileiros, analistas afirmam que o desafio agora é transformar a confiança gerada pelo novo ministro em ajustes fiscais e reformas concretas The post Lula I ou Dilma II? Mercado vê ecos dos dois momentos na chegada de Trabuco à Fazenda appeared first on InfoMoney .
@@ -144,56 +158,3 @@ Atualizado em 2026-11-28 10:26 UTC. 67 itens. Formato: data UTC | fonte | score 
 - 11-26 21:33 | cointelegraph | 6 | btc, cripto_mercado, cripto_regulacao  
   [Binance completes withdrawal recovery four weeks after $6.3B hack](https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   The announcement concludes a phased withdrawal recovery that began on Nov. 1, when Binance restored Bitcoin withdrawals following the record crypto theft.
-- 11-26 16:40 | cointelegraph | 4 | fmi_risco, cripto_regulacao  
-  [BIS chief Pablo Hernández de Cos set to become next ECB president: FT](https://cointelegraph.com/news/bis-chief-pablo-hernndez-de-cos-next-ecb-president?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The Spanish economist has questioned the viability of stablecoins for widespread payments while backing the development of a digital euro.
-- 11-26 15:13 | infomoney | 7 | fiscal_br, cambio, eleicao  
-  [Dólar cai abaixo de R$ 5,80 após Lula sondar possibilidade de Trabuco assumir Fazenda](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-26112026/)
-  Especulações em torno de novas medidas do governo para a área fiscal seguem direcionando as negociações The post Dólar cai abaixo de R$ 5,80 após Lula sondar possibilidade de Trabuco assumir Fazenda appeared first on InfoMoney .
-- 11-26 15:10 | moneytimes | 4 | cambio, bolsa_br  
-  [Ibovespa sobe mais de 4% e dólar recua a R$ 5,71 com otimismo no mercado](https://www.moneytimes.com.br/ibovespa-dispara-mais-de-4-e-dolar-recua-a-r-571-o-que-anima-o-mercado-hoje-davs/)
-  A bolsa brasileira amanheceu hoje com um salto de 6 mil pontos, estendendo os ganhos da véspera. O Ibovespa abriu a sessão desta quinta-feira (26) em forte alta, recuperando os 173 mil pontos já nos primeiros minutos do pregão. Por volta das 11h40, o Ibovespa chegou a bater alta de 4,51% aos 174.204
-- 11-26 15:07 | moneytimes | 7 | selic_copom, curva_juros_br, bolsa_br  
-  [Letras Financeiras superam retorno do Tesouro Selic e lideram ranking de renda fixa da B3](https://www.moneytimes.com.br/letras-financeiras-superam-retorno-do-tesouro-selic-e-lideram-ranking-de-renda-fixa-da-b3-mlim/)
-  As Letras Financeiras deixaram os títulos públicos para trás no ranking de renda fixa da B3 de outubro. O Índice de Letra Financeira S1 DI B3 (ILFB) liderou a lista de desempenho do mês passado, com valorização de 1,08%. O indicador superou o Índice Tesouro Selic B3 (TSLC), que teve valorização de 0
-- 11-26 14:55 | infomoney | 3 | eleicao  
-  [Sérvia antecipa eleição presidencial para 27/12 após vitória de movimento estudantil](https://www.infomoney.com.br/mercados/servia-antecipa-eleicao-presidencial-para-27-12-apos-vitoria-de-movimento-estudantil/)
-  A eleição presidencial ocorrerá depois que um movimento estudantil derrotou o Partido Progressista Sérvio (SNS), de direita, liderado por Vucic, nas eleições parlamentares antecipadas de 25 de outubro The post Sérvia antecipa eleição presidencial para 27/12 após vitória de movimento estudantil appea
-- 11-26 14:52 | infomoney | 2 | ia_semis  
-  [WSJ: outro romance une executivo e diretora de firma suspeita de contrabando de chips](https://www.infomoney.com.br/mundo/wsj-outro-romance-une-executivo-e-diretora-de-firma-suspeita-de-contrabando-de-chips/)
-  Jay Puri se casou com Cenly Chen, ex-diretora da Super Micro, enquanto Jensen Huang enfrentava repercussões por caso extraconjugal com executiva de outra cliente da fabricante The post WSJ: outro romance une executivo e diretora de firma suspeita de contrabando de chips appeared first on InfoMoney .
-- 11-26 14:51 | infomoney | 2 | cambio  
-  [Real frente ao dólar: por que Goldman projeta retorno acima de 20% em 12 meses?](https://www.infomoney.com.br/mercados/real-dolar-goldman-retorno-209-12-meses/)
-  Real teria o segundo maior potencial de valorização cambial e o terceiro maior retorno total entre 36 moedas analisadas pelo banco americano The post Real frente ao dólar: por que Goldman projeta retorno acima de 20% em 12 meses? appeared first on InfoMoney .
-- 11-26 14:49 | infomoney | 5 | fiscal_br, eleicao  
-  [Durigan: juro não vai cair “na marretada” e mais medidas fiscais devem sair este ano](https://www.infomoney.com.br/economia/durigan-juro-nao-vai-cair-na-marretada-e-mais-medidas-fiscais-devem-sair-neste-ano/)
-  Ministro da Fazenda afirma que discutirá com Lula ainda nesta quinta-feira pacote de contenção de despesas e diz que o fiscal tem peso relevante no patamar elevado dos juros The post Durigan: juro não vai cair “na marretada” e mais medidas fiscais devem sair este ano appeared first on InfoMoney .
-- 11-26 14:35 | infomoney | 3 | bolsa_br, cripto_mercado  
-  [Ibovespa Hoje Ao Vivo: Bolsa dispara 4% e sobe aos 174 mil pontos](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-26112026/)
-  Índices futuros dos EUA têm leves ganhos The post Ibovespa Hoje Ao Vivo: Bolsa dispara 4% e sobe aos 174 mil pontos appeared first on InfoMoney .
-- 11-26 14:29 | moneytimes | 4 | inflacao_br, curva_juros_br  
-  [Tesouro Direto: prefixados caem abaixo de 15% com Trabuco no radar e surpresa na inflação](https://www.moneytimes.com.br/tesouro-direto-prefixados-caem-abaixo-de-15-com-trabuco-no-radar-e-surpresa-na-inflacao-jcav/)
-  As taxas dos títulos do Tesouro Direto recuam nesta quinta-feira (26), acompanhando o movimento de maior apetite por risco no mercado brasileiro, em meio às expectativas em torno da composição da equipe econômica do próximo governo e à divulgação de dados de inflação melhores do que o esperado. Entr
-- 11-26 14:28 | moneytimes | 5 | fiscal_br, eleicao  
-  [Durigan diz que discutirá medidas fiscais com Lula nesta quinta-feira (26)](https://www.moneytimes.com.br/durigan-diz-que-discutira-medidas-fiscais-com-lula-nesta-quinta-feira-mlem/)
-  O ministro da Fazenda, Dario Durigan, disse que terá conversa com o presidente Luiz Inácio Lula da Silva nesta quinta-feira para tratar da questão fiscal, afirmando que há medidas adicionais de contenção de despesas em debate no governo. Ao participar virtualmente de evento da XP realizado em São Pa
-- 11-26 14:08 | moneytimes | 2 | inflacao_br  
-  [IPCA-15 surpreende até os mais otimistas do mercado, mas inflação pode superar 6% no início de 2027](https://www.moneytimes.com.br/ipca-15-surpreende-ate-os-mais-otimistas-do-mercado-mas-inflacao-pode-superar-6-no-inicio-de-2027-jcav/)
-  O Índice Nacional de Preços ao Consumidor Amplo-15 (IPCA-15) de novembro trouxe uma surpresa positiva para o mercado financeiro nesta quinta-feira (26). Mais do que o resultado abaixo das expectativas, a composição do indicador também apresentou sinais favoráveis para o cenário inflacionário brasile
-- 11-26 14:05 | moneytimes | 4 | inflacao_br, fmi_risco  
-  [PACC11: mesmo com surpresa do IPCA-15, títulos indexados à inflação seguem interessantes](https://www.moneytimes.com.br/pacc11-mesmo-com-surpresa-do-ipca-15-titulos-indexados-a-inflacao-seguem-interessantes/)
-  Mesmo depois da surpresa positiva do IPCA-15, seguimos vendo uma combinação interessante nos títulos indexados à inflação de prazo mais curto. A correção recente da inflação ajuda a reduzir parte do risco de novas altas de juros, enquanto as taxas reais continuam em patamares atrativos. Nesse cenári
-- 11-26 14:00 | marketwatch | 2 | ia_semis  
-  [Nvidia and the whole AI trade aren’t out of the woods — not by a long shot](https://www.marketwatch.com/story/nvidia-and-the-whole-ai-trade-arent-out-of-the-woods-not-by-a-long-shot-bccc0025?mod=mw_rss_topstories)
-  The ‘Bank of AI’ faces a host of troubles ahead.
-- 11-26 13:41 | marketwatch | 2 | bolsa_eua, cripto_mercado  
-  [Futures point to Black Friday gains for Wall Street as global markets welcome U.S. resilience.](https://www.marketwatch.com/story/futures-point-to-black-friday-gains-for-wall-street-as-global-markets-welcome-u-s-resilience-ad6bcef2?mod=mw_rss_topstories)
-  A rebound off lows for the S&P 500 on Wednesday calms bourses after AI wash out
-- 11-26 12:14 | coindesk | 6 | fed, btc  
-  [Bitcoin ETFs are bleeding cash and the Fed is unlikely to help](https://www.coindesk.com/daybook-us/2026/11/26/bitcoin-etfs-are-bleeding-cash-and-the-fed-is-unlikely-to-help)
-- 11-26 12:13 | cointelegraph | 6 | ia_semis, custodia_propria  
-  [Vitalik Buterin calls for verifiable chips as hardware wallet threats evolve](https://cointelegraph.com/news/vitalik-buterin-verifiable-chips-hardware-wallet-threats-evolve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Buterin warned that future attacks could use lookalike chips with hidden malicious functions, making hardware tampering harder to detect.
-- 11-26 11:22 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin price eyes $61K as Talos warns of thin Thanksgiving liquidity](https://cointelegraph.com/markets/bitcoin-price-talos-warns-thin-thanksgiving-liquidity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin joined US stock futures in a modest relief rally as Talos questioned crypto demand and the broader outlook for the AI trade.
