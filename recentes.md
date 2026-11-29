@@ -1,6 +1,15 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-11-29 00:37 UTC. 46 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-11-29 08:46 UTC. 42 itens. Formato: data UTC | fonte | score | temas.
 
+- 11-29 08:00 | infomoney | 3 | eleicao  
+  [Eleição na Espanha pode marcar fim do governo socialista de Pedro Sánchez](https://www.infomoney.com.br/mundo/eleicao-na-espanha-pode-marcar-fim-do-governo-socialista-de-pedro-sanchez/)
+  Forças políticas precisam garantir 176 cadeiras no parlamento para conquistar o poder; coalizão entre PP e Vox pode atingir o número necessário para vencer o PSOE The post Eleição na Espanha pode marcar fim do governo socialista de Pedro Sánchez appeared first on InfoMoney .
+- 11-29 08:00 | infomoney | 3 | eleicao  
+  [Eleições na Espanha: avanço do Vox muda as contas da direita para governar](https://www.infomoney.com.br/mundo/eleicoes-na-espanha-avanco-do-vox-muda-as-contas-da-direita-para-governar/)
+  Eleição definirá se Sánchez permanece no poder ou se a direita precisará formar uma coalizão nacional com a sigla de extrema-direita The post Eleições na Espanha: avanço do Vox muda as contas da direita para governar appeared first on InfoMoney .
+- 11-29 08:00 | infomoney | 2 | ia_semis  
+  [Como a IA pode corroer o senso de valor das pessoas no trabalho?](https://www.infomoney.com.br/business/global/como-a-ia-pode-corroer-o-senso-de-valor-das-pessoas-no-trabalho/)
+  As mudanças trazidas pela IA não necessariamente eliminam os empregos das pessoas, mas podem eliminar aquilo que faz com que elas sintam que são importantes no trabalho The post Como a IA pode corroer o senso de valor das pessoas no trabalho? appeared first on InfoMoney .
 - 11-28 21:22 | infomoney | 2 | commodities, cripto_mercado  
   [Petróleo: por que o Brent se diferencia do preço do WTI?](https://www.infomoney.com.br/mercados/petroleo-por-que-o-brent-se-diferencia-do-preco-do-wti/)
   No cenário atual, a diferença de preços está relacionada a uma maior restrição da oferta de petróleo transportado por via marítima em razão dos riscos geopolíticos no Oriente Médio The post Petróleo: por que o Brent se diferencia do preço do WTI? appeared first on InfoMoney .
@@ -114,23 +123,3 @@ Atualizado em 2026-11-29 00:37 UTC. 46 itens. Formato: data UTC | fonte | score 
   The seven-day moving average of Bitcoin’s supply profit/loss ratio hit an 11-year low as BTC price losses month-to-date remain near 20%.
 - 11-27 09:49 | coindesk | 5 | bolsa_eua, btc, cripto_mercado  
   [Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound](https://www.coindesk.com/markets/2026/11/27/bitcoin-tops-usd61-000-as-nasdaq-futures-extend-wednesday-s-rebound)
-- 11-27 08:21 | moneytimes | 3 | selic_copom  
-  [O espanhol Pablo Hernández De Cos assumirá a presidência do BCE no lugar de Christine Lagarde](https://www.moneytimes.com.br/o-espanhol-pablo-hernandez-de-cos-assumira-a-presidencia-do-bce-no-lugar-de-christine-lagarde-fets/)
-  Pablo Hernández de Cos, veterano do sistema bancário central espanhol, foi escolhido pelos países da zona do euro nesta quinta-feira (26) como o próximo presidente do Banco Central Europeu, decisão que sugere continuidade nas políticas da instituição financeira mais poderosa da Europa. A escolha, am
-- 11-27 08:00 | infomoney | 4 | inflacao_br, fiscal_br  
-  [Dois anos após pacote de Haddad, o que aconteceu com quem comprou IPCA+ na alta?](https://www.infomoney.com.br/onde-investir/dois-anos-apos-pacote-de-haddad-o-que-aconteceu-com-quem-comprou-ipca-na-alta/)
-  Título comprado a 6,76% em novembro de 2024 rendeu 9,4% em dois anos, contra 30% do CDI; especialistas explicam o que fazer com papel The post Dois anos após pacote de Haddad, o que aconteceu com quem comprou IPCA+ na alta? appeared first on InfoMoney .
-- 11-27 08:00 | infomoney | 2 | ia_semis  
-  [Black Friday: veja prompts para encontrar ofertas e monitorar preços com o ChatGPT](https://www.infomoney.com.br/consumo/black-friday-veja-prompts-para-encontrar-ofertas-e-monitorar-precos-com-o-chatgpt/)
-  O InfoMoney reuniu informações das páginas de suporte e lançamentos da OpenAI de como utilizar o ChatGPT para pesquisar preços e ofertas The post Black Friday: veja prompts para encontrar ofertas e monitorar preços com o ChatGPT appeared first on InfoMoney .
-- 11-27 08:00 | infomoney | 7 | inflacao_br, eleicao, macro_eua  
-  [Não é “terra arrasada”, mas Lula 4 flerta com cenário de estagflação, alerta GCB](https://www.infomoney.com.br/economia/governo-lula-4-estagflacao-roberto-dumas-gcb/)
-  Roberto Dumas, estrategista-chefe da GCB Investimentos, projeta recessão técnica e inflação alta, à semelhança do que se viu no governo Dilma 2, e chama as medidas fiscais atuais de "rearranjo de contas" The post Não é “terra arrasada”, mas Lula 4 flerta com cenário de estagflação, alerta GCB appear
-- 11-27 04:47 | cointelegraph | 4 | eth, cripto_mercado  
-  [Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays](https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Glamsterdam’s Hoodi upgrade was delayed in October after concerns that changes to gas pricing could break some existing smart contracts.
-- 11-27 04:29 | coindesk | 4 | eth, cripto_mercado  
-  [Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know](https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know)
-- 11-27 01:02 | moneytimes | 5 | cambio, eleicao  
-  [Como a confirmação de Trabuco na Fazenda deve impactar a Bolsa e o dólar nesta sexta (27)](https://www.moneytimes.com.br/como-a-confirmacao-de-trabuco-na-fazenda-deve-impactar-a-bolsa-e-o-dolar-nesta-sexta-27/)
-  A confirmação de Luiz Carlos Trabuco Cappi, presidente do Conselho de Administração do Bradesco, para assumir o Ministério da Fazenda no quarto mandato do presidente Luiz Inácio Lula da Silva deve dar novo impulso aos ativos brasileiros nesta sexta-feira (27). A expectativa é de uma abertura positiv
