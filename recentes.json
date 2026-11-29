@@ -1,5 +1,58 @@
 [
  {
+  "id": "4b249db31fc9",
+  "data": "2026-11-29T14:45:00+00:00",
+  "fonte": "moneytimes",
+  "titulo": "PIB do Brasil e payroll dos EUA mexem com o mercado na semana; confira a agenda econômica",
+  "resumo": "A primeira semana de dezembro será marcada pela divulgação de importantes indicadores de atividade econômica e do mercado de trabalho no Brasil e nos Estados Unidos, que devem ajudar a calibrar as expectativas dos investidores para a trajetória dos juros nos dois países. No Brasil, o destaque fica p",
+  "link": "https://www.moneytimes.com.br/pib-do-brasil-e-payroll-dos-eua-mexem-com-o-mercado-na-semana-confira-a-agenda-economica-jcav/",
+  "temas": [
+   "macro_eua"
+  ],
+  "score": 2,
+  "coletado": "2026-11-29T17:50:13+00:00"
+ },
+ {
+  "id": "3778526c5cba",
+  "data": "2026-11-29T14:00:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "A stock-market bottom could be forming — but the Fed remains a wild card",
+  "resumo": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
+  "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+  "temas": [
+   "fed",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-11-29T17:50:13+00:00"
+ },
+ {
+  "id": "71bdd5209a12",
+  "data": "2026-11-29T13:26:05+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Após caminhada, Lula diz que investimento precisa estar ‘acima de 20% do PIB’",
+  "resumo": "O presidente Luiz Inácio Lula da Silva reiterou neste domingo, 29, que quer aumentar a taxa de investimento do Brasil, para acima de 20% do Produto Interno Bruto (PIB). Hoje a taxa está ao redor de 16% do PIB. Lula afirmou que pretende fazer o País crescer e ressaltou o investimento em educação. “Se",
+  "link": "https://www.moneytimes.com.br/apos-caminhada-lula-diz-que-investimento-precisa-estar-acima-de-20-do-pib/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-11-29T17:50:13+00:00"
+ },
+ {
+  "id": "bf19b6437b3a",
+  "data": "2026-11-29T11:21:05+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Lula diz que não convidaria Levy para Fazenda e afirma que Trabuco é sério e de confiança",
+  "resumo": "O presidente Luiz Inácio Lula da Silva (PT) elogiou neste sábado, 28, o futuro ministro da Fazenda, Luiz Carlos Trabuco Cappi, afirmou que ele é de “confiança” e de “muito caráter” e disse que não convidaria o ex-ministro Joaquim Levy para o cargo. As declarações foram dadas durante live ao lado do ",
+  "link": "https://www.moneytimes.com.br/lula-diz-que-nao-convidaria-levy-para-fazenda-e-afirma-que-trabuco-e-serio-e-de-confianca/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-11-29T17:50:13+00:00"
+ },
+ {
   "id": "012b7d70cc3a",
   "data": "2026-11-29T08:00:00+00:00",
   "fonte": "infomoney",
@@ -437,133 +490,6 @@
   "temas": [
    "fiscal_br",
    "eleicao"
-  ],
-  "score": 5,
-  "coletado": "2026-11-27T18:58:27+00:00"
- },
- {
-  "id": "a80e134519c5",
-  "data": "2026-11-27T17:30:54+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Bolsas da Europa fecham em alta com setor tech e expectativas sobre futuro do BCE",
-  "resumo": "As bolsas da Europa fecharam em alta nesta sexta-feira (27), estendendo os ganhos da véspera, diante da retomada do apetite por ações de tecnologia. As expectativas para a trajetória de juros a ser seguida pelo Banco Central Europeu (BCE), assim como as mudanças na liderança da autoridade monetária,",
-  "link": "https://www.moneytimes.com.br/bolsas-da-europa-fecham-em-alta-com-setor-tech-e-expectativas-sobre-futuro-do-bce-davs/",
-  "temas": [
-   "selic_copom"
-  ],
-  "score": 3,
-  "coletado": "2026-11-27T18:58:27+00:00"
- },
- {
-  "id": "be23d25b616e",
-  "data": "2026-11-27T17:30:10+00:00",
-  "fonte": "infomoney",
-  "titulo": "Tesouro IPCA+ rende mais de 9% em menos de uma semana com “efeito Trabuco”",
-  "resumo": "Queda das taxas valoriza títulos de longo prazo pela marcação a mercado. O ganho, porém, só se concretiza na venda antecipada e, para quem comprou nesta semana, seria em grande parte consumido pelo IOF The post Tesouro IPCA+ rende mais de 9% em menos de uma semana com “efeito Trabuco” appeared first",
-  "link": "https://www.infomoney.com.br/onde-investir/tesouro-ipca-quanto-rende-efeito-trabuco/",
-  "temas": [
-   "inflacao_br",
-   "curva_juros_br"
-  ],
-  "score": 4,
-  "coletado": "2026-11-27T18:58:27+00:00"
- },
- {
-  "id": "456e18aab967",
-  "data": "2026-11-27T16:48:51+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-  "resumo": "Bitcoin price volatility returned at the Wall Street open as BTC/USD dropped to local lows of $58,700 while stocks and gold headed higher.",
-  "link": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "bolsa_eua",
-   "metais",
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 7,
-  "coletado": "2026-11-27T18:58:27+00:00"
- },
- {
-  "id": "097681d2870c",
-  "data": "2026-11-27T16:20:14+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Trabuco na Fazenda pode blindar Banco Central; veja os 3 pontos que o mercado vai monitorar, segundo UBS GWM",
-  "resumo": "A escolha de Luiz Carlos Trabuco para o Ministério da Fazenda pode trazer benefícios não apenas para a condução da política fiscal brasileira, mas também para a atuação do Banco Central (BC), avalia o UBS GWM em relatório divulgado nesta sexta-feira (27). Segundo o banco suíço, a chegada do banqueir",
-  "link": "https://www.moneytimes.com.br/trabuco-na-fazenda-pode-blindar-banco-central-veja-os-3-pontos-que-o-mercado-vai-monitorar-segundo-ubs-gwm/",
-  "temas": [
-   "selic_copom",
-   "fiscal_br"
-  ],
-  "score": 5,
-  "coletado": "2026-11-27T18:58:27+00:00"
- },
- {
-  "id": "a4490ea7c70c",
-  "data": "2026-11-27T14:56:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Nvidia’s stock has tumbled 28% over one chaotic month. The next big test lies in the week ahead",
-  "resumo": "Jensen Huang faces tough questions from Congress this week. Good luck pinning him down, one analyst says.",
-  "link": "https://www.marketwatch.com/story/nvidias-stock-has-tumbled-27-over-one-chaotic-month-the-next-big-test-lies-in-the-week-ahead-06449777?mod=mw_rss_topstories",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-11-27T18:58:27+00:00"
- },
- {
-  "id": "da51f2da58ea",
-  "data": "2026-11-27T11:45:47+00:00",
-  "fonte": "coindesk",
-  "titulo": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
-  "resumo": "",
-  "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-11-27T18:58:27+00:00"
- },
- {
-  "id": "320e6c3419de",
-  "data": "2026-11-27T11:22:42+00:00",
-  "fonte": "coindesk",
-  "titulo": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-  "resumo": "",
-  "link": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-  "temas": [
-   "btc",
-   "cripto_regulacao"
-  ],
-  "score": 5,
-  "coletado": "2026-11-27T18:58:27+00:00"
- },
- {
-  "id": "03b8bfa58bc7",
-  "data": "2026-11-27T11:14:28+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives",
-  "resumo": "The seven-day moving average of Bitcoin’s supply profit/loss ratio hit an 11-year low as BTC price losses month-to-date remain near 20%.",
-  "link": "https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-11-27T18:58:27+00:00"
- },
- {
-  "id": "3784e5436804",
-  "data": "2026-11-27T09:49:55+00:00",
-  "fonte": "coindesk",
-  "titulo": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound",
-  "resumo": "",
-  "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-tops-usd61-000-as-nasdaq-futures-extend-wednesday-s-rebound",
-  "temas": [
-   "bolsa_eua",
-   "btc",
-   "cripto_mercado"
   ],
   "score": 5,
   "coletado": "2026-11-27T18:58:27+00:00"

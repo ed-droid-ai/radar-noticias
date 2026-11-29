@@ -1,6 +1,18 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-11-29 08:46 UTC. 42 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-11-29 17:50 UTC. 37 itens. Formato: data UTC | fonte | score | temas.
 
+- 11-29 14:45 | moneytimes | 2 | macro_eua  
+  [PIB do Brasil e payroll dos EUA mexem com o mercado na semana; confira a agenda econômica](https://www.moneytimes.com.br/pib-do-brasil-e-payroll-dos-eua-mexem-com-o-mercado-na-semana-confira-a-agenda-economica-jcav/)
+  A primeira semana de dezembro será marcada pela divulgação de importantes indicadores de atividade econômica e do mercado de trabalho no Brasil e nos Estados Unidos, que devem ajudar a calibrar as expectativas dos investidores para a trajetória dos juros nos dois países. No Brasil, o destaque fica p
+- 11-29 14:00 | marketwatch | 4 | fed, cripto_mercado  
+  [A stock-market bottom could be forming — but the Fed remains a wild card](https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories)
+  Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.
+- 11-29 13:26 | moneytimes | 3 | eleicao  
+  [Após caminhada, Lula diz que investimento precisa estar ‘acima de 20% do PIB’](https://www.moneytimes.com.br/apos-caminhada-lula-diz-que-investimento-precisa-estar-acima-de-20-do-pib/)
+  O presidente Luiz Inácio Lula da Silva reiterou neste domingo, 29, que quer aumentar a taxa de investimento do Brasil, para acima de 20% do Produto Interno Bruto (PIB). Hoje a taxa está ao redor de 16% do PIB. Lula afirmou que pretende fazer o País crescer e ressaltou o investimento em educação. “Se
+- 11-29 11:21 | moneytimes | 3 | eleicao  
+  [Lula diz que não convidaria Levy para Fazenda e afirma que Trabuco é sério e de confiança](https://www.moneytimes.com.br/lula-diz-que-nao-convidaria-levy-para-fazenda-e-afirma-que-trabuco-e-serio-e-de-confianca/)
+  O presidente Luiz Inácio Lula da Silva (PT) elogiou neste sábado, 28, o futuro ministro da Fazenda, Luiz Carlos Trabuco Cappi, afirmou que ele é de “confiança” e de “muito caráter” e disse que não convidaria o ex-ministro Joaquim Levy para o cargo. As declarações foram dadas durante live ao lado do 
 - 11-29 08:00 | infomoney | 3 | eleicao  
   [Eleição na Espanha pode marcar fim do governo socialista de Pedro Sánchez](https://www.infomoney.com.br/mundo/eleicao-na-espanha-pode-marcar-fim-do-governo-socialista-de-pedro-sanchez/)
   Forças políticas precisam garantir 176 cadeiras no parlamento para conquistar o poder; coalizão entre PP e Vox pode atingir o número necessário para vencer o PSOE The post Eleição na Espanha pode marcar fim do governo socialista de Pedro Sánchez appeared first on InfoMoney .
@@ -99,27 +111,3 @@ Atualizado em 2026-11-29 08:46 UTC. 42 itens. Formato: data UTC | fonte | score 
 - 11-27 18:01 | infomoney | 5 | fiscal_br, eleicao  
   [Após troca na Fazenda, Moretti deve ser mantido no Planejamento, dizem aliados](https://www.infomoney.com.br/politica/apos-troca-na-fazenda-moretti-deve-ser-mantido-no-planejamento-dizem-aliados/)
   Lula tem elogiado Moretti, a quem já chamou de "mágico" do orçamento The post Após troca na Fazenda, Moretti deve ser mantido no Planejamento, dizem aliados appeared first on InfoMoney .
-- 11-27 17:30 | moneytimes | 3 | selic_copom  
-  [Bolsas da Europa fecham em alta com setor tech e expectativas sobre futuro do BCE](https://www.moneytimes.com.br/bolsas-da-europa-fecham-em-alta-com-setor-tech-e-expectativas-sobre-futuro-do-bce-davs/)
-  As bolsas da Europa fecharam em alta nesta sexta-feira (27), estendendo os ganhos da véspera, diante da retomada do apetite por ações de tecnologia. As expectativas para a trajetória de juros a ser seguida pelo Banco Central Europeu (BCE), assim como as mudanças na liderança da autoridade monetária,
-- 11-27 17:30 | infomoney | 4 | inflacao_br, curva_juros_br  
-  [Tesouro IPCA+ rende mais de 9% em menos de uma semana com “efeito Trabuco”](https://www.infomoney.com.br/onde-investir/tesouro-ipca-quanto-rende-efeito-trabuco/)
-  Queda das taxas valoriza títulos de longo prazo pela marcação a mercado. O ganho, porém, só se concretiza na venda antecipada e, para quem comprou nesta semana, seria em grande parte consumido pelo IOF The post Tesouro IPCA+ rende mais de 9% em menos de uma semana com “efeito Trabuco” appeared first
-- 11-27 16:48 | cointelegraph | 7 | bolsa_eua, metais, btc, cripto_mercado  
-  [Bitcoin price drops below $59K as Anthropic joins tech stock rebound](https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin price volatility returned at the Wall Street open as BTC/USD dropped to local lows of $58,700 while stocks and gold headed higher.
-- 11-27 16:20 | moneytimes | 5 | selic_copom, fiscal_br  
-  [Trabuco na Fazenda pode blindar Banco Central; veja os 3 pontos que o mercado vai monitorar, segundo UBS GWM](https://www.moneytimes.com.br/trabuco-na-fazenda-pode-blindar-banco-central-veja-os-3-pontos-que-o-mercado-vai-monitorar-segundo-ubs-gwm/)
-  A escolha de Luiz Carlos Trabuco para o Ministério da Fazenda pode trazer benefícios não apenas para a condução da política fiscal brasileira, mas também para a atuação do Banco Central (BC), avalia o UBS GWM em relatório divulgado nesta sexta-feira (27). Segundo o banco suíço, a chegada do banqueir
-- 11-27 14:56 | marketwatch | 2 | ia_semis  
-  [Nvidia’s stock has tumbled 28% over one chaotic month. The next big test lies in the week ahead](https://www.marketwatch.com/story/nvidias-stock-has-tumbled-27-over-one-chaotic-month-the-next-big-test-lies-in-the-week-ahead-06449777?mod=mw_rss_topstories)
-  Jensen Huang faces tough questions from Congress this week. Good luck pinning him down, one analyst says.
-- 11-27 11:45 | coindesk | 4 | btc, cripto_mercado  
-  [Bitcoin on course to end seven-week losing streak while trailing stock rebound](https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound)
-- 11-27 11:22 | coindesk | 5 | btc, cripto_regulacao  
-  [Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin](https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin)
-- 11-27 11:14 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives](https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The seven-day moving average of Bitcoin’s supply profit/loss ratio hit an 11-year low as BTC price losses month-to-date remain near 20%.
-- 11-27 09:49 | coindesk | 5 | bolsa_eua, btc, cripto_mercado  
-  [Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound](https://www.coindesk.com/markets/2026/11/27/bitcoin-tops-usd61-000-as-nasdaq-futures-extend-wednesday-s-rebound)
