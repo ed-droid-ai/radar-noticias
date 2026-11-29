@@ -1,5 +1,32 @@
 [
  {
+  "id": "c91d545a6a14",
+  "data": "2026-11-28T21:22:32+00:00",
+  "fonte": "infomoney",
+  "titulo": "Petróleo: por que o Brent se diferencia do preço do WTI?",
+  "resumo": "No cenário atual, a diferença de preços está relacionada a uma maior restrição da oferta de petróleo transportado por via marítima em razão dos riscos geopolíticos no Oriente Médio The post Petróleo: por que o Brent se diferencia do preço do WTI? appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/petroleo-por-que-o-brent-se-diferencia-do-preco-do-wti/",
+  "temas": [
+   "commodities",
+   "cripto_mercado"
+  ],
+  "score": 2,
+  "coletado": "2026-11-29T00:37:44+00:00"
+ },
+ {
+  "id": "242ad240d429",
+  "data": "2026-11-28T20:26:01+00:00",
+  "fonte": "infomoney",
+  "titulo": "Chips de IA Blackwell da Nvidia aparecem em data center chinês ligado a Alice Huang",
+  "resumo": "Documentos de empréstimos e órgãos reguladores apontam racks e servidores restritos em Xangai, em meio à pressão de Washington contra o mercado paralelo de semicondutores The post Chips de IA Blackwell da Nvidia aparecem em data center chinês ligado a Alice Huang appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/business/chips-de-ia-blackwell-da-nvidia-aparecem-em-data-center-chines-ligado-a-alice-huang/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-11-29T00:37:44+00:00"
+ },
+ {
   "id": "4908d26ce2b2",
   "data": "2026-11-28T18:04:00+00:00",
   "fonte": "infomoney",
@@ -598,140 +625,5 @@
   ],
   "score": 5,
   "coletado": "2026-11-27T08:30:31+00:00"
- },
- {
-  "id": "c14cd22de765",
-  "data": "2026-11-26T23:43:04+00:00",
-  "fonte": "infomoney",
-  "titulo": "Flávio Bolsonaro crítica escolha de Trabuco para a Fazenda: estelionato eleitoral",
-  "resumo": "Críticas foram reiteradas pelo líder do PL na Câmara, Sóstenes Cavalcante The post Flávio Bolsonaro crítica escolha de Trabuco para a Fazenda: estelionato eleitoral appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/flavio-bolsonaro-critica-escolha-de-trabuco-para-a-fazenda-estelionato-eleitoral/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-11-26T23:52:20+00:00"
- },
- {
-  "id": "7ad47372a5ea",
-  "data": "2026-11-26T23:33:33+00:00",
-  "fonte": "moneytimes",
-  "titulo": "É oficial: Trabuco aceita convite e será novo ministro da Fazenda de Lula",
-  "resumo": "Escolha do banqueiro agrada à Faria Lima, mas enfrenta resistência dentro da própria esquerda; desafio será provar que não será um \"Levy 2.0\"",
-  "link": "https://www.moneytimes.com.br/e-oficial-trabuco-aceita-convide-e-sera-novo-ministro-da-fazenda-de-lula-rnda/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-11-26T23:52:20+00:00"
- },
- {
-  "id": "2e4af03e4924",
-  "data": "2026-11-26T23:27:27+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Governo Lula responde Macron após declarações sobre a carne brasileira",
-  "resumo": "O governo brasileiro lamentou nesta quinta-feira (26) declarações do presidente da França, Emmanuel Macron, que na véspera se referiu à carne brasileira como “dopada” ao celebrar restrições impostas pela União Europeia a produtos brasileiros. Por meio de nota à imprensa, o Ministério das Relações Ex",
-  "link": "https://www.moneytimes.com.br/governo-lula-reage-a-declaracoes-de-macron-sobre-carne-brasileira/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-11-26T23:52:20+00:00"
- },
- {
-  "id": "2a34ab28a837",
-  "data": "2026-11-26T23:22:33+00:00",
-  "fonte": "infomoney",
-  "titulo": "Ajuste fiscal, endividamento e estatais são desafios de novo ministro da Fazenda",
-  "resumo": "Escolhido por Lula vai enfrentar um cenário macroeconômico desfavorável, de crescimento mais baixo da economia, inflação ainda longe da meta e juros nas alturas The post Ajuste fiscal, endividamento e estatais são desafios de novo ministro da Fazenda appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/ajuste-fiscal-endividamento-e-estatais-sao-desafios-de-novo-ministro-da-fazenda/",
-  "temas": [
-   "inflacao_br",
-   "fiscal_br",
-   "eleicao"
-  ],
-  "score": 7,
-  "coletado": "2026-11-26T23:52:20+00:00"
- },
- {
-  "id": "d16602a849a1",
-  "data": "2026-11-26T23:20:49+00:00",
-  "fonte": "infomoney",
-  "titulo": "Ibovespa e real ainda podem subir mais com Trabuco confirmado na Fazenda?",
-  "resumo": "Mercado comemora nomeação de Luiz Carlos Trabuco para a Fazenda e vê espaço para nova rodada de alta da Bolsa e queda do dólar The post Ibovespa e real ainda podem subir mais com Trabuco confirmado na Fazenda? appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/ibovespa-e-real-ainda-podem-subir-mais-com-trabuco-confirmado-na-fazenda/",
-  "temas": [
-   "cambio",
-   "bolsa_br"
-  ],
-  "score": 4,
-  "coletado": "2026-11-26T23:52:20+00:00"
- },
- {
-  "id": "51fcb5e2bbcb",
-  "data": "2026-11-26T23:15:34+00:00",
-  "fonte": "infomoney",
-  "titulo": "Governo Lula anuncia Luiz Carlos Trabuco para Ministério da Fazenda",
-  "resumo": "Presidente do Conselho de Administração do Bradesco assumirá a equipe econômica em 2027 The post Governo Lula anuncia Luiz Carlos Trabuco para Ministério da Fazenda appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/governo-lula-anuncia-luiz-carlos-trabuco-para-ministerio-da-fazenda/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-11-26T23:52:20+00:00"
- },
- {
-  "id": "a75799c3117c",
-  "data": "2026-11-26T22:20:18+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Senado da Argentina aprova reforma eleitoral que inclui suspensão das primárias em 2027",
-  "resumo": "O Senado da Argentina aprovou nesta quinta-feira (26) o projeto de reforma eleitoral integral, que inclui a suspensão das eleições primárias de 2027. Após mais de cinco horas de debate, o projeto recebeu 43 votos a favor e 29 contra. Além da suspensão das primárias, o projeto prevê o impedimento às ",
-  "link": "https://www.moneytimes.com.br/senado-da-argentina-aprova-reforma-eleitoral-que-inclui-suspensao-das-primarias-em-2027-ccgg/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-11-26T23:52:20+00:00"
- },
- {
-  "id": "220230454810",
-  "data": "2026-11-26T22:08:24+00:00",
-  "fonte": "infomoney",
-  "titulo": "Ibovespa tem 2ª maior alta diária desde 2021; 4 ações sobem mais de 50% no mês",
-  "resumo": "Das ações que compõem atualmente a carteira do Ibovespa, apenas a Suzano encerrou o dia no campo negativo, com queda de 0,96% The post Ibovespa tem 2ª maior alta diária desde 2021; 4 ações sobem mais de 50% no mês appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/ibovespa-tem-2a-maior-alta-diaria-desde-2021-4-acoes-sobem-mais-de-50-no-mes/",
-  "temas": [
-   "bolsa_br"
-  ],
-  "score": 2,
-  "coletado": "2026-11-26T23:52:20+00:00"
- },
- {
-  "id": "823a17f138f5",
-  "data": "2026-11-26T21:53:13+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Trabuco aceita convite de Lula para Ministério da Fazenda, diz fonte",
-  "resumo": "O presidente do conselho de administração do Bradesco (BBDC4), Luiz Carlos Trabuco, aceitou nesta quinta-feira convite do presidente Luiz Inácio Lula da Silva para ser o próximo ministro da Fazenda, informou à Reuters uma fonte com conhecimento do assunto. A revista Veja havia publicado a informação",
-  "link": "https://www.moneytimes.com.br/trabuco-aceita-convite-de-lula-para-ministerio-da-fazenda-diz-fonte/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-11-26T23:52:20+00:00"
- },
- {
-  "id": "95b0c39c88ff",
-  "data": "2026-11-26T21:33:47+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Binance completes withdrawal recovery four weeks after $6.3B hack",
-  "resumo": "The announcement concludes a phased withdrawal recovery that began on Nov. 1, when Binance restored Bitcoin withdrawals following the record crypto theft.",
-  "link": "https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado",
-   "cripto_regulacao"
-  ],
-  "score": 6,
-  "coletado": "2026-11-26T23:52:20+00:00"
  }
 ]

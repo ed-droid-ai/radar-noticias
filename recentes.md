@@ -1,6 +1,12 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-11-28 18:56 UTC. 54 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-11-29 00:37 UTC. 46 itens. Formato: data UTC | fonte | score | temas.
 
+- 11-28 21:22 | infomoney | 2 | commodities, cripto_mercado  
+  [Petróleo: por que o Brent se diferencia do preço do WTI?](https://www.infomoney.com.br/mercados/petroleo-por-que-o-brent-se-diferencia-do-preco-do-wti/)
+  No cenário atual, a diferença de preços está relacionada a uma maior restrição da oferta de petróleo transportado por via marítima em razão dos riscos geopolíticos no Oriente Médio The post Petróleo: por que o Brent se diferencia do preço do WTI? appeared first on InfoMoney .
+- 11-28 20:26 | infomoney | 2 | ia_semis  
+  [Chips de IA Blackwell da Nvidia aparecem em data center chinês ligado a Alice Huang](https://www.infomoney.com.br/business/chips-de-ia-blackwell-da-nvidia-aparecem-em-data-center-chines-ligado-a-alice-huang/)
+  Documentos de empréstimos e órgãos reguladores apontam racks e servidores restritos em Xangai, em meio à pressão de Washington contra o mercado paralelo de semicondutores The post Chips de IA Blackwell da Nvidia aparecem em data center chinês ligado a Alice Huang appeared first on InfoMoney .
 - 11-28 18:04 | infomoney | 3 | eleicao  
   [Milei comenta sobre posse de Lula e diz não querer convite](https://www.infomoney.com.br/mundo/milei-comenta-sobre-posse-de-lula-e-diz-nao-querer-convite/)
   Em primeira declaração após governo brasileiro descartar chamar presidente argentino para solenidade, líder do país vizinho afirma que relação comercial com Brasil está intacta The post Milei comenta sobre posse de Lula e diz não querer convite appeared first on InfoMoney .
@@ -128,33 +134,3 @@ Atualizado em 2026-11-28 18:56 UTC. 54 itens. Formato: data UTC | fonte | score 
 - 11-27 01:02 | moneytimes | 5 | cambio, eleicao  
   [Como a confirmação de Trabuco na Fazenda deve impactar a Bolsa e o dólar nesta sexta (27)](https://www.moneytimes.com.br/como-a-confirmacao-de-trabuco-na-fazenda-deve-impactar-a-bolsa-e-o-dolar-nesta-sexta-27/)
   A confirmação de Luiz Carlos Trabuco Cappi, presidente do Conselho de Administração do Bradesco, para assumir o Ministério da Fazenda no quarto mandato do presidente Luiz Inácio Lula da Silva deve dar novo impulso aos ativos brasileiros nesta sexta-feira (27). A expectativa é de uma abertura positiv
-- 11-26 23:43 | infomoney | 3 | eleicao  
-  [Flávio Bolsonaro crítica escolha de Trabuco para a Fazenda: estelionato eleitoral](https://www.infomoney.com.br/politica/flavio-bolsonaro-critica-escolha-de-trabuco-para-a-fazenda-estelionato-eleitoral/)
-  Críticas foram reiteradas pelo líder do PL na Câmara, Sóstenes Cavalcante The post Flávio Bolsonaro crítica escolha de Trabuco para a Fazenda: estelionato eleitoral appeared first on InfoMoney .
-- 11-26 23:33 | moneytimes | 3 | eleicao  
-  [É oficial: Trabuco aceita convite e será novo ministro da Fazenda de Lula](https://www.moneytimes.com.br/e-oficial-trabuco-aceita-convide-e-sera-novo-ministro-da-fazenda-de-lula-rnda/)
-  Escolha do banqueiro agrada à Faria Lima, mas enfrenta resistência dentro da própria esquerda; desafio será provar que não será um "Levy 2.0"
-- 11-26 23:27 | moneytimes | 3 | eleicao  
-  [Governo Lula responde Macron após declarações sobre a carne brasileira](https://www.moneytimes.com.br/governo-lula-reage-a-declaracoes-de-macron-sobre-carne-brasileira/)
-  O governo brasileiro lamentou nesta quinta-feira (26) declarações do presidente da França, Emmanuel Macron, que na véspera se referiu à carne brasileira como “dopada” ao celebrar restrições impostas pela União Europeia a produtos brasileiros. Por meio de nota à imprensa, o Ministério das Relações Ex
-- 11-26 23:22 | infomoney | 7 | inflacao_br, fiscal_br, eleicao  
-  [Ajuste fiscal, endividamento e estatais são desafios de novo ministro da Fazenda](https://www.infomoney.com.br/politica/ajuste-fiscal-endividamento-e-estatais-sao-desafios-de-novo-ministro-da-fazenda/)
-  Escolhido por Lula vai enfrentar um cenário macroeconômico desfavorável, de crescimento mais baixo da economia, inflação ainda longe da meta e juros nas alturas The post Ajuste fiscal, endividamento e estatais são desafios de novo ministro da Fazenda appeared first on InfoMoney .
-- 11-26 23:20 | infomoney | 4 | cambio, bolsa_br  
-  [Ibovespa e real ainda podem subir mais com Trabuco confirmado na Fazenda?](https://www.infomoney.com.br/mercados/ibovespa-e-real-ainda-podem-subir-mais-com-trabuco-confirmado-na-fazenda/)
-  Mercado comemora nomeação de Luiz Carlos Trabuco para a Fazenda e vê espaço para nova rodada de alta da Bolsa e queda do dólar The post Ibovespa e real ainda podem subir mais com Trabuco confirmado na Fazenda? appeared first on InfoMoney .
-- 11-26 23:15 | infomoney | 3 | eleicao  
-  [Governo Lula anuncia Luiz Carlos Trabuco para Ministério da Fazenda](https://www.infomoney.com.br/politica/governo-lula-anuncia-luiz-carlos-trabuco-para-ministerio-da-fazenda/)
-  Presidente do Conselho de Administração do Bradesco assumirá a equipe econômica em 2027 The post Governo Lula anuncia Luiz Carlos Trabuco para Ministério da Fazenda appeared first on InfoMoney .
-- 11-26 22:20 | moneytimes | 3 | eleicao  
-  [Senado da Argentina aprova reforma eleitoral que inclui suspensão das primárias em 2027](https://www.moneytimes.com.br/senado-da-argentina-aprova-reforma-eleitoral-que-inclui-suspensao-das-primarias-em-2027-ccgg/)
-  O Senado da Argentina aprovou nesta quinta-feira (26) o projeto de reforma eleitoral integral, que inclui a suspensão das eleições primárias de 2027. Após mais de cinco horas de debate, o projeto recebeu 43 votos a favor e 29 contra. Além da suspensão das primárias, o projeto prevê o impedimento às 
-- 11-26 22:08 | infomoney | 2 | bolsa_br  
-  [Ibovespa tem 2ª maior alta diária desde 2021; 4 ações sobem mais de 50% no mês](https://www.infomoney.com.br/mercados/ibovespa-tem-2a-maior-alta-diaria-desde-2021-4-acoes-sobem-mais-de-50-no-mes/)
-  Das ações que compõem atualmente a carteira do Ibovespa, apenas a Suzano encerrou o dia no campo negativo, com queda de 0,96% The post Ibovespa tem 2ª maior alta diária desde 2021; 4 ações sobem mais de 50% no mês appeared first on InfoMoney .
-- 11-26 21:53 | moneytimes | 3 | eleicao  
-  [Trabuco aceita convite de Lula para Ministério da Fazenda, diz fonte](https://www.moneytimes.com.br/trabuco-aceita-convite-de-lula-para-ministerio-da-fazenda-diz-fonte/)
-  O presidente do conselho de administração do Bradesco (BBDC4), Luiz Carlos Trabuco, aceitou nesta quinta-feira convite do presidente Luiz Inácio Lula da Silva para ser o próximo ministro da Fazenda, informou à Reuters uma fonte com conhecimento do assunto. A revista Veja havia publicado a informação
-- 11-26 21:33 | cointelegraph | 6 | btc, cripto_mercado, cripto_regulacao  
-  [Binance completes withdrawal recovery four weeks after $6.3B hack](https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The announcement concludes a phased withdrawal recovery that began on Nov. 1, when Binance restored Bitcoin withdrawals following the record crypto theft.
