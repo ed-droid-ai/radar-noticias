@@ -1,6 +1,57 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-11-30 08:25 UTC. 23 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-11-30 22:33 UTC. 33 itens. Formato: data UTC | fonte | score | temas.
 
+- 11-30 22:30 | marketwatch | 2 | energia_utilities  
+  [My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?](https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories)
+  “His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”
+- 11-30 22:29 | marketwatch | 2 | bolsa_eua, cripto_mercado  
+  [Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.](https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories)
+  December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.
+- 11-30 22:25 | infomoney | 3 | eleicao  
+  [Alckmin na Segurança Pública: o que fará o novo Ministério de Lula?](https://www.infomoney.com.br/politica/alckmin-na-seguranca-publica-o-que-fara-o-novo-ministerio-de-lula/)
+  Nova pasta será comandada por Geraldo Alckmin a partir de 2027 e deverá concentrar ações federais de combate ao crime organizado The post Alckmin na Segurança Pública: o que fará o novo Ministério de Lula? appeared first on InfoMoney .
+- 11-30 22:18 | infomoney | 3 | eleicao  
+  [Lula anuncia Geraldo Alckmin como ministro da Segurança Pública](https://www.infomoney.com.br/politica/lula-anuncia-geraldo-alckmin-como-ministro-da-seguranca-publica/)
+  Vice-presidente foi escolhido para comandar a nova Pasta responsável pela política de segurança pública do governo federal The post Lula anuncia Geraldo Alckmin como ministro da Segurança Pública appeared first on InfoMoney .
+- 11-30 22:16 | moneytimes | 2 | cripto_regulacao  
+  [Fleury (FLRY3) aprova R$ 174,23 milhões em JCP; confira prazos](https://www.moneytimes.com.br/fleury-flry3-aprova-r-17423-milhoes-em-jcp-confira-prazos-ccgg/)
+  O Grupo Fleury (FLRY3) aprovou o pagamento de R$ 174,23 milhões em juros sobre capital próprio (JCP). O valor é de R$ 0,32050693833 por ação, sem contar os papéis mantidos em tesouraria. O aviso aos acionistas foi enviado à Comissão de Valores Mobiliários (CVM). Segundo o documento, o valor será imp
+- 11-30 22:14 | infomoney | 4 | cambio, bolsa_br  
+  [O que explica a alta do dólar em sessão de avanço do Ibovespa?](https://www.infomoney.com.br/mercados/o-que-explica-a-alta-do-dolar-em-sessao-de-alta-do-ibovespa/)
+  Uma das razões que explica a maior volatilidade nesta segunda foi a definição da taxa Ptax de fim de mês The post O que explica a alta do dólar em sessão de avanço do Ibovespa? appeared first on InfoMoney .
+- 11-30 22:05 | infomoney | 2 | bolsa_br  
+  [Ibovespa tem recomposição de carteira e sobe 1% nesta 2ª, ainda com “efeito Trabuco”](https://www.infomoney.com.br/mercados/ibovespa-sobe-com-embraer-como-suporte-e-investidor-a-espera-de-novidades-de-brasilia/)
+  No exterior, a semana começou com os mercados norte-americanos em alta, mas bolsas fecharam em queda por lá The post Ibovespa tem recomposição de carteira e sobe 1% nesta 2ª, ainda com “efeito Trabuco” appeared first on InfoMoney .
+- 11-30 21:55 | infomoney | 2 | ia_semis  
+  [Bolsas dos EUA sobem nesta 2ª com recuperação do setor de IA, mas caem no mês](https://www.infomoney.com.br/mercados/acoes-dos-eua-sobem-com-recuperacao-do-setor-de-ia-anthropic-sobe-forte/)
+  As ações oscilaram bastante neste mês uma conforme a frequente busca por barganhas se chocava com as preocupações persistentes sobre os pesados gastos com IA The post Bolsas dos EUA sobem nesta 2ª com recuperação do setor de IA, mas caem no mês appeared first on InfoMoney .
+- 11-30 21:52 | moneytimes | 3 | eleicao  
+  [Após críticas, líder do PT na Câmara conversa com Trabuco; confira o que os dois falaram](https://www.moneytimes.com.br/lider-do-pt-sobre-ligacao-a-trabuco-deixamos-encaminhado-encontro-para-alinhar-expectativas/)
+  O líder do PT na Câmara dos Deputados, Pedro Uczai, afirmou que teve uma conversa por telefone nesta segunda-feira (30), com Luiz Carlos Trabuco, indicado pelo presidente da República, Luiz Inácio Lula da Silva (PT), para chefiar o Ministério da Fazenda. Na ocasião, Uczai disse ter levado debates ec
+- 11-30 21:52 | moneytimes | 3 | bolsa_eua, ia_semis  
+  [Wall Street fecha em alta com recuperação do setor de tecnologia](https://www.moneytimes.com.br/wall-street-30-11-2026-davs/)
+  As bolsas de Nova York fecharam em alta nesta segunda-feira (30), em meio à recuperação das ações de tecnologia, que impulsionaram o apetite por risco. O movimento ocorreu mesmo com um alerta da Anthropic sobre o ritmo do desenvolvimento da inteligência artificial (IA). A empresa decidiu adiar o tre
+- 11-30 21:48 | marketwatch | 2 | bolsa_eua, cripto_mercado  
+  [The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.](https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories)
+  There are many good reasons to worry that the bull market has come to an end. But the S&P 500 trading below its 200-day moving average is not one of them.
+- 11-30 21:29 | moneytimes | 2 | bolsa_br  
+  [Ibovespa acumula alta de mais de 6% em novembro e recupera os 178 mil pontos](https://www.moneytimes.com.br/ibovespa-30-11-2026-davs/)
+  O Ibovespa voltou ao no campo positivo nesta segunda-feira (30), ainda impulsionado pelo anúncio de que Luiz Carlos Trabuco Cappi ocupará o cargo de ministro da Fazenda em 2027. O principal índice da B3 fechou o pregão com ganho de 1,01%, aos 178.348,24 pontos. No acumulado de novembro, o Ibovespa r
+- 11-30 20:38 | coindesk | 6 | btc, eth  
+  [Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe](https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe)
+- 11-30 17:12 | cointelegraph | 6 | ia_semis, btc, cripto_mercado  
+  [Bitcoin misses tech rally as Anthropic reclaims $100](https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin fell to $58,366 despite a rebound in tech stocks, as traders awaited Nvidia CEO Jensen Huang’s congressional appearance Tuesday.
+- 11-30 13:11 | coindesk | 5 | btc, cripto_regulacao  
+  [Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC](https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc)
+- 11-30 12:37 | coindesk | 4 | btc, cripto_mercado  
+  [Strategy’s MSCI index exit may weigh on bitcoin’s price](https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price)
+- 11-30 11:16 | cointelegraph | 4 | robotica, cripto_regulacao  
+  [YZi Labs invested more in robotics than crypto in 2025 and 2026](https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The former Binance Labs deployed a total of $905 million across 134 investments in 2025 and 2026, including $242 million for robotics.
+- 11-30 09:09 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin ETFs near $6B in outflows before November’s final session](https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.
 - 11-30 08:00 | infomoney | 8 | inflacao_br, fiscal_br, cambio, bolsa_br  
   [Bolsa, juros e dólar sob efeito Trabuco: veja o que fazer com o dinheiro agora](https://www.infomoney.com.br/onde-investir/bolsa-juros-e-dolar-sob-efeito-trabuco-veja-o-que-fazer-com-o-dinheiro-agora/)
   Especialistas veem espaço para small caps, empresas domésticas e títulos de inflação, mas lembram que o alívio depende da entrega fiscal e pode ser revertido rapidamente The post Bolsa, juros e dólar sob efeito Trabuco: veja o que fazer com o dinheiro agora appeared first on InfoMoney .
@@ -45,26 +96,3 @@ Atualizado em 2026-11-30 08:25 UTC. 23 itens. Formato: data UTC | fonte | score 
 - 11-29 08:00 | infomoney | 2 | ia_semis  
   [Como a IA pode corroer o senso de valor das pessoas no trabalho?](https://www.infomoney.com.br/business/global/como-a-ia-pode-corroer-o-senso-de-valor-das-pessoas-no-trabalho/)
   As mudanças trazidas pela IA não necessariamente eliminam os empregos das pessoas, mas podem eliminar aquilo que faz com que elas sintam que são importantes no trabalho The post Como a IA pode corroer o senso de valor das pessoas no trabalho? appeared first on InfoMoney .
-- 11-28 21:22 | infomoney | 2 | commodities, cripto_mercado  
-  [Petróleo: por que o Brent se diferencia do preço do WTI?](https://www.infomoney.com.br/mercados/petroleo-por-que-o-brent-se-diferencia-do-preco-do-wti/)
-  No cenário atual, a diferença de preços está relacionada a uma maior restrição da oferta de petróleo transportado por via marítima em razão dos riscos geopolíticos no Oriente Médio The post Petróleo: por que o Brent se diferencia do preço do WTI? appeared first on InfoMoney .
-- 11-28 20:26 | infomoney | 2 | ia_semis  
-  [Chips de IA Blackwell da Nvidia aparecem em data center chinês ligado a Alice Huang](https://www.infomoney.com.br/business/chips-de-ia-blackwell-da-nvidia-aparecem-em-data-center-chines-ligado-a-alice-huang/)
-  Documentos de empréstimos e órgãos reguladores apontam racks e servidores restritos em Xangai, em meio à pressão de Washington contra o mercado paralelo de semicondutores The post Chips de IA Blackwell da Nvidia aparecem em data center chinês ligado a Alice Huang appeared first on InfoMoney .
-- 11-28 18:04 | infomoney | 3 | eleicao  
-  [Milei comenta sobre posse de Lula e diz não querer convite](https://www.infomoney.com.br/mundo/milei-comenta-sobre-posse-de-lula-e-diz-nao-querer-convite/)
-  Em primeira declaração após governo brasileiro descartar chamar presidente argentino para solenidade, líder do país vizinho afirma que relação comercial com Brasil está intacta The post Milei comenta sobre posse de Lula e diz não querer convite appeared first on InfoMoney .
-- 11-28 17:30 | infomoney | 3 | eleicao  
-  [Eleição na Espanha pode destituir um herói da esquerda global](https://www.infomoney.com.br/business/global/eleicao-na-espanha-pode-destituir-um-heroi-da-esquerda-global/)
-  Reputação global pode ter pouca importância nas eleições nacionais espanholas de domingo The post Eleição na Espanha pode destituir um herói da esquerda global appeared first on InfoMoney .
-- 11-28 13:22 | moneytimes | 9 | inflacao_br, fiscal_br, cambio, bolsa_br, cripto_mercado  
-  [Efeito Trabuco, dólar em queda e Vamos (VAMO3) dispara 33%: os destaques do Ibovespa na semana](https://www.moneytimes.com.br/efeito-trabuco-dolar-em-queda-e-acao-disparando-33-os-destaques-do-ibovespa-na-semana-jcav/)
-  O Ibovespa (IBOV) encerrou a semana com alta de 6,1%, aos 176.573 pontos, em meio à melhora da percepção de risco fiscal com a indicação de Luiz Carlos Trabuco para o Ministério da Fazenda e a divulgação de dados de inflação abaixo das expectativas. Em dólares, o desempenho do principal índice da bo
-- 11-28 13:02 | coindesk | 4 | btc, cripto_mercado  
-  [Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value](https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value)
-- 11-28 12:21 | moneytimes | 3 | fiscal_br, bolsa_eua  
-  [S&P corta perspectiva da França para negativa por orçamento e política](https://www.moneytimes.com.br/sp-corta-perspectiva-da-franca-para-negativa-por-orcamento-e-politica/)
-  A S&P revisou a perspectiva do rating de crédito da França de “estável” para “negativa” nesta sexta-feira, citando as crescentes pressões orçamentárias, já que o fraco crescimento econômico e os custos mais elevados com juros tornam mais difícil reduzir o déficit. A agência de classificação de risco
-- 11-28 09:00 | infomoney | 3 | eleicao  
-  [Lula I ou Dilma II? Mercado vê ecos dos dois momentos na chegada de Trabuco à Fazenda](https://www.infomoney.com.br/mercados/lula-i-ou-dilma-ii-mercado-ve-ecos-dos-dois-momentos-na-chegada-de-trabuco-a-fazenda/)
-  Após forte rali dos ativos brasileiros, analistas afirmam que o desafio agora é transformar a confiança gerada pelo novo ministro em ajustes fiscais e reformas concretas The post Lula I ou Dilma II? Mercado vê ecos dos dois momentos na chegada de Trabuco à Fazenda appeared first on InfoMoney .
