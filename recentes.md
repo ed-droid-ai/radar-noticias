@@ -1,6 +1,14 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-11-30 00:13 UTC. 23 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-11-30 08:25 UTC. 23 itens. Formato: data UTC | fonte | score | temas.
 
+- 11-30 08:00 | infomoney | 8 | inflacao_br, fiscal_br, cambio, bolsa_br  
+  [Bolsa, juros e dólar sob efeito Trabuco: veja o que fazer com o dinheiro agora](https://www.infomoney.com.br/onde-investir/bolsa-juros-e-dolar-sob-efeito-trabuco-veja-o-que-fazer-com-o-dinheiro-agora/)
+  Especialistas veem espaço para small caps, empresas domésticas e títulos de inflação, mas lembram que o alívio depende da entrega fiscal e pode ser revertido rapidamente The post Bolsa, juros e dólar sob efeito Trabuco: veja o que fazer com o dinheiro agora appeared first on InfoMoney .
+- 11-30 07:21 | moneytimes | 3 | eleicao  
+  [Direita espanhola vence eleições e deve governar com extrema-direita](https://www.moneytimes.com.br/direita-espanhola-vence-eleicoes-e-deve-governar-com-extrema-direita-fets/)
+  Com quase 100% dos votos apurados, a direita da Espanha comemora a vitória nas eleições parlamentares. O Partido Popular, legenda conservadora e de direita liderada por Alberto Núñez Feijóo, alcançou 132 cadeiras no Parlamento, enquanto o Partido Socialista Operário Espanhol (PSOE), do primeiro-mini
+- 11-30 04:15 | coindesk | 4 | btc, cripto_mercado  
+  [Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks](https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks)
 - 11-29 23:10 | cointelegraph | 4 | eth, cripto_mercado  
   [Anthropic lattice ‘breakthrough’ report, but many rumors ‘wrong’: Hodler’s Digest](https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.
@@ -60,12 +68,3 @@ Atualizado em 2026-11-30 00:13 UTC. 23 itens. Formato: data UTC | fonte | score 
 - 11-28 09:00 | infomoney | 3 | eleicao  
   [Lula I ou Dilma II? Mercado vê ecos dos dois momentos na chegada de Trabuco à Fazenda](https://www.infomoney.com.br/mercados/lula-i-ou-dilma-ii-mercado-ve-ecos-dos-dois-momentos-na-chegada-de-trabuco-a-fazenda/)
   Após forte rali dos ativos brasileiros, analistas afirmam que o desafio agora é transformar a confiança gerada pelo novo ministro em ajustes fiscais e reformas concretas The post Lula I ou Dilma II? Mercado vê ecos dos dois momentos na chegada de Trabuco à Fazenda appeared first on InfoMoney .
-- 11-28 08:00 | infomoney | 4 | curva_juros_br, fiscal_br  
-  [“Juros futuros são expectativas”: o que esperar das taxas depois do efeito Trabuco](https://www.infomoney.com.br/onde-investir/juros-futuros-sao-expectativas-o-que-esperar-das-taxas-depois-do-efeito-trabuco/)
-  Prefixados do Tesouro recuam cerca de 1,5 ponto na semana e DIs voltam ao nível de antes do primeiro turno, mas analistas condicionam a continuidade do alívio ao tamanho do ajuste fiscal The post “Juros futuros são expectativas”: o que esperar das taxas depois do efeito Trabuco appeared first on Inf
-- 11-28 08:00 | infomoney | 2 | inflacao_br  
-  [Apoio político, dívida e mais: quais os principais desafios de Trabuco na Fazenda?](https://www.infomoney.com.br/economia/quais-os-desafios-que-luiz-trabuco-tera-de-enfrentar-na-fazenda/)
-  Indicação trouxe alívio aos mercados, mas, segundo especialistas, credibilidade dependerá de apoio político, controle dos gastos e medidas para conter a dívida e a inflação The post Apoio político, dívida e mais: quais os principais desafios de Trabuco na Fazenda? appeared first on InfoMoney .
-- 11-28 08:00 | infomoney | 2 | ia_semis  
-  [Fortune lista as 5 tendências que definirão 2027 — e diz como investir nelas](https://www.infomoney.com.br/business/global/fortune-lista-as-5-tendencias-que-definirao-2027-e-diz-como-investir-nelas/)
-  Do impacto das taxas de juros mais altas para os bancos, passando pelos investimentos em IA e por ações dos setores de defesa, farmacêutico e de energia, revista lista suas apostas para o ano que vem The post Fortune lista as 5 tendências que definirão 2027 — e diz como investir nelas appeared first

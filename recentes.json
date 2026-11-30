@@ -1,5 +1,48 @@
 [
  {
+  "id": "e2539362f3fd",
+  "data": "2026-11-30T08:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Bolsa, juros e dólar sob efeito Trabuco: veja o que fazer com o dinheiro agora",
+  "resumo": "Especialistas veem espaço para small caps, empresas domésticas e títulos de inflação, mas lembram que o alívio depende da entrega fiscal e pode ser revertido rapidamente The post Bolsa, juros e dólar sob efeito Trabuco: veja o que fazer com o dinheiro agora appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/onde-investir/bolsa-juros-e-dolar-sob-efeito-trabuco-veja-o-que-fazer-com-o-dinheiro-agora/",
+  "temas": [
+   "inflacao_br",
+   "fiscal_br",
+   "cambio",
+   "bolsa_br"
+  ],
+  "score": 8,
+  "coletado": "2026-11-30T08:25:19+00:00"
+ },
+ {
+  "id": "2a05c7b90dfb",
+  "data": "2026-11-30T07:21:13+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Direita espanhola vence eleições e deve governar com extrema-direita",
+  "resumo": "Com quase 100% dos votos apurados, a direita da Espanha comemora a vitória nas eleições parlamentares. O Partido Popular, legenda conservadora e de direita liderada por Alberto Núñez Feijóo, alcançou 132 cadeiras no Parlamento, enquanto o Partido Socialista Operário Espanhol (PSOE), do primeiro-mini",
+  "link": "https://www.moneytimes.com.br/direita-espanhola-vence-eleicoes-e-deve-governar-com-extrema-direita-fets/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-11-30T08:25:19+00:00"
+ },
+ {
+  "id": "a8d21a0fcc2b",
+  "data": "2026-11-30T04:15:23+00:00",
+  "fonte": "coindesk",
+  "titulo": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+  "resumo": "",
+  "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-11-30T08:25:19+00:00"
+ },
+ {
   "id": "d2571cbd4867",
   "data": "2026-11-29T23:10:47+00:00",
   "fonte": "cointelegraph",
@@ -269,46 +312,6 @@
    "eleicao"
   ],
   "score": 3,
-  "coletado": "2026-11-28T10:26:12+00:00"
- },
- {
-  "id": "5b6c1f7d1585",
-  "data": "2026-11-28T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "“Juros futuros são expectativas”: o que esperar das taxas depois do efeito Trabuco",
-  "resumo": "Prefixados do Tesouro recuam cerca de 1,5 ponto na semana e DIs voltam ao nível de antes do primeiro turno, mas analistas condicionam a continuidade do alívio ao tamanho do ajuste fiscal The post “Juros futuros são expectativas”: o que esperar das taxas depois do efeito Trabuco appeared first on Inf",
-  "link": "https://www.infomoney.com.br/onde-investir/juros-futuros-sao-expectativas-o-que-esperar-das-taxas-depois-do-efeito-trabuco/",
-  "temas": [
-   "curva_juros_br",
-   "fiscal_br"
-  ],
-  "score": 4,
-  "coletado": "2026-11-28T10:26:12+00:00"
- },
- {
-  "id": "67d3fdaabb8b",
-  "data": "2026-11-28T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Apoio político, dívida e mais: quais os principais desafios de Trabuco na Fazenda?",
-  "resumo": "Indicação trouxe alívio aos mercados, mas, segundo especialistas, credibilidade dependerá de apoio político, controle dos gastos e medidas para conter a dívida e a inflação The post Apoio político, dívida e mais: quais os principais desafios de Trabuco na Fazenda? appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/economia/quais-os-desafios-que-luiz-trabuco-tera-de-enfrentar-na-fazenda/",
-  "temas": [
-   "inflacao_br"
-  ],
-  "score": 2,
-  "coletado": "2026-11-28T10:26:12+00:00"
- },
- {
-  "id": "27e2eca7328e",
-  "data": "2026-11-28T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Fortune lista as 5 tendências que definirão 2027 — e diz como investir nelas",
-  "resumo": "Do impacto das taxas de juros mais altas para os bancos, passando pelos investimentos em IA e por ações dos setores de defesa, farmacêutico e de energia, revista lista suas apostas para o ano que vem The post Fortune lista as 5 tendências que definirão 2027 — e diz como investir nelas appeared first",
-  "link": "https://www.infomoney.com.br/business/global/fortune-lista-as-5-tendencias-que-definirao-2027-e-diz-como-investir-nelas/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
   "coletado": "2026-11-28T10:26:12+00:00"
  }
 ]
