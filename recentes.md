@@ -1,6 +1,21 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-11-29 17:50 UTC. 37 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-11-30 00:13 UTC. 23 itens. Formato: data UTC | fonte | score | temas.
 
+- 11-29 23:10 | cointelegraph | 4 | eth, cripto_mercado  
+  [Anthropic lattice ‘breakthrough’ report, but many rumors ‘wrong’: Hodler’s Digest](https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.
+- 11-29 23:10 | infomoney | 3 | eleicao  
+  [Trump, sobre derrota de Sánchez nas eleições da Espanha: ‘Isso é uma ótima notícia’](https://www.infomoney.com.br/mundo/trump-sobre-derrota-de-sanchez-nas-eleicoes-da-espanha-isso-e-uma-otima-noticia/)
+  Presidente americano comemora vitória da direita na Europa The post Trump, sobre derrota de Sánchez nas eleições da Espanha: ‘Isso é uma ótima notícia’ appeared first on InfoMoney .
+- 11-29 21:55 | infomoney | 3 | eleicao  
+  [Fachin diz ser inadequado que presidente do STF indique nomes para a Corte a Lula](https://www.infomoney.com.br/mercados/fachin-diz-ser-inadequado-que-presidente-do-stf-indique-nomes-para-a-corte-a-lula/)
+  Segundo ele, a prática contraria o princípio republicano da separação dos Poderes The post Fachin diz ser inadequado que presidente do STF indique nomes para a Corte a Lula appeared first on InfoMoney .
+- 11-29 21:45 | infomoney | 3 | eleicao  
+  [Eleições na Espanha: direita tem maioria absoluta no país e encerra era Sánchez](https://www.infomoney.com.br/mundo/espanha-eleicoes-direita-conquista-maioria-no-pais-e-encerra-era-sanchez/)
+  A participação eleitoral foi muito alta, próxima de 80% The post Eleições na Espanha: direita tem maioria absoluta no país e encerra era Sánchez appeared first on InfoMoney .
+- 11-29 21:30 | infomoney | 9 | inflacao_br, fiscal_br, cambio, eleicao  
+  [Mercado pode dar a Lula o “direito da dúvida”, diz Rogério Xavier, da SPX](https://www.infomoney.com.br/onde-investir/mercado-pode-dar-a-lula-o-direito-da-duvida-diz-rogerio-xavier-da-spx/)
+  Para o gestor, a escolha de Trabuco e a força do governo no Congresso podem trazer alívio ao câmbio, aos juros e à inflação antes de um ajuste fiscal The post Mercado pode dar a Lula o “direito da dúvida”, diz Rogério Xavier, da SPX appeared first on InfoMoney .
 - 11-29 14:45 | moneytimes | 2 | macro_eua  
   [PIB do Brasil e payroll dos EUA mexem com o mercado na semana; confira a agenda econômica](https://www.moneytimes.com.br/pib-do-brasil-e-payroll-dos-eua-mexem-com-o-mercado-na-semana-confira-a-agenda-economica-jcav/)
   A primeira semana de dezembro será marcada pela divulgação de importantes indicadores de atividade econômica e do mercado de trabalho no Brasil e nos Estados Unidos, que devem ajudar a calibrar as expectativas dos investidores para a trajetória dos juros nos dois países. No Brasil, o destaque fica p
@@ -54,60 +69,3 @@ Atualizado em 2026-11-29 17:50 UTC. 37 itens. Formato: data UTC | fonte | score 
 - 11-28 08:00 | infomoney | 2 | ia_semis  
   [Fortune lista as 5 tendências que definirão 2027 — e diz como investir nelas](https://www.infomoney.com.br/business/global/fortune-lista-as-5-tendencias-que-definirao-2027-e-diz-como-investir-nelas/)
   Do impacto das taxas de juros mais altas para os bancos, passando pelos investimentos em IA e por ações dos setores de defesa, farmacêutico e de energia, revista lista suas apostas para o ano que vem The post Fortune lista as 5 tendências que definirão 2027 — e diz como investir nelas appeared first
-- 11-27 23:01 | moneytimes | 5 | fiscal_br, eleicao  
-  [Bancada do PT na Câmara reafirma apoio a Lula e defende investimentos e redução dos juros](https://www.moneytimes.com.br/bancada-do-pt-na-camara-reafirma-apoio-a-lula-e-defende-investimentos-e-reducao-dos-juros/)
-  A bancada do PT na Câmara dos Deputados divulgou nota nesta sexta-feira (27) em que defende a exclusão dos investimentos públicos dos limites do arcabouço fiscal, a redução das taxas de juros e a ampliação da tributação sobre os considerados “super-ricos”. O comunicado foi elaborado após seminário d
-- 11-27 22:10 | moneytimes | 3 | eleicao  
-  [Padilha deve continuar na Saúde no quarto mandato de Lula, diz Estadão](https://www.moneytimes.com.br/padilha-deve-continuar-na-saude-no-quarto-mandato-de-lula-diz-estadao/)
-  O ministro da Saúde, Alexandre Padilha, será mantido no cargo no quarto mandato do presidente Luiz Inácio Lula da Silva (PT), segundo fontes ouvidas pelo Estadão. Padilha, filiado ao PT, assumiu o ministério em março do ano passado, no lugar de Nísia Trindade, eleita agora deputada federal. Antes di
-- 11-27 22:01 | infomoney | 2 | bolsa_br  
-  [11 ações do Ibovespa subiram mais de 6% nesta sexta após anúncio de Trabuco](https://www.infomoney.com.br/mercados/bbas3-rent3-8-acoes-sobem-mais-de-12-e-lideram-ganhos-nesta-sexta-apos-anuncio-de-trabuco/)
-  Ibovespa salta quase 4% e supera os 183 mil pontos após a confirmação de Luiz Carlos Trabuco para o Ministério da Fazenda The post 11 ações do Ibovespa subiram mais de 6% nesta sexta após anúncio de Trabuco appeared first on InfoMoney .
-- 11-27 21:52 | infomoney | 2 | bolsa_br  
-  [Por que Petrobras caiu mais de 2% e pressionou o Ibovespa nesta sexta?](https://www.infomoney.com.br/mercados/por-que-petrobras-petr4-recua-em-dia-de-euforia-no-ibovespa/)
-  Os papéis da petroleira caem mais de 3% na sessão desta sexta-feira The post Por que Petrobras caiu mais de 2% e pressionou o Ibovespa nesta sexta? appeared first on InfoMoney .
-- 11-27 21:42 | infomoney | 4 | cambio, bolsa_br  
-  [Petrobras, Vale e Suzano: veja quais ações tiraram euforia do Ibovespa](https://www.infomoney.com.br/mercados/acoes-ibovespa-quedas-trabuco-27112026/)
-  Os papéis em queda são majoritariamente de exportadoras, que reagem à ao recuo do dólar, que perde cerca de 3% na sessão The post Petrobras, Vale e Suzano: veja quais ações tiraram euforia do Ibovespa appeared first on InfoMoney .
-- 11-27 21:36 | infomoney | 2 | bolsa_br  
-  [Por que Ibovespa fechou em leve queda após saltar 7 mil pontos com “efeito Trabuco”?](https://www.infomoney.com.br/mercados/ibovespa-salta-supera-183-mil-pontos-com-confirmacao-de-trabuco-na-fazenda/)
-  "Compra no boato, vende no fato": o mercado acionário brasileiro vinha desde a quarta-feira reagindo positivamente a especulações envolvendo a indicação de Trabuco para a pasta The post Por que Ibovespa fechou em leve queda após saltar 7 mil pontos com “efeito Trabuco”? appeared first on InfoMoney .
-- 11-27 21:31 | moneytimes | 2 | bolsa_br  
-  [Ibovespa fecha em queda após euforia com Trabuco na Fazenda, mas acumula ganhos de mais de 6% na semana](https://www.moneytimes.com.br/ibovespa-fecha-em-queda-apos-euforia-com-trabuco-na-fazenda-mas-acumula-ganhos-de-mais-de-6-na-semana-davs/)
-  A bolsa brasileira começou o pregão desta sexta-feira (27) em clima de festa e, nos primeiros minutos do pregão, o Ibovespa disparou 3,86% aos 183.623,17 pontos. A euforia dos investidores foi impulsionada pelo anúncio de que Luiz Carlos Trabuco ocuparia o cargo de ministro da Fazenda a partir de 20
-- 11-27 21:31 | infomoney | 3 | eleicao  
-  [Padilha será mantido à frente da Saúde no quarto mandato de Lula](https://www.infomoney.com.br/politica/padilha-sera-mantido-a-frente-da-saude-no-quarto-mandato-de-lula/)
-  Ministro ocupa o cargo desde a saída de Nisia Trindade The post Padilha será mantido à frente da Saúde no quarto mandato de Lula appeared first on InfoMoney .
-- 11-27 20:57 | moneytimes | 3 | eleicao  
-  [Dino suspende emendas parlamentares de Flávio Bolsonaro](https://www.moneytimes.com.br/dino-suspende-emendas-parlamentares-de-flavio-bolsonaro/)
-  O ministro do Supremo Tribunal Federal (STF) Flávio Dino suspendeu a execução de emendas parlamentares apresentadas pelo senador Flávio Bolsonaro (PL-RJ) ao Projeto de Lei Orçamentária Anual (Ploa) de 2027. São 14 emendas, totalizando R$ 79,3 milhões. “A fim de resguardar a higidez do devido process
-- 11-27 20:17 | moneytimes | 3 | eleicao  
-  [Taxas dos DIs fecham com fortes baixas após governo Lula confirmar Trabuco na Fazenda](https://www.moneytimes.com.br/taxas-dos-dis-fecham-com-fortes-baixas-apos-governo-lula-confirmar-trabuco-na-fazenda/)
-  As taxas dos DIs desabaram mais de 70 pontos-base em vários vencimentos nesta sexta-feira, após o governo Lula confirmar que o presidente do conselho de administração do Bradesco, Luiz Carlos Trabuco, será o novo ministro da Fazenda. No fim da tarde a taxa do DI (Depósito Interfinanceiro) para janei
-- 11-27 20:12 | moneytimes | 2 | cambio  
-  [Dólar recua para os R$ 5,5156 com efeito Trabuco e acumula queda de 7% na semana](https://www.moneytimes.com.br/dolar-recua-para-os-r-55156-com-efeito-trabuco-e-acumula-queda-de-7-na-semana-davs/)
-  O dólar puxou o freio nesta semana e acumulou queda de 7,07% ao registrar cinco pregões consecutivos de perdas. Nesta sexta-feira (27), a moeda recuou 3,97% frente ao real, encerrando a sessão a R$ R$ 5,5156. A queda da divisa foi na contramão do desempenho do dólar global. Por volta das 17h10, o ín
-- 11-27 19:23 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin whales pile into BTC despite shrinking profit cushion](https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  CryptoQuant data shows Bitcoin whales are breaking with historical fourth-quarter selling patterns despite a market downturn.
-- 11-27 18:53 | marketwatch | 2 | ia_semis  
-  [These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia](https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories)
-  Nvidia’s stock soared this week, but was still down nearly 28% for November and 21% for 2026.
-- 11-27 18:50 | moneytimes | 3 | eleicao  
-  [Senado do Brasil defende a manutenção do salário de Flávio Bolsonaro, apesar de ele estar foragido da Justiça nos EUA](https://www.moneytimes.com.br/senado-do-brasil-defende-a-manutencao-do-salario-de-flavio-bolsonaro-apesar-de-ele-estar-foragido-da-justica-nos-eua-mlem/)
-  Os advogados do Senado do Brasil defenderam a manutenção do salário de Flávio Bolsonaro, apesar de ele estar foragido da Justiça desde sua derrota eleitoral em 25 de outubro, tendo fugido para os Estados Unidos para evitar responder a vários processos, incluindo um por financiamento irregular e lava
-- 11-27 18:42 | infomoney | 2 | bolsa_br  
-  [Ibovespa Hoje Ao Vivo: Bolsa tem dia de ajustes, após euforia com Trabuco na Fazenda](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27112026/)
-  Índices nos EUA fecham em alta, com sessão reduzida pós-feriado The post Ibovespa Hoje Ao Vivo: Bolsa tem dia de ajustes, após euforia com Trabuco na Fazenda appeared first on InfoMoney .
-- 11-27 18:33 | infomoney | 5 | cambio, eleicao  
-  [Com Trabuco como “fiador”, Lula ganha tempo, mas frustrará quem espera “tesouraço”](https://www.infomoney.com.br/economia/trabuco-ministerio-fazenda-fiador-lula-ajuste-fiscal/)
-  Para Luis Leal, sócio e economista-chefe da G5 Partners, indicação do executivo acalma o câmbio e evita medidas apressadas, mas o ajuste nas contas públicas focará no ritmo de alta dos gastos obrigatórios The post Com Trabuco como “fiador”, Lula ganha tempo, mas frustrará quem espera “tesouraço” app
-- 11-27 18:30 | moneytimes | 3 | eleicao  
-  [Lula: não vamos cortar benefícios do povo pobre desse país](https://www.moneytimes.com.br/lula-nao-vamos-cortar-beneficios-do-povo-pobre-desse-pais/)
-  O presidente Luiz Inácio Lula da Silva (PT) reforçou, mais uma vez, que seu quarto mandato está comprometido com a melhoria da qualidade de vida da população, com a preservação dos benefícios sociais e com o aprimoramento da gestão dos programas. Lula participou nesta sexta-feira, 27, de um evento c
-- 11-27 18:05 | moneytimes | 3 | eleicao  
-  [Espanha vai às urnas no domingo e eleição pode derrubar Pedro Sánchez, desafeto de Trump](https://www.moneytimes.com.br/espanha-vai-as-urnas-no-domingo-e-eleicao-pode-derrubar-pedro-sanchez-desafeto-de-trump-ccgg/)
-  A Espanha realiza eleições antecipadas neste domingo (30). A votação pode derrubar o primeiro-ministro socialista Pedro Sánchez, que tem se desentendido com o presidente dos Estados Unidos, Donald Trump. O resultado também pode levar a extrema-direita ao governo pela primeira vez desde a redemocrati
-- 11-27 18:01 | infomoney | 5 | fiscal_br, eleicao  
-  [Após troca na Fazenda, Moretti deve ser mantido no Planejamento, dizem aliados](https://www.infomoney.com.br/politica/apos-troca-na-fazenda-moretti-deve-ser-mantido-no-planejamento-dizem-aliados/)
-  Lula tem elogiado Moretti, a quem já chamou de "mágico" do orçamento The post Após troca na Fazenda, Moretti deve ser mantido no Planejamento, dizem aliados appeared first on InfoMoney .
