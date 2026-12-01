@@ -1,6 +1,52 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-11-30 22:33 UTC. 33 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-01 11:49 UTC. 45 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-01 11:43 | coindesk | 4 | btc, cripto_mercado  
+  [Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day](https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day)
+- 12-01 11:43 | infomoney | 2 | fiscal_br  
+  [Nova proposta de ajuste fiscal deve ser discutida hoje em reunião de líderes](https://www.infomoney.com.br/brasil/nova-proposta-de-ajuste-fiscal-deve-ser-discutida-hoje-em-reuniao-de-lideres/)
+  Líder diz que encontro será 'muito importante' e servirá para discutir projetos que podem ser votados The post Nova proposta de ajuste fiscal deve ser discutida hoje em reunião de líderes appeared first on InfoMoney .
+- 12-01 11:39 | infomoney | 2 | fiscal_br  
+  [Governo detalha contenção de R$ 12,6 bilhões no Orçamento de 2026](https://www.infomoney.com.br/politica/governo-detalha-contencao-de-r-126-bilhoes-no-orcamento-de-2026/)
+  Segundo o decreto, o Ministério da Defesa é a pasta mais afetada pela restrição orçamentária, com R$ 3,7 bilhões em recursos contidos The post Governo detalha contenção de R$ 12,6 bilhões no Orçamento de 2026 appeared first on InfoMoney .
+- 12-01 11:33 | infomoney | 2 | commodities, cripto_mercado  
+  [Mercado de petróleo corre risco de um “grande excedente” em 2027, alerta Rystad](https://www.infomoney.com.br/mercados/mercado-de-petroleo-corre-risco-de-um-grande-excedente-em-2027-alerta-rystad/)
+  O preço médio do barril de petróleo Brent, referência global, deverá ficar em torno de US$ 80 em 2027, pressionado por um possível excesso de oferta de até 5 milhões de barris por dia The post Mercado de petróleo corre risco de um “grande excedente” em 2027, alerta Rystad appeared first on InfoMoney
+- 12-01 11:26 | moneytimes | 5 | fiscal_br, eleicao  
+  [Governo detalha contenção de R$ 12,6 bilhões no Orçamento de 2026](https://www.moneytimes.com.br/governo-detalha-contencao-de-r-126-bilhoes-no-orcamento-de-2026-jcav/)
+  O governo Lula publicou na noite desta segunda-feira, 30, em edição extra do Diário Oficial da União (DOU), o decreto de programação orçamentária e financeira do quinto bimestre de 2026, que detalha a contenção de R$ 12,6 bilhões em despesas feita no Orçamento, apresentada na semana passada, no Rela
+- 12-01 11:12 | moneytimes | 2 | bolsa_br  
+  [Ibovespa terá duas novas ações em 2027, de acordo com a primeira prévia da B3; veja quais](https://www.moneytimes.com.br/ibovespa-tera-duas-novas-acoes-em-2027-de-acordo-com-a-primeira-previa-da-b3-veja-quais-jcav/)
+  A bolsa de valores brasileira, a B3, divulgou nesta terça-feira (1º) a primeira prévia da nova carteira teórica do Ibovespa (IBOV), que ficará em vigor entre janeiro e abril de 2027. A nova composição prevê a entrada de duas ações: Movida (MOVI3) e os papéis ordinários do Itaú (ITUB3). Nenhum ativo 
+- 12-01 11:11 | marketwatch | 4 | bolsa_eua, ia_semis, cripto_mercado  
+  [One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving](https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories)
+  Saxo Bank included JD Vance becoming president, Nvidia plunging 65% and a major economy shifting toward banning human drivers as predictions for next year.
+- 12-01 11:00 | moneytimes | 9 | btc, eth, altcoins_carteira  
+  [Bitcoin (BTC) cai 25% em novembro, mas sobe no primeiro dia de dezembro e volta a US$ 60,9 mil com alívio em ETFs](https://www.moneytimes.com.br/bitcoin-btc-cai-25-em-novembro-mas-sobe-no-primeiro-dia-de-dezembro-e-volta-a-us-609-mil-com-alivio-em-etfs-rens/)
+  O bitcoin (BTC) é negociado em alta de 2,60% nas últimas 24h, cotado a US$ 60.990,00. As demais criptomoedas do mundo operam em alta, com ethereum (ETH) avançando 3,10%, solana (SOL) subindo 2,78% e XRP (XRP) ganhando 2,42%, enquanto o Tether praticamente estável recua 0,01%. A recuperação ocorre ap
+- 12-01 11:00 | moneytimes | 2 | bolsa_br  
+  [Black Friday passou, mas ainda é possível lucrar até 80% com ações da Bolsa](https://www.moneytimes.com.br/black-friday-passou-mas-ainda-e-possivel-lucrar-ate-80-com-acoes-da-bolsa-mlem/)
+  A Black Friday já passou, porém, analistas ainda enxergam oportunidade de lucrar com algumas ações listadas na Bolsa de Valores — especialmente para quem consegue manter uma visão de longo prazo. Com a queda recente do mercado, alguns ativos da B3 passaram a negociar em patamares considerados bastan
+- 12-01 10:50 | marketwatch | 9 | inflacao_br, fed, macro_eua, bolsa_eua, cripto_mercado  
+  [Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.](https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories)
+  As the market rallies, the central bank is more likely to focus on the U.S. inflation problem
+- 12-01 10:40 | cointelegraph | 6 | ia_semis, btc, cripto_mercado  
+  [Bitcoin price rebounds to $61K after worst monthly loss since June 2022](https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin price rose 2.5% on Tuesday as traders awaited Nvidia CEO Jensen Huang’s congressional testimony following a rebound in tech stocks.
+- 12-01 10:15 | moneytimes | 6 | cambio, bolsa_br, ia_semis  
+  [Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º)](https://www.moneytimes.com.br/mercado-acompanha-preocupacoes-com-setor-de-tecnologia-e-primeiras-falas-de-trabuco-ibovespa-em-dolar-sobe-nesta-terca-feira-1o-rens/)
+  Os investidores internacionais acompanham mais um dia de oscilações no setor de tecnologia nesta terça-feira (1º). Ontem (30), o CEO da Anthropic (ANT), Dario Amodei, voltou a defender um limite para o desenvolvimento de modelos de inteligência artificial (IA) mais avançados, o que fez os investidor
+- 12-01 08:49 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin ETFs post worst month on record with $6.2B in outflows](https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end.
+- 12-01 06:35 | coindesk | 4 | btc, cripto_mercado  
+  [Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical](https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical)
+- 12-01 06:00 | cointelegraph | 6 | btc, cripto_mercado, cripto_regulacao  
+  [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
+- 11-30 22:37 | cointelegraph | 4 | btc, cripto_mercado  
+  [Mercado Bitcoin restores more trading services after $49M hack](https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.
 - 11-30 22:30 | marketwatch | 2 | energia_utilities  
   [My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?](https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories)
   “His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”
@@ -84,15 +130,3 @@ Atualizado em 2026-11-30 22:33 UTC. 33 itens. Formato: data UTC | fonte | score 
 - 11-29 13:26 | moneytimes | 3 | eleicao  
   [Após caminhada, Lula diz que investimento precisa estar ‘acima de 20% do PIB’](https://www.moneytimes.com.br/apos-caminhada-lula-diz-que-investimento-precisa-estar-acima-de-20-do-pib/)
   O presidente Luiz Inácio Lula da Silva reiterou neste domingo, 29, que quer aumentar a taxa de investimento do Brasil, para acima de 20% do Produto Interno Bruto (PIB). Hoje a taxa está ao redor de 16% do PIB. Lula afirmou que pretende fazer o País crescer e ressaltou o investimento em educação. “Se
-- 11-29 11:21 | moneytimes | 3 | eleicao  
-  [Lula diz que não convidaria Levy para Fazenda e afirma que Trabuco é sério e de confiança](https://www.moneytimes.com.br/lula-diz-que-nao-convidaria-levy-para-fazenda-e-afirma-que-trabuco-e-serio-e-de-confianca/)
-  O presidente Luiz Inácio Lula da Silva (PT) elogiou neste sábado, 28, o futuro ministro da Fazenda, Luiz Carlos Trabuco Cappi, afirmou que ele é de “confiança” e de “muito caráter” e disse que não convidaria o ex-ministro Joaquim Levy para o cargo. As declarações foram dadas durante live ao lado do 
-- 11-29 08:00 | infomoney | 3 | eleicao  
-  [Eleição na Espanha pode marcar fim do governo socialista de Pedro Sánchez](https://www.infomoney.com.br/mundo/eleicao-na-espanha-pode-marcar-fim-do-governo-socialista-de-pedro-sanchez/)
-  Forças políticas precisam garantir 176 cadeiras no parlamento para conquistar o poder; coalizão entre PP e Vox pode atingir o número necessário para vencer o PSOE The post Eleição na Espanha pode marcar fim do governo socialista de Pedro Sánchez appeared first on InfoMoney .
-- 11-29 08:00 | infomoney | 3 | eleicao  
-  [Eleições na Espanha: avanço do Vox muda as contas da direita para governar](https://www.infomoney.com.br/mundo/eleicoes-na-espanha-avanco-do-vox-muda-as-contas-da-direita-para-governar/)
-  Eleição definirá se Sánchez permanece no poder ou se a direita precisará formar uma coalizão nacional com a sigla de extrema-direita The post Eleições na Espanha: avanço do Vox muda as contas da direita para governar appeared first on InfoMoney .
-- 11-29 08:00 | infomoney | 2 | ia_semis  
-  [Como a IA pode corroer o senso de valor das pessoas no trabalho?](https://www.infomoney.com.br/business/global/como-a-ia-pode-corroer-o-senso-de-valor-das-pessoas-no-trabalho/)
-  As mudanças trazidas pela IA não necessariamente eliminam os empregos das pessoas, mas podem eliminar aquilo que faz com que elas sintam que são importantes no trabalho The post Como a IA pode corroer o senso de valor das pessoas no trabalho? appeared first on InfoMoney .

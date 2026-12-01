@@ -1,5 +1,233 @@
 [
  {
+  "id": "347942ad9354",
+  "data": "2026-12-01T11:43:15+00:00",
+  "fonte": "coindesk",
+  "titulo": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
+  "resumo": "",
+  "link": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-01T11:49:42+00:00"
+ },
+ {
+  "id": "30309dd1dc48",
+  "data": "2026-12-01T11:43:13+00:00",
+  "fonte": "infomoney",
+  "titulo": "Nova proposta de ajuste fiscal deve ser discutida hoje em reunião de líderes",
+  "resumo": "Líder diz que encontro será 'muito importante' e servirá para discutir projetos que podem ser votados The post Nova proposta de ajuste fiscal deve ser discutida hoje em reunião de líderes appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/brasil/nova-proposta-de-ajuste-fiscal-deve-ser-discutida-hoje-em-reuniao-de-lideres/",
+  "temas": [
+   "fiscal_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-01T11:49:42+00:00"
+ },
+ {
+  "id": "292d78c5c480",
+  "data": "2026-12-01T11:39:09+00:00",
+  "fonte": "infomoney",
+  "titulo": "Governo detalha contenção de R$ 12,6 bilhões no Orçamento de 2026",
+  "resumo": "Segundo o decreto, o Ministério da Defesa é a pasta mais afetada pela restrição orçamentária, com R$ 3,7 bilhões em recursos contidos The post Governo detalha contenção de R$ 12,6 bilhões no Orçamento de 2026 appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/governo-detalha-contencao-de-r-126-bilhoes-no-orcamento-de-2026/",
+  "temas": [
+   "fiscal_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-01T11:49:42+00:00"
+ },
+ {
+  "id": "a031edad8281",
+  "data": "2026-12-01T11:33:12+00:00",
+  "fonte": "infomoney",
+  "titulo": "Mercado de petróleo corre risco de um “grande excedente” em 2027, alerta Rystad",
+  "resumo": "O preço médio do barril de petróleo Brent, referência global, deverá ficar em torno de US$ 80 em 2027, pressionado por um possível excesso de oferta de até 5 milhões de barris por dia The post Mercado de petróleo corre risco de um “grande excedente” em 2027, alerta Rystad appeared first on InfoMoney",
+  "link": "https://www.infomoney.com.br/mercados/mercado-de-petroleo-corre-risco-de-um-grande-excedente-em-2027-alerta-rystad/",
+  "temas": [
+   "commodities",
+   "cripto_mercado"
+  ],
+  "score": 2,
+  "coletado": "2026-12-01T11:49:42+00:00"
+ },
+ {
+  "id": "68f3c7f0b80b",
+  "data": "2026-12-01T11:26:47+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Governo detalha contenção de R$ 12,6 bilhões no Orçamento de 2026",
+  "resumo": "O governo Lula publicou na noite desta segunda-feira, 30, em edição extra do Diário Oficial da União (DOU), o decreto de programação orçamentária e financeira do quinto bimestre de 2026, que detalha a contenção de R$ 12,6 bilhões em despesas feita no Orçamento, apresentada na semana passada, no Rela",
+  "link": "https://www.moneytimes.com.br/governo-detalha-contencao-de-r-126-bilhoes-no-orcamento-de-2026-jcav/",
+  "temas": [
+   "fiscal_br",
+   "eleicao"
+  ],
+  "score": 5,
+  "coletado": "2026-12-01T11:49:42+00:00"
+ },
+ {
+  "id": "1570663f90b1",
+  "data": "2026-12-01T11:12:47+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Ibovespa terá duas novas ações em 2027, de acordo com a primeira prévia da B3; veja quais",
+  "resumo": "A bolsa de valores brasileira, a B3, divulgou nesta terça-feira (1º) a primeira prévia da nova carteira teórica do Ibovespa (IBOV), que ficará em vigor entre janeiro e abril de 2027. A nova composição prevê a entrada de duas ações: Movida (MOVI3) e os papéis ordinários do Itaú (ITUB3). Nenhum ativo ",
+  "link": "https://www.moneytimes.com.br/ibovespa-tera-duas-novas-acoes-em-2027-de-acordo-com-a-primeira-previa-da-b3-veja-quais-jcav/",
+  "temas": [
+   "bolsa_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-01T11:49:42+00:00"
+ },
+ {
+  "id": "5bb5a59542d4",
+  "data": "2026-12-01T11:11:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving",
+  "resumo": "Saxo Bank included JD Vance becoming president, Nvidia plunging 65% and a major economy shifting toward banning human drivers as predictions for next year.",
+  "link": "https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories",
+  "temas": [
+   "bolsa_eua",
+   "ia_semis",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-01T11:49:42+00:00"
+ },
+ {
+  "id": "fec4801a961d",
+  "data": "2026-12-01T11:00:08+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Bitcoin (BTC) cai 25% em novembro, mas sobe no primeiro dia de dezembro e volta a US$ 60,9 mil com alívio em ETFs",
+  "resumo": "O bitcoin (BTC) é negociado em alta de 2,60% nas últimas 24h, cotado a US$ 60.990,00. As demais criptomoedas do mundo operam em alta, com ethereum (ETH) avançando 3,10%, solana (SOL) subindo 2,78% e XRP (XRP) ganhando 2,42%, enquanto o Tether praticamente estável recua 0,01%. A recuperação ocorre ap",
+  "link": "https://www.moneytimes.com.br/bitcoin-btc-cai-25-em-novembro-mas-sobe-no-primeiro-dia-de-dezembro-e-volta-a-us-609-mil-com-alivio-em-etfs-rens/",
+  "temas": [
+   "btc",
+   "eth",
+   "altcoins_carteira"
+  ],
+  "score": 9,
+  "coletado": "2026-12-01T11:49:42+00:00"
+ },
+ {
+  "id": "4efb99c85a55",
+  "data": "2026-12-01T11:00:00+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Black Friday passou, mas ainda é possível lucrar até 80% com ações da Bolsa",
+  "resumo": "A Black Friday já passou, porém, analistas ainda enxergam oportunidade de lucrar com algumas ações listadas na Bolsa de Valores — especialmente para quem consegue manter uma visão de longo prazo. Com a queda recente do mercado, alguns ativos da B3 passaram a negociar em patamares considerados bastan",
+  "link": "https://www.moneytimes.com.br/black-friday-passou-mas-ainda-e-possivel-lucrar-ate-80-com-acoes-da-bolsa-mlem/",
+  "temas": [
+   "bolsa_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-01T11:49:42+00:00"
+ },
+ {
+  "id": "3e13b7925c11",
+  "data": "2026-12-01T10:50:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
+  "resumo": "As the market rallies, the central bank is more likely to focus on the U.S. inflation problem",
+  "link": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
+  "temas": [
+   "inflacao_br",
+   "fed",
+   "macro_eua",
+   "bolsa_eua",
+   "cripto_mercado"
+  ],
+  "score": 9,
+  "coletado": "2026-12-01T11:49:42+00:00"
+ },
+ {
+  "id": "d9c7d7579e31",
+  "data": "2026-12-01T10:40:06+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+  "resumo": "Bitcoin price rose 2.5% on Tuesday as traders awaited Nvidia CEO Jensen Huang’s congressional testimony following a rebound in tech stocks.",
+  "link": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "ia_semis",
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 6,
+  "coletado": "2026-12-01T11:49:42+00:00"
+ },
+ {
+  "id": "c7b7d9c876c1",
+  "data": "2026-12-01T10:15:02+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º)",
+  "resumo": "Os investidores internacionais acompanham mais um dia de oscilações no setor de tecnologia nesta terça-feira (1º). Ontem (30), o CEO da Anthropic (ANT), Dario Amodei, voltou a defender um limite para o desenvolvimento de modelos de inteligência artificial (IA) mais avançados, o que fez os investidor",
+  "link": "https://www.moneytimes.com.br/mercado-acompanha-preocupacoes-com-setor-de-tecnologia-e-primeiras-falas-de-trabuco-ibovespa-em-dolar-sobe-nesta-terca-feira-1o-rens/",
+  "temas": [
+   "cambio",
+   "bolsa_br",
+   "ia_semis"
+  ],
+  "score": 6,
+  "coletado": "2026-12-01T11:49:42+00:00"
+ },
+ {
+  "id": "df183809c2fa",
+  "data": "2026-12-01T08:49:40+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+  "resumo": "Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end.",
+  "link": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-01T11:49:42+00:00"
+ },
+ {
+  "id": "cf0badc5c1f7",
+  "data": "2026-12-01T06:35:42+00:00",
+  "fonte": "coindesk",
+  "titulo": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+  "resumo": "",
+  "link": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-01T11:49:42+00:00"
+ },
+ {
+  "id": "b431ea497743",
+  "data": "2026-12-01T06:00:00+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Here’s what happened in crypto today",
+  "resumo": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+  "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "btc",
+   "cripto_mercado",
+   "cripto_regulacao"
+  ],
+  "score": 6,
+  "coletado": "2026-12-01T11:49:42+00:00"
+ },
+ {
+  "id": "9e50e626509b",
+  "data": "2026-11-30T22:37:43+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Mercado Bitcoin restores more trading services after $49M hack",
+  "resumo": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.",
+  "link": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-01T11:49:42+00:00"
+ },
+ {
   "id": "5ad4e81e3d4e",
   "data": "2026-11-30T22:30:00+00:00",
   "fonte": "marketwatch",
@@ -395,57 +623,5 @@
   ],
   "score": 3,
   "coletado": "2026-11-29T17:50:13+00:00"
- },
- {
-  "id": "bf19b6437b3a",
-  "data": "2026-11-29T11:21:05+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Lula diz que não convidaria Levy para Fazenda e afirma que Trabuco é sério e de confiança",
-  "resumo": "O presidente Luiz Inácio Lula da Silva (PT) elogiou neste sábado, 28, o futuro ministro da Fazenda, Luiz Carlos Trabuco Cappi, afirmou que ele é de “confiança” e de “muito caráter” e disse que não convidaria o ex-ministro Joaquim Levy para o cargo. As declarações foram dadas durante live ao lado do ",
-  "link": "https://www.moneytimes.com.br/lula-diz-que-nao-convidaria-levy-para-fazenda-e-afirma-que-trabuco-e-serio-e-de-confianca/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-11-29T17:50:13+00:00"
- },
- {
-  "id": "012b7d70cc3a",
-  "data": "2026-11-29T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Eleição na Espanha pode marcar fim do governo socialista de Pedro Sánchez",
-  "resumo": "Forças políticas precisam garantir 176 cadeiras no parlamento para conquistar o poder; coalizão entre PP e Vox pode atingir o número necessário para vencer o PSOE The post Eleição na Espanha pode marcar fim do governo socialista de Pedro Sánchez appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mundo/eleicao-na-espanha-pode-marcar-fim-do-governo-socialista-de-pedro-sanchez/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-11-29T08:46:21+00:00"
- },
- {
-  "id": "1abda4393f1d",
-  "data": "2026-11-29T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Eleições na Espanha: avanço do Vox muda as contas da direita para governar",
-  "resumo": "Eleição definirá se Sánchez permanece no poder ou se a direita precisará formar uma coalizão nacional com a sigla de extrema-direita The post Eleições na Espanha: avanço do Vox muda as contas da direita para governar appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mundo/eleicoes-na-espanha-avanco-do-vox-muda-as-contas-da-direita-para-governar/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-11-29T08:46:21+00:00"
- },
- {
-  "id": "b03e5bd2f404",
-  "data": "2026-11-29T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Como a IA pode corroer o senso de valor das pessoas no trabalho?",
-  "resumo": "As mudanças trazidas pela IA não necessariamente eliminam os empregos das pessoas, mas podem eliminar aquilo que faz com que elas sintam que são importantes no trabalho The post Como a IA pode corroer o senso de valor das pessoas no trabalho? appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/business/global/como-a-ia-pode-corroer-o-senso-de-valor-das-pessoas-no-trabalho/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-11-29T08:46:21+00:00"
  }
 ]
