@@ -1,6 +1,68 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-01 11:49 UTC. 45 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-02 10:51 UTC. 55 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-02 10:13 | moneytimes | 6 | inflacao_br, cambio, bolsa_br  
+  [Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta quarta (2)](https://www.moneytimes.com.br/contracao-do-pib-no-brasil-e-mercado-de-trabalho-nos-eua-mexem-com-dia-ibovespa-em-dolar-cai-nesta-terca-feira-1o-rens/)
+  Os investidores locais aguardam a publicação do PIB do terceiro trimestre na manhã desta quarta-feira (2). A mediana das projeções do Broadcast aponta para uma contração de 0,2%, o primeiro recuo desde a época da pandemia. A desaceleração econômica em meio a uma inflação acima do teto da meta estipu
+- 12-02 10:03 | infomoney | 7 | cambio, bolsa_br, btc  
+  [Day Trade hoje (2): Ibovespa recua 2% enquanto dólar defende suporte importante](https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-02122026/)
+  Ibovespa enfrenta resistência para retomar as altas, minidólar defende importante suporte e Bitcoin futuro reúne condições técnicas para ampliar recuperação The post Day Trade hoje (2): Ibovespa recua 2% enquanto dólar defende suporte importante appeared first on InfoMoney .
+- 12-02 10:00 | infomoney | 2 | cambio  
+  [BofA elege iene como a sua principal aposta no câmbio para 2027; entenda por quê](https://www.infomoney.com.br/mercados/bofa-elege-iene-como-a-sua-principal-aposta-no-cambio-para-2027-entenda-por-que/)
+  Estrategistas, incluindo Shusuke Yamada, esperam que o iene se fortaleça, já que sua subvalorização, a melhora nos fluxos de capital e a redução da pressão de hedge sobre ações sustentam uma recuperação The post BofA elege iene como a sua principal aposta no câmbio para 2027; entenda por quê appeare
+- 12-02 10:00 | infomoney | 5 | fiscal_br, eleicao  
+  [Boulos, Trabuco e ministérios expõem divisões na esquerda antes do Lula 4](https://www.infomoney.com.br/politica/boulos-trabuco-e-ministerios-expoem-divisoes-na-esquerda-antes-do-lula-4/)
+  Divergências sobre o ajuste fiscal, saída de Boulos do PSOL e disputa por cargos ampliam as tensões entre aliados de Lula antes do início do novo mandato The post Boulos, Trabuco e ministérios expõem divisões na esquerda antes do Lula 4 appeared first on InfoMoney .
+- 12-02 10:00 | infomoney | 2 | bolsa_br  
+  [Após recuperação do Ibovespa, Citi e XP discutem onde estão as oportunidades em 2027](https://www.infomoney.com.br/onde-investir/xp-citi-oportunidades-bolsa-2027/)
+  Painel do Onde Investir reúne estrategistas da XP e do Citi para analisar o cenário da Bolsa após o Ibovespa subir 6,21% em novembro e discutir perspectivas para as ações no próximo ano The post Após recuperação do Ibovespa, Citi e XP discutem onde estão as oportunidades em 2027 appeared first on In
+- 12-02 09:57 | infomoney | 2 | ia_semis  
+  [Huang, da Nvidia, é acusado de “cegueira deliberada” sobre riscos à segurança dos EUA](https://www.infomoney.com.br/mundo/huang-da-nvidia-e-acusado-de-cegueira-deliberada-sobre-riscos-a-seguranca-dos-eua/)
+  Ele revelou ter deixado seu telefone e computador sem vigilância perto de uma suposta espiã chinesa com quem mantinha um caso The post Huang, da Nvidia, é acusado de “cegueira deliberada” sobre riscos à segurança dos EUA appeared first on InfoMoney .
+- 12-02 09:55 | moneytimes | 7 | selic_copom, bolsa_br, macro_eua  
+  [Tempo real: Ibovespa acompanha PIB e ADP nesta quarta-feira (2)](https://www.moneytimes.com.br/tempo-real-ibovespa-acompanha-pib-e-adp-nesta-quarta-feira-2-rens/)
+  Resumo: O Ibovespa acompanha a divulgação do PIB do terceiro trimestre e dados do fluxo cambial semanal do Banco Central nesta quarta-feira (2). Além disso, lá fora, o mercado acompanha o relatório ADP de empregos privados dos Estados Unidos. Acompanhe os mercados nesta quarta-feira:
+- 12-02 09:30 | moneytimes | 4 | cambio, macro_eua  
+  [Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta quarta-feira (2)](https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-a-bolsa-e-o-dolar-nesta-quarta-feira-mlem-4/)
+  A agenda econômica desta quarta-feira (2) tem como destaque a divulgação do Produto Interno Bruto (PIB) brasileiro do terceiro trimestre e do relatório ADP de empregos privados nos Estados Unidos. Por aqui, o mercado acompanha a nova leitura do PIB do Brasil, indicador que pode influenciar as expect
+- 12-02 09:14 | moneytimes | 3 | bolsa_eua, ia_semis  
+  [Bolsas da Ásia fecham sem direção única após recuperação de ações de tecnologia em NY](https://www.moneytimes.com.br/bolsas-da-asia-fecham-sem-direcao-unica-apos-recuperacao-de-acoes-de-tecnologia-em-ny-fets/)
+  As bolsas asiáticas fecharam sem direção única nesta quarta-feira (2), em meio à continuidade da recuperação das ações de tecnologia e de empresas ligadas à inteligência artificial (IA) em Wall Street. Na Coreia do Sul, o Kospi subiu 1,22%, para 5.348,86 pontos. A fabricante de chips de memória SK H
+- 12-02 08:56 | moneytimes | 3 | selic_copom  
+  [BC fará leilões de linha no total de até US$ 2 bilhões nesta quarta-feira](https://www.moneytimes.com.br/bc-fara-leiloes-de-linha-no-total-de-ate-us-2-bilhoes-nesta-quarta-feira-fets/)
+  O Banco Central realizará nesta quarta-feira (2) dois leilões de venda de dólares com compromisso de recompra no valor total de até US$ 2 bilhões, segundo comunicado divulgado pela autarquia nesta terça-feira (1º). As propostas serão acolhidas das 10h30 às 10h35. As operações de venda do BC serão li
+- 12-02 08:32 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin ETF outflow streak nears record as holders face 25% losses](https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.
+- 12-02 07:03 | coindesk | 5 | btc, cripto_regulacao  
+  [Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments](https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments)
+- 12-02 04:49 | coindesk | 6 | ia_semis, btc, cripto_mercado  
+  [Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound](https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound)
+- 12-02 00:30 | marketwatch | 3 | treasuries, commodities  
+  [Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy](https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories)
+  Oil and Treasury yields are rising together again. That could be good news for the economy.
+- 12-01 22:25 | cointelegraph | 5 | fed, cripto_regulacao  
+  [Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date](https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date.
+- 12-01 21:00 | fed | 6 | fed  
+  [Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure](https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm)
+  Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure
+- 12-01 17:09 | cointelegraph | 5 | bolsa_eua, commodities, btc  
+  [Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high](https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran.
+- 12-01 13:30 | cointelegraph | 4 | btc, cripto_mercado  
+  [What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan](https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  In 2010, Bitcoin’s creator outlined two ways to recover from a broken hash function. Are those plans realistic and practical today?
+- 12-01 12:55 | coindesk | 6 | btc, eth  
+  [Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes](https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes)
+- 12-01 12:47 | cointelegraph | 6 | btc, eth  
+  [Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support](https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Russia’s largest bank is introducing crypto wallets as the country moves to establish a regulated crypto market for retail investors.
+- 12-01 12:22 | coindesk | 4 | btc, cripto_mercado  
+  [Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed](https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed)
+- 12-01 11:51 | cointelegraph | 6 | btc, altcoins_carteira  
+  [Blockstream researcher expects quantum-safe Bitcoin proposal in 2027](https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  AI is helping researchers develop SHRINCS+, a quantum-resistant signature scheme, while Anthropic’s research draws criticism over its hype.
 - 12-01 11:43 | coindesk | 4 | btc, cripto_mercado  
   [Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day](https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day)
 - 12-01 11:43 | infomoney | 2 | fiscal_br  
@@ -95,38 +157,3 @@ Atualizado em 2026-12-01 11:49 UTC. 45 itens. Formato: data UTC | fonte | score 
 - 11-30 11:16 | cointelegraph | 4 | robotica, cripto_regulacao  
   [YZi Labs invested more in robotics than crypto in 2025 and 2026](https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   The former Binance Labs deployed a total of $905 million across 134 investments in 2025 and 2026, including $242 million for robotics.
-- 11-30 09:09 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin ETFs near $6B in outflows before November’s final session](https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.
-- 11-30 08:00 | infomoney | 8 | inflacao_br, fiscal_br, cambio, bolsa_br  
-  [Bolsa, juros e dólar sob efeito Trabuco: veja o que fazer com o dinheiro agora](https://www.infomoney.com.br/onde-investir/bolsa-juros-e-dolar-sob-efeito-trabuco-veja-o-que-fazer-com-o-dinheiro-agora/)
-  Especialistas veem espaço para small caps, empresas domésticas e títulos de inflação, mas lembram que o alívio depende da entrega fiscal e pode ser revertido rapidamente The post Bolsa, juros e dólar sob efeito Trabuco: veja o que fazer com o dinheiro agora appeared first on InfoMoney .
-- 11-30 07:21 | moneytimes | 3 | eleicao  
-  [Direita espanhola vence eleições e deve governar com extrema-direita](https://www.moneytimes.com.br/direita-espanhola-vence-eleicoes-e-deve-governar-com-extrema-direita-fets/)
-  Com quase 100% dos votos apurados, a direita da Espanha comemora a vitória nas eleições parlamentares. O Partido Popular, legenda conservadora e de direita liderada por Alberto Núñez Feijóo, alcançou 132 cadeiras no Parlamento, enquanto o Partido Socialista Operário Espanhol (PSOE), do primeiro-mini
-- 11-30 04:15 | coindesk | 4 | btc, cripto_mercado  
-  [Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks](https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks)
-- 11-29 23:10 | cointelegraph | 4 | eth, cripto_mercado  
-  [Anthropic lattice ‘breakthrough’ report, but many rumors ‘wrong’: Hodler’s Digest](https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.
-- 11-29 23:10 | infomoney | 3 | eleicao  
-  [Trump, sobre derrota de Sánchez nas eleições da Espanha: ‘Isso é uma ótima notícia’](https://www.infomoney.com.br/mundo/trump-sobre-derrota-de-sanchez-nas-eleicoes-da-espanha-isso-e-uma-otima-noticia/)
-  Presidente americano comemora vitória da direita na Europa The post Trump, sobre derrota de Sánchez nas eleições da Espanha: ‘Isso é uma ótima notícia’ appeared first on InfoMoney .
-- 11-29 21:55 | infomoney | 3 | eleicao  
-  [Fachin diz ser inadequado que presidente do STF indique nomes para a Corte a Lula](https://www.infomoney.com.br/mercados/fachin-diz-ser-inadequado-que-presidente-do-stf-indique-nomes-para-a-corte-a-lula/)
-  Segundo ele, a prática contraria o princípio republicano da separação dos Poderes The post Fachin diz ser inadequado que presidente do STF indique nomes para a Corte a Lula appeared first on InfoMoney .
-- 11-29 21:45 | infomoney | 3 | eleicao  
-  [Eleições na Espanha: direita tem maioria absoluta no país e encerra era Sánchez](https://www.infomoney.com.br/mundo/espanha-eleicoes-direita-conquista-maioria-no-pais-e-encerra-era-sanchez/)
-  A participação eleitoral foi muito alta, próxima de 80% The post Eleições na Espanha: direita tem maioria absoluta no país e encerra era Sánchez appeared first on InfoMoney .
-- 11-29 21:30 | infomoney | 9 | inflacao_br, fiscal_br, cambio, eleicao  
-  [Mercado pode dar a Lula o “direito da dúvida”, diz Rogério Xavier, da SPX](https://www.infomoney.com.br/onde-investir/mercado-pode-dar-a-lula-o-direito-da-duvida-diz-rogerio-xavier-da-spx/)
-  Para o gestor, a escolha de Trabuco e a força do governo no Congresso podem trazer alívio ao câmbio, aos juros e à inflação antes de um ajuste fiscal The post Mercado pode dar a Lula o “direito da dúvida”, diz Rogério Xavier, da SPX appeared first on InfoMoney .
-- 11-29 14:45 | moneytimes | 2 | macro_eua  
-  [PIB do Brasil e payroll dos EUA mexem com o mercado na semana; confira a agenda econômica](https://www.moneytimes.com.br/pib-do-brasil-e-payroll-dos-eua-mexem-com-o-mercado-na-semana-confira-a-agenda-economica-jcav/)
-  A primeira semana de dezembro será marcada pela divulgação de importantes indicadores de atividade econômica e do mercado de trabalho no Brasil e nos Estados Unidos, que devem ajudar a calibrar as expectativas dos investidores para a trajetória dos juros nos dois países. No Brasil, o destaque fica p
-- 11-29 14:00 | marketwatch | 4 | fed, cripto_mercado  
-  [A stock-market bottom could be forming — but the Fed remains a wild card](https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories)
-  Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.
-- 11-29 13:26 | moneytimes | 3 | eleicao  
-  [Após caminhada, Lula diz que investimento precisa estar ‘acima de 20% do PIB’](https://www.moneytimes.com.br/apos-caminhada-lula-diz-que-investimento-precisa-estar-acima-de-20-do-pib/)
-  O presidente Luiz Inácio Lula da Silva reiterou neste domingo, 29, que quer aumentar a taxa de investimento do Brasil, para acima de 20% do Produto Interno Bruto (PIB). Hoje a taxa está ao redor de 16% do PIB. Lula afirmou que pretende fazer o País crescer e ressaltou o investimento em educação. “Se
