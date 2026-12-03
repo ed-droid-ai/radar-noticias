@@ -1,6 +1,66 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-02 10:51 UTC. 55 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-03 13:24 UTC. 39 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-03 13:17 | infomoney | 4 | cambio, bolsa_br  
+  [Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/)
+  Índices futuros dos EUA recuam The post Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta appeared first on InfoMoney .
+- 12-03 13:13 | moneytimes | 4 | fiscal_br, bolsa_br  
+  [Ibovespa tem leve queda com novo pacote fiscal no radar; 5 coisas para saber antes de investir hoje (3)](https://www.moneytimes.com.br/ibovespa-5-coisas-3-12-26-lils/)
+  O Ibovespa (IBOV) opera próximo da estabilidade instantes após a abertura das negociações nesta quinta-feira (3), com investidores à espera de uma segunda etapa do pacote fiscal e dados de produção industrial mais fracos. Por volta de 10h15 (horário de Brasília), o principal índice da bolsa brasilei
+- 12-03 13:04 | marketwatch | 3 | fed  
+  [Stocks try to shrug off November’s AI scare — but bonds are still stressed out](https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories)
+  “Credit needs to stay calm,” says one strategist. “Otherwise, the Fed becomes the Grinch as it relates to markets.”
+- 12-03 13:03 | infomoney | 5 | ia_semis, btc  
+  [Computação quântica ameaça o Bitcoin? Entenda o alerta que derrubou a criptomoeda](https://www.infomoney.com.br/onde-investir/computacao-quantica-ameaca-o-bitcoin-entenda-o-alerta-que-derrubou-a-criptomoeda/)
+  Agência americana NSA pediu pressa na migração para a criptografia pós-quântica após descobertas de empresas de IA; governo e especialistas dizem que não há ameaça imediata The post Computação quântica ameaça o Bitcoin? Entenda o alerta que derrubou a criptomoeda appeared first on InfoMoney .
+- 12-03 12:56 | marketwatch | 6 | ia_semis, btc, cripto_mercado  
+  [Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers](https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories)
+  Anthropic, Microsoft and OpenAI are among those saying organizations must beef up security now.
+- 12-03 12:36 | infomoney | 2 | fiscal_br  
+  [Moretti: expectativa do governo é fechar PEC sobre de ajuste fiscal nesta quinta](https://www.infomoney.com.br/politica/moretti-expectativa-do-governo-e-fechar-pec-sobre-de-ajuste-fiscal-nesta-quinta/)
+  A PEC com ajustes fiscais atende a uma das principais reivindicações do mercado financeiro, que cobra medidas capazes de conter o avanço das despesas obrigatórias e melhorar a trajetória da dívida pública The post Moretti: expectativa do governo é fechar PEC sobre de ajuste fiscal nesta quinta appea
+- 12-03 12:28 | marketwatch | 2 | ia_semis  
+  [Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on.](https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories)
+  Jensen Huang’s Capitol Hill testimony could be the main event for Thursday. Earnings are out from big software names and a question on tax-loss harvesting.
+- 12-03 12:02 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin falls to 28-month low of $52K on quantum, AI security fears](https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security.
+- 12-03 11:54 | moneytimes | 2 | fiscal_br  
+  [Moretti: expectativa do governo é fechar PEC com novas medidas de ajuste fiscal nesta quinta](https://www.moneytimes.com.br/moretti-expectativa-do-governo-e-fechar-pec-com-novas-medidas-de-ajuste-fiscal-nesta-quinta-jcav/)
+  O ministro do Planejamento, Bruno Moretti, disse que a expectativa é fechar a Proposta de Emenda à Constituição que traz a segunda parte do ajuste fiscal nesta quinta-feira, 3. Ele também afirmou que vai se reunir com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumb
+- 12-03 11:40 | moneytimes | 4 | btc, cripto_mercado  
+  [Bitcoin (BTC) despenca quase 12%, perde sucessivos suporte de preços e arrasta mercado de criptomoedas — e o motivo é este](https://www.moneytimes.com.br/bitcoin-despenca-quase-12-perde-sucessivos-suporte-de-precos-e-arrasta-mercado-de-criptomoedas-e-o-motivo-e-este-rens/)
+  O bitcoin (BTC) é negociado em queda de quase 12% nas últimas 24 horas, cotado a US$ 52.800. As demais criptomoedas do mundo também operam em forte baixa, perdendo sucessivos suportes de preços, tanto psicológicos quanto técnicos. O tom negativo ganhou força após uma nova onda de preocupação com a s
+- 12-03 11:23 | cointelegraph | 4 | btc, cripto_mercado  
+  [Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy](https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Whale Alert flagged 13 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks.
+- 12-03 08:21 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin breaks below $56K after NSA urges quantum security upgrade](https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday.
+- 12-03 05:45 | coindesk | 7 | fed, btc, cripto_mercado  
+  [Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk](https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces)
+- 12-02 22:04 | cointelegraph | 6 | macro_eua, btc, cripto_mercado  
+  [Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares](https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.
+- 12-02 20:18 | cointelegraph | 5 | fed, cripto_regulacao  
+  [Why Coinbase took its stablecoin rewards case to the Fed](https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes.
+- 12-02 17:10 | cointelegraph | 6 | ia_semis, btc, cripto_mercado  
+  [Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks](https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia.
+- 12-02 13:30 | cointelegraph | 7 | btc, altcoins_carteira, cripto_mercado  
+  [Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung](https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle.
+- 12-02 13:09 | coindesk | 6 | fed, btc  
+  [Live updates: Bitcoin holding near $60,000 with interest rates back on the rise](https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise)
+- 12-02 12:33 | coindesk | 8 | treasuries, bolsa_eua, ia_semis, btc  
+  [Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize](https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize)
+- 12-02 12:13 | cointelegraph | 5 | cripto_mercado, custodia_propria  
+  [Dutch cop jailed for stealing crypto using police records](https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The former military police officer used recovery phrases found in police records to steal more than 6,000 euros from a traveler’s wallets.
+- 12-02 11:05 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data](https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin’s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data.
 - 12-02 10:13 | moneytimes | 6 | inflacao_br, cambio, bolsa_br  
   [Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta quarta (2)](https://www.moneytimes.com.br/contracao-do-pib-no-brasil-e-mercado-de-trabalho-nos-eua-mexem-com-dia-ibovespa-em-dolar-cai-nesta-terca-feira-1o-rens/)
   Os investidores locais aguardam a publicação do PIB do terceiro trimestre na manhã desta quarta-feira (2). A mediana das projeções do Broadcast aponta para uma contração de 0,2%, o primeiro recuo desde a época da pandemia. A desaceleração econômica em meio a uma inflação acima do teto da meta estipu
@@ -53,107 +113,3 @@ Atualizado em 2026-12-02 10:51 UTC. 55 itens. Formato: data UTC | fonte | score 
 - 12-01 13:30 | cointelegraph | 4 | btc, cripto_mercado  
   [What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan](https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   In 2010, Bitcoin’s creator outlined two ways to recover from a broken hash function. Are those plans realistic and practical today?
-- 12-01 12:55 | coindesk | 6 | btc, eth  
-  [Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes](https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes)
-- 12-01 12:47 | cointelegraph | 6 | btc, eth  
-  [Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support](https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Russia’s largest bank is introducing crypto wallets as the country moves to establish a regulated crypto market for retail investors.
-- 12-01 12:22 | coindesk | 4 | btc, cripto_mercado  
-  [Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed](https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed)
-- 12-01 11:51 | cointelegraph | 6 | btc, altcoins_carteira  
-  [Blockstream researcher expects quantum-safe Bitcoin proposal in 2027](https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  AI is helping researchers develop SHRINCS+, a quantum-resistant signature scheme, while Anthropic’s research draws criticism over its hype.
-- 12-01 11:43 | coindesk | 4 | btc, cripto_mercado  
-  [Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day](https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day)
-- 12-01 11:43 | infomoney | 2 | fiscal_br  
-  [Nova proposta de ajuste fiscal deve ser discutida hoje em reunião de líderes](https://www.infomoney.com.br/brasil/nova-proposta-de-ajuste-fiscal-deve-ser-discutida-hoje-em-reuniao-de-lideres/)
-  Líder diz que encontro será 'muito importante' e servirá para discutir projetos que podem ser votados The post Nova proposta de ajuste fiscal deve ser discutida hoje em reunião de líderes appeared first on InfoMoney .
-- 12-01 11:39 | infomoney | 2 | fiscal_br  
-  [Governo detalha contenção de R$ 12,6 bilhões no Orçamento de 2026](https://www.infomoney.com.br/politica/governo-detalha-contencao-de-r-126-bilhoes-no-orcamento-de-2026/)
-  Segundo o decreto, o Ministério da Defesa é a pasta mais afetada pela restrição orçamentária, com R$ 3,7 bilhões em recursos contidos The post Governo detalha contenção de R$ 12,6 bilhões no Orçamento de 2026 appeared first on InfoMoney .
-- 12-01 11:33 | infomoney | 2 | commodities, cripto_mercado  
-  [Mercado de petróleo corre risco de um “grande excedente” em 2027, alerta Rystad](https://www.infomoney.com.br/mercados/mercado-de-petroleo-corre-risco-de-um-grande-excedente-em-2027-alerta-rystad/)
-  O preço médio do barril de petróleo Brent, referência global, deverá ficar em torno de US$ 80 em 2027, pressionado por um possível excesso de oferta de até 5 milhões de barris por dia The post Mercado de petróleo corre risco de um “grande excedente” em 2027, alerta Rystad appeared first on InfoMoney
-- 12-01 11:26 | moneytimes | 5 | fiscal_br, eleicao  
-  [Governo detalha contenção de R$ 12,6 bilhões no Orçamento de 2026](https://www.moneytimes.com.br/governo-detalha-contencao-de-r-126-bilhoes-no-orcamento-de-2026-jcav/)
-  O governo Lula publicou na noite desta segunda-feira, 30, em edição extra do Diário Oficial da União (DOU), o decreto de programação orçamentária e financeira do quinto bimestre de 2026, que detalha a contenção de R$ 12,6 bilhões em despesas feita no Orçamento, apresentada na semana passada, no Rela
-- 12-01 11:12 | moneytimes | 2 | bolsa_br  
-  [Ibovespa terá duas novas ações em 2027, de acordo com a primeira prévia da B3; veja quais](https://www.moneytimes.com.br/ibovespa-tera-duas-novas-acoes-em-2027-de-acordo-com-a-primeira-previa-da-b3-veja-quais-jcav/)
-  A bolsa de valores brasileira, a B3, divulgou nesta terça-feira (1º) a primeira prévia da nova carteira teórica do Ibovespa (IBOV), que ficará em vigor entre janeiro e abril de 2027. A nova composição prevê a entrada de duas ações: Movida (MOVI3) e os papéis ordinários do Itaú (ITUB3). Nenhum ativo 
-- 12-01 11:11 | marketwatch | 4 | bolsa_eua, ia_semis, cripto_mercado  
-  [One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving](https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories)
-  Saxo Bank included JD Vance becoming president, Nvidia plunging 65% and a major economy shifting toward banning human drivers as predictions for next year.
-- 12-01 11:00 | moneytimes | 9 | btc, eth, altcoins_carteira  
-  [Bitcoin (BTC) cai 25% em novembro, mas sobe no primeiro dia de dezembro e volta a US$ 60,9 mil com alívio em ETFs](https://www.moneytimes.com.br/bitcoin-btc-cai-25-em-novembro-mas-sobe-no-primeiro-dia-de-dezembro-e-volta-a-us-609-mil-com-alivio-em-etfs-rens/)
-  O bitcoin (BTC) é negociado em alta de 2,60% nas últimas 24h, cotado a US$ 60.990,00. As demais criptomoedas do mundo operam em alta, com ethereum (ETH) avançando 3,10%, solana (SOL) subindo 2,78% e XRP (XRP) ganhando 2,42%, enquanto o Tether praticamente estável recua 0,01%. A recuperação ocorre ap
-- 12-01 11:00 | moneytimes | 2 | bolsa_br  
-  [Black Friday passou, mas ainda é possível lucrar até 80% com ações da Bolsa](https://www.moneytimes.com.br/black-friday-passou-mas-ainda-e-possivel-lucrar-ate-80-com-acoes-da-bolsa-mlem/)
-  A Black Friday já passou, porém, analistas ainda enxergam oportunidade de lucrar com algumas ações listadas na Bolsa de Valores — especialmente para quem consegue manter uma visão de longo prazo. Com a queda recente do mercado, alguns ativos da B3 passaram a negociar em patamares considerados bastan
-- 12-01 10:50 | marketwatch | 9 | inflacao_br, fed, macro_eua, bolsa_eua, cripto_mercado  
-  [Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.](https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories)
-  As the market rallies, the central bank is more likely to focus on the U.S. inflation problem
-- 12-01 10:40 | cointelegraph | 6 | ia_semis, btc, cripto_mercado  
-  [Bitcoin price rebounds to $61K after worst monthly loss since June 2022](https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin price rose 2.5% on Tuesday as traders awaited Nvidia CEO Jensen Huang’s congressional testimony following a rebound in tech stocks.
-- 12-01 10:15 | moneytimes | 6 | cambio, bolsa_br, ia_semis  
-  [Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º)](https://www.moneytimes.com.br/mercado-acompanha-preocupacoes-com-setor-de-tecnologia-e-primeiras-falas-de-trabuco-ibovespa-em-dolar-sobe-nesta-terca-feira-1o-rens/)
-  Os investidores internacionais acompanham mais um dia de oscilações no setor de tecnologia nesta terça-feira (1º). Ontem (30), o CEO da Anthropic (ANT), Dario Amodei, voltou a defender um limite para o desenvolvimento de modelos de inteligência artificial (IA) mais avançados, o que fez os investidor
-- 12-01 08:49 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin ETFs post worst month on record with $6.2B in outflows](https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end.
-- 12-01 06:35 | coindesk | 4 | btc, cripto_mercado  
-  [Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical](https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical)
-- 12-01 06:00 | cointelegraph | 6 | btc, cripto_mercado, cripto_regulacao  
-  [Here’s what happened in crypto today](https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.
-- 11-30 22:37 | cointelegraph | 4 | btc, cripto_mercado  
-  [Mercado Bitcoin restores more trading services after $49M hack](https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.
-- 11-30 22:30 | marketwatch | 2 | energia_utilities  
-  [My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?](https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories)
-  “His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”
-- 11-30 22:29 | marketwatch | 2 | bolsa_eua, cripto_mercado  
-  [Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.](https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories)
-  December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.
-- 11-30 22:25 | infomoney | 3 | eleicao  
-  [Alckmin na Segurança Pública: o que fará o novo Ministério de Lula?](https://www.infomoney.com.br/politica/alckmin-na-seguranca-publica-o-que-fara-o-novo-ministerio-de-lula/)
-  Nova pasta será comandada por Geraldo Alckmin a partir de 2027 e deverá concentrar ações federais de combate ao crime organizado The post Alckmin na Segurança Pública: o que fará o novo Ministério de Lula? appeared first on InfoMoney .
-- 11-30 22:18 | infomoney | 3 | eleicao  
-  [Lula anuncia Geraldo Alckmin como ministro da Segurança Pública](https://www.infomoney.com.br/politica/lula-anuncia-geraldo-alckmin-como-ministro-da-seguranca-publica/)
-  Vice-presidente foi escolhido para comandar a nova Pasta responsável pela política de segurança pública do governo federal The post Lula anuncia Geraldo Alckmin como ministro da Segurança Pública appeared first on InfoMoney .
-- 11-30 22:16 | moneytimes | 2 | cripto_regulacao  
-  [Fleury (FLRY3) aprova R$ 174,23 milhões em JCP; confira prazos](https://www.moneytimes.com.br/fleury-flry3-aprova-r-17423-milhoes-em-jcp-confira-prazos-ccgg/)
-  O Grupo Fleury (FLRY3) aprovou o pagamento de R$ 174,23 milhões em juros sobre capital próprio (JCP). O valor é de R$ 0,32050693833 por ação, sem contar os papéis mantidos em tesouraria. O aviso aos acionistas foi enviado à Comissão de Valores Mobiliários (CVM). Segundo o documento, o valor será imp
-- 11-30 22:14 | infomoney | 4 | cambio, bolsa_br  
-  [O que explica a alta do dólar em sessão de avanço do Ibovespa?](https://www.infomoney.com.br/mercados/o-que-explica-a-alta-do-dolar-em-sessao-de-alta-do-ibovespa/)
-  Uma das razões que explica a maior volatilidade nesta segunda foi a definição da taxa Ptax de fim de mês The post O que explica a alta do dólar em sessão de avanço do Ibovespa? appeared first on InfoMoney .
-- 11-30 22:05 | infomoney | 2 | bolsa_br  
-  [Ibovespa tem recomposição de carteira e sobe 1% nesta 2ª, ainda com “efeito Trabuco”](https://www.infomoney.com.br/mercados/ibovespa-sobe-com-embraer-como-suporte-e-investidor-a-espera-de-novidades-de-brasilia/)
-  No exterior, a semana começou com os mercados norte-americanos em alta, mas bolsas fecharam em queda por lá The post Ibovespa tem recomposição de carteira e sobe 1% nesta 2ª, ainda com “efeito Trabuco” appeared first on InfoMoney .
-- 11-30 21:55 | infomoney | 2 | ia_semis  
-  [Bolsas dos EUA sobem nesta 2ª com recuperação do setor de IA, mas caem no mês](https://www.infomoney.com.br/mercados/acoes-dos-eua-sobem-com-recuperacao-do-setor-de-ia-anthropic-sobe-forte/)
-  As ações oscilaram bastante neste mês uma conforme a frequente busca por barganhas se chocava com as preocupações persistentes sobre os pesados gastos com IA The post Bolsas dos EUA sobem nesta 2ª com recuperação do setor de IA, mas caem no mês appeared first on InfoMoney .
-- 11-30 21:52 | moneytimes | 3 | eleicao  
-  [Após críticas, líder do PT na Câmara conversa com Trabuco; confira o que os dois falaram](https://www.moneytimes.com.br/lider-do-pt-sobre-ligacao-a-trabuco-deixamos-encaminhado-encontro-para-alinhar-expectativas/)
-  O líder do PT na Câmara dos Deputados, Pedro Uczai, afirmou que teve uma conversa por telefone nesta segunda-feira (30), com Luiz Carlos Trabuco, indicado pelo presidente da República, Luiz Inácio Lula da Silva (PT), para chefiar o Ministério da Fazenda. Na ocasião, Uczai disse ter levado debates ec
-- 11-30 21:52 | moneytimes | 3 | bolsa_eua, ia_semis  
-  [Wall Street fecha em alta com recuperação do setor de tecnologia](https://www.moneytimes.com.br/wall-street-30-11-2026-davs/)
-  As bolsas de Nova York fecharam em alta nesta segunda-feira (30), em meio à recuperação das ações de tecnologia, que impulsionaram o apetite por risco. O movimento ocorreu mesmo com um alerta da Anthropic sobre o ritmo do desenvolvimento da inteligência artificial (IA). A empresa decidiu adiar o tre
-- 11-30 21:48 | marketwatch | 2 | bolsa_eua, cripto_mercado  
-  [The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.](https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories)
-  There are many good reasons to worry that the bull market has come to an end. But the S&P 500 trading below its 200-day moving average is not one of them.
-- 11-30 21:29 | moneytimes | 2 | bolsa_br  
-  [Ibovespa acumula alta de mais de 6% em novembro e recupera os 178 mil pontos](https://www.moneytimes.com.br/ibovespa-30-11-2026-davs/)
-  O Ibovespa voltou ao no campo positivo nesta segunda-feira (30), ainda impulsionado pelo anúncio de que Luiz Carlos Trabuco Cappi ocupará o cargo de ministro da Fazenda em 2027. O principal índice da B3 fechou o pregão com ganho de 1,01%, aos 178.348,24 pontos. No acumulado de novembro, o Ibovespa r
-- 11-30 20:38 | coindesk | 6 | btc, eth  
-  [Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe](https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe)
-- 11-30 17:12 | cointelegraph | 6 | ia_semis, btc, cripto_mercado  
-  [Bitcoin misses tech rally as Anthropic reclaims $100](https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin fell to $58,366 despite a rebound in tech stocks, as traders awaited Nvidia CEO Jensen Huang’s congressional appearance Tuesday.
-- 11-30 13:11 | coindesk | 5 | btc, cripto_regulacao  
-  [Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC](https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc)
-- 11-30 12:37 | coindesk | 4 | btc, cripto_mercado  
-  [Strategy’s MSCI index exit may weigh on bitcoin’s price](https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price)
-- 11-30 11:16 | cointelegraph | 4 | robotica, cripto_regulacao  
-  [YZi Labs invested more in robotics than crypto in 2025 and 2026](https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The former Binance Labs deployed a total of $905 million across 134 investments in 2025 and 2026, including $242 million for robotics.

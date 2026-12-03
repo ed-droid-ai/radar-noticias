@@ -1,5 +1,302 @@
 [
  {
+  "id": "e318966a7f6d",
+  "data": "2026-12-03T13:17:37+00:00",
+  "fonte": "infomoney",
+  "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
+  "resumo": "Índices futuros dos EUA recuam The post Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
+  "temas": [
+   "cambio",
+   "bolsa_br"
+  ],
+  "score": 4,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "86c155b146c4",
+  "data": "2026-12-03T13:13:04+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Ibovespa tem leve queda com novo pacote fiscal no radar; 5 coisas para saber antes de investir hoje (3)",
+  "resumo": "O Ibovespa (IBOV) opera próximo da estabilidade instantes após a abertura das negociações nesta quinta-feira (3), com investidores à espera de uma segunda etapa do pacote fiscal e dados de produção industrial mais fracos. Por volta de 10h15 (horário de Brasília), o principal índice da bolsa brasilei",
+  "link": "https://www.moneytimes.com.br/ibovespa-5-coisas-3-12-26-lils/",
+  "temas": [
+   "fiscal_br",
+   "bolsa_br"
+  ],
+  "score": 4,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "aa1441002498",
+  "data": "2026-12-03T13:04:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Stocks try to shrug off November’s AI scare — but bonds are still stressed out",
+  "resumo": "“Credit needs to stay calm,” says one strategist. “Otherwise, the Fed becomes the Grinch as it relates to markets.”",
+  "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+  "temas": [
+   "fed"
+  ],
+  "score": 3,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "575e6e5675d7",
+  "data": "2026-12-03T13:03:10+00:00",
+  "fonte": "infomoney",
+  "titulo": "Computação quântica ameaça o Bitcoin? Entenda o alerta que derrubou a criptomoeda",
+  "resumo": "Agência americana NSA pediu pressa na migração para a criptografia pós-quântica após descobertas de empresas de IA; governo e especialistas dizem que não há ameaça imediata The post Computação quântica ameaça o Bitcoin? Entenda o alerta que derrubou a criptomoeda appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/onde-investir/computacao-quantica-ameaca-o-bitcoin-entenda-o-alerta-que-derrubou-a-criptomoeda/",
+  "temas": [
+   "ia_semis",
+   "btc"
+  ],
+  "score": 5,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "0442b7c4f18f",
+  "data": "2026-12-03T12:56:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
+  "resumo": "Anthropic, Microsoft and OpenAI are among those saying organizations must beef up security now.",
+  "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+  "temas": [
+   "ia_semis",
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 6,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "c666611fab2b",
+  "data": "2026-12-03T12:36:29+00:00",
+  "fonte": "infomoney",
+  "titulo": "Moretti: expectativa do governo é fechar PEC sobre de ajuste fiscal nesta quinta",
+  "resumo": "A PEC com ajustes fiscais atende a uma das principais reivindicações do mercado financeiro, que cobra medidas capazes de conter o avanço das despesas obrigatórias e melhorar a trajetória da dívida pública The post Moretti: expectativa do governo é fechar PEC sobre de ajuste fiscal nesta quinta appea",
+  "link": "https://www.infomoney.com.br/politica/moretti-expectativa-do-governo-e-fechar-pec-sobre-de-ajuste-fiscal-nesta-quinta/",
+  "temas": [
+   "fiscal_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "d04fa10a19a7",
+  "data": "2026-12-03T12:28:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on.",
+  "resumo": "Jensen Huang’s Capitol Hill testimony could be the main event for Thursday. Earnings are out from big software names and a question on tax-loss harvesting.",
+  "link": "https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "9aa8f58181c4",
+  "data": "2026-12-03T12:02:13+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+  "resumo": "Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security.",
+  "link": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "798301ae5f88",
+  "data": "2026-12-03T11:54:04+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Moretti: expectativa do governo é fechar PEC com novas medidas de ajuste fiscal nesta quinta",
+  "resumo": "O ministro do Planejamento, Bruno Moretti, disse que a expectativa é fechar a Proposta de Emenda à Constituição que traz a segunda parte do ajuste fiscal nesta quinta-feira, 3. Ele também afirmou que vai se reunir com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumb",
+  "link": "https://www.moneytimes.com.br/moretti-expectativa-do-governo-e-fechar-pec-com-novas-medidas-de-ajuste-fiscal-nesta-quinta-jcav/",
+  "temas": [
+   "fiscal_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "5a648b424a8b",
+  "data": "2026-12-03T11:40:21+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Bitcoin (BTC) despenca quase 12%, perde sucessivos suporte de preços e arrasta mercado de criptomoedas — e o motivo é este",
+  "resumo": "O bitcoin (BTC) é negociado em queda de quase 12% nas últimas 24 horas, cotado a US$ 52.800. As demais criptomoedas do mundo também operam em forte baixa, perdendo sucessivos suportes de preços, tanto psicológicos quanto técnicos. O tom negativo ganhou força após uma nova onda de preocupação com a s",
+  "link": "https://www.moneytimes.com.br/bitcoin-despenca-quase-12-perde-sucessivos-suporte-de-precos-e-arrasta-mercado-de-criptomoedas-e-o-motivo-e-este-rens/",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "5dc4d55793da",
+  "data": "2026-12-03T11:23:21+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
+  "resumo": "Whale Alert flagged 13 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks.",
+  "link": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "9eb4d399fea2",
+  "data": "2026-12-03T08:21:03+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+  "resumo": "Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday.",
+  "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "dff2a03d9584",
+  "data": "2026-12-03T05:45:09+00:00",
+  "fonte": "coindesk",
+  "titulo": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+  "resumo": "",
+  "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+  "temas": [
+   "fed",
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 7,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "2ac0d4cdc894",
+  "data": "2026-12-02T22:04:48+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
+  "resumo": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
+  "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "macro_eua",
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 6,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "3385de1901ae",
+  "data": "2026-12-02T20:18:37+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Why Coinbase took its stablecoin rewards case to the Fed",
+  "resumo": "Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes.",
+  "link": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "fed",
+   "cripto_regulacao"
+  ],
+  "score": 5,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "74518ea01dc1",
+  "data": "2026-12-02T17:10:07+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+  "resumo": "Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia.",
+  "link": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "ia_semis",
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 6,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "81246d72a046",
+  "data": "2026-12-02T13:30:00+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
+  "resumo": "Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle.",
+  "link": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "btc",
+   "altcoins_carteira",
+   "cripto_mercado"
+  ],
+  "score": 7,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "f95e047d3967",
+  "data": "2026-12-02T13:09:40+00:00",
+  "fonte": "coindesk",
+  "titulo": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
+  "resumo": "",
+  "link": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
+  "temas": [
+   "fed",
+   "btc"
+  ],
+  "score": 6,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "9db96cefb66f",
+  "data": "2026-12-02T12:33:53+00:00",
+  "fonte": "coindesk",
+  "titulo": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
+  "resumo": "",
+  "link": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
+  "temas": [
+   "treasuries",
+   "bolsa_eua",
+   "ia_semis",
+   "btc"
+  ],
+  "score": 8,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "39574e004000",
+  "data": "2026-12-02T12:13:07+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Dutch cop jailed for stealing crypto using police records",
+  "resumo": "The former military police officer used recovery phrases found in police records to steal more than 6,000 euros from a traveler’s wallets.",
+  "link": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "cripto_mercado",
+   "custodia_propria"
+  ],
+  "score": 5,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
+  "id": "037bf666d636",
+  "data": "2026-12-02T11:05:55+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+  "resumo": "Bitcoin’s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data.",
+  "link": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-03T13:24:00+00:00"
+ },
+ {
   "id": "4c0c8b43ef1c",
   "data": "2026-12-02T10:13:03+00:00",
   "fonte": "moneytimes",
@@ -250,520 +547,5 @@
   ],
   "score": 4,
   "coletado": "2026-12-02T10:51:30+00:00"
- },
- {
-  "id": "6b8002d2021b",
-  "data": "2026-12-01T12:55:42+00:00",
-  "fonte": "coindesk",
-  "titulo": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
-  "resumo": "",
-  "link": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
-  "temas": [
-   "btc",
-   "eth"
-  ],
-  "score": 6,
-  "coletado": "2026-12-02T10:51:30+00:00"
- },
- {
-  "id": "448d066f4564",
-  "data": "2026-12-01T12:47:02+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
-  "resumo": "Russia’s largest bank is introducing crypto wallets as the country moves to establish a regulated crypto market for retail investors.",
-  "link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "eth"
-  ],
-  "score": 6,
-  "coletado": "2026-12-02T10:51:30+00:00"
- },
- {
-  "id": "9a849891d5c8",
-  "data": "2026-12-01T12:22:36+00:00",
-  "fonte": "coindesk",
-  "titulo": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
-  "resumo": "",
-  "link": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-02T10:51:30+00:00"
- },
- {
-  "id": "fc8f2f6ffaad",
-  "data": "2026-12-01T11:51:15+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
-  "resumo": "AI is helping researchers develop SHRINCS+, a quantum-resistant signature scheme, while Anthropic’s research draws criticism over its hype.",
-  "link": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "altcoins_carteira"
-  ],
-  "score": 6,
-  "coletado": "2026-12-02T10:51:30+00:00"
- },
- {
-  "id": "347942ad9354",
-  "data": "2026-12-01T11:43:15+00:00",
-  "fonte": "coindesk",
-  "titulo": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
-  "resumo": "",
-  "link": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-01T11:49:42+00:00"
- },
- {
-  "id": "30309dd1dc48",
-  "data": "2026-12-01T11:43:13+00:00",
-  "fonte": "infomoney",
-  "titulo": "Nova proposta de ajuste fiscal deve ser discutida hoje em reunião de líderes",
-  "resumo": "Líder diz que encontro será 'muito importante' e servirá para discutir projetos que podem ser votados The post Nova proposta de ajuste fiscal deve ser discutida hoje em reunião de líderes appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/brasil/nova-proposta-de-ajuste-fiscal-deve-ser-discutida-hoje-em-reuniao-de-lideres/",
-  "temas": [
-   "fiscal_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-01T11:49:42+00:00"
- },
- {
-  "id": "292d78c5c480",
-  "data": "2026-12-01T11:39:09+00:00",
-  "fonte": "infomoney",
-  "titulo": "Governo detalha contenção de R$ 12,6 bilhões no Orçamento de 2026",
-  "resumo": "Segundo o decreto, o Ministério da Defesa é a pasta mais afetada pela restrição orçamentária, com R$ 3,7 bilhões em recursos contidos The post Governo detalha contenção de R$ 12,6 bilhões no Orçamento de 2026 appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/governo-detalha-contencao-de-r-126-bilhoes-no-orcamento-de-2026/",
-  "temas": [
-   "fiscal_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-01T11:49:42+00:00"
- },
- {
-  "id": "a031edad8281",
-  "data": "2026-12-01T11:33:12+00:00",
-  "fonte": "infomoney",
-  "titulo": "Mercado de petróleo corre risco de um “grande excedente” em 2027, alerta Rystad",
-  "resumo": "O preço médio do barril de petróleo Brent, referência global, deverá ficar em torno de US$ 80 em 2027, pressionado por um possível excesso de oferta de até 5 milhões de barris por dia The post Mercado de petróleo corre risco de um “grande excedente” em 2027, alerta Rystad appeared first on InfoMoney",
-  "link": "https://www.infomoney.com.br/mercados/mercado-de-petroleo-corre-risco-de-um-grande-excedente-em-2027-alerta-rystad/",
-  "temas": [
-   "commodities",
-   "cripto_mercado"
-  ],
-  "score": 2,
-  "coletado": "2026-12-01T11:49:42+00:00"
- },
- {
-  "id": "68f3c7f0b80b",
-  "data": "2026-12-01T11:26:47+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Governo detalha contenção de R$ 12,6 bilhões no Orçamento de 2026",
-  "resumo": "O governo Lula publicou na noite desta segunda-feira, 30, em edição extra do Diário Oficial da União (DOU), o decreto de programação orçamentária e financeira do quinto bimestre de 2026, que detalha a contenção de R$ 12,6 bilhões em despesas feita no Orçamento, apresentada na semana passada, no Rela",
-  "link": "https://www.moneytimes.com.br/governo-detalha-contencao-de-r-126-bilhoes-no-orcamento-de-2026-jcav/",
-  "temas": [
-   "fiscal_br",
-   "eleicao"
-  ],
-  "score": 5,
-  "coletado": "2026-12-01T11:49:42+00:00"
- },
- {
-  "id": "1570663f90b1",
-  "data": "2026-12-01T11:12:47+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Ibovespa terá duas novas ações em 2027, de acordo com a primeira prévia da B3; veja quais",
-  "resumo": "A bolsa de valores brasileira, a B3, divulgou nesta terça-feira (1º) a primeira prévia da nova carteira teórica do Ibovespa (IBOV), que ficará em vigor entre janeiro e abril de 2027. A nova composição prevê a entrada de duas ações: Movida (MOVI3) e os papéis ordinários do Itaú (ITUB3). Nenhum ativo ",
-  "link": "https://www.moneytimes.com.br/ibovespa-tera-duas-novas-acoes-em-2027-de-acordo-com-a-primeira-previa-da-b3-veja-quais-jcav/",
-  "temas": [
-   "bolsa_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-01T11:49:42+00:00"
- },
- {
-  "id": "5bb5a59542d4",
-  "data": "2026-12-01T11:11:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving",
-  "resumo": "Saxo Bank included JD Vance becoming president, Nvidia plunging 65% and a major economy shifting toward banning human drivers as predictions for next year.",
-  "link": "https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories",
-  "temas": [
-   "bolsa_eua",
-   "ia_semis",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-01T11:49:42+00:00"
- },
- {
-  "id": "fec4801a961d",
-  "data": "2026-12-01T11:00:08+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Bitcoin (BTC) cai 25% em novembro, mas sobe no primeiro dia de dezembro e volta a US$ 60,9 mil com alívio em ETFs",
-  "resumo": "O bitcoin (BTC) é negociado em alta de 2,60% nas últimas 24h, cotado a US$ 60.990,00. As demais criptomoedas do mundo operam em alta, com ethereum (ETH) avançando 3,10%, solana (SOL) subindo 2,78% e XRP (XRP) ganhando 2,42%, enquanto o Tether praticamente estável recua 0,01%. A recuperação ocorre ap",
-  "link": "https://www.moneytimes.com.br/bitcoin-btc-cai-25-em-novembro-mas-sobe-no-primeiro-dia-de-dezembro-e-volta-a-us-609-mil-com-alivio-em-etfs-rens/",
-  "temas": [
-   "btc",
-   "eth",
-   "altcoins_carteira"
-  ],
-  "score": 9,
-  "coletado": "2026-12-01T11:49:42+00:00"
- },
- {
-  "id": "4efb99c85a55",
-  "data": "2026-12-01T11:00:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Black Friday passou, mas ainda é possível lucrar até 80% com ações da Bolsa",
-  "resumo": "A Black Friday já passou, porém, analistas ainda enxergam oportunidade de lucrar com algumas ações listadas na Bolsa de Valores — especialmente para quem consegue manter uma visão de longo prazo. Com a queda recente do mercado, alguns ativos da B3 passaram a negociar em patamares considerados bastan",
-  "link": "https://www.moneytimes.com.br/black-friday-passou-mas-ainda-e-possivel-lucrar-ate-80-com-acoes-da-bolsa-mlem/",
-  "temas": [
-   "bolsa_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-01T11:49:42+00:00"
- },
- {
-  "id": "3e13b7925c11",
-  "data": "2026-12-01T10:50:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
-  "resumo": "As the market rallies, the central bank is more likely to focus on the U.S. inflation problem",
-  "link": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
-  "temas": [
-   "inflacao_br",
-   "fed",
-   "macro_eua",
-   "bolsa_eua",
-   "cripto_mercado"
-  ],
-  "score": 9,
-  "coletado": "2026-12-01T11:49:42+00:00"
- },
- {
-  "id": "d9c7d7579e31",
-  "data": "2026-12-01T10:40:06+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
-  "resumo": "Bitcoin price rose 2.5% on Tuesday as traders awaited Nvidia CEO Jensen Huang’s congressional testimony following a rebound in tech stocks.",
-  "link": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "ia_semis",
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 6,
-  "coletado": "2026-12-01T11:49:42+00:00"
- },
- {
-  "id": "c7b7d9c876c1",
-  "data": "2026-12-01T10:15:02+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Mercado acompanha primeiras falas de Trabuco e setor tech; Ibovespa em dólar sobe nesta terça-feira (1º)",
-  "resumo": "Os investidores internacionais acompanham mais um dia de oscilações no setor de tecnologia nesta terça-feira (1º). Ontem (30), o CEO da Anthropic (ANT), Dario Amodei, voltou a defender um limite para o desenvolvimento de modelos de inteligência artificial (IA) mais avançados, o que fez os investidor",
-  "link": "https://www.moneytimes.com.br/mercado-acompanha-preocupacoes-com-setor-de-tecnologia-e-primeiras-falas-de-trabuco-ibovespa-em-dolar-sobe-nesta-terca-feira-1o-rens/",
-  "temas": [
-   "cambio",
-   "bolsa_br",
-   "ia_semis"
-  ],
-  "score": 6,
-  "coletado": "2026-12-01T11:49:42+00:00"
- },
- {
-  "id": "df183809c2fa",
-  "data": "2026-12-01T08:49:40+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-  "resumo": "Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end.",
-  "link": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-01T11:49:42+00:00"
- },
- {
-  "id": "cf0badc5c1f7",
-  "data": "2026-12-01T06:35:42+00:00",
-  "fonte": "coindesk",
-  "titulo": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-  "resumo": "",
-  "link": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-01T11:49:42+00:00"
- },
- {
-  "id": "b431ea497743",
-  "data": "2026-12-01T06:00:00+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Here’s what happened in crypto today",
-  "resumo": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-  "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado",
-   "cripto_regulacao"
-  ],
-  "score": 6,
-  "coletado": "2026-12-01T11:49:42+00:00"
- },
- {
-  "id": "9e50e626509b",
-  "data": "2026-11-30T22:37:43+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Mercado Bitcoin restores more trading services after $49M hack",
-  "resumo": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended.",
-  "link": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-01T11:49:42+00:00"
- },
- {
-  "id": "5ad4e81e3d4e",
-  "data": "2026-11-30T22:30:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-  "resumo": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-  "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-  "temas": [
-   "energia_utilities"
-  ],
-  "score": 2,
-  "coletado": "2026-11-30T22:33:39+00:00"
- },
- {
-  "id": "ccd6c2277254",
-  "data": "2026-11-30T22:29:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-  "resumo": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
-  "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-  "temas": [
-   "bolsa_eua",
-   "cripto_mercado"
-  ],
-  "score": 2,
-  "coletado": "2026-11-30T22:33:39+00:00"
- },
- {
-  "id": "ebe4a1cbfb6e",
-  "data": "2026-11-30T22:25:08+00:00",
-  "fonte": "infomoney",
-  "titulo": "Alckmin na Segurança Pública: o que fará o novo Ministério de Lula?",
-  "resumo": "Nova pasta será comandada por Geraldo Alckmin a partir de 2027 e deverá concentrar ações federais de combate ao crime organizado The post Alckmin na Segurança Pública: o que fará o novo Ministério de Lula? appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/alckmin-na-seguranca-publica-o-que-fara-o-novo-ministerio-de-lula/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-11-30T22:33:39+00:00"
- },
- {
-  "id": "a22ace4e0093",
-  "data": "2026-11-30T22:18:05+00:00",
-  "fonte": "infomoney",
-  "titulo": "Lula anuncia Geraldo Alckmin como ministro da Segurança Pública",
-  "resumo": "Vice-presidente foi escolhido para comandar a nova Pasta responsável pela política de segurança pública do governo federal The post Lula anuncia Geraldo Alckmin como ministro da Segurança Pública appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/lula-anuncia-geraldo-alckmin-como-ministro-da-seguranca-publica/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-11-30T22:33:39+00:00"
- },
- {
-  "id": "5d27bd69800c",
-  "data": "2026-11-30T22:16:27+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Fleury (FLRY3) aprova R$ 174,23 milhões em JCP; confira prazos",
-  "resumo": "O Grupo Fleury (FLRY3) aprovou o pagamento de R$ 174,23 milhões em juros sobre capital próprio (JCP). O valor é de R$ 0,32050693833 por ação, sem contar os papéis mantidos em tesouraria. O aviso aos acionistas foi enviado à Comissão de Valores Mobiliários (CVM). Segundo o documento, o valor será imp",
-  "link": "https://www.moneytimes.com.br/fleury-flry3-aprova-r-17423-milhoes-em-jcp-confira-prazos-ccgg/",
-  "temas": [
-   "cripto_regulacao"
-  ],
-  "score": 2,
-  "coletado": "2026-11-30T22:33:39+00:00"
- },
- {
-  "id": "e84447b270e7",
-  "data": "2026-11-30T22:14:29+00:00",
-  "fonte": "infomoney",
-  "titulo": "O que explica a alta do dólar em sessão de avanço do Ibovespa?",
-  "resumo": "Uma das razões que explica a maior volatilidade nesta segunda foi a definição da taxa Ptax de fim de mês The post O que explica a alta do dólar em sessão de avanço do Ibovespa? appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/o-que-explica-a-alta-do-dolar-em-sessao-de-alta-do-ibovespa/",
-  "temas": [
-   "cambio",
-   "bolsa_br"
-  ],
-  "score": 4,
-  "coletado": "2026-11-30T22:33:39+00:00"
- },
- {
-  "id": "29674e297f5f",
-  "data": "2026-11-30T22:05:24+00:00",
-  "fonte": "infomoney",
-  "titulo": "Ibovespa tem recomposição de carteira e sobe 1% nesta 2ª, ainda com “efeito Trabuco”",
-  "resumo": "No exterior, a semana começou com os mercados norte-americanos em alta, mas bolsas fecharam em queda por lá The post Ibovespa tem recomposição de carteira e sobe 1% nesta 2ª, ainda com “efeito Trabuco” appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/ibovespa-sobe-com-embraer-como-suporte-e-investidor-a-espera-de-novidades-de-brasilia/",
-  "temas": [
-   "bolsa_br"
-  ],
-  "score": 2,
-  "coletado": "2026-11-30T22:33:39+00:00"
- },
- {
-  "id": "f4db518cb59d",
-  "data": "2026-11-30T21:55:11+00:00",
-  "fonte": "infomoney",
-  "titulo": "Bolsas dos EUA sobem nesta 2ª com recuperação do setor de IA, mas caem no mês",
-  "resumo": "As ações oscilaram bastante neste mês uma conforme a frequente busca por barganhas se chocava com as preocupações persistentes sobre os pesados gastos com IA The post Bolsas dos EUA sobem nesta 2ª com recuperação do setor de IA, mas caem no mês appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/acoes-dos-eua-sobem-com-recuperacao-do-setor-de-ia-anthropic-sobe-forte/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-11-30T22:33:39+00:00"
- },
- {
-  "id": "055bffd453cc",
-  "data": "2026-11-30T21:52:56+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Após críticas, líder do PT na Câmara conversa com Trabuco; confira o que os dois falaram",
-  "resumo": "O líder do PT na Câmara dos Deputados, Pedro Uczai, afirmou que teve uma conversa por telefone nesta segunda-feira (30), com Luiz Carlos Trabuco, indicado pelo presidente da República, Luiz Inácio Lula da Silva (PT), para chefiar o Ministério da Fazenda. Na ocasião, Uczai disse ter levado debates ec",
-  "link": "https://www.moneytimes.com.br/lider-do-pt-sobre-ligacao-a-trabuco-deixamos-encaminhado-encontro-para-alinhar-expectativas/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-11-30T22:33:39+00:00"
- },
- {
-  "id": "a3836dc94b09",
-  "data": "2026-11-30T21:52:54+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Wall Street fecha em alta com recuperação do setor de tecnologia",
-  "resumo": "As bolsas de Nova York fecharam em alta nesta segunda-feira (30), em meio à recuperação das ações de tecnologia, que impulsionaram o apetite por risco. O movimento ocorreu mesmo com um alerta da Anthropic sobre o ritmo do desenvolvimento da inteligência artificial (IA). A empresa decidiu adiar o tre",
-  "link": "https://www.moneytimes.com.br/wall-street-30-11-2026-davs/",
-  "temas": [
-   "bolsa_eua",
-   "ia_semis"
-  ],
-  "score": 3,
-  "coletado": "2026-11-30T22:33:39+00:00"
- },
- {
-  "id": "5c0b2bcce4b3",
-  "data": "2026-11-30T21:48:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.",
-  "resumo": "There are many good reasons to worry that the bull market has come to an end. But the S&P 500 trading below its 200-day moving average is not one of them.",
-  "link": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories",
-  "temas": [
-   "bolsa_eua",
-   "cripto_mercado"
-  ],
-  "score": 2,
-  "coletado": "2026-11-30T22:33:39+00:00"
- },
- {
-  "id": "a466d34294ae",
-  "data": "2026-11-30T21:29:31+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Ibovespa acumula alta de mais de 6% em novembro e recupera os 178 mil pontos",
-  "resumo": "O Ibovespa voltou ao no campo positivo nesta segunda-feira (30), ainda impulsionado pelo anúncio de que Luiz Carlos Trabuco Cappi ocupará o cargo de ministro da Fazenda em 2027. O principal índice da B3 fechou o pregão com ganho de 1,01%, aos 178.348,24 pontos. No acumulado de novembro, o Ibovespa r",
-  "link": "https://www.moneytimes.com.br/ibovespa-30-11-2026-davs/",
-  "temas": [
-   "bolsa_br"
-  ],
-  "score": 2,
-  "coletado": "2026-11-30T22:33:39+00:00"
- },
- {
-  "id": "539f08d68fd9",
-  "data": "2026-11-30T20:38:01+00:00",
-  "fonte": "coindesk",
-  "titulo": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-  "resumo": "",
-  "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-  "temas": [
-   "btc",
-   "eth"
-  ],
-  "score": 6,
-  "coletado": "2026-11-30T22:33:39+00:00"
- },
- {
-  "id": "85666e7ee605",
-  "data": "2026-11-30T17:12:32+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin misses tech rally as Anthropic reclaims $100",
-  "resumo": "Bitcoin fell to $58,366 despite a rebound in tech stocks, as traders awaited Nvidia CEO Jensen Huang’s congressional appearance Tuesday.",
-  "link": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "ia_semis",
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 6,
-  "coletado": "2026-11-30T22:33:39+00:00"
- },
- {
-  "id": "8f7497cdef2c",
-  "data": "2026-11-30T13:11:34+00:00",
-  "fonte": "coindesk",
-  "titulo": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
-  "resumo": "",
-  "link": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
-  "temas": [
-   "btc",
-   "cripto_regulacao"
-  ],
-  "score": 5,
-  "coletado": "2026-11-30T22:33:39+00:00"
- },
- {
-  "id": "ba88558c10c3",
-  "data": "2026-11-30T12:37:47+00:00",
-  "fonte": "coindesk",
-  "titulo": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
-  "resumo": "",
-  "link": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-11-30T22:33:39+00:00"
- },
- {
-  "id": "e7dfcb780c51",
-  "data": "2026-11-30T11:16:39+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
-  "resumo": "The former Binance Labs deployed a total of $905 million across 134 investments in 2025 and 2026, including $242 million for robotics.",
-  "link": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "robotica",
-   "cripto_regulacao"
-  ],
-  "score": 4,
-  "coletado": "2026-11-30T22:33:39+00:00"
  }
 ]
