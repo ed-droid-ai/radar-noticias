@@ -1,5 +1,214 @@
 [
  {
+  "id": "cb74daeda5c7",
+  "data": "2026-12-04T08:11:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
+  "resumo": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.",
+  "link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
+  "temas": [
+   "ia_semis",
+   "cripto_mercado"
+  ],
+  "score": 3,
+  "coletado": "2026-12-04T08:36:19+00:00"
+ },
+ {
+  "id": "afeab3744469",
+  "data": "2026-12-04T08:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Geração do “Estou com sorte” processa Google para tirar IA das escolas dos filhos",
+  "resumo": "Pais de oito estados americanos acusam o Google de impor ferramentas de IA nas escolas e prejudicar os alunos; empresa nega as acusações The post Geração do “Estou com sorte” processa Google para tirar IA das escolas dos filhos appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/business/global/pais-processam-o-google-jovens-americanos-agora-sao-so-oportunidade-de-negocio/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-04T08:36:19+00:00"
+ },
+ {
+  "id": "872575243236",
+  "data": "2026-12-04T08:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom",
+  "resumo": "Para cofundador de startup de IA para seguros, a expansão dos grandes laboratórios vai eliminar empresas sem diferencial real; ele explica o que separa uma IA sustentável das demais The post Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/business/global/depois-da-anthropic-o-crescimento-de-baixa-caloria-da-ia-chegou-ao-fim/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-04T08:36:19+00:00"
+ },
+ {
+  "id": "84b091941f69",
+  "data": "2026-12-04T08:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Small caps ainda estão baratas? Analistas indicam 6 ações após rali de novembro",
+  "resumo": "Índice de small caps da B3 subiu 20,4% em novembro com a indicação de Trabuco para a Fazenda, mas ainda cai 2,17% no ano; Orizon e Smart Fit lideram as indicações de nove corretoras The post Small caps ainda estão baratas? Analistas indicam 6 ações após rali de novembro appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/onde-investir/small-caps-ainda-estao-baratas-analistas-indicam-6-acoes-apos-rali-de-novembro/",
+  "temas": [
+   "bolsa_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-04T08:36:19+00:00"
+ },
+ {
+  "id": "21b65613337e",
+  "data": "2026-12-04T07:52:32+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+  "resumo": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.",
+  "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-04T08:36:19+00:00"
+ },
+ {
+  "id": "437fed5c6393",
+  "data": "2026-12-04T06:48:07+00:00",
+  "fonte": "coindesk",
+  "titulo": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+  "resumo": "",
+  "link": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+  "temas": [
+   "metais",
+   "btc"
+  ],
+  "score": 5,
+  "coletado": "2026-12-04T08:36:19+00:00"
+ },
+ {
+  "id": "3798483546dd",
+  "data": "2026-12-04T00:17:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
+  "resumo": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
+  "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+  "temas": [
+   "bolsa_eua",
+   "ia_semis"
+  ],
+  "score": 3,
+  "coletado": "2026-12-04T08:36:19+00:00"
+ },
+ {
+  "id": "5251b8e6a344",
+  "data": "2026-12-03T22:55:33+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Presidente do Fed liga para Trump: saiba o que eles falaram sobre juros e economia",
+  "resumo": "O presidente dos EUA, Donald Trump, disse nesta quinta-feira (3) que o presidente do Federal Reserve (Fed, o banco central do país), Kevin Warsh, ligou para ele e que conversaram sobre o forte desempenho da economia norte-americana. “Recebi uma ligação esta manhã de Kevin Warsh, que é um cara ótimo,",
+  "link": "https://www.moneytimes.com.br/trump-diz-ter-conversado-com-chair-do-fed-sobre-solidez-da-economia-dos-eua/",
+  "temas": [
+   "selic_copom",
+   "fed"
+  ],
+  "score": 6,
+  "coletado": "2026-12-04T08:36:19+00:00"
+ },
+ {
+  "id": "8b3fa6b5b112",
+  "data": "2026-12-03T22:48:52+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Após luz verde da Câmara, projeto que amplia poderes do Cade sobre big techs segue para Senado",
+  "resumo": "A Câmara dos Deputados aprovou nesta quinta-feira (3) o projeto que amplia os poderes do Conselho Administrativo de Defesa Econômica (Cade) para que o órgão de defesa da concorrência possa coibir com mais eficácia eventuais práticas abusivas das chamadas big techs, abrindo ​um novo campo de embate c",
+  "link": "https://www.moneytimes.com.br/camara-conclui-votacao-do-projeto-que-amplia-poderes-do-cade-sobre-big-techs-que-segue-para-senado/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-04T08:36:19+00:00"
+ },
+ {
+  "id": "fe5641a87a4f",
+  "data": "2026-12-03T22:27:13+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+  "resumo": "Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China.",
+  "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "ia_semis",
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 6,
+  "coletado": "2026-12-04T08:36:19+00:00"
+ },
+ {
+  "id": "110635df3d86",
+  "data": "2026-12-03T22:15:44+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Wall Street fecha sem direção única com pressão da Nvidia e preocupações com segurança digital",
+  "resumo": "A Nvidia registrou queda de 0,8% depois que senadores questionaram Huang sobre o caso extraconjugal com a suposta espiã",
+  "link": "https://www.moneytimes.com.br/wall-street-fecha-sem-direcao-unica-com-pressao-da-nvidia-e-preocupacoes-com-seguranca-digital-davs/",
+  "temas": [
+   "bolsa_eua",
+   "ia_semis"
+  ],
+  "score": 3,
+  "coletado": "2026-12-04T08:36:19+00:00"
+ },
+ {
+  "id": "074fa49dda48",
+  "data": "2026-12-03T18:06:57+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+  "resumo": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.",
+  "link": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "fmi_risco",
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 6,
+  "coletado": "2026-12-04T08:36:19+00:00"
+ },
+ {
+  "id": "dfffdcd307ad",
+  "data": "2026-12-03T16:54:43+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
+  "resumo": "Selling pressure on Bitcoin eased after Thursday’s Wall Street open, allowing BTC/USD to return to $55,000 following a drop to 28-month lows.",
+  "link": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "bolsa_eua",
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 5,
+  "coletado": "2026-12-04T08:36:19+00:00"
+ },
+ {
+  "id": "3bea004dd405",
+  "data": "2026-12-03T14:32:11+00:00",
+  "fonte": "coindesk",
+  "titulo": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+  "resumo": "",
+  "link": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-04T08:36:19+00:00"
+ },
+ {
+  "id": "015f6ea4f498",
+  "data": "2026-12-03T13:46:01+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Crypto teams set timelines for quantum defenses after NSA warning",
+  "resumo": "Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography.",
+  "link": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "altcoins_carteira",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-04T08:36:19+00:00"
+ },
+ {
   "id": "e318966a7f6d",
   "data": "2026-12-03T13:17:37+00:00",
   "fonte": "infomoney",
@@ -433,119 +642,6 @@
    "selic_copom"
   ],
   "score": 3,
-  "coletado": "2026-12-02T10:51:30+00:00"
- },
- {
-  "id": "9be2c23f7d5c",
-  "data": "2026-12-02T08:32:09+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
-  "resumo": "US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.",
-  "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-02T10:51:30+00:00"
- },
- {
-  "id": "71fba814aea6",
-  "data": "2026-12-02T07:03:17+00:00",
-  "fonte": "coindesk",
-  "titulo": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-  "resumo": "",
-  "link": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-  "temas": [
-   "btc",
-   "cripto_regulacao"
-  ],
-  "score": 5,
-  "coletado": "2026-12-02T10:51:30+00:00"
- },
- {
-  "id": "44f0623b0785",
-  "data": "2026-12-02T04:49:30+00:00",
-  "fonte": "coindesk",
-  "titulo": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-  "resumo": "",
-  "link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-  "temas": [
-   "ia_semis",
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 6,
-  "coletado": "2026-12-02T10:51:30+00:00"
- },
- {
-  "id": "d87948e7d706",
-  "data": "2026-12-02T00:30:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-  "resumo": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
-  "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-  "temas": [
-   "treasuries",
-   "commodities"
-  ],
-  "score": 3,
-  "coletado": "2026-12-02T10:51:30+00:00"
- },
- {
-  "id": "eca0f22d79eb",
-  "data": "2026-12-01T22:25:41+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
-  "resumo": "While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date.",
-  "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "fed",
-   "cripto_regulacao"
-  ],
-  "score": 5,
-  "coletado": "2026-12-02T10:51:30+00:00"
- },
- {
-  "id": "cbcaa1ffd117",
-  "data": "2026-12-01T21:00:00+00:00",
-  "fonte": "fed",
-  "titulo": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-  "resumo": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-  "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-  "temas": [
-   "fed"
-  ],
-  "score": 6,
-  "coletado": "2026-12-02T10:51:30+00:00"
- },
- {
-  "id": "f685c5438649",
-  "data": "2026-12-01T17:09:16+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-  "resumo": "Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran.",
-  "link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "bolsa_eua",
-   "commodities",
-   "btc"
-  ],
-  "score": 5,
-  "coletado": "2026-12-02T10:51:30+00:00"
- },
- {
-  "id": "9dacb8f0e312",
-  "data": "2026-12-01T13:30:00+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
-  "resumo": "In 2010, Bitcoin’s creator outlined two ways to recover from a broken hash function. Are those plans realistic and practical today?",
-  "link": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
   "coletado": "2026-12-02T10:51:30+00:00"
  }
 ]

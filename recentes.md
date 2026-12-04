@@ -1,6 +1,49 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-03 13:24 UTC. 39 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-04 08:36 UTC. 46 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-04 08:11 | marketwatch | 3 | ia_semis, cripto_mercado  
+  [Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor](https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories)
+  Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.
+- 12-04 08:00 | infomoney | 2 | ia_semis  
+  [Geração do “Estou com sorte” processa Google para tirar IA das escolas dos filhos](https://www.infomoney.com.br/business/global/pais-processam-o-google-jovens-americanos-agora-sao-so-oportunidade-de-negocio/)
+  Pais de oito estados americanos acusam o Google de impor ferramentas de IA nas escolas e prejudicar os alunos; empresa nega as acusações The post Geração do “Estou com sorte” processa Google para tirar IA das escolas dos filhos appeared first on InfoMoney .
+- 12-04 08:00 | infomoney | 2 | ia_semis  
+  [Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom](https://www.infomoney.com.br/business/global/depois-da-anthropic-o-crescimento-de-baixa-caloria-da-ia-chegou-ao-fim/)
+  Para cofundador de startup de IA para seguros, a expansão dos grandes laboratórios vai eliminar empresas sem diferencial real; ele explica o que separa uma IA sustentável das demais The post Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom appeared first on InfoMoney .
+- 12-04 08:00 | infomoney | 2 | bolsa_br  
+  [Small caps ainda estão baratas? Analistas indicam 6 ações após rali de novembro](https://www.infomoney.com.br/onde-investir/small-caps-ainda-estao-baratas-analistas-indicam-6-acoes-apos-rali-de-novembro/)
+  Índice de small caps da B3 subiu 20,4% em novembro com a indicação de Trabuco para a Fazenda, mas ainda cai 2,17% no ano; Orizon e Smart Fit lideram as indicações de nove corretoras The post Small caps ainda estão baratas? Analistas indicam 6 ações após rali de novembro appeared first on InfoMoney .
+- 12-04 07:52 | cointelegraph | 4 | btc, cripto_mercado  
+  [Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings](https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.
+- 12-04 06:48 | coindesk | 5 | metais, btc  
+  [Quantum scare makes bitcoin nearly 3 times more risky than gold](https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold)
+- 12-04 00:17 | marketwatch | 3 | bolsa_eua, ia_semis  
+  [Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.](https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories)
+  Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate
+- 12-03 22:55 | moneytimes | 6 | selic_copom, fed  
+  [Presidente do Fed liga para Trump: saiba o que eles falaram sobre juros e economia](https://www.moneytimes.com.br/trump-diz-ter-conversado-com-chair-do-fed-sobre-solidez-da-economia-dos-eua/)
+  O presidente dos EUA, Donald Trump, disse nesta quinta-feira (3) que o presidente do Federal Reserve (Fed, o banco central do país), Kevin Warsh, ligou para ele e que conversaram sobre o forte desempenho da economia norte-americana. “Recebi uma ligação esta manhã de Kevin Warsh, que é um cara ótimo,
+- 12-03 22:48 | moneytimes | 2 | ia_semis  
+  [Após luz verde da Câmara, projeto que amplia poderes do Cade sobre big techs segue para Senado](https://www.moneytimes.com.br/camara-conclui-votacao-do-projeto-que-amplia-poderes-do-cade-sobre-big-techs-que-segue-para-senado/)
+  A Câmara dos Deputados aprovou nesta quinta-feira (3) o projeto que amplia os poderes do Conselho Administrativo de Defesa Econômica (Cade) para que o órgão de defesa da concorrência possa coibir com mais eficácia eventuais práticas abusivas das chamadas big techs, abrindo ​um novo campo de embate c
+- 12-03 22:27 | cointelegraph | 6 | ia_semis, btc, cripto_mercado  
+  [Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express](https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China.
+- 12-03 22:15 | moneytimes | 3 | bolsa_eua, ia_semis  
+  [Wall Street fecha sem direção única com pressão da Nvidia e preocupações com segurança digital](https://www.moneytimes.com.br/wall-street-fecha-sem-direcao-unica-com-pressao-da-nvidia-e-preocupacoes-com-seguranca-digital-davs/)
+  A Nvidia registrou queda de 0,8% depois que senadores questionaram Huang sobre o caso extraconjugal com a suposta espiã
+- 12-03 18:06 | cointelegraph | 6 | fmi_risco, btc, cripto_mercado  
+  [Trump Media reveals Bitcoin loan terms as sell-off pressures collateral](https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.
+- 12-03 16:54 | cointelegraph | 5 | bolsa_eua, btc, cripto_mercado  
+  [Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels](https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Selling pressure on Bitcoin eased after Thursday’s Wall Street open, allowing BTC/USD to return to $55,000 following a drop to 28-month lows.
+- 12-03 14:32 | coindesk | 4 | btc, cripto_mercado  
+  [Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027](https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027)
+- 12-03 13:46 | cointelegraph | 4 | altcoins_carteira, cripto_mercado  
+  [Crypto teams set timelines for quantum defenses after NSA warning](https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography.
 - 12-03 13:17 | infomoney | 4 | cambio, bolsa_br  
   [Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/)
   Índices futuros dos EUA recuam The post Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta appeared first on InfoMoney .
@@ -91,25 +134,3 @@ Atualizado em 2026-12-03 13:24 UTC. 39 itens. Formato: data UTC | fonte | score 
 - 12-02 08:56 | moneytimes | 3 | selic_copom  
   [BC fará leilões de linha no total de até US$ 2 bilhões nesta quarta-feira](https://www.moneytimes.com.br/bc-fara-leiloes-de-linha-no-total-de-ate-us-2-bilhoes-nesta-quarta-feira-fets/)
   O Banco Central realizará nesta quarta-feira (2) dois leilões de venda de dólares com compromisso de recompra no valor total de até US$ 2 bilhões, segundo comunicado divulgado pela autarquia nesta terça-feira (1º). As propostas serão acolhidas das 10h30 às 10h35. As operações de venda do BC serão li
-- 12-02 08:32 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin ETF outflow streak nears record as holders face 25% losses](https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  US spot Bitcoin ETF outflows hit $4.18 billion over 10 trading days, with Glassnode pointing to possible hedge fund exits.
-- 12-02 07:03 | coindesk | 5 | btc, cripto_regulacao  
-  [Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments](https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments)
-- 12-02 04:49 | coindesk | 6 | ia_semis, btc, cripto_mercado  
-  [Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound](https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound)
-- 12-02 00:30 | marketwatch | 3 | treasuries, commodities  
-  [Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy](https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories)
-  Oil and Treasury yields are rising together again. That could be good news for the economy.
-- 12-01 22:25 | cointelegraph | 5 | fed, cripto_regulacao  
-  [Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date](https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date.
-- 12-01 21:00 | fed | 6 | fed  
-  [Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure](https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm)
-  Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure
-- 12-01 17:09 | cointelegraph | 5 | bolsa_eua, commodities, btc  
-  [Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high](https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin slipped below $61,000 at Tuesday’s Wall Street open as Israel denied seeking US approval to strike Iran.
-- 12-01 13:30 | cointelegraph | 4 | btc, cripto_mercado  
-  [What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan](https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  In 2010, Bitcoin’s creator outlined two ways to recover from a broken hash function. Are those plans realistic and practical today?
