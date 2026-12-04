@@ -1,6 +1,69 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-04 08:36 UTC. 46 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-04 17:57 UTC. 52 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-04 17:28 | moneytimes | 2 | cripto_regulacao  
+  [De contrabando a adubo: o destino inusitado de quase 500 mil maços de cigarro](https://www.moneytimes.com.br/de-contrabando-a-adubo-o-destino-inusitado-de-quase-500-mil-macos-de-cigarro-mlem/)
+  A Receita Federal apreendeu em 2026 no Espírito Santo mais de 488 mil maços de cigarros, avaliados em aproximadamente R$ 3,2 milhões. O material apreendido vai virar fertilizante para ser usado nas plantações e contribuir para a pesquisa agrícola, graças a uma parceria que envolve a Portocel, o gove
+- 12-04 17:18 | cointelegraph | 5 | fed, macro_eua  
+  [US economy loses 6,000 jobs in November ahead of Fed rate decision](https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.
+- 12-04 17:10 | moneytimes | 3 | ia_semis, commodities  
+  [Bolsas da Europa têm tom misto com alívio do petróleo e de olho em juros](https://www.moneytimes.com.br/europa-4-12-26-lils/)
+  As bolsas europeias fecharam sem direção nesta sexta-feira (4), diante do alívio nos preços do petróleo sob avaliações dos riscos geopolíticos no Oriente Médio. O setor de tecnologia, no entanto, foi pressionado por novas preocupações em relação à inteligência artificial (IA). O índice pan-europeu S
+- 12-04 17:02 | cointelegraph | 6 | bolsa_eua, ia_semis, btc  
+  [Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes](https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.
+- 12-04 17:00 | infomoney | 2 | ia_semis  
+  [Como a IA da Meta pode mexer com o negócio de anúncios do Mercado Livre](https://www.infomoney.com.br/mercados/como-a-ia-da-meta-pode-mexer-com-o-negocio-de-anuncios-do-mercado-livre/)
+  Goldman Sachs vê risco para receitas publicitárias com avanço de agentes de inteligência artificial na descoberta de produtos The post Como a IA da Meta pode mexer com o negócio de anúncios do Mercado Livre appeared first on InfoMoney .
+- 12-04 16:50 | infomoney | 2 | cambio  
+  [Dólar volta a zerar alta, em dia volátil após dados fracos de emprego nos EUA](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/)
+  O relatório de emprego do Departamento do Trabalho dos EUA divulgado nesta sexta apontou que foram perdidas 6 mil vagas de emprego em novembro The post Dólar volta a zerar alta, em dia volátil após dados fracos de emprego nos EUA appeared first on InfoMoney .
+- 12-04 16:49 | infomoney | 7 | inflacao_br, fed, macro_eua  
+  [Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros](https://www.infomoney.com.br/mercados/payroll-dos-eua-estagnacao-juros-fed/)
+  Corte de 78 mil vagas nos dados de setembro e outubro e a desaceleração salarial enfraquecem apostas de aperto monetário em 2027, mas pressão dos preços sustenta alta de 0,25 p.p. na próxima semana The post Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros appeared fi
+- 12-04 16:45 | moneytimes | 2 | fiscal_br  
+  [Segunda etapa do ajuste fiscal deve ser anunciada na segunda (7), indicam assessores da Câmara](https://www.moneytimes.com.br/segunda-etapa-do-ajuste-fiscal-deve-ser-anunciada-na-segunda-7-indicam-assessores-da-camara-mazv/)
+  O anúncio da segunda etapa do ajuste fiscal deve ficar para segunda-feira (7), sinalizaram assessores próximos ao presidente da Câmara, Hugo Motta (Republicanos-PB). Havia uma expectativa de que o novo pacote fosse apresentado nesta sexta-feira (4), mas ainda persiste um impasse sobre quais medidas 
+- 12-04 16:45 | infomoney | 4 | fiscal_br, bolsa_br  
+  [Exterior pode “ajudar” o Ibovespa em meio à volatilidade do mercado com fiscal?](https://www.infomoney.com.br/mercados/exterior-pode-ajudar-o-ibovespa-em-meio-a-volatilidade-do-mercado-com-fiscal/)
+  Menor exposição a techs em meio à turbulência pode ser um fator positivo para as ações da região, incluindo as do Brasil The post Exterior pode “ajudar” o Ibovespa em meio à volatilidade do mercado com fiscal? appeared first on InfoMoney .
+- 12-04 16:16 | marketwatch | 9 | fed, treasuries, macro_eua, bolsa_eua, cripto_mercado  
+  [Treasury yields are falling Friday, but don’t blame the ugly jobs report](https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories)
+  The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”
+- 12-04 16:09 | moneytimes | 3 | eleicao  
+  [No Mercosul, Lula critica Argentina e Uruguai e diz que Brasil negociará sozinho com outros países; Milei assume o bloco](https://www.moneytimes.com.br/brasil-prosseguira-sozinho-em-negociacoes-com-outros-paises-diz-lula-na-cupula-do-mercosul-ccgg/)
+  O presidente Luiz Inácio Lula da Silva (PT) usou a cúpula do Mercosul desta sexta-feira (4) para criticar duramente Argentina e Uruguai e ainda mandar um recado para as grandes potências. Segundo o petista, o Brasil vai passar a negociar acordos comerciais sozinho. No discurso na 69.ª Cúpula de Pres
+- 12-04 15:54 | moneytimes | 3 | bolsa_eua, ia_semis  
+  [Nvidia (NVDA) afunda 10% em Wall Street após rumor sobre atraso de relatório trimestral](https://www.moneytimes.com.br/nvidia-nvda-afunda-10-em-wall-street-apos-rumor-sobre-atraso-de-relatorio-trimestral/)
+  As ações da Nvidia (NVDA) enfrentam uma nova derrocada nesta sexta-feira (4) e chegaram a cair 10%, em meio à crise sobre o envolvimento do CEO da gigante de semicondutores com uma espiã chinesa. Agora, notícias de que a companhia deve adiar a divulgação de um dos relatórios trimestrais aumentaram a
+- 12-04 15:51 | moneytimes | 3 | bolsa_br, cripto_mercado  
+  [Brava (BRAV3) despenca 6% após produzir menos em novembro; Bradesco BBI pede calma](https://www.moneytimes.com.br/brava-brav3-despenca-6-apos-produzir-menos-em-novembro-bradesco-bbi-pede-calma-rnda/)
+  A Brava Energia (BRAV3) figurava entre as maiores quedas do Ibovespa nesta sexta-feira (4), após divulgar uma retração na produção de novembro. Por volta das 12h36, as ações recuavam 6,11%, negociadas a R$ 11,52. Acompanhe o tempo real aqui. No mês passado, a companhia produziu 61,3 mil barris de ól
+- 12-04 15:10 | coindesk | 4 | eth, cripto_mercado  
+  [Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade](https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade)
+- 12-04 15:03 | marketwatch | 4 | bolsa_eua, ia_semis, cripto_mercado  
+  [Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances](https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories)
+  A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.
+- 12-04 14:47 | moneytimes | 4 | ia_semis, fmi_risco  
+  [Em dois anos, emissões de títulos por empresas de inteligência artificial (IA) cresceram mais de 620%, diz BIS](https://www.moneytimes.com.br/em-dois-anos-emissoes-de-titulos-por-empresas-de-inteligencia-artificial-ia-cresceram-mais-de-520-diz-bis-rens/)
+  As empresas de inteligência artificial (IA), em busca de financiamento das suas operações, passaram a avançar sobre o segmento das emissões de títulos em moedas estrangeiras, de acordo com um relatório desta sexta-feira (4) do Bank for International Settlements (BIS). Em muitos casos, os gastos de c
+- 12-04 14:40 | moneytimes | 3 | macro_eua, bolsa_eua  
+  [Wall Street tem tom misto com preocupações sobre setor tech e payroll mais fraco; Nasdaq cai 1%](https://www.moneytimes.com.br/wall-street-abertura-4-12-26-lils/)
+  Wall Street inicia o pregão desta sexta-feira (4) sem direção única, com os investidores ainda em estado de alerta sobre o setor de tecnologia e dados de emprego nos EUA mais fracos do que o esperado. Por volta de 11h40 (horário de Brasília), logo após a abertura, o índice Dow Jones subia 0,36%, aos
+- 12-04 13:01 | cointelegraph | 4 | eth, cripto_mercado  
+  [BlackRock says L2 fee sharing may improve Ether value accrual](https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the Ethereum mainnet.
+- 12-04 11:55 | coindesk | 4 | btc, cripto_mercado  
+  [Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally](https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally)
+- 12-04 11:00 | coindesk | 5 | inflacao_br, btc  
+  [Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus](https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff)
+- 12-04 10:54 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin price tags $50K as developers pledge January quantum ‘proposals’](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.
+- 12-04 09:40 | cointelegraph | 4 | custodia_propria  
+  [Hardware wallet implants may share a source, Mark Karpelès says](https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Three implant variants share elements that could point to the same attacker or related parties, former Mt. Gox CEO Mark Karpelès said.
 - 12-04 08:11 | marketwatch | 3 | ia_semis, cripto_mercado  
   [Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor](https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories)
   Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.
@@ -88,49 +151,3 @@ Atualizado em 2026-12-04 08:36 UTC. 46 itens. Formato: data UTC | fonte | score 
 - 12-02 20:18 | cointelegraph | 5 | fed, cripto_regulacao  
   [Why Coinbase took its stablecoin rewards case to the Fed](https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes.
-- 12-02 17:10 | cointelegraph | 6 | ia_semis, btc, cripto_mercado  
-  [Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks](https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia.
-- 12-02 13:30 | cointelegraph | 7 | btc, altcoins_carteira, cripto_mercado  
-  [Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung](https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle.
-- 12-02 13:09 | coindesk | 6 | fed, btc  
-  [Live updates: Bitcoin holding near $60,000 with interest rates back on the rise](https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise)
-- 12-02 12:33 | coindesk | 8 | treasuries, bolsa_eua, ia_semis, btc  
-  [Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize](https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize)
-- 12-02 12:13 | cointelegraph | 5 | cripto_mercado, custodia_propria  
-  [Dutch cop jailed for stealing crypto using police records](https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The former military police officer used recovery phrases found in police records to steal more than 6,000 euros from a traveler’s wallets.
-- 12-02 11:05 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data](https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin’s fall to $55,000 last month coincided with a trading volume surge across both spot and derivatives exchanges, according to CryptoQuant data.
-- 12-02 10:13 | moneytimes | 6 | inflacao_br, cambio, bolsa_br  
-  [Contração do PIB no Brasil e mercado de trabalho nos EUA mexem com dia; Ibovespa em dólar cai nesta quarta (2)](https://www.moneytimes.com.br/contracao-do-pib-no-brasil-e-mercado-de-trabalho-nos-eua-mexem-com-dia-ibovespa-em-dolar-cai-nesta-terca-feira-1o-rens/)
-  Os investidores locais aguardam a publicação do PIB do terceiro trimestre na manhã desta quarta-feira (2). A mediana das projeções do Broadcast aponta para uma contração de 0,2%, o primeiro recuo desde a época da pandemia. A desaceleração econômica em meio a uma inflação acima do teto da meta estipu
-- 12-02 10:03 | infomoney | 7 | cambio, bolsa_br, btc  
-  [Day Trade hoje (2): Ibovespa recua 2% enquanto dólar defende suporte importante](https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-02122026/)
-  Ibovespa enfrenta resistência para retomar as altas, minidólar defende importante suporte e Bitcoin futuro reúne condições técnicas para ampliar recuperação The post Day Trade hoje (2): Ibovespa recua 2% enquanto dólar defende suporte importante appeared first on InfoMoney .
-- 12-02 10:00 | infomoney | 2 | cambio  
-  [BofA elege iene como a sua principal aposta no câmbio para 2027; entenda por quê](https://www.infomoney.com.br/mercados/bofa-elege-iene-como-a-sua-principal-aposta-no-cambio-para-2027-entenda-por-que/)
-  Estrategistas, incluindo Shusuke Yamada, esperam que o iene se fortaleça, já que sua subvalorização, a melhora nos fluxos de capital e a redução da pressão de hedge sobre ações sustentam uma recuperação The post BofA elege iene como a sua principal aposta no câmbio para 2027; entenda por quê appeare
-- 12-02 10:00 | infomoney | 5 | fiscal_br, eleicao  
-  [Boulos, Trabuco e ministérios expõem divisões na esquerda antes do Lula 4](https://www.infomoney.com.br/politica/boulos-trabuco-e-ministerios-expoem-divisoes-na-esquerda-antes-do-lula-4/)
-  Divergências sobre o ajuste fiscal, saída de Boulos do PSOL e disputa por cargos ampliam as tensões entre aliados de Lula antes do início do novo mandato The post Boulos, Trabuco e ministérios expõem divisões na esquerda antes do Lula 4 appeared first on InfoMoney .
-- 12-02 10:00 | infomoney | 2 | bolsa_br  
-  [Após recuperação do Ibovespa, Citi e XP discutem onde estão as oportunidades em 2027](https://www.infomoney.com.br/onde-investir/xp-citi-oportunidades-bolsa-2027/)
-  Painel do Onde Investir reúne estrategistas da XP e do Citi para analisar o cenário da Bolsa após o Ibovespa subir 6,21% em novembro e discutir perspectivas para as ações no próximo ano The post Após recuperação do Ibovespa, Citi e XP discutem onde estão as oportunidades em 2027 appeared first on In
-- 12-02 09:57 | infomoney | 2 | ia_semis  
-  [Huang, da Nvidia, é acusado de “cegueira deliberada” sobre riscos à segurança dos EUA](https://www.infomoney.com.br/mundo/huang-da-nvidia-e-acusado-de-cegueira-deliberada-sobre-riscos-a-seguranca-dos-eua/)
-  Ele revelou ter deixado seu telefone e computador sem vigilância perto de uma suposta espiã chinesa com quem mantinha um caso The post Huang, da Nvidia, é acusado de “cegueira deliberada” sobre riscos à segurança dos EUA appeared first on InfoMoney .
-- 12-02 09:55 | moneytimes | 7 | selic_copom, bolsa_br, macro_eua  
-  [Tempo real: Ibovespa acompanha PIB e ADP nesta quarta-feira (2)](https://www.moneytimes.com.br/tempo-real-ibovespa-acompanha-pib-e-adp-nesta-quarta-feira-2-rens/)
-  Resumo: O Ibovespa acompanha a divulgação do PIB do terceiro trimestre e dados do fluxo cambial semanal do Banco Central nesta quarta-feira (2). Além disso, lá fora, o mercado acompanha o relatório ADP de empregos privados dos Estados Unidos. Acompanhe os mercados nesta quarta-feira:
-- 12-02 09:30 | moneytimes | 4 | cambio, macro_eua  
-  [Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta quarta-feira (2)](https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-a-bolsa-e-o-dolar-nesta-quarta-feira-mlem-4/)
-  A agenda econômica desta quarta-feira (2) tem como destaque a divulgação do Produto Interno Bruto (PIB) brasileiro do terceiro trimestre e do relatório ADP de empregos privados nos Estados Unidos. Por aqui, o mercado acompanha a nova leitura do PIB do Brasil, indicador que pode influenciar as expect
-- 12-02 09:14 | moneytimes | 3 | bolsa_eua, ia_semis  
-  [Bolsas da Ásia fecham sem direção única após recuperação de ações de tecnologia em NY](https://www.moneytimes.com.br/bolsas-da-asia-fecham-sem-direcao-unica-apos-recuperacao-de-acoes-de-tecnologia-em-ny-fets/)
-  As bolsas asiáticas fecharam sem direção única nesta quarta-feira (2), em meio à continuidade da recuperação das ações de tecnologia e de empresas ligadas à inteligência artificial (IA) em Wall Street. Na Coreia do Sul, o Kospi subiu 1,22%, para 5.348,86 pontos. A fabricante de chips de memória SK H
-- 12-02 08:56 | moneytimes | 3 | selic_copom  
-  [BC fará leilões de linha no total de até US$ 2 bilhões nesta quarta-feira](https://www.moneytimes.com.br/bc-fara-leiloes-de-linha-no-total-de-ate-us-2-bilhoes-nesta-quarta-feira-fets/)
-  O Banco Central realizará nesta quarta-feira (2) dois leilões de venda de dólares com compromisso de recompra no valor total de até US$ 2 bilhões, segundo comunicado divulgado pela autarquia nesta terça-feira (1º). As propostas serão acolhidas das 10h30 às 10h35. As operações de venda do BC serão li
