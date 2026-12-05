@@ -1,5 +1,73 @@
 [
  {
+  "id": "036511816910",
+  "data": "2026-12-05T09:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "IA analisa 49 mil posts e revela o que influenciadores devem dizer para vender mais",
+  "resumo": "Tecnologia desenvolvida pela Pilea Labs apontou que posts com menção a preço ou desconto tiveram quase o dobro da proporção de vendas The post IA analisa 49 mil posts e revela o que influenciadores devem dizer para vender mais appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/consumo/ia-analisa-posts-influenciadores-vendas/",
+  "temas": [
+   "ia_semis",
+   "cripto_mercado"
+  ],
+  "score": 3,
+  "coletado": "2026-12-05T09:03:01+00:00"
+ },
+ {
+  "id": "5405aeacc88f",
+  "data": "2026-12-05T08:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Eleição terminou no zero a zero para quem já estava investido? Estudo responde",
+  "resumo": "Levantamento com dados de 12 de agosto a 30 de novembro mostra que a Bolsa chegou a apagar o rali eleitoral, o dólar liderou após o resultado e FIIs e multimercados ficaram atrás do CDI The post Eleição terminou no zero a zero para quem já estava investido? Estudo responde appeared first on InfoMone",
+  "link": "https://www.infomoney.com.br/mercados/eleicao-terminou-no-zero-a-zero-para-quem-ja-estava-investido-estudo-responde/",
+  "temas": [
+   "cambio",
+   "eleicao"
+  ],
+  "score": 5,
+  "coletado": "2026-12-05T09:03:01+00:00"
+ },
+ {
+  "id": "de4f992f2970",
+  "data": "2026-12-05T08:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Quando o retorno de um CEO dá certo — e quando fracassa",
+  "resumo": "Após o afastamento e retorno de Jensen Huang em poucos dias ao comando da Nvidia, especialista discute as \"segundas chances\" no mundo corporativo e as possibilidades de sucesso ou fracasso The post Quando o retorno de um CEO dá certo — e quando fracassa appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/business/global/quando-o-retorno-de-um-ceo-da-certo-e-quando-fracassa/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-05T09:03:01+00:00"
+ },
+ {
+  "id": "584f34a62580",
+  "data": "2026-12-05T08:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Veja exemplos de como marcas aproveitaram o “hype” em torno do GTA 6",
+  "resumo": "Entusiasmo com o lançamento do jogo ofereceu oportunidade para marcas participarem do momento; Miami Heat, varejista Selfridges e BMW criaram ativações de sucesso The post Veja exemplos de como marcas aproveitaram o “hype” em torno do GTA 6 appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/business/global/veja-exemplos-de-como-as-marcas-podem-aproveitar-o-hype-em-torno-do-gta-6/",
+  "temas": [
+   "altcoins_carteira"
+  ],
+  "score": 3,
+  "coletado": "2026-12-05T09:03:01+00:00"
+ },
+ {
+  "id": "290271174292",
+  "data": "2026-12-05T02:11:09+00:00",
+  "fonte": "coindesk",
+  "titulo": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+  "resumo": "",
+  "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-05T09:03:01+00:00"
+ },
+ {
   "id": "7dce914aaaf9",
   "data": "2026-12-05T00:41:00+00:00",
   "fonte": "marketwatch",
@@ -835,35 +903,6 @@
    "cripto_mercado"
   ],
   "score": 4,
-  "coletado": "2026-12-03T13:24:00+00:00"
- },
- {
-  "id": "9eb4d399fea2",
-  "data": "2026-12-03T08:21:03+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-  "resumo": "Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday.",
-  "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-03T13:24:00+00:00"
- },
- {
-  "id": "dff2a03d9584",
-  "data": "2026-12-03T05:45:09+00:00",
-  "fonte": "coindesk",
-  "titulo": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
-  "resumo": "",
-  "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-  "temas": [
-   "fed",
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 7,
   "coletado": "2026-12-03T13:24:00+00:00"
  }
 ]
