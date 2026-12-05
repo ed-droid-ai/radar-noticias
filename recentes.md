@@ -1,6 +1,40 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-05 09:03 UTC. 65 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-05 17:58 UTC. 63 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-05 17:56 | coindesk | 6 | ia_semis, btc, cripto_mercado  
+  [Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat](https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat)
+- 12-05 17:41 | infomoney | 2 | fiscal_br  
+  [Em meio a desequilíbrios globais, China promete reforçar consumo interno](https://www.infomoney.com.br/economia/china-ampliar-demanda-interna-investimentos-2030/)
+  Vice-diretor do Banco Popular da China também defendeu esforços conjuntos de países com déficit e superávit para promover reformas estruturais e mudanças no sistema monetário internacional The post Em meio a desequilíbrios globais, China promete reforçar consumo interno appeared first on InfoMoney .
+- 12-05 17:21 | infomoney | 2 | metais  
+  [Rayssa Leal perde invencibilidade para Chloe Covell e fica com a prata no STU Rio](https://www.infomoney.com.br/esportes/chloe-covell-vence-rayssa-leal-stu-rio-2026/)
+  Australiana somou 87,94 pontos, contra 86,45 da brasileira, e conquistou o título da etapa carioca pela primeira vez; Rayssa buscava o hexacampeonato consecutivo The post Rayssa Leal perde invencibilidade para Chloe Covell e fica com a prata no STU Rio appeared first on InfoMoney .
+- 12-05 17:13 | infomoney | 3 | btc  
+  [Carteiras antigas de Bitcoin movimentam US$ 1,2 bilhão e abalam o mercado cripto](https://www.infomoney.com.br/mercados/carteiras-antigas-de-bitcoin-movimentam-us-12-bilhao-e-abalam-o-mercado-cripto/)
+  Entre quinta-feira e a manhã de sábado, mais de 1.200 carteiras que estavam inativas havia pelo menos sete anos transferiram quase 28 mil Bitcoins; isso equivale a cerca de US$ 1,2 bi da criptomoeda original The post Carteiras antigas de Bitcoin movimentam US$ 1,2 bilhão e abalam o mercado cripto ap
+- 12-05 14:00 | moneytimes | 2 | ia_semis  
+  [Slopaganda e o fim da boa publicidade](https://www.moneytimes.com.br/slopaganda-e-o-fim-da-boa-publicidade/)
+  O dicionário Oxford escolheu sua palavra do ano, e ela é feia de propósito: slopaganda. É a junção de slop, a gororoba de conteúdo ralo que a inteligência artificial cospe aos montes, com propaganda. Segundo a Oxford University Press, o uso do termo cresceu 1.300% em 2026. Ela venceu concorrentes co
+- 12-05 13:31 | marketwatch | 4 | ia_semis, robotica  
+  [Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.](https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories)
+  From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.
+- 12-05 13:06 | moneytimes | 2 | inflacao_br  
+  [Choques de preços em série devem levar inflação a pico em quatro anos](https://www.moneytimes.com.br/choques-de-precos-em-serie-devem-levar-inflacao-a-pico-em-quatro-anos-rens/)
+  Após o alívio nas leituras mais recentes, que ficaram abaixo das expectativas do mercado, a inflação será pressionada nos próximos meses por uma série de choques e deve atingir o nível mais alto em quatro anos. Ao mesmo tempo em que a oferta de alimentos e energia poderá sofrer os efeitos mais inten
+- 12-05 13:00 | coindesk | 6 | treasuries, fmi_risco, cripto_regulacao  
+  [Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper](https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper)
+- 12-05 12:04 | moneytimes | 10 | btc, eth, altcoins_carteira, cripto_mercado  
+  [Bitcoin (BTC) derrete mais 15%, se aproxima dos US$ 40 mil e liquidações superam os US$ 4 bilhões; veja o que mexe com as criptomoedas hoje (5)](https://www.moneytimes.com.br/bitcoin-btc-derrete-mais-15-se-aproxima-dos-us-40-mil-e-liquidacoes-superam-os-us-4-bilhoes-veja-o-que-mexe-com-as-criptomoedas-hoje-5-rens/)
+  O bitcoin (BTC) é negociado em queda de mais de 15% nas últimas 24 horas, cotado a US$ 43 mil nas primeiras horas deste sábado (5). As demais criptomoedas do mundo operam em baixa: o ethereum (ETH) cai 12%, a solana (SOL) recua 14,29% e o XRP (XRP) perde 6,47%. O tether (USDT) aparece praticamente [
+- 12-05 11:44 | moneytimes | 2 | ia_semis  
+  [CEO da Nvidia concorda em comparecer perante Comitê de Inteligência da Câmara](https://www.moneytimes.com.br/ceo-da-nvidia-concorda-em-comparecer-perante-comite-de-inteligencia-da-camara-rens/)
+  O CEO da Nvidia (NVDA), Jensen Huang, cumprirá mais uma etapa em sua via crúcis para esclarecer os meandros das exportações de chips da gigante de Inteligência Artificial e suas relações. Huang deverá depor perante o Comitê Permanente de Inteligência da Câmara dos Representantes dos EUA na quinta-fe
+- 12-05 11:30 | moneytimes | 7 | fiscal_br, eleicao, bolsa_br  
+  [Ibovespa cai 3,6% na primeira semana de dezembro e apenas seis ações têm saldo positivo; confira os principais destaques](https://www.moneytimes.com.br/ibovespa-destaques-da-semana-dezembro-26-lils/)
+  O Ibovespa (IBOV) começou o mês de dezembro no negativo, após uma alta de mais de 6% em novembro. Incertezas sobre o cenário fiscal no governo Lula 4 e dados de desaceleração da economia brasileira nortearam as negociações domésticas. O principal índice da bolsa brasileira acumulou queda de 3,56% na
+- 12-05 11:00 | moneytimes | 2 | bolsa_br  
+  [Small Caps sobem 20,45% em novembro, têm 2ª maior alta da história, mas ainda perdem em 2026](https://www.moneytimes.com.br/small-caps-sobem-2045-em-novembro-tem-2a-maior-alta-da-historia-mas-ainda-perdem-em-2026/)
+  O Índice Small Cap (SMLL), indicador da B3 que acompanha o desempenho de empresas de menor capitalização, encerrou novembro de 2026 com valorização de 20,45%, a segunda maior alta mensal de sua história. O resultado fica atrás apenas de abril de 2009, quando o índice avançou 32,64%, em meio à recupe
 - 12-05 09:00 | infomoney | 3 | ia_semis, cripto_mercado  
   [IA analisa 49 mil posts e revela o que influenciadores devem dizer para vender mais](https://www.infomoney.com.br/consumo/ia-analisa-posts-influenciadores-vendas/)
   Tecnologia desenvolvida pela Pilea Labs apontou que posts com menção a preço ou desconto tiveram quase o dobro da proporção de vendas The post IA analisa 49 mil posts e revela o que influenciadores devem dizer para vender mais appeared first on InfoMoney .
@@ -146,44 +180,3 @@ Atualizado em 2026-12-05 09:03 UTC. 65 itens. Formato: data UTC | fonte | score 
 - 12-03 18:06 | cointelegraph | 6 | fmi_risco, btc, cripto_mercado  
   [Trump Media reveals Bitcoin loan terms as sell-off pressures collateral](https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.
-- 12-03 16:54 | cointelegraph | 5 | bolsa_eua, btc, cripto_mercado  
-  [Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels](https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Selling pressure on Bitcoin eased after Thursday’s Wall Street open, allowing BTC/USD to return to $55,000 following a drop to 28-month lows.
-- 12-03 14:32 | coindesk | 4 | btc, cripto_mercado  
-  [Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027](https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027)
-- 12-03 13:46 | cointelegraph | 4 | altcoins_carteira, cripto_mercado  
-  [Crypto teams set timelines for quantum defenses after NSA warning](https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography.
-- 12-03 13:17 | infomoney | 4 | cambio, bolsa_br  
-  [Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/)
-  Índices futuros dos EUA recuam The post Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta appeared first on InfoMoney .
-- 12-03 13:13 | moneytimes | 4 | fiscal_br, bolsa_br  
-  [Ibovespa tem leve queda com novo pacote fiscal no radar; 5 coisas para saber antes de investir hoje (3)](https://www.moneytimes.com.br/ibovespa-5-coisas-3-12-26-lils/)
-  O Ibovespa (IBOV) opera próximo da estabilidade instantes após a abertura das negociações nesta quinta-feira (3), com investidores à espera de uma segunda etapa do pacote fiscal e dados de produção industrial mais fracos. Por volta de 10h15 (horário de Brasília), o principal índice da bolsa brasilei
-- 12-03 13:04 | marketwatch | 3 | fed  
-  [Stocks try to shrug off November’s AI scare — but bonds are still stressed out](https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories)
-  “Credit needs to stay calm,” says one strategist. “Otherwise, the Fed becomes the Grinch as it relates to markets.”
-- 12-03 13:03 | infomoney | 5 | ia_semis, btc  
-  [Computação quântica ameaça o Bitcoin? Entenda o alerta que derrubou a criptomoeda](https://www.infomoney.com.br/onde-investir/computacao-quantica-ameaca-o-bitcoin-entenda-o-alerta-que-derrubou-a-criptomoeda/)
-  Agência americana NSA pediu pressa na migração para a criptografia pós-quântica após descobertas de empresas de IA; governo e especialistas dizem que não há ameaça imediata The post Computação quântica ameaça o Bitcoin? Entenda o alerta que derrubou a criptomoeda appeared first on InfoMoney .
-- 12-03 12:56 | marketwatch | 6 | ia_semis, btc, cripto_mercado  
-  [Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers](https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories)
-  Anthropic, Microsoft and OpenAI are among those saying organizations must beef up security now.
-- 12-03 12:36 | infomoney | 2 | fiscal_br  
-  [Moretti: expectativa do governo é fechar PEC sobre de ajuste fiscal nesta quinta](https://www.infomoney.com.br/politica/moretti-expectativa-do-governo-e-fechar-pec-sobre-de-ajuste-fiscal-nesta-quinta/)
-  A PEC com ajustes fiscais atende a uma das principais reivindicações do mercado financeiro, que cobra medidas capazes de conter o avanço das despesas obrigatórias e melhorar a trajetória da dívida pública The post Moretti: expectativa do governo é fechar PEC sobre de ajuste fiscal nesta quinta appea
-- 12-03 12:28 | marketwatch | 2 | ia_semis  
-  [Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on.](https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb?mod=mw_rss_topstories)
-  Jensen Huang’s Capitol Hill testimony could be the main event for Thursday. Earnings are out from big software names and a question on tax-loss harvesting.
-- 12-03 12:02 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin falls to 28-month low of $52K on quantum, AI security fears](https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin extended daily losses to 12.7% on Thursday amid increasing panic of AI and quantum’s impact on algorithm security.
-- 12-03 11:54 | moneytimes | 2 | fiscal_br  
-  [Moretti: expectativa do governo é fechar PEC com novas medidas de ajuste fiscal nesta quinta](https://www.moneytimes.com.br/moretti-expectativa-do-governo-e-fechar-pec-com-novas-medidas-de-ajuste-fiscal-nesta-quinta-jcav/)
-  O ministro do Planejamento, Bruno Moretti, disse que a expectativa é fechar a Proposta de Emenda à Constituição que traz a segunda parte do ajuste fiscal nesta quinta-feira, 3. Ele também afirmou que vai se reunir com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumb
-- 12-03 11:40 | moneytimes | 4 | btc, cripto_mercado  
-  [Bitcoin (BTC) despenca quase 12%, perde sucessivos suporte de preços e arrasta mercado de criptomoedas — e o motivo é este](https://www.moneytimes.com.br/bitcoin-despenca-quase-12-perde-sucessivos-suporte-de-precos-e-arrasta-mercado-de-criptomoedas-e-o-motivo-e-este-rens/)
-  O bitcoin (BTC) é negociado em queda de quase 12% nas últimas 24 horas, cotado a US$ 52.800. As demais criptomoedas do mundo também operam em forte baixa, perdendo sucessivos suportes de preços, tanto psicológicos quanto técnicos. O tom negativo ganhou força após uma nova onda de preocupação com a s
-- 12-03 11:23 | cointelegraph | 4 | btc, cripto_mercado  
-  [Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy](https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Whale Alert flagged 13 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks.
