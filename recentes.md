@@ -1,6 +1,37 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-04 17:57 UTC. 52 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-05 00:57 UTC. 62 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-05 00:41 | marketwatch | 2 | ia_semis  
+  [Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways](https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories)
+  Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.
+- 12-04 23:59 | coindesk | 5 | btc, cripto_regulacao  
+  [Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings](https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings)
+- 12-04 23:08 | marketwatch | 3 | ia_semis, cripto_mercado  
+  [Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols](https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories)
+  The company says senior leaders “failed to set an appropriate tone.”
+- 12-04 22:46 | cointelegraph | 5 | treasuries, btc  
+  [Why Metaplanet might sell Bitcoin to buy back its stock](https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.
+- 12-04 22:26 | moneytimes | 2 | energia_utilities  
+  [Alupar (ALUP11) e Comerc, da Vibra (VBBR3), vão estocar vento: empresas vencem leilão bilionário de baterias](https://www.moneytimes.com.br/alupar-alup11-e-comerc-vao-estocar-vento-empresas-vencem-leilao-bilionario-de-baterias-rnda/)
+  A Alupar (ALUP11) e a Comerc Energia, subsidiária da Vibra Energia (VBBR3), saíram vencedoras do Leilão de Reserva de Capacidade na forma de Potência de 2026 – Armazenamento, realizado pela Agência Nacional de Energia Elétrica (ANEEL), reforçando a aposta do setor elétrico brasileiro em sistemas de 
+- 12-04 22:25 | infomoney | 4 | fiscal_br, ia_semis  
+  [Nvidia anuncia que a divulgação do relatório 10-Q de resultados será adiada](https://www.infomoney.com.br/mercados/nvidia-anuncia-que-a-divulgacao-do-relatorio-10-q-de-resultados-sera-adiada/)
+  A Nvidia divulgou os resultados de seu terceiro trimestre fiscal no dia 17 de novembro, mas ainda não apresentou o formulário 10-Q referente ao período, documento que contém detalhes adicionais The post Nvidia anuncia que a divulgação do relatório 10-Q de resultados será adiada appeared first on Inf
+- 12-04 21:27 | moneytimes | 10 | fiscal_br, cambio, eleicao, bolsa_br, bolsa_eua  
+  [Ibovespa tem 4º dia seguido de perdas com pressão de NY; dólar sobe a R$ 5,70](https://www.moneytimes.com.br/ibovespa-4-12-26-lils/)
+  Na quarta sessão de perdas consecutivas, o Ibovespa (IBOV) cedeu à pressão negativa de Wall Street. As incertezas sobre o cenário fiscal no governo Lula 4 também manteve os investidores mais avessos a risco. Nesta sexta-feira (4), o principal índice da bolsa brasileira terminou as negociações com qu
+- 12-04 21:06 | moneytimes | 3 | bolsa_eua, ia_semis  
+  [Nvidia (NVDA) puxa queda das bolsas de Nova York e Nasdaq recua 2%](https://www.moneytimes.com.br/wall-street-4-12-26-lils/)
+  Wall Street teve mais uma sessão negativa nesta sexta-feira (4), com investidores liquidando o setor de tecnologia em meio à notícias de desaceleração do crescimento de empresas de inteligência artificial (IA) e novos rumores sobre Nvidia (NVDA). Novos dados do mercado de trabalho, que vieram mais f
+- 12-04 20:22 | coindesk | 4 | btc, cripto_mercado  
+  [Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan](https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan)
+- 12-04 20:15 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin exchange inflows reach highest level since FTX collapse](https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.
+- 12-04 20:08 | moneytimes | 7 | fiscal_br, cambio, eleicao  
+  [Dólar tem leve alta e fecha a R$ 5,70 com pacote fiscal no radar; moeda salta 3% na semana](https://www.moneytimes.com.br/dolar-4-12-26-lils/)
+  O dólar encerrou o último pregão da semana com dupla alta, em meio à incertezas fiscais no governo Lula 4 e dados de emprego nos Estados Unidos mais fracos do que o esperado. A divisa avançou 0,39% e fechou o dia cotada a R$ 5,7084, no mercado à vista. O movimento local destoou do desempenho […]
 - 12-04 17:28 | moneytimes | 2 | cripto_regulacao  
   [De contrabando a adubo: o destino inusitado de quase 500 mil maços de cigarro](https://www.moneytimes.com.br/de-contrabando-a-adubo-o-destino-inusitado-de-quase-500-mil-macos-de-cigarro-mlem/)
   A Receita Federal apreendeu em 2026 no Espírito Santo mais de 488 mil maços de cigarros, avaliados em aproximadamente R$ 3,2 milhões. O material apreendido vai virar fertilizante para ser usado nas plantações e contribuir para a pesquisa agrícola, graças a uma parceria que envolve a Portocel, o gove
@@ -28,6 +59,8 @@ Atualizado em 2026-12-04 17:57 UTC. 52 itens. Formato: data UTC | fonte | score 
 - 12-04 16:45 | infomoney | 4 | fiscal_br, bolsa_br  
   [Exterior pode “ajudar” o Ibovespa em meio à volatilidade do mercado com fiscal?](https://www.infomoney.com.br/mercados/exterior-pode-ajudar-o-ibovespa-em-meio-a-volatilidade-do-mercado-com-fiscal/)
   Menor exposição a techs em meio à turbulência pode ser um fator positivo para as ações da região, incluindo as do Brasil The post Exterior pode “ajudar” o Ibovespa em meio à volatilidade do mercado com fiscal? appeared first on InfoMoney .
+- 12-04 16:40 | coindesk | 4 | btc, cripto_mercado  
+  [Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years](https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years)
 - 12-04 16:16 | marketwatch | 9 | fed, treasuries, macro_eua, bolsa_eua, cripto_mercado  
   [Treasury yields are falling Friday, but don’t blame the ugly jobs report](https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories)
   The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”
@@ -145,9 +178,3 @@ Atualizado em 2026-12-04 17:57 UTC. 52 itens. Formato: data UTC | fonte | score 
   Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday.
 - 12-03 05:45 | coindesk | 7 | fed, btc, cripto_mercado  
   [Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk](https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces)
-- 12-02 22:04 | cointelegraph | 6 | macro_eua, btc, cripto_mercado  
-  [Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares](https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.
-- 12-02 20:18 | cointelegraph | 5 | fed, cripto_regulacao  
-  [Why Coinbase took its stablecoin rewards case to the Fed](https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes.

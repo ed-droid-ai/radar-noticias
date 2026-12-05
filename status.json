@@ -1,46 +1,46 @@
 {
-  "coleta_utc": "2026-12-04T17:57:17+00:00",
+  "coleta_utc": "2026-12-05T00:57:12+00:00",
   "fontes": {
     "infomoney": {
       "ok": true,
       "itens_feed": 10,
-      "aceitos": 4,
-      "item_mais_recente": "2026-12-04T17:53:01+00:00",
+      "aceitos": 1,
+      "item_mais_recente": "2026-12-05T00:45:45+00:00",
       "erro": null
     },
     "moneytimes": {
       "ok": true,
       "itens_feed": 10,
-      "aceitos": 8,
-      "item_mais_recente": "2026-12-04T17:28:00+00:00",
+      "aceitos": 4,
+      "item_mais_recente": "2026-12-04T22:56:35+00:00",
       "erro": null
     },
     "marketwatch": {
       "ok": true,
       "itens_feed": 10,
       "aceitos": 2,
-      "item_mais_recente": "2026-12-04T17:49:00+00:00",
+      "item_mais_recente": "2026-12-05T00:41:00+00:00",
       "erro": null
     },
     "fed": {
       "ok": true,
       "itens_feed": 20,
       "aceitos": 0,
-      "item_mais_recente": "2026-12-01T21:00:00+00:00",
+      "item_mais_recente": "2026-12-04T21:30:00+00:00",
       "erro": null
     },
     "coindesk": {
       "ok": true,
       "itens_feed": 25,
       "aceitos": 3,
-      "item_mais_recente": "2026-12-04T17:11:04+00:00",
+      "item_mais_recente": "2026-12-04T23:59:34+00:00",
       "erro": null
     },
     "cointelegraph": {
       "ok": true,
       "itens_feed": 30,
-      "aceitos": 5,
-      "item_mais_recente": "2026-12-04T17:48:49+00:00",
+      "aceitos": 2,
+      "item_mais_recente": "2026-12-04T22:46:06+00:00",
       "erro": null
     }
   }
