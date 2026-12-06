@@ -1,5 +1,5 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-06 00:03 UTC. 61 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-06 07:30 UTC. 59 itens. Formato: data UTC | fonte | score | temas.
 
 - 12-05 22:25 | infomoney | 3 | eleicao  
   [Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em SP](https://www.infomoney.com.br/politica/lula-retira-lesao-de-pele-no-braco-e-faz-cirurgia-nas-palpebras-em-sp/)
@@ -169,8 +169,3 @@ Atualizado em 2026-12-06 00:03 UTC. 61 itens. Formato: data UTC | fonte | score 
 - 12-04 07:52 | cointelegraph | 4 | btc, cripto_mercado  
   [Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings](https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.
-- 12-04 06:48 | coindesk | 5 | metais, btc  
-  [Quantum scare makes bitcoin nearly 3 times more risky than gold](https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold)
-- 12-04 00:17 | marketwatch | 3 | bolsa_eua, ia_semis  
-  [Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.](https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories)
-  Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate
