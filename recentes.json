@@ -1,5 +1,197 @@
 [
  {
+  "id": "be716f74aff4",
+  "data": "2026-12-06T17:04:58+00:00",
+  "fonte": "infomoney",
+  "titulo": "Lula diz que anunciará novos ministros nesta semana e conversará com partidos aliados",
+  "resumo": "Em live, presidente também deu detalhes sobre a conversa que teve com Luiz Carlos Trabuco quando o escolheu para comandar a Fazenda The post Lula diz que anunciará novos ministros nesta semana e conversará com partidos aliados appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/lula-diz-que-anunciara-novos-ministros-nesta-semana-e-conversara-com-partidos-aliados/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-06T17:07:45+00:00"
+ },
+ {
+  "id": "f2584d74e8d4",
+  "data": "2026-12-06T17:03:09+00:00",
+  "fonte": "infomoney",
+  "titulo": "Após cair quase 30% em quatro dias, Bitcoin sobe 8% com alívio sobre riscos da IA",
+  "resumo": "Criptomoeda chegou a US$ 47,2 mil neste domingo, após OpenAI e Anthropic anunciarem medidas para acelerar a adoção de novos padrões de criptografia The post Após cair quase 30% em quatro dias, Bitcoin sobe 8% com alívio sobre riscos da IA appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/onde-investir/bitcoin-hoje-alta-recuperacao-riscos-ia-criptografia-06122026/",
+  "temas": [
+   "ia_semis",
+   "btc"
+  ],
+  "score": 5,
+  "coletado": "2026-12-06T17:07:45+00:00"
+ },
+ {
+  "id": "c1ee9d267883",
+  "data": "2026-12-06T16:31:23+00:00",
+  "fonte": "coindesk",
+  "titulo": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
+  "resumo": "",
+  "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-06T17:07:45+00:00"
+ },
+ {
+  "id": "de949f96a69d",
+  "data": "2026-12-06T15:05:21+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Bitcoin (BTC) tenta recuperar as perdas recentes e sobe 7%; veja o que mexe com as criptomoedas hoje (6)",
+  "resumo": "O bitcoin (BTC) é negociado com alta de 7% nas últimas 24 horas, cotado a US$ 46 mil nas primeiras horas deste domingo (6), na tentativa de recuperar a derrocada das últimas sessões. As demais criptomoedas do mundo também ensaiam recuperação: o ethereum (ETH) sobe 8%, a solana (SOL) avança 10% e o X",
+  "link": "https://www.moneytimes.com.br/bitcoin-btc-tenta-recuperar-as-perdas-recentes-e-sobe-7-veja-o-que-mexe-com-as-criptomoedas-hoje-5-lils/",
+  "temas": [
+   "btc",
+   "eth",
+   "altcoins_carteira"
+  ],
+  "score": 9,
+  "coletado": "2026-12-06T17:07:45+00:00"
+ },
+ {
+  "id": "f103e6715176",
+  "data": "2026-12-06T14:45:00+00:00",
+  "fonte": "moneytimes",
+  "titulo": "A última Super Quarta do ano chegou: Copom, Fed e IPCA dominam a agenda da semana",
+  "resumo": "A agenda econômica da próxima semana será marcada pela última Superquarta de 2026, com as decisões de política monetária do Banco Central (BC) e do Federal Reserve (Fed), além da divulgação de indicadores de inflação e atividade econômica. No Brasil, o destaque fica para a decisão do Comitê de Polít",
+  "link": "https://www.moneytimes.com.br/a-ultima-superquarta-do-ano-chegou-copom-fed-e-ipca-dominam-a-agenda-da-semana-jcav/",
+  "temas": [
+   "selic_copom",
+   "inflacao_br",
+   "fed"
+  ],
+  "score": 8,
+  "coletado": "2026-12-06T17:07:45+00:00"
+ },
+ {
+  "id": "cc6d0ca1013d",
+  "data": "2026-12-06T14:00:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+  "resumo": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
+  "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+  "temas": [
+   "fed",
+   "macro_eua"
+  ],
+  "score": 5,
+  "coletado": "2026-12-06T17:07:45+00:00"
+ },
+ {
+  "id": "9b8f628889cc",
+  "data": "2026-12-06T13:49:57+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Trabuco não basta: C6 Bank vê dólar a R$ 6 em 2027 e alerta para risco de disparada maior",
+  "resumo": "Com a desaceleração da economia, incertezas sobre as contas públicas e a perspectiva de juros mais altos nos Estados Unidos, o C6 Bank revisou as projeções para os principais indicadores econômicos. Entre as revisões, o banco elevou a projeção para o dólar no fim de 2026 de R$ 5,40 para R$ 5,50. A n",
+  "link": "https://www.moneytimes.com.br/trabuco-nao-basta-c6-bank-ve-dolar-a-r-6-em-2027-e-alerta-para-risco-de-disparada-maior-lils/",
+  "temas": [
+   "cambio"
+  ],
+  "score": 2,
+  "coletado": "2026-12-06T17:07:45+00:00"
+ },
+ {
+  "id": "c3460980dd7c",
+  "data": "2026-12-06T13:00:00+00:00",
+  "fonte": "moneytimes",
+  "titulo": "A partir de amanhã (7), estratégia que busca retornos com criptomoedas em meio ao ‘caos’ do mercado será liberada",
+  "resumo": "Em evento online e gratuito, a Empiricus apresenta a Nano IA, ferramenta que rastreia o mercado 24 horas por dia em busca de criptomoedas de alto potencial",
+  "link": "https://www.moneytimes.com.br/estrategia-que-busca-retornos-com-criptomoedas-em-meio-ao-caos-do-mercado-sera-liberada-lbrdaz287/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-06T17:07:45+00:00"
+ },
+ {
+  "id": "786ef3dc0c65",
+  "data": "2026-12-06T13:00:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+  "resumo": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
+  "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+  "temas": [
+   "fed",
+   "macro_eua",
+   "cripto_mercado"
+  ],
+  "score": 6,
+  "coletado": "2026-12-06T17:07:45+00:00"
+ },
+ {
+  "id": "37abea1d0533",
+  "data": "2026-12-06T12:00:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+  "resumo": "Earnings are due from Adobe and Broadcom this week.",
+  "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+  "temas": [
+   "bolsa_eua",
+   "ia_semis"
+  ],
+  "score": 3,
+  "coletado": "2026-12-06T17:07:45+00:00"
+ },
+ {
+  "id": "08b389c4ab47",
+  "data": "2026-12-06T11:55:53+00:00",
+  "fonte": "moneytimes",
+  "titulo": "PIB acende alerta de recessão no Brasil — e BC pode ter pouco espaço para cortar juros em 2027",
+  "resumo": "Mais do que a fragilidade do nível de atividade observada no Produto Interno Bruto (PIB) do terceiro trimestre, a derrocada da demanda doméstica indicou um quadro preocupante para economistas e profissionais de mercado ouvidos pela Broadcast, sistema de notícias em tempo real do Grupo Estado. A retr",
+  "link": "https://www.moneytimes.com.br/pib-acende-alerta-de-recessao-no-brasil-e-bc-pode-ter-pouco-espaco-para-cortar-juros-em-2027/",
+  "temas": [
+   "macro_eua"
+  ],
+  "score": 2,
+  "coletado": "2026-12-06T17:07:45+00:00"
+ },
+ {
+  "id": "280a41e74872",
+  "data": "2026-12-06T11:47:54+00:00",
+  "fonte": "moneytimes",
+  "titulo": "OpenAI e a Anthropic aceleram esforços para prevenir ataques à criptografia após alerta",
+  "resumo": "A OpenAI e a Anthropic afirmaram neste sábado (5) que estão acelerando o trabalho em salvaguardas para seus modelos de inteligência artificial (IA) comerciais e internos, para que os sistemas não possam ser usados para atacar a criptografia que protege setores financeiros. As salvaguardas se aplicam",
+  "link": "https://www.moneytimes.com.br/openai-e-a-anthropic-aceleram-esforcos-para-prevenir-ataques-a-criptografia-apos-alerta/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-06T17:07:45+00:00"
+ },
+ {
+  "id": "eea49cfd8d2f",
+  "data": "2026-12-06T11:38:51+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Lula retira novo câncer de pele e passa por cirurgia nas pálpebras; veja o que se sabe",
+  "resumo": "O presidente Luiz Inácio Lula da Silva (PT) passou por dois procedimentos médicos neste sábado (5), no Hospital Sírio-Libanês, em São Paulo. Ele foi submetido à retirada de um câncer de pele no braço direito e a uma blefaroplastia bilateral inferior, cirurgia realizada nas pálpebras inferiores dos d",
+  "link": "https://www.moneytimes.com.br/lula-retira-novo-cancer-de-pele-e-passa-por-cirurgia-nas-palpebras-veja-o-que-se-sabe/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-06T17:07:45+00:00"
+ },
+ {
+  "id": "2c5cb35cf988",
+  "data": "2026-12-06T11:00:00+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Pequenas e potentes: 10 ações que podem saltar até 120% e estão na carteira de dezembro do BTG",
+  "resumo": "O BTG Pactual realizou duas mudanças em sua carteira recomendada de small caps para dezembro, após a seleção superar o desempenho do Ibovespa (IBOV) e do índice de empresas de menor capitalização (SMLL) em novembro. Para o último mês de 2026, o banco retirou Bemobi (BMOB3) e OceanPact (OPCT3) para d",
+  "link": "https://www.moneytimes.com.br/pequenas-e-potentes-10-acoes-que-podem-saltar-ate-103-que-estao-na-carteira-de-dezembro-segundo-o-btg-jcav/",
+  "temas": [
+   "bolsa_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-06T17:07:45+00:00"
+ },
+ {
   "id": "7e425c5d31e4",
   "data": "2026-12-05T22:25:19+00:00",
   "fonte": "infomoney",
@@ -468,353 +660,5 @@
   ],
   "score": 3,
   "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "de73e3d12a67",
-  "data": "2026-12-04T17:02:57+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-  "resumo": "Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.",
-  "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "bolsa_eua",
-   "ia_semis",
-   "btc"
-  ],
-  "score": 6,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "595d0c2f430b",
-  "data": "2026-12-04T17:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Como a IA da Meta pode mexer com o negócio de anúncios do Mercado Livre",
-  "resumo": "Goldman Sachs vê risco para receitas publicitárias com avanço de agentes de inteligência artificial na descoberta de produtos The post Como a IA da Meta pode mexer com o negócio de anúncios do Mercado Livre appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/como-a-ia-da-meta-pode-mexer-com-o-negocio-de-anuncios-do-mercado-livre/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "724a23a95bcc",
-  "data": "2026-12-04T16:50:49+00:00",
-  "fonte": "infomoney",
-  "titulo": "Dólar volta a zerar alta, em dia volátil após dados fracos de emprego nos EUA",
-  "resumo": "O relatório de emprego do Departamento do Trabalho dos EUA divulgado nesta sexta apontou que foram perdidas 6 mil vagas de emprego em novembro The post Dólar volta a zerar alta, em dia volátil após dados fracos de emprego nos EUA appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/",
-  "temas": [
-   "cambio"
-  ],
-  "score": 2,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "e718590cdebd",
-  "data": "2026-12-04T16:49:01+00:00",
-  "fonte": "infomoney",
-  "titulo": "Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros",
-  "resumo": "Corte de 78 mil vagas nos dados de setembro e outubro e a desaceleração salarial enfraquecem apostas de aperto monetário em 2027, mas pressão dos preços sustenta alta de 0,25 p.p. na próxima semana The post Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros appeared fi",
-  "link": "https://www.infomoney.com.br/mercados/payroll-dos-eua-estagnacao-juros-fed/",
-  "temas": [
-   "inflacao_br",
-   "fed",
-   "macro_eua"
-  ],
-  "score": 7,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "ac3e71d78894",
-  "data": "2026-12-04T16:45:14+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Segunda etapa do ajuste fiscal deve ser anunciada na segunda (7), indicam assessores da Câmara",
-  "resumo": "O anúncio da segunda etapa do ajuste fiscal deve ficar para segunda-feira (7), sinalizaram assessores próximos ao presidente da Câmara, Hugo Motta (Republicanos-PB). Havia uma expectativa de que o novo pacote fosse apresentado nesta sexta-feira (4), mas ainda persiste um impasse sobre quais medidas ",
-  "link": "https://www.moneytimes.com.br/segunda-etapa-do-ajuste-fiscal-deve-ser-anunciada-na-segunda-7-indicam-assessores-da-camara-mazv/",
-  "temas": [
-   "fiscal_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "7200935f3111",
-  "data": "2026-12-04T16:45:06+00:00",
-  "fonte": "infomoney",
-  "titulo": "Exterior pode “ajudar” o Ibovespa em meio à volatilidade do mercado com fiscal?",
-  "resumo": "Menor exposição a techs em meio à turbulência pode ser um fator positivo para as ações da região, incluindo as do Brasil The post Exterior pode “ajudar” o Ibovespa em meio à volatilidade do mercado com fiscal? appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/exterior-pode-ajudar-o-ibovespa-em-meio-a-volatilidade-do-mercado-com-fiscal/",
-  "temas": [
-   "fiscal_br",
-   "bolsa_br"
-  ],
-  "score": 4,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "a337a577e64b",
-  "data": "2026-12-04T16:40:07+00:00",
-  "fonte": "coindesk",
-  "titulo": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
-  "resumo": "",
-  "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-05T00:57:12+00:00"
- },
- {
-  "id": "1fb1b5d30194",
-  "data": "2026-12-04T16:16:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-  "resumo": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
-  "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-  "temas": [
-   "fed",
-   "treasuries",
-   "macro_eua",
-   "bolsa_eua",
-   "cripto_mercado"
-  ],
-  "score": 9,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "4dda0845305b",
-  "data": "2026-12-04T16:09:24+00:00",
-  "fonte": "moneytimes",
-  "titulo": "No Mercosul, Lula critica Argentina e Uruguai e diz que Brasil negociará sozinho com outros países; Milei assume o bloco",
-  "resumo": "O presidente Luiz Inácio Lula da Silva (PT) usou a cúpula do Mercosul desta sexta-feira (4) para criticar duramente Argentina e Uruguai e ainda mandar um recado para as grandes potências. Segundo o petista, o Brasil vai passar a negociar acordos comerciais sozinho. No discurso na 69.ª Cúpula de Pres",
-  "link": "https://www.moneytimes.com.br/brasil-prosseguira-sozinho-em-negociacoes-com-outros-paises-diz-lula-na-cupula-do-mercosul-ccgg/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "34fa49e63fac",
-  "data": "2026-12-04T15:54:09+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Nvidia (NVDA) afunda 10% em Wall Street após rumor sobre atraso de relatório trimestral",
-  "resumo": "As ações da Nvidia (NVDA) enfrentam uma nova derrocada nesta sexta-feira (4) e chegaram a cair 10%, em meio à crise sobre o envolvimento do CEO da gigante de semicondutores com uma espiã chinesa. Agora, notícias de que a companhia deve adiar a divulgação de um dos relatórios trimestrais aumentaram a",
-  "link": "https://www.moneytimes.com.br/nvidia-nvda-afunda-10-em-wall-street-apos-rumor-sobre-atraso-de-relatorio-trimestral/",
-  "temas": [
-   "bolsa_eua",
-   "ia_semis"
-  ],
-  "score": 3,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "4668b286f9ee",
-  "data": "2026-12-04T15:51:58+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Brava (BRAV3) despenca 6% após produzir menos em novembro; Bradesco BBI pede calma",
-  "resumo": "A Brava Energia (BRAV3) figurava entre as maiores quedas do Ibovespa nesta sexta-feira (4), após divulgar uma retração na produção de novembro. Por volta das 12h36, as ações recuavam 6,11%, negociadas a R$ 11,52. Acompanhe o tempo real aqui. No mês passado, a companhia produziu 61,3 mil barris de ól",
-  "link": "https://www.moneytimes.com.br/brava-brav3-despenca-6-apos-produzir-menos-em-novembro-bradesco-bbi-pede-calma-rnda/",
-  "temas": [
-   "bolsa_br",
-   "cripto_mercado"
-  ],
-  "score": 3,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "178c5e90655b",
-  "data": "2026-12-04T15:10:31+00:00",
-  "fonte": "coindesk",
-  "titulo": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-  "resumo": "",
-  "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-  "temas": [
-   "eth",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "259bee557d5b",
-  "data": "2026-12-04T15:03:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
-  "resumo": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
-  "link": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
-  "temas": [
-   "bolsa_eua",
-   "ia_semis",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "e40a84df8e53",
-  "data": "2026-12-04T14:47:43+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Em dois anos, emissões de títulos por empresas de inteligência artificial (IA) cresceram mais de 620%, diz BIS",
-  "resumo": "As empresas de inteligência artificial (IA), em busca de financiamento das suas operações, passaram a avançar sobre o segmento das emissões de títulos em moedas estrangeiras, de acordo com um relatório desta sexta-feira (4) do Bank for International Settlements (BIS). Em muitos casos, os gastos de c",
-  "link": "https://www.moneytimes.com.br/em-dois-anos-emissoes-de-titulos-por-empresas-de-inteligencia-artificial-ia-cresceram-mais-de-520-diz-bis-rens/",
-  "temas": [
-   "ia_semis",
-   "fmi_risco"
-  ],
-  "score": 4,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "362eb71d0d22",
-  "data": "2026-12-04T14:40:07+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Wall Street tem tom misto com preocupações sobre setor tech e payroll mais fraco; Nasdaq cai 1%",
-  "resumo": "Wall Street inicia o pregão desta sexta-feira (4) sem direção única, com os investidores ainda em estado de alerta sobre o setor de tecnologia e dados de emprego nos EUA mais fracos do que o esperado. Por volta de 11h40 (horário de Brasília), logo após a abertura, o índice Dow Jones subia 0,36%, aos",
-  "link": "https://www.moneytimes.com.br/wall-street-abertura-4-12-26-lils/",
-  "temas": [
-   "macro_eua",
-   "bolsa_eua"
-  ],
-  "score": 3,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "c52eaf8e5fec",
-  "data": "2026-12-04T13:01:00+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "BlackRock says L2 fee sharing may improve Ether value accrual",
-  "resumo": "BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the Ethereum mainnet.",
-  "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "eth",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "bf5e020607fc",
-  "data": "2026-12-04T11:55:07+00:00",
-  "fonte": "coindesk",
-  "titulo": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-  "resumo": "",
-  "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "401ef496a940",
-  "data": "2026-12-04T11:00:12+00:00",
-  "fonte": "coindesk",
-  "titulo": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
-  "resumo": "",
-  "link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-  "temas": [
-   "inflacao_br",
-   "btc"
-  ],
-  "score": 5,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "da1f101d8789",
-  "data": "2026-12-04T10:54:21+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-  "resumo": "Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.",
-  "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "125ba3a64261",
-  "data": "2026-12-04T09:40:24+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Hardware wallet implants may share a source, Mark Karpelès says",
-  "resumo": "Three implant variants share elements that could point to the same attacker or related parties, former Mt. Gox CEO Mark Karpelès said.",
-  "link": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "custodia_propria"
-  ],
-  "score": 4,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "cb74daeda5c7",
-  "data": "2026-12-04T08:11:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
-  "resumo": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.",
-  "link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
-  "temas": [
-   "ia_semis",
-   "cripto_mercado"
-  ],
-  "score": 3,
-  "coletado": "2026-12-04T08:36:19+00:00"
- },
- {
-  "id": "afeab3744469",
-  "data": "2026-12-04T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Geração do “Estou com sorte” processa Google para tirar IA das escolas dos filhos",
-  "resumo": "Pais de oito estados americanos acusam o Google de impor ferramentas de IA nas escolas e prejudicar os alunos; empresa nega as acusações The post Geração do “Estou com sorte” processa Google para tirar IA das escolas dos filhos appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/business/global/pais-processam-o-google-jovens-americanos-agora-sao-so-oportunidade-de-negocio/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-04T08:36:19+00:00"
- },
- {
-  "id": "872575243236",
-  "data": "2026-12-04T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom",
-  "resumo": "Para cofundador de startup de IA para seguros, a expansão dos grandes laboratórios vai eliminar empresas sem diferencial real; ele explica o que separa uma IA sustentável das demais The post Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/business/global/depois-da-anthropic-o-crescimento-de-baixa-caloria-da-ia-chegou-ao-fim/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-04T08:36:19+00:00"
- },
- {
-  "id": "84b091941f69",
-  "data": "2026-12-04T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Small caps ainda estão baratas? Analistas indicam 6 ações após rali de novembro",
-  "resumo": "Índice de small caps da B3 subiu 20,4% em novembro com a indicação de Trabuco para a Fazenda, mas ainda cai 2,17% no ano; Orizon e Smart Fit lideram as indicações de nove corretoras The post Small caps ainda estão baratas? Analistas indicam 6 ações após rali de novembro appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/onde-investir/small-caps-ainda-estao-baratas-analistas-indicam-6-acoes-apos-rali-de-novembro/",
-  "temas": [
-   "bolsa_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-04T08:36:19+00:00"
- },
- {
-  "id": "21b65613337e",
-  "data": "2026-12-04T07:52:32+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-  "resumo": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.",
-  "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-04T08:36:19+00:00"
  }
 ]

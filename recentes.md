@@ -1,6 +1,47 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-06 07:30 UTC. 59 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-06 17:07 UTC. 48 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-06 17:04 | infomoney | 3 | eleicao  
+  [Lula diz que anunciará novos ministros nesta semana e conversará com partidos aliados](https://www.infomoney.com.br/politica/lula-diz-que-anunciara-novos-ministros-nesta-semana-e-conversara-com-partidos-aliados/)
+  Em live, presidente também deu detalhes sobre a conversa que teve com Luiz Carlos Trabuco quando o escolheu para comandar a Fazenda The post Lula diz que anunciará novos ministros nesta semana e conversará com partidos aliados appeared first on InfoMoney .
+- 12-06 17:03 | infomoney | 5 | ia_semis, btc  
+  [Após cair quase 30% em quatro dias, Bitcoin sobe 8% com alívio sobre riscos da IA](https://www.infomoney.com.br/onde-investir/bitcoin-hoje-alta-recuperacao-riscos-ia-criptografia-06122026/)
+  Criptomoeda chegou a US$ 47,2 mil neste domingo, após OpenAI e Anthropic anunciarem medidas para acelerar a adoção de novos padrões de criptografia The post Após cair quase 30% em quatro dias, Bitcoin sobe 8% com alívio sobre riscos da IA appeared first on InfoMoney .
+- 12-06 16:31 | coindesk | 4 | btc, cripto_mercado  
+  [Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week](https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week)
+- 12-06 15:05 | moneytimes | 9 | btc, eth, altcoins_carteira  
+  [Bitcoin (BTC) tenta recuperar as perdas recentes e sobe 7%; veja o que mexe com as criptomoedas hoje (6)](https://www.moneytimes.com.br/bitcoin-btc-tenta-recuperar-as-perdas-recentes-e-sobe-7-veja-o-que-mexe-com-as-criptomoedas-hoje-5-lils/)
+  O bitcoin (BTC) é negociado com alta de 7% nas últimas 24 horas, cotado a US$ 46 mil nas primeiras horas deste domingo (6), na tentativa de recuperar a derrocada das últimas sessões. As demais criptomoedas do mundo também ensaiam recuperação: o ethereum (ETH) sobe 8%, a solana (SOL) avança 10% e o X
+- 12-06 14:45 | moneytimes | 8 | selic_copom, inflacao_br, fed  
+  [A última Super Quarta do ano chegou: Copom, Fed e IPCA dominam a agenda da semana](https://www.moneytimes.com.br/a-ultima-superquarta-do-ano-chegou-copom-fed-e-ipca-dominam-a-agenda-da-semana-jcav/)
+  A agenda econômica da próxima semana será marcada pela última Superquarta de 2026, com as decisões de política monetária do Banco Central (BC) e do Federal Reserve (Fed), além da divulgação de indicadores de inflação e atividade econômica. No Brasil, o destaque fica para a decisão do Comitê de Polít
+- 12-06 14:00 | marketwatch | 5 | fed, macro_eua  
+  [Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates](https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories)
+  AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.
+- 12-06 13:49 | moneytimes | 2 | cambio  
+  [Trabuco não basta: C6 Bank vê dólar a R$ 6 em 2027 e alerta para risco de disparada maior](https://www.moneytimes.com.br/trabuco-nao-basta-c6-bank-ve-dolar-a-r-6-em-2027-e-alerta-para-risco-de-disparada-maior-lils/)
+  Com a desaceleração da economia, incertezas sobre as contas públicas e a perspectiva de juros mais altos nos Estados Unidos, o C6 Bank revisou as projeções para os principais indicadores econômicos. Entre as revisões, o banco elevou a projeção para o dólar no fim de 2026 de R$ 5,40 para R$ 5,50. A n
+- 12-06 13:00 | moneytimes | 2 | ia_semis  
+  [A partir de amanhã (7), estratégia que busca retornos com criptomoedas em meio ao ‘caos’ do mercado será liberada](https://www.moneytimes.com.br/estrategia-que-busca-retornos-com-criptomoedas-em-meio-ao-caos-do-mercado-sera-liberada-lbrdaz287/)
+  Em evento online e gratuito, a Empiricus apresenta a Nano IA, ferramenta que rastreia o mercado 24 horas por dia em busca de criptomoedas de alto potencial
+- 12-06 13:00 | marketwatch | 6 | fed, macro_eua, cripto_mercado  
+  [U.S. dollar rally faces a major test as the Fed and a key inflation report loom](https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories)
+  The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.
+- 12-06 12:00 | marketwatch | 3 | bolsa_eua, ia_semis  
+  [Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.](https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories)
+  Earnings are due from Adobe and Broadcom this week.
+- 12-06 11:55 | moneytimes | 2 | macro_eua  
+  [PIB acende alerta de recessão no Brasil — e BC pode ter pouco espaço para cortar juros em 2027](https://www.moneytimes.com.br/pib-acende-alerta-de-recessao-no-brasil-e-bc-pode-ter-pouco-espaco-para-cortar-juros-em-2027/)
+  Mais do que a fragilidade do nível de atividade observada no Produto Interno Bruto (PIB) do terceiro trimestre, a derrocada da demanda doméstica indicou um quadro preocupante para economistas e profissionais de mercado ouvidos pela Broadcast, sistema de notícias em tempo real do Grupo Estado. A retr
+- 12-06 11:47 | moneytimes | 2 | ia_semis  
+  [OpenAI e a Anthropic aceleram esforços para prevenir ataques à criptografia após alerta](https://www.moneytimes.com.br/openai-e-a-anthropic-aceleram-esforcos-para-prevenir-ataques-a-criptografia-apos-alerta/)
+  A OpenAI e a Anthropic afirmaram neste sábado (5) que estão acelerando o trabalho em salvaguardas para seus modelos de inteligência artificial (IA) comerciais e internos, para que os sistemas não possam ser usados para atacar a criptografia que protege setores financeiros. As salvaguardas se aplicam
+- 12-06 11:38 | moneytimes | 3 | eleicao  
+  [Lula retira novo câncer de pele e passa por cirurgia nas pálpebras; veja o que se sabe](https://www.moneytimes.com.br/lula-retira-novo-cancer-de-pele-e-passa-por-cirurgia-nas-palpebras-veja-o-que-se-sabe/)
+  O presidente Luiz Inácio Lula da Silva (PT) passou por dois procedimentos médicos neste sábado (5), no Hospital Sírio-Libanês, em São Paulo. Ele foi submetido à retirada de um câncer de pele no braço direito e a uma blefaroplastia bilateral inferior, cirurgia realizada nas pálpebras inferiores dos d
+- 12-06 11:00 | moneytimes | 2 | bolsa_br  
+  [Pequenas e potentes: 10 ações que podem saltar até 120% e estão na carteira de dezembro do BTG](https://www.moneytimes.com.br/pequenas-e-potentes-10-acoes-que-podem-saltar-ate-103-que-estao-na-carteira-de-dezembro-segundo-o-btg-jcav/)
+  O BTG Pactual realizou duas mudanças em sua carteira recomendada de small caps para dezembro, após a seleção superar o desempenho do Ibovespa (IBOV) e do índice de empresas de menor capitalização (SMLL) em novembro. Para o último mês de 2026, o banco retirou Bemobi (BMOB3) e OceanPact (OPCT3) para d
 - 12-05 22:25 | infomoney | 3 | eleicao  
   [Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em SP](https://www.infomoney.com.br/politica/lula-retira-lesao-de-pele-no-braco-e-faz-cirurgia-nas-palpebras-em-sp/)
   rocedimentos foram realizados neste sábado (5), no Hospital Sírio-Libanês, em São Paulo; presidente deve retomar as atividades habituais na segunda-feira (7) The post Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em SP appeared first on InfoMoney .
@@ -98,74 +139,3 @@ Atualizado em 2026-12-06 07:30 UTC. 59 itens. Formato: data UTC | fonte | score 
 - 12-04 17:10 | moneytimes | 3 | ia_semis, commodities  
   [Bolsas da Europa têm tom misto com alívio do petróleo e de olho em juros](https://www.moneytimes.com.br/europa-4-12-26-lils/)
   As bolsas europeias fecharam sem direção nesta sexta-feira (4), diante do alívio nos preços do petróleo sob avaliações dos riscos geopolíticos no Oriente Médio. O setor de tecnologia, no entanto, foi pressionado por novas preocupações em relação à inteligência artificial (IA). O índice pan-europeu S
-- 12-04 17:02 | cointelegraph | 6 | bolsa_eua, ia_semis, btc  
-  [Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes](https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.
-- 12-04 17:00 | infomoney | 2 | ia_semis  
-  [Como a IA da Meta pode mexer com o negócio de anúncios do Mercado Livre](https://www.infomoney.com.br/mercados/como-a-ia-da-meta-pode-mexer-com-o-negocio-de-anuncios-do-mercado-livre/)
-  Goldman Sachs vê risco para receitas publicitárias com avanço de agentes de inteligência artificial na descoberta de produtos The post Como a IA da Meta pode mexer com o negócio de anúncios do Mercado Livre appeared first on InfoMoney .
-- 12-04 16:50 | infomoney | 2 | cambio  
-  [Dólar volta a zerar alta, em dia volátil após dados fracos de emprego nos EUA](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/)
-  O relatório de emprego do Departamento do Trabalho dos EUA divulgado nesta sexta apontou que foram perdidas 6 mil vagas de emprego em novembro The post Dólar volta a zerar alta, em dia volátil após dados fracos de emprego nos EUA appeared first on InfoMoney .
-- 12-04 16:49 | infomoney | 7 | inflacao_br, fed, macro_eua  
-  [Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros](https://www.infomoney.com.br/mercados/payroll-dos-eua-estagnacao-juros-fed/)
-  Corte de 78 mil vagas nos dados de setembro e outubro e a desaceleração salarial enfraquecem apostas de aperto monetário em 2027, mas pressão dos preços sustenta alta de 0,25 p.p. na próxima semana The post Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros appeared fi
-- 12-04 16:45 | moneytimes | 2 | fiscal_br  
-  [Segunda etapa do ajuste fiscal deve ser anunciada na segunda (7), indicam assessores da Câmara](https://www.moneytimes.com.br/segunda-etapa-do-ajuste-fiscal-deve-ser-anunciada-na-segunda-7-indicam-assessores-da-camara-mazv/)
-  O anúncio da segunda etapa do ajuste fiscal deve ficar para segunda-feira (7), sinalizaram assessores próximos ao presidente da Câmara, Hugo Motta (Republicanos-PB). Havia uma expectativa de que o novo pacote fosse apresentado nesta sexta-feira (4), mas ainda persiste um impasse sobre quais medidas 
-- 12-04 16:45 | infomoney | 4 | fiscal_br, bolsa_br  
-  [Exterior pode “ajudar” o Ibovespa em meio à volatilidade do mercado com fiscal?](https://www.infomoney.com.br/mercados/exterior-pode-ajudar-o-ibovespa-em-meio-a-volatilidade-do-mercado-com-fiscal/)
-  Menor exposição a techs em meio à turbulência pode ser um fator positivo para as ações da região, incluindo as do Brasil The post Exterior pode “ajudar” o Ibovespa em meio à volatilidade do mercado com fiscal? appeared first on InfoMoney .
-- 12-04 16:40 | coindesk | 4 | btc, cripto_mercado  
-  [Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years](https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years)
-- 12-04 16:16 | marketwatch | 9 | fed, treasuries, macro_eua, bolsa_eua, cripto_mercado  
-  [Treasury yields are falling Friday, but don’t blame the ugly jobs report](https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories)
-  The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”
-- 12-04 16:09 | moneytimes | 3 | eleicao  
-  [No Mercosul, Lula critica Argentina e Uruguai e diz que Brasil negociará sozinho com outros países; Milei assume o bloco](https://www.moneytimes.com.br/brasil-prosseguira-sozinho-em-negociacoes-com-outros-paises-diz-lula-na-cupula-do-mercosul-ccgg/)
-  O presidente Luiz Inácio Lula da Silva (PT) usou a cúpula do Mercosul desta sexta-feira (4) para criticar duramente Argentina e Uruguai e ainda mandar um recado para as grandes potências. Segundo o petista, o Brasil vai passar a negociar acordos comerciais sozinho. No discurso na 69.ª Cúpula de Pres
-- 12-04 15:54 | moneytimes | 3 | bolsa_eua, ia_semis  
-  [Nvidia (NVDA) afunda 10% em Wall Street após rumor sobre atraso de relatório trimestral](https://www.moneytimes.com.br/nvidia-nvda-afunda-10-em-wall-street-apos-rumor-sobre-atraso-de-relatorio-trimestral/)
-  As ações da Nvidia (NVDA) enfrentam uma nova derrocada nesta sexta-feira (4) e chegaram a cair 10%, em meio à crise sobre o envolvimento do CEO da gigante de semicondutores com uma espiã chinesa. Agora, notícias de que a companhia deve adiar a divulgação de um dos relatórios trimestrais aumentaram a
-- 12-04 15:51 | moneytimes | 3 | bolsa_br, cripto_mercado  
-  [Brava (BRAV3) despenca 6% após produzir menos em novembro; Bradesco BBI pede calma](https://www.moneytimes.com.br/brava-brav3-despenca-6-apos-produzir-menos-em-novembro-bradesco-bbi-pede-calma-rnda/)
-  A Brava Energia (BRAV3) figurava entre as maiores quedas do Ibovespa nesta sexta-feira (4), após divulgar uma retração na produção de novembro. Por volta das 12h36, as ações recuavam 6,11%, negociadas a R$ 11,52. Acompanhe o tempo real aqui. No mês passado, a companhia produziu 61,3 mil barris de ól
-- 12-04 15:10 | coindesk | 4 | eth, cripto_mercado  
-  [Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade](https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade)
-- 12-04 15:03 | marketwatch | 4 | bolsa_eua, ia_semis, cripto_mercado  
-  [Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances](https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories)
-  A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.
-- 12-04 14:47 | moneytimes | 4 | ia_semis, fmi_risco  
-  [Em dois anos, emissões de títulos por empresas de inteligência artificial (IA) cresceram mais de 620%, diz BIS](https://www.moneytimes.com.br/em-dois-anos-emissoes-de-titulos-por-empresas-de-inteligencia-artificial-ia-cresceram-mais-de-520-diz-bis-rens/)
-  As empresas de inteligência artificial (IA), em busca de financiamento das suas operações, passaram a avançar sobre o segmento das emissões de títulos em moedas estrangeiras, de acordo com um relatório desta sexta-feira (4) do Bank for International Settlements (BIS). Em muitos casos, os gastos de c
-- 12-04 14:40 | moneytimes | 3 | macro_eua, bolsa_eua  
-  [Wall Street tem tom misto com preocupações sobre setor tech e payroll mais fraco; Nasdaq cai 1%](https://www.moneytimes.com.br/wall-street-abertura-4-12-26-lils/)
-  Wall Street inicia o pregão desta sexta-feira (4) sem direção única, com os investidores ainda em estado de alerta sobre o setor de tecnologia e dados de emprego nos EUA mais fracos do que o esperado. Por volta de 11h40 (horário de Brasília), logo após a abertura, o índice Dow Jones subia 0,36%, aos
-- 12-04 13:01 | cointelegraph | 4 | eth, cripto_mercado  
-  [BlackRock says L2 fee sharing may improve Ether value accrual](https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the Ethereum mainnet.
-- 12-04 11:55 | coindesk | 4 | btc, cripto_mercado  
-  [Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally](https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally)
-- 12-04 11:00 | coindesk | 5 | inflacao_br, btc  
-  [Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus](https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff)
-- 12-04 10:54 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin price tags $50K as developers pledge January quantum ‘proposals’](https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.
-- 12-04 09:40 | cointelegraph | 4 | custodia_propria  
-  [Hardware wallet implants may share a source, Mark Karpelès says](https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Three implant variants share elements that could point to the same attacker or related parties, former Mt. Gox CEO Mark Karpelès said.
-- 12-04 08:11 | marketwatch | 3 | ia_semis, cripto_mercado  
-  [Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor](https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories)
-  Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.
-- 12-04 08:00 | infomoney | 2 | ia_semis  
-  [Geração do “Estou com sorte” processa Google para tirar IA das escolas dos filhos](https://www.infomoney.com.br/business/global/pais-processam-o-google-jovens-americanos-agora-sao-so-oportunidade-de-negocio/)
-  Pais de oito estados americanos acusam o Google de impor ferramentas de IA nas escolas e prejudicar os alunos; empresa nega as acusações The post Geração do “Estou com sorte” processa Google para tirar IA das escolas dos filhos appeared first on InfoMoney .
-- 12-04 08:00 | infomoney | 2 | ia_semis  
-  [Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom](https://www.infomoney.com.br/business/global/depois-da-anthropic-o-crescimento-de-baixa-caloria-da-ia-chegou-ao-fim/)
-  Para cofundador de startup de IA para seguros, a expansão dos grandes laboratórios vai eliminar empresas sem diferencial real; ele explica o que separa uma IA sustentável das demais The post Muitas startups de IA não vão sobreviver ao IPO da Anthropic — e isso é bom appeared first on InfoMoney .
-- 12-04 08:00 | infomoney | 2 | bolsa_br  
-  [Small caps ainda estão baratas? Analistas indicam 6 ações após rali de novembro](https://www.infomoney.com.br/onde-investir/small-caps-ainda-estao-baratas-analistas-indicam-6-acoes-apos-rali-de-novembro/)
-  Índice de small caps da B3 subiu 20,4% em novembro com a indicação de Trabuco para a Fazenda, mas ainda cai 2,17% no ano; Orizon e Smart Fit lideram as indicações de nove corretoras The post Small caps ainda estão baratas? Analistas indicam 6 ações após rali de novembro appeared first on InfoMoney .
-- 12-04 07:52 | cointelegraph | 4 | btc, cripto_mercado  
-  [Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings](https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.
