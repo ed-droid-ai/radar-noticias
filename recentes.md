@@ -1,6 +1,18 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-06 17:07 UTC. 48 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-06 23:21 UTC. 40 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-06 22:33 | infomoney | 3 | eleicao  
+  [Milei volta a criticar Lula em suas redes sociais](https://www.infomoney.com.br/mundo/milei-volta-a-criticar-lula-em-suas-redes-sociais/)
+  O líder argentino aproveitou a oportunidade para dizer que Lula "pretende impor sua política protecionista que prejudica todo o Mercosul em favor de seus amigos" The post Milei volta a criticar Lula em suas redes sociais appeared first on InfoMoney .
+- 12-06 19:47 | infomoney | 3 | eleicao  
+  [Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes](https://www.infomoney.com.br/politica/filhos-bolsonaro-criticas-aliados-atritos-nikolas-ferreira/)
+  Carlos, Eduardo e Flávio Bolsonaro criticaram nas redes sociais políticos de direita que, na avaliação deles, tentam se desvincular do legado do ex-presidente The post Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes appeared first on InfoMoney .
+- 12-06 19:21 | infomoney | 2 | ia_semis  
+  [Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo](https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/)
+  Gestores recorrem a opções com vencimentos mais longos diante das incertezas envolvendo Nvidia, relações entre Estados Unidos e China e investimentos em inteligência artificial The post Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo appeared first on InfoMoney .
+- 12-06 18:11 | infomoney | 5 | fiscal_br, eleicao  
+  [Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal](https://www.infomoney.com.br/politica/lula-diz-que-nao-havera-cortes-na-saude-e-na-educacao-as-vesperas-de-ajuste-fiscal/)
+  Presidente descarta mudanças nos benefícios sociais, mas admite ampliar fiscalização; governo deve apresentar proposta de contenção de gastos nesta segunda-feira The post Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal appeared first on InfoMoney .
 - 12-06 17:04 | infomoney | 3 | eleicao  
   [Lula diz que anunciará novos ministros nesta semana e conversará com partidos aliados](https://www.infomoney.com.br/politica/lula-diz-que-anunciara-novos-ministros-nesta-semana-e-conversara-com-partidos-aliados/)
   Em live, presidente também deu detalhes sobre a conversa que teve com Luiz Carlos Trabuco quando o escolheu para comandar a Fazenda The post Lula diz que anunciará novos ministros nesta semana e conversará com partidos aliados appeared first on InfoMoney .
@@ -104,38 +116,3 @@ Atualizado em 2026-12-06 17:07 UTC. 48 itens. Formato: data UTC | fonte | score 
   Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.
 - 12-04 23:59 | coindesk | 5 | btc, cripto_regulacao  
   [Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings](https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings)
-- 12-04 23:08 | marketwatch | 3 | ia_semis, cripto_mercado  
-  [Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols](https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories)
-  The company says senior leaders “failed to set an appropriate tone.”
-- 12-04 22:46 | cointelegraph | 5 | treasuries, btc  
-  [Why Metaplanet might sell Bitcoin to buy back its stock](https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.
-- 12-04 22:26 | moneytimes | 2 | energia_utilities  
-  [Alupar (ALUP11) e Comerc, da Vibra (VBBR3), vão estocar vento: empresas vencem leilão bilionário de baterias](https://www.moneytimes.com.br/alupar-alup11-e-comerc-vao-estocar-vento-empresas-vencem-leilao-bilionario-de-baterias-rnda/)
-  A Alupar (ALUP11) e a Comerc Energia, subsidiária da Vibra Energia (VBBR3), saíram vencedoras do Leilão de Reserva de Capacidade na forma de Potência de 2026 – Armazenamento, realizado pela Agência Nacional de Energia Elétrica (ANEEL), reforçando a aposta do setor elétrico brasileiro em sistemas de 
-- 12-04 22:25 | infomoney | 4 | fiscal_br, ia_semis  
-  [Nvidia anuncia que a divulgação do relatório 10-Q de resultados será adiada](https://www.infomoney.com.br/mercados/nvidia-anuncia-que-a-divulgacao-do-relatorio-10-q-de-resultados-sera-adiada/)
-  A Nvidia divulgou os resultados de seu terceiro trimestre fiscal no dia 17 de novembro, mas ainda não apresentou o formulário 10-Q referente ao período, documento que contém detalhes adicionais The post Nvidia anuncia que a divulgação do relatório 10-Q de resultados será adiada appeared first on Inf
-- 12-04 21:27 | moneytimes | 10 | fiscal_br, cambio, eleicao, bolsa_br, bolsa_eua  
-  [Ibovespa tem 4º dia seguido de perdas com pressão de NY; dólar sobe a R$ 5,70](https://www.moneytimes.com.br/ibovespa-4-12-26-lils/)
-  Na quarta sessão de perdas consecutivas, o Ibovespa (IBOV) cedeu à pressão negativa de Wall Street. As incertezas sobre o cenário fiscal no governo Lula 4 também manteve os investidores mais avessos a risco. Nesta sexta-feira (4), o principal índice da bolsa brasileira terminou as negociações com qu
-- 12-04 21:06 | moneytimes | 3 | bolsa_eua, ia_semis  
-  [Nvidia (NVDA) puxa queda das bolsas de Nova York e Nasdaq recua 2%](https://www.moneytimes.com.br/wall-street-4-12-26-lils/)
-  Wall Street teve mais uma sessão negativa nesta sexta-feira (4), com investidores liquidando o setor de tecnologia em meio à notícias de desaceleração do crescimento de empresas de inteligência artificial (IA) e novos rumores sobre Nvidia (NVDA). Novos dados do mercado de trabalho, que vieram mais f
-- 12-04 20:22 | coindesk | 4 | btc, cripto_mercado  
-  [Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan](https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan)
-- 12-04 20:15 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin exchange inflows reach highest level since FTX collapse](https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.
-- 12-04 20:08 | moneytimes | 7 | fiscal_br, cambio, eleicao  
-  [Dólar tem leve alta e fecha a R$ 5,70 com pacote fiscal no radar; moeda salta 3% na semana](https://www.moneytimes.com.br/dolar-4-12-26-lils/)
-  O dólar encerrou o último pregão da semana com dupla alta, em meio à incertezas fiscais no governo Lula 4 e dados de emprego nos Estados Unidos mais fracos do que o esperado. A divisa avançou 0,39% e fechou o dia cotada a R$ 5,7084, no mercado à vista. O movimento local destoou do desempenho […]
-- 12-04 17:28 | moneytimes | 2 | cripto_regulacao  
-  [De contrabando a adubo: o destino inusitado de quase 500 mil maços de cigarro](https://www.moneytimes.com.br/de-contrabando-a-adubo-o-destino-inusitado-de-quase-500-mil-macos-de-cigarro-mlem/)
-  A Receita Federal apreendeu em 2026 no Espírito Santo mais de 488 mil maços de cigarros, avaliados em aproximadamente R$ 3,2 milhões. O material apreendido vai virar fertilizante para ser usado nas plantações e contribuir para a pesquisa agrícola, graças a uma parceria que envolve a Portocel, o gove
-- 12-04 17:18 | cointelegraph | 5 | fed, macro_eua  
-  [US economy loses 6,000 jobs in November ahead of Fed rate decision](https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.
-- 12-04 17:10 | moneytimes | 3 | ia_semis, commodities  
-  [Bolsas da Europa têm tom misto com alívio do petróleo e de olho em juros](https://www.moneytimes.com.br/europa-4-12-26-lils/)
-  As bolsas europeias fecharam sem direção nesta sexta-feira (4), diante do alívio nos preços do petróleo sob avaliações dos riscos geopolíticos no Oriente Médio. O setor de tecnologia, no entanto, foi pressionado por novas preocupações em relação à inteligência artificial (IA). O índice pan-europeu S

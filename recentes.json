@@ -1,5 +1,58 @@
 [
  {
+  "id": "615eae330e4b",
+  "data": "2026-12-06T22:33:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Milei volta a criticar Lula em suas redes sociais",
+  "resumo": "O líder argentino aproveitou a oportunidade para dizer que Lula \"pretende impor sua política protecionista que prejudica todo o Mercosul em favor de seus amigos\" The post Milei volta a criticar Lula em suas redes sociais appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mundo/milei-volta-a-criticar-lula-em-suas-redes-sociais/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-06T23:21:31+00:00"
+ },
+ {
+  "id": "4ee7ba6bf951",
+  "data": "2026-12-06T19:47:28+00:00",
+  "fonte": "infomoney",
+  "titulo": "Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes",
+  "resumo": "Carlos, Eduardo e Flávio Bolsonaro criticaram nas redes sociais políticos de direita que, na avaliação deles, tentam se desvincular do legado do ex-presidente The post Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/filhos-bolsonaro-criticas-aliados-atritos-nikolas-ferreira/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-06T23:21:31+00:00"
+ },
+ {
+  "id": "487dddb11efa",
+  "data": "2026-12-06T19:21:59+00:00",
+  "fonte": "infomoney",
+  "titulo": "Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo",
+  "resumo": "Gestores recorrem a opções com vencimentos mais longos diante das incertezas envolvendo Nvidia, relações entre Estados Unidos e China e investimentos em inteligência artificial The post Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-06T23:21:31+00:00"
+ },
+ {
+  "id": "1be677b99603",
+  "data": "2026-12-06T18:11:41+00:00",
+  "fonte": "infomoney",
+  "titulo": "Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal",
+  "resumo": "Presidente descarta mudanças nos benefícios sociais, mas admite ampliar fiscalização; governo deve apresentar proposta de contenção de gastos nesta segunda-feira The post Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/lula-diz-que-nao-havera-cortes-na-saude-e-na-educacao-as-vesperas-de-ajuste-fiscal/",
+  "temas": [
+   "fiscal_br",
+   "eleicao"
+  ],
+  "score": 5,
+  "coletado": "2026-12-06T23:21:31+00:00"
+ },
+ {
   "id": "be716f74aff4",
   "data": "2026-12-06T17:04:58+00:00",
   "fonte": "infomoney",
@@ -490,175 +543,5 @@
   ],
   "score": 5,
   "coletado": "2026-12-05T00:57:12+00:00"
- },
- {
-  "id": "26cf1e2e69e0",
-  "data": "2026-12-04T23:08:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
-  "resumo": "The company says senior leaders “failed to set an appropriate tone.”",
-  "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-  "temas": [
-   "ia_semis",
-   "cripto_mercado"
-  ],
-  "score": 3,
-  "coletado": "2026-12-05T00:57:12+00:00"
- },
- {
-  "id": "af348345ee4e",
-  "data": "2026-12-04T22:46:06+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Why Metaplanet might sell Bitcoin to buy back its stock",
-  "resumo": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
-  "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "treasuries",
-   "btc"
-  ],
-  "score": 5,
-  "coletado": "2026-12-05T00:57:12+00:00"
- },
- {
-  "id": "a7839746037f",
-  "data": "2026-12-04T22:26:12+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Alupar (ALUP11) e Comerc, da Vibra (VBBR3), vão estocar vento: empresas vencem leilão bilionário de baterias",
-  "resumo": "A Alupar (ALUP11) e a Comerc Energia, subsidiária da Vibra Energia (VBBR3), saíram vencedoras do Leilão de Reserva de Capacidade na forma de Potência de 2026 – Armazenamento, realizado pela Agência Nacional de Energia Elétrica (ANEEL), reforçando a aposta do setor elétrico brasileiro em sistemas de ",
-  "link": "https://www.moneytimes.com.br/alupar-alup11-e-comerc-vao-estocar-vento-empresas-vencem-leilao-bilionario-de-baterias-rnda/",
-  "temas": [
-   "energia_utilities"
-  ],
-  "score": 2,
-  "coletado": "2026-12-05T00:57:12+00:00"
- },
- {
-  "id": "dee8d17cb92f",
-  "data": "2026-12-04T22:25:27+00:00",
-  "fonte": "infomoney",
-  "titulo": "Nvidia anuncia que a divulgação do relatório 10-Q de resultados será adiada",
-  "resumo": "A Nvidia divulgou os resultados de seu terceiro trimestre fiscal no dia 17 de novembro, mas ainda não apresentou o formulário 10-Q referente ao período, documento que contém detalhes adicionais The post Nvidia anuncia que a divulgação do relatório 10-Q de resultados será adiada appeared first on Inf",
-  "link": "https://www.infomoney.com.br/mercados/nvidia-anuncia-que-a-divulgacao-do-relatorio-10-q-de-resultados-sera-adiada/",
-  "temas": [
-   "fiscal_br",
-   "ia_semis"
-  ],
-  "score": 4,
-  "coletado": "2026-12-05T00:57:12+00:00"
- },
- {
-  "id": "a81f26f8293d",
-  "data": "2026-12-04T21:27:16+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Ibovespa tem 4º dia seguido de perdas com pressão de NY; dólar sobe a R$ 5,70",
-  "resumo": "Na quarta sessão de perdas consecutivas, o Ibovespa (IBOV) cedeu à pressão negativa de Wall Street. As incertezas sobre o cenário fiscal no governo Lula 4 também manteve os investidores mais avessos a risco. Nesta sexta-feira (4), o principal índice da bolsa brasileira terminou as negociações com qu",
-  "link": "https://www.moneytimes.com.br/ibovespa-4-12-26-lils/",
-  "temas": [
-   "fiscal_br",
-   "cambio",
-   "eleicao",
-   "bolsa_br",
-   "bolsa_eua"
-  ],
-  "score": 10,
-  "coletado": "2026-12-05T00:57:12+00:00"
- },
- {
-  "id": "0ec7d3ebc62d",
-  "data": "2026-12-04T21:06:42+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Nvidia (NVDA) puxa queda das bolsas de Nova York e Nasdaq recua 2%",
-  "resumo": "Wall Street teve mais uma sessão negativa nesta sexta-feira (4), com investidores liquidando o setor de tecnologia em meio à notícias de desaceleração do crescimento de empresas de inteligência artificial (IA) e novos rumores sobre Nvidia (NVDA). Novos dados do mercado de trabalho, que vieram mais f",
-  "link": "https://www.moneytimes.com.br/wall-street-4-12-26-lils/",
-  "temas": [
-   "bolsa_eua",
-   "ia_semis"
-  ],
-  "score": 3,
-  "coletado": "2026-12-05T00:57:12+00:00"
- },
- {
-  "id": "0aba0cc549c4",
-  "data": "2026-12-04T20:22:40+00:00",
-  "fonte": "coindesk",
-  "titulo": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-  "resumo": "",
-  "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-05T00:57:12+00:00"
- },
- {
-  "id": "bceed0a439f6",
-  "data": "2026-12-04T20:15:03+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin exchange inflows reach highest level since FTX collapse",
-  "resumo": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
-  "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-05T00:57:12+00:00"
- },
- {
-  "id": "86cc94dfd151",
-  "data": "2026-12-04T20:08:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Dólar tem leve alta e fecha a R$ 5,70 com pacote fiscal no radar; moeda salta 3% na semana",
-  "resumo": "O dólar encerrou o último pregão da semana com dupla alta, em meio à incertezas fiscais no governo Lula 4 e dados de emprego nos Estados Unidos mais fracos do que o esperado. A divisa avançou 0,39% e fechou o dia cotada a R$ 5,7084, no mercado à vista. O movimento local destoou do desempenho […]",
-  "link": "https://www.moneytimes.com.br/dolar-4-12-26-lils/",
-  "temas": [
-   "fiscal_br",
-   "cambio",
-   "eleicao"
-  ],
-  "score": 7,
-  "coletado": "2026-12-05T00:57:12+00:00"
- },
- {
-  "id": "5b783a48041d",
-  "data": "2026-12-04T17:28:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "De contrabando a adubo: o destino inusitado de quase 500 mil maços de cigarro",
-  "resumo": "A Receita Federal apreendeu em 2026 no Espírito Santo mais de 488 mil maços de cigarros, avaliados em aproximadamente R$ 3,2 milhões. O material apreendido vai virar fertilizante para ser usado nas plantações e contribuir para a pesquisa agrícola, graças a uma parceria que envolve a Portocel, o gove",
-  "link": "https://www.moneytimes.com.br/de-contrabando-a-adubo-o-destino-inusitado-de-quase-500-mil-macos-de-cigarro-mlem/",
-  "temas": [
-   "cripto_regulacao"
-  ],
-  "score": 2,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "9636ff37fa74",
-  "data": "2026-12-04T17:18:57+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-  "resumo": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.",
-  "link": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "fed",
-   "macro_eua"
-  ],
-  "score": 5,
-  "coletado": "2026-12-04T17:57:17+00:00"
- },
- {
-  "id": "040e7d83b649",
-  "data": "2026-12-04T17:10:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Bolsas da Europa têm tom misto com alívio do petróleo e de olho em juros",
-  "resumo": "As bolsas europeias fecharam sem direção nesta sexta-feira (4), diante do alívio nos preços do petróleo sob avaliações dos riscos geopolíticos no Oriente Médio. O setor de tecnologia, no entanto, foi pressionado por novas preocupações em relação à inteligência artificial (IA). O índice pan-europeu S",
-  "link": "https://www.moneytimes.com.br/europa-4-12-26-lils/",
-  "temas": [
-   "ia_semis",
-   "commodities"
-  ],
-  "score": 3,
-  "coletado": "2026-12-04T17:57:17+00:00"
  }
 ]
