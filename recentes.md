@@ -1,6 +1,15 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-05 17:58 UTC. 63 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-06 00:03 UTC. 61 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-05 22:25 | infomoney | 3 | eleicao  
+  [Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em SP](https://www.infomoney.com.br/politica/lula-retira-lesao-de-pele-no-braco-e-faz-cirurgia-nas-palpebras-em-sp/)
+  rocedimentos foram realizados neste sábado (5), no Hospital Sírio-Libanês, em São Paulo; presidente deve retomar as atividades habituais na segunda-feira (7) The post Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em SP appeared first on InfoMoney .
+- 12-05 20:51 | infomoney | 2 | ia_semis  
+  [OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital](https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/)
+  Empresas anteciparam para o primeiro semestre de 2027 a migração de seus sistemas e reforçaram medidas para impedir que modelos de IA sejam usados em ataques contra a criptografia The post OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital appeared first on InfoMoney .
+- 12-05 20:44 | infomoney | 3 | eleicao  
+  [Lula acusa sócios do Mercosul de violar regras e ameaça rever acordos](https://www.infomoney.com.br/mundo/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras/)
+  Em reunião em Montevidéu, presidente criticou tratativas comerciais separadas, citou riscos à união aduaneira e anunciou que o Brasil poderá negociar individualmente com terceiros The post Lula acusa sócios do Mercosul de violar regras e ameaça rever acordos appeared first on InfoMoney .
 - 12-05 17:56 | coindesk | 6 | ia_semis, btc, cripto_mercado  
   [Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat](https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat)
 - 12-05 17:41 | infomoney | 2 | fiscal_br  
@@ -165,18 +174,3 @@ Atualizado em 2026-12-05 17:58 UTC. 63 itens. Formato: data UTC | fonte | score 
 - 12-04 00:17 | marketwatch | 3 | bolsa_eua, ia_semis  
   [Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.](https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories)
   Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate
-- 12-03 22:55 | moneytimes | 6 | selic_copom, fed  
-  [Presidente do Fed liga para Trump: saiba o que eles falaram sobre juros e economia](https://www.moneytimes.com.br/trump-diz-ter-conversado-com-chair-do-fed-sobre-solidez-da-economia-dos-eua/)
-  O presidente dos EUA, Donald Trump, disse nesta quinta-feira (3) que o presidente do Federal Reserve (Fed, o banco central do país), Kevin Warsh, ligou para ele e que conversaram sobre o forte desempenho da economia norte-americana. “Recebi uma ligação esta manhã de Kevin Warsh, que é um cara ótimo,
-- 12-03 22:48 | moneytimes | 2 | ia_semis  
-  [Após luz verde da Câmara, projeto que amplia poderes do Cade sobre big techs segue para Senado](https://www.moneytimes.com.br/camara-conclui-votacao-do-projeto-que-amplia-poderes-do-cade-sobre-big-techs-que-segue-para-senado/)
-  A Câmara dos Deputados aprovou nesta quinta-feira (3) o projeto que amplia os poderes do Conselho Administrativo de Defesa Econômica (Cade) para que o órgão de defesa da concorrência possa coibir com mais eficácia eventuais práticas abusivas das chamadas big techs, abrindo ​um novo campo de embate c
-- 12-03 22:27 | cointelegraph | 6 | ia_semis, btc, cripto_mercado  
-  [Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express](https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China.
-- 12-03 22:15 | moneytimes | 3 | bolsa_eua, ia_semis  
-  [Wall Street fecha sem direção única com pressão da Nvidia e preocupações com segurança digital](https://www.moneytimes.com.br/wall-street-fecha-sem-direcao-unica-com-pressao-da-nvidia-e-preocupacoes-com-seguranca-digital-davs/)
-  A Nvidia registrou queda de 0,8% depois que senadores questionaram Huang sobre o caso extraconjugal com a suposta espiã
-- 12-03 18:06 | cointelegraph | 6 | fmi_risco, btc, cripto_mercado  
-  [Trump Media reveals Bitcoin loan terms as sell-off pressures collateral](https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.

@@ -1,5 +1,44 @@
 [
  {
+  "id": "7e425c5d31e4",
+  "data": "2026-12-05T22:25:19+00:00",
+  "fonte": "infomoney",
+  "titulo": "Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em SP",
+  "resumo": "rocedimentos foram realizados neste sábado (5), no Hospital Sírio-Libanês, em São Paulo; presidente deve retomar as atividades habituais na segunda-feira (7) The post Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em SP appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/lula-retira-lesao-de-pele-no-braco-e-faz-cirurgia-nas-palpebras-em-sp/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-06T00:03:00+00:00"
+ },
+ {
+  "id": "d17158bd15c4",
+  "data": "2026-12-05T20:51:30+00:00",
+  "fonte": "infomoney",
+  "titulo": "OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital",
+  "resumo": "Empresas anteciparam para o primeiro semestre de 2027 a migração de seus sistemas e reforçaram medidas para impedir que modelos de IA sejam usados em ataques contra a criptografia The post OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-06T00:03:00+00:00"
+ },
+ {
+  "id": "5e3c1098a1dd",
+  "data": "2026-12-05T20:44:10+00:00",
+  "fonte": "infomoney",
+  "titulo": "Lula acusa sócios do Mercosul de violar regras e ameaça rever acordos",
+  "resumo": "Em reunião em Montevidéu, presidente criticou tratativas comerciais separadas, citou riscos à união aduaneira e anunciou que o Brasil poderá negociar individualmente com terceiros The post Lula acusa sócios do Mercosul de violar regras e ameaça rever acordos appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mundo/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-06T00:03:00+00:00"
+ },
+ {
   "id": "3fea09f01569",
   "data": "2026-12-05T17:56:00+00:00",
   "fonte": "coindesk",
@@ -804,77 +843,6 @@
    "ia_semis"
   ],
   "score": 3,
-  "coletado": "2026-12-04T08:36:19+00:00"
- },
- {
-  "id": "5251b8e6a344",
-  "data": "2026-12-03T22:55:33+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Presidente do Fed liga para Trump: saiba o que eles falaram sobre juros e economia",
-  "resumo": "O presidente dos EUA, Donald Trump, disse nesta quinta-feira (3) que o presidente do Federal Reserve (Fed, o banco central do país), Kevin Warsh, ligou para ele e que conversaram sobre o forte desempenho da economia norte-americana. “Recebi uma ligação esta manhã de Kevin Warsh, que é um cara ótimo,",
-  "link": "https://www.moneytimes.com.br/trump-diz-ter-conversado-com-chair-do-fed-sobre-solidez-da-economia-dos-eua/",
-  "temas": [
-   "selic_copom",
-   "fed"
-  ],
-  "score": 6,
-  "coletado": "2026-12-04T08:36:19+00:00"
- },
- {
-  "id": "8b3fa6b5b112",
-  "data": "2026-12-03T22:48:52+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Após luz verde da Câmara, projeto que amplia poderes do Cade sobre big techs segue para Senado",
-  "resumo": "A Câmara dos Deputados aprovou nesta quinta-feira (3) o projeto que amplia os poderes do Conselho Administrativo de Defesa Econômica (Cade) para que o órgão de defesa da concorrência possa coibir com mais eficácia eventuais práticas abusivas das chamadas big techs, abrindo ​um novo campo de embate c",
-  "link": "https://www.moneytimes.com.br/camara-conclui-votacao-do-projeto-que-amplia-poderes-do-cade-sobre-big-techs-que-segue-para-senado/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-04T08:36:19+00:00"
- },
- {
-  "id": "fe5641a87a4f",
-  "data": "2026-12-03T22:27:13+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
-  "resumo": "Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China.",
-  "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "ia_semis",
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 6,
-  "coletado": "2026-12-04T08:36:19+00:00"
- },
- {
-  "id": "110635df3d86",
-  "data": "2026-12-03T22:15:44+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Wall Street fecha sem direção única com pressão da Nvidia e preocupações com segurança digital",
-  "resumo": "A Nvidia registrou queda de 0,8% depois que senadores questionaram Huang sobre o caso extraconjugal com a suposta espiã",
-  "link": "https://www.moneytimes.com.br/wall-street-fecha-sem-direcao-unica-com-pressao-da-nvidia-e-preocupacoes-com-seguranca-digital-davs/",
-  "temas": [
-   "bolsa_eua",
-   "ia_semis"
-  ],
-  "score": 3,
-  "coletado": "2026-12-04T08:36:19+00:00"
- },
- {
-  "id": "074fa49dda48",
-  "data": "2026-12-03T18:06:57+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-  "resumo": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure.",
-  "link": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "fmi_risco",
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 6,
   "coletado": "2026-12-04T08:36:19+00:00"
  }
 ]
