@@ -1,6 +1,15 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-06 23:21 UTC. 40 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-07 08:08 UTC. 37 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-07 08:00 | infomoney | 3 | bolsa_eua, ia_semis  
+  [IA volta a assustar Wall Street: as ações internacionais mais indicadas para dezembro](https://www.infomoney.com.br/onde-investir/ia-volta-a-assustar-wall-street-as-acoes-internacionais-mais-indicadas-para-dezembro/)
+  Big techs seguem no topo das recomendações, mas Coca-Cola e JPMorgan ganham espaço em carteiras que ficaram mais defensivas diante da volatilidade do setor The post IA volta a assustar Wall Street: as ações internacionais mais indicadas para dezembro appeared first on InfoMoney .
+- 12-07 07:22 | moneytimes | 3 | eleicao  
+  [Meloni e Le Pen buscam refazer laços enquanto direita europeia mira ganhos eleitorais](https://www.moneytimes.com.br/meloni-e-le-pen-buscam-refazer-lacos-enquanto-direita-europeia-mira-ganhos-eleitorais-fets/)
+  A líder da extrema direita francesa, Marine Le Pen, e a primeira-ministra italiana, Giorgia Meloni, se encontraram em Roma neste domingo (6), após anos de relações tensas, enquanto ambas se preparam para as eleições do próximo ano, que podem redefinir o equilíbrio político da Europa. Le Pen, que lid
+- 12-07 02:37 | marketwatch | 3 | ia_semis, cripto_mercado  
+  [Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip](https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories)
+  Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.
 - 12-06 22:33 | infomoney | 3 | eleicao  
   [Milei volta a criticar Lula em suas redes sociais](https://www.infomoney.com.br/mundo/milei-volta-a-criticar-lula-em-suas-redes-sociais/)
   O líder argentino aproveitou a oportunidade para dizer que Lula "pretende impor sua política protecionista que prejudica todo o Mercosul em favor de seus amigos" The post Milei volta a criticar Lula em suas redes sociais appeared first on InfoMoney .
@@ -100,19 +109,3 @@ Atualizado em 2026-12-06 23:21 UTC. 40 itens. Formato: data UTC | fonte | score 
 - 12-05 09:00 | infomoney | 3 | ia_semis, cripto_mercado  
   [IA analisa 49 mil posts e revela o que influenciadores devem dizer para vender mais](https://www.infomoney.com.br/consumo/ia-analisa-posts-influenciadores-vendas/)
   Tecnologia desenvolvida pela Pilea Labs apontou que posts com menção a preço ou desconto tiveram quase o dobro da proporção de vendas The post IA analisa 49 mil posts e revela o que influenciadores devem dizer para vender mais appeared first on InfoMoney .
-- 12-05 08:00 | infomoney | 5 | cambio, eleicao  
-  [Eleição terminou no zero a zero para quem já estava investido? Estudo responde](https://www.infomoney.com.br/mercados/eleicao-terminou-no-zero-a-zero-para-quem-ja-estava-investido-estudo-responde/)
-  Levantamento com dados de 12 de agosto a 30 de novembro mostra que a Bolsa chegou a apagar o rali eleitoral, o dólar liderou após o resultado e FIIs e multimercados ficaram atrás do CDI The post Eleição terminou no zero a zero para quem já estava investido? Estudo responde appeared first on InfoMone
-- 12-05 08:00 | infomoney | 2 | ia_semis  
-  [Quando o retorno de um CEO dá certo — e quando fracassa](https://www.infomoney.com.br/business/global/quando-o-retorno-de-um-ceo-da-certo-e-quando-fracassa/)
-  Após o afastamento e retorno de Jensen Huang em poucos dias ao comando da Nvidia, especialista discute as "segundas chances" no mundo corporativo e as possibilidades de sucesso ou fracasso The post Quando o retorno de um CEO dá certo — e quando fracassa appeared first on InfoMoney .
-- 12-05 08:00 | infomoney | 3 | altcoins_carteira  
-  [Veja exemplos de como marcas aproveitaram o “hype” em torno do GTA 6](https://www.infomoney.com.br/business/global/veja-exemplos-de-como-as-marcas-podem-aproveitar-o-hype-em-torno-do-gta-6/)
-  Entusiasmo com o lançamento do jogo ofereceu oportunidade para marcas participarem do momento; Miami Heat, varejista Selfridges e BMW criaram ativações de sucesso The post Veja exemplos de como marcas aproveitaram o “hype” em torno do GTA 6 appeared first on InfoMoney .
-- 12-05 02:11 | coindesk | 4 | btc, cripto_mercado  
-  [Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed](https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed)
-- 12-05 00:41 | marketwatch | 2 | ia_semis  
-  [Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways](https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories)
-  Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.
-- 12-04 23:59 | coindesk | 5 | btc, cripto_regulacao  
-  [Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings](https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings)

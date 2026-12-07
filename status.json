@@ -1,25 +1,25 @@
 {
-  "coleta_utc": "2026-12-06T23:21:31+00:00",
+  "coleta_utc": "2026-12-07T08:08:09+00:00",
   "fontes": {
     "infomoney": {
       "ok": true,
       "itens_feed": 10,
-      "aceitos": 4,
-      "item_mais_recente": "2026-12-06T22:33:00+00:00",
+      "aceitos": 1,
+      "item_mais_recente": "2026-12-07T08:00:00+00:00",
       "erro": null
     },
     "moneytimes": {
       "ok": true,
       "itens_feed": 10,
-      "aceitos": 0,
-      "item_mais_recente": "2026-12-06T15:05:21+00:00",
+      "aceitos": 1,
+      "item_mais_recente": "2026-12-07T07:58:00+00:00",
       "erro": null
     },
     "marketwatch": {
       "ok": true,
       "itens_feed": 10,
-      "aceitos": 0,
-      "item_mais_recente": "2026-12-06T23:15:00+00:00",
+      "aceitos": 1,
+      "item_mais_recente": "2026-12-07T02:37:00+00:00",
       "erro": null
     },
     "fed": {
@@ -30,17 +30,17 @@
       "erro": null
     },
     "coindesk": {
-      "ok": true,
-      "itens_feed": 25,
+      "ok": false,
+      "itens_feed": 0,
       "aceitos": 0,
-      "item_mais_recente": "2026-12-06T19:30:00+00:00",
-      "erro": null
+      "item_mais_recente": null,
+      "erro": "RuntimeError: <unknown>:2:39: not well-formed (invalid token)"
     },
     "cointelegraph": {
       "ok": true,
       "itens_feed": 30,
       "aceitos": 0,
-      "item_mais_recente": "2026-12-06T14:20:00+00:00",
+      "item_mais_recente": "2026-12-07T06:00:11+00:00",
       "erro": null
     }
   }
