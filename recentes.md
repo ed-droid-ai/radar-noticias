@@ -1,6 +1,60 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-07 08:08 UTC. 37 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-07 21:52 UTC. 40 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-07 21:38 | infomoney | 5 | fiscal_br, eleicao  
+  [Trabuco: não houve vetos de Lula a nenhuma medida, presidente fez expansão do debate](https://www.infomoney.com.br/politica/trabuco-nao-houve-vetos-de-lula-a-nenhuma-medida-presidente-fez-expansao-do-debate/)
+  Governo anunciou nesta segunda-feira (7) uma nova PEC para o ajuste fiscal a partir de 2027 The post Trabuco: não houve vetos de Lula a nenhuma medida, presidente fez expansão do debate appeared first on InfoMoney .
+- 12-07 21:37 | infomoney | 2 | fiscal_br  
+  [Itaú, Bradesco, BB: ações de bancos caem com proposta para elevar CSLL para 25%](https://www.infomoney.com.br/mercados/itau-bradesco-bb-acoes-de-bancos-caem-com-proposta-para-elevar-csll-para-25/)
+  Embora a medida tenha potencial de aumentar a arrecadação e ajudar a compor o pacote fiscal em discussão, pode atingir a lucratividade, os dividendos e as avaliações das instituições financeiras The post Itaú, Bradesco, BB: ações de bancos caem com proposta para elevar CSLL para 25% appeared first o
+- 12-07 21:35 | moneytimes | 6 | fiscal_br, cambio, bolsa_br  
+  [Ibovespa completa 5º pregão negativo com tombo de bancos após novo pacote fiscal; dólar cai a R$ 5,69](https://www.moneytimes.com.br/ibovespa-7-12-26-lils/)
+  Nesta segunda-feira (7), os investidores locais aumentaram o prêmio de risco com o anúncio do segundo pacote de medidas fiscais e o Ibovespa (IBOV) completou a quinta sessão consecutiva de perdas. O principal índice da bolsa brasileira terminou as negociações com queda de 0,83%, aos 168.866,78 ponto
+- 12-07 21:33 | infomoney | 2 | fiscal_br  
+  [Gustavo Franco: um dos “pais” do Real traça o panorama para 2027 AO VIVO; assista](https://www.infomoney.com.br/onde-investir/onde-investir-2027-economia-selic-inflacao/)
+  Primeira noite do evento gratuito do InfoMoney discute o cenário econômico e político do país no início do novo mandato, incluindo o novo pacote fiscal, com Guilherme Mello, Gustavo Franco, Jeferson Bittencourt e Caio Megale The post Gustavo Franco: um dos “pais” do Real traça o panorama para 2027 A
+- 12-07 21:28 | infomoney | 2 | cripto_regulacao  
+  [Governo propõe divulgação obrigatória de salários de agentes dos três Poderes](https://www.infomoney.com.br/politica/governo-propoe-divulgacao-obrigatoria-de-salarios-de-agentes-dos-tres-poderes/)
+  Medida busca dar transparência aos pagamentos acima do teto constitucional enquanto regulamentação dos supersalários deve ser tratada em outro projeto The post Governo propõe divulgação obrigatória de salários de agentes dos três Poderes appeared first on InfoMoney .
+- 12-07 21:25 | infomoney | 3 | bolsa_eua, ia_semis  
+  [Wall Street fecha em queda conforme aumentam preocupações com crescimento da IA](https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-recuam-com-preocupacoes-sobre-crescimento-da-ia/)
+  As ações da gigante de veículos elétricos caíam 11,2% depois que a empresa e a SpaceX falharam em chegar a um acordo sobre os termos The post Wall Street fecha em queda conforme aumentam preocupações com crescimento da IA appeared first on InfoMoney .
+- 12-07 21:23 | infomoney | 4 | fiscal_br, bolsa_br  
+  [Ibovespa: após subir 1%, por que índice fechou em queda com anúncio do pacote fiscal?](https://www.infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal/)
+  O governo apresentou nesta segunda-feira um novo conjunto de medidas fiscais, com iniciativas de contenção de despesas e de elevação de receitas, que terão impacto adicional de cerca de R$100 bilhões nas contas públicas no próximo ano The post Ibovespa: após subir 1%, por que índice fechou em queda 
+- 12-07 21:21 | cointelegraph | 7 | fed, btc, cripto_mercado  
+  [Bitcoin regains ground as investors weigh quantum risks, Fed decision](https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.
+- 12-07 21:20 | marketwatch | 3 | metais, cripto_mercado  
+  [Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’](https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories)
+  “Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.
+- 12-07 21:17 | moneytimes | 3 | eleicao  
+  [Stuhlberger aumenta posição em ações brasileiras com Trabuco na Fazenda: ‘perspectivas menos negativas’](https://www.moneytimes.com.br/luis-stuhlberger-aumenta-posicao-em-acoes-brasileiras-com-trabuco-na-fazenda-mlim/)
+  Para Luis Stuhlberger, CEO e CIO da Verde Asset, e gestor do Fundo Verde, o presidente Lula surpreendeu a todos com a indicação de Luiz Carlos Trabuco à Fazenda e conseguiu melhorar significativamente a visão dos agentes financeiros sobre os próximos quatro anos do governo petista. Em carta divulgad
+- 12-07 21:11 | marketwatch | 3 | ia_semis, cripto_mercado  
+  [Nvidia’s stock drops as 10-Q delay raises fresh questions for investors](https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories)
+  Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing.
+- 12-07 21:08 | moneytimes | 4 | bolsa_eua, ia_semis, cripto_mercado  
+  [Nvidia e Tesla despencam e deixam Wall Street no vermelho](https://www.moneytimes.com.br/wall-street-7-12-26-lils/)
+  Wall Street encerrou o pregão desta segunda-feira (7) em forte queda com a pressão vendedora sobre o seto de tecnologia. Confira o fechamento dos índices: O que mexe com Wall Street hoje? A liquidação das ações do setor de tecnologia manteve Wall Street sob pressão. Desta vez, o gatilho foi o anúnci
+- 12-07 21:08 | infomoney | 2 | fiscal_br  
+  [Taxas dos DIs viram para o positivo com reação ruim do mercado ao pacote fiscal](https://www.infomoney.com.br/mercados/taxas-dos-dis-viram-para-o-positivo-com-reacao-ruim-do-mercado-ao-pacote-fiscal/)
+  Impacto total das medidas, conforme ‌estimativa do governo, é próximo de R$ 400 bilhões até 2030. The post Taxas dos DIs viram para o positivo com reação ruim do mercado ao pacote fiscal appeared first on InfoMoney .
+- 12-07 20:21 | moneytimes | 2 | fiscal_br  
+  [BBDC4, ITUB4, BBSA3, BPAC11: bancos aprofundam perdas com mais impostos pelo caminho; entenda](https://www.moneytimes.com.br/bbdc4-itub4-bbsa3-bpac11-bancos-aprofundam-perdas-com-mais-impostos-pelo-caminho-entenda/)
+  Os bancos aceleraram as perdas após o governo confirmar o pacote fiscal que prevê, entre outros pontos, o aumento das alíquotas de impostos pago. Por volta das 17h, o Itaú (ITUB4) tinha queda de 2,28%, a R$ 39,90, Bradesco (BBDC4) 2,93%, a R$ 13,92, Banco do Brasil (BBSA3) 1,57%, a R$ 15,09, e BTG P
+- 12-07 17:17 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse](https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.
+- 12-07 11:38 | cointelegraph | 6 | btc, cripto_mercado, cripto_regulacao  
+  [Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M](https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.
+- 12-07 10:36 | cointelegraph | 4 | btc, cripto_mercado  
+  [BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week](https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin recovered toward $50,000 after Sunday’s weekly close as the debate around crypto quantum attack resistance continued.
+- 12-07 08:40 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare](https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.
 - 12-07 08:00 | infomoney | 3 | bolsa_eua, ia_semis  
   [IA volta a assustar Wall Street: as ações internacionais mais indicadas para dezembro](https://www.infomoney.com.br/onde-investir/ia-volta-a-assustar-wall-street-as-acoes-internacionais-mais-indicadas-para-dezembro/)
   Big techs seguem no topo das recomendações, mas Coca-Cola e JPMorgan ganham espaço em carteiras que ficaram mais defensivas diante da volatilidade do setor The post IA volta a assustar Wall Street: as ações internacionais mais indicadas para dezembro appeared first on InfoMoney .
@@ -66,46 +120,3 @@ Atualizado em 2026-12-07 08:08 UTC. 37 itens. Formato: data UTC | fonte | score 
 - 12-05 22:25 | infomoney | 3 | eleicao  
   [Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em SP](https://www.infomoney.com.br/politica/lula-retira-lesao-de-pele-no-braco-e-faz-cirurgia-nas-palpebras-em-sp/)
   rocedimentos foram realizados neste sábado (5), no Hospital Sírio-Libanês, em São Paulo; presidente deve retomar as atividades habituais na segunda-feira (7) The post Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em SP appeared first on InfoMoney .
-- 12-05 20:51 | infomoney | 2 | ia_semis  
-  [OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital](https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/)
-  Empresas anteciparam para o primeiro semestre de 2027 a migração de seus sistemas e reforçaram medidas para impedir que modelos de IA sejam usados em ataques contra a criptografia The post OpenAI e Anthropic reforçam IA e antecipam mudança na segurança digital appeared first on InfoMoney .
-- 12-05 20:44 | infomoney | 3 | eleicao  
-  [Lula acusa sócios do Mercosul de violar regras e ameaça rever acordos](https://www.infomoney.com.br/mundo/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras/)
-  Em reunião em Montevidéu, presidente criticou tratativas comerciais separadas, citou riscos à união aduaneira e anunciou que o Brasil poderá negociar individualmente com terceiros The post Lula acusa sócios do Mercosul de violar regras e ameaça rever acordos appeared first on InfoMoney .
-- 12-05 17:56 | coindesk | 6 | ia_semis, btc, cripto_mercado  
-  [Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat](https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat)
-- 12-05 17:41 | infomoney | 2 | fiscal_br  
-  [Em meio a desequilíbrios globais, China promete reforçar consumo interno](https://www.infomoney.com.br/economia/china-ampliar-demanda-interna-investimentos-2030/)
-  Vice-diretor do Banco Popular da China também defendeu esforços conjuntos de países com déficit e superávit para promover reformas estruturais e mudanças no sistema monetário internacional The post Em meio a desequilíbrios globais, China promete reforçar consumo interno appeared first on InfoMoney .
-- 12-05 17:21 | infomoney | 2 | metais  
-  [Rayssa Leal perde invencibilidade para Chloe Covell e fica com a prata no STU Rio](https://www.infomoney.com.br/esportes/chloe-covell-vence-rayssa-leal-stu-rio-2026/)
-  Australiana somou 87,94 pontos, contra 86,45 da brasileira, e conquistou o título da etapa carioca pela primeira vez; Rayssa buscava o hexacampeonato consecutivo The post Rayssa Leal perde invencibilidade para Chloe Covell e fica com a prata no STU Rio appeared first on InfoMoney .
-- 12-05 17:13 | infomoney | 3 | btc  
-  [Carteiras antigas de Bitcoin movimentam US$ 1,2 bilhão e abalam o mercado cripto](https://www.infomoney.com.br/mercados/carteiras-antigas-de-bitcoin-movimentam-us-12-bilhao-e-abalam-o-mercado-cripto/)
-  Entre quinta-feira e a manhã de sábado, mais de 1.200 carteiras que estavam inativas havia pelo menos sete anos transferiram quase 28 mil Bitcoins; isso equivale a cerca de US$ 1,2 bi da criptomoeda original The post Carteiras antigas de Bitcoin movimentam US$ 1,2 bilhão e abalam o mercado cripto ap
-- 12-05 14:00 | moneytimes | 2 | ia_semis  
-  [Slopaganda e o fim da boa publicidade](https://www.moneytimes.com.br/slopaganda-e-o-fim-da-boa-publicidade/)
-  O dicionário Oxford escolheu sua palavra do ano, e ela é feia de propósito: slopaganda. É a junção de slop, a gororoba de conteúdo ralo que a inteligência artificial cospe aos montes, com propaganda. Segundo a Oxford University Press, o uso do termo cresceu 1.300% em 2026. Ela venceu concorrentes co
-- 12-05 13:31 | marketwatch | 4 | ia_semis, robotica  
-  [Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.](https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories)
-  From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.
-- 12-05 13:06 | moneytimes | 2 | inflacao_br  
-  [Choques de preços em série devem levar inflação a pico em quatro anos](https://www.moneytimes.com.br/choques-de-precos-em-serie-devem-levar-inflacao-a-pico-em-quatro-anos-rens/)
-  Após o alívio nas leituras mais recentes, que ficaram abaixo das expectativas do mercado, a inflação será pressionada nos próximos meses por uma série de choques e deve atingir o nível mais alto em quatro anos. Ao mesmo tempo em que a oferta de alimentos e energia poderá sofrer os efeitos mais inten
-- 12-05 13:00 | coindesk | 6 | treasuries, fmi_risco, cripto_regulacao  
-  [Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper](https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper)
-- 12-05 12:04 | moneytimes | 10 | btc, eth, altcoins_carteira, cripto_mercado  
-  [Bitcoin (BTC) derrete mais 15%, se aproxima dos US$ 40 mil e liquidações superam os US$ 4 bilhões; veja o que mexe com as criptomoedas hoje (5)](https://www.moneytimes.com.br/bitcoin-btc-derrete-mais-15-se-aproxima-dos-us-40-mil-e-liquidacoes-superam-os-us-4-bilhoes-veja-o-que-mexe-com-as-criptomoedas-hoje-5-rens/)
-  O bitcoin (BTC) é negociado em queda de mais de 15% nas últimas 24 horas, cotado a US$ 43 mil nas primeiras horas deste sábado (5). As demais criptomoedas do mundo operam em baixa: o ethereum (ETH) cai 12%, a solana (SOL) recua 14,29% e o XRP (XRP) perde 6,47%. O tether (USDT) aparece praticamente [
-- 12-05 11:44 | moneytimes | 2 | ia_semis  
-  [CEO da Nvidia concorda em comparecer perante Comitê de Inteligência da Câmara](https://www.moneytimes.com.br/ceo-da-nvidia-concorda-em-comparecer-perante-comite-de-inteligencia-da-camara-rens/)
-  O CEO da Nvidia (NVDA), Jensen Huang, cumprirá mais uma etapa em sua via crúcis para esclarecer os meandros das exportações de chips da gigante de Inteligência Artificial e suas relações. Huang deverá depor perante o Comitê Permanente de Inteligência da Câmara dos Representantes dos EUA na quinta-fe
-- 12-05 11:30 | moneytimes | 7 | fiscal_br, eleicao, bolsa_br  
-  [Ibovespa cai 3,6% na primeira semana de dezembro e apenas seis ações têm saldo positivo; confira os principais destaques](https://www.moneytimes.com.br/ibovespa-destaques-da-semana-dezembro-26-lils/)
-  O Ibovespa (IBOV) começou o mês de dezembro no negativo, após uma alta de mais de 6% em novembro. Incertezas sobre o cenário fiscal no governo Lula 4 e dados de desaceleração da economia brasileira nortearam as negociações domésticas. O principal índice da bolsa brasileira acumulou queda de 3,56% na
-- 12-05 11:00 | moneytimes | 2 | bolsa_br  
-  [Small Caps sobem 20,45% em novembro, têm 2ª maior alta da história, mas ainda perdem em 2026](https://www.moneytimes.com.br/small-caps-sobem-2045-em-novembro-tem-2a-maior-alta-da-historia-mas-ainda-perdem-em-2026/)
-  O Índice Small Cap (SMLL), indicador da B3 que acompanha o desempenho de empresas de menor capitalização, encerrou novembro de 2026 com valorização de 20,45%, a segunda maior alta mensal de sua história. O resultado fica atrás apenas de abril de 2009, quando o índice avançou 32,64%, em meio à recupe
-- 12-05 09:00 | infomoney | 3 | ia_semis, cripto_mercado  
-  [IA analisa 49 mil posts e revela o que influenciadores devem dizer para vender mais](https://www.infomoney.com.br/consumo/ia-analisa-posts-influenciadores-vendas/)
-  Tecnologia desenvolvida pela Pilea Labs apontou que posts com menção a preço ou desconto tiveram quase o dobro da proporção de vendas The post IA analisa 49 mil posts e revela o que influenciadores devem dizer para vender mais appeared first on InfoMoney .
