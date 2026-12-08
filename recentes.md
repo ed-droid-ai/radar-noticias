@@ -1,6 +1,27 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-07 21:52 UTC. 40 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-08 07:41 UTC. 46 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-08 07:33 | moneytimes | 3 | eleicao  
+  [Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa](https://www.moneytimes.com.br/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa-fets/)
+  Há mais de dois meses, as casas de apostas online, as bets, foram proibidas no Brasil com a publicação de uma medida provisória (MP) assinada pelo presidente Luiz Inácio Lula da Silva. A medida tem o apoio de 67% dos brasileiros. Entre as mulheres, esse número sobe para 72%. Os dados são da pesquisa
+- 12-08 07:12 | moneytimes | 3 | selic_copom  
+  [Pix bate recorde e supera 330 milhões de transações em um dia](https://www.moneytimes.com.br/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia-fets/)
+  Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (4). Pela primeira vez, a modalidade superou a marca de 330 milhões de transações em 24 horas. Somente no último dia 4, foram feitas 330,5 milhões de transferências via Pix para usuários fina
+- 12-08 05:57 | cointelegraph | 4 | btc, cripto_mercado  
+  [Can Bitcoin ETFs meet redemptions during a quantum upgrade?](https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.
+- 12-08 00:57 | cointelegraph | 6 | treasuries, eth, cripto_mercado  
+  [Tornado Cash bleeds $44M after Ethereum’s cryptography warning](https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.
+- 12-07 22:49 | infomoney | 2 | fiscal_br  
+  [Juro alto é “anticorpo” contra irresponsabilidade fiscal, diz Gustavo Franco](https://www.infomoney.com.br/economia/gustavo-franco-juro-alto-anticorpo-irresponsabilidade-fiscal/)
+  Ao InfoMoney, ex-presidente do BC defende que governo deve provar que é possível unir equilíbrio das contas públicas e combate à pobreza, e faz críticas após anúncio de novo pacote fiscal The post Juro alto é “anticorpo” contra irresponsabilidade fiscal, diz Gustavo Franco appeared first on InfoMone
+- 12-07 22:17 | infomoney | 2 | fiscal_br  
+  [Pacote fiscal sozinho não estabiliza a dívida, diz Guilherme Mello, do Planejamento](https://www.infomoney.com.br/politica/pacote-fiscal-sozinho-nao-estabiliza-a-divida-diz-guilherme-mello-do-planejamento/)
+  A proposta de emenda à Constituição (PEC) limita a 1,8% ao ano o crescimento real das despesas, sempre que a dívida bruta subir em relação ao PIB The post Pacote fiscal sozinho não estabiliza a dívida, diz Guilherme Mello, do Planejamento appeared first on InfoMoney .
+- 12-07 21:51 | marketwatch | 3 | btc  
+  [Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?](https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories)
+  The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.
 - 12-07 21:38 | infomoney | 5 | fiscal_br, eleicao  
   [Trabuco: não houve vetos de Lula a nenhuma medida, presidente fez expansão do debate](https://www.infomoney.com.br/politica/trabuco-nao-houve-vetos-de-lula-a-nenhuma-medida-presidente-fez-expansao-do-debate/)
   Governo anunciou nesta segunda-feira (7) uma nova PEC para o ajuste fiscal a partir de 2027 The post Trabuco: não houve vetos de Lula a nenhuma medida, presidente fez expansão do debate appeared first on InfoMoney .
@@ -117,6 +138,3 @@ Atualizado em 2026-12-07 21:52 UTC. 40 itens. Formato: data UTC | fonte | score 
 - 12-06 11:00 | moneytimes | 2 | bolsa_br  
   [Pequenas e potentes: 10 ações que podem saltar até 120% e estão na carteira de dezembro do BTG](https://www.moneytimes.com.br/pequenas-e-potentes-10-acoes-que-podem-saltar-ate-103-que-estao-na-carteira-de-dezembro-segundo-o-btg-jcav/)
   O BTG Pactual realizou duas mudanças em sua carteira recomendada de small caps para dezembro, após a seleção superar o desempenho do Ibovespa (IBOV) e do índice de empresas de menor capitalização (SMLL) em novembro. Para o último mês de 2026, o banco retirou Bemobi (BMOB3) e OceanPact (OPCT3) para d
-- 12-05 22:25 | infomoney | 3 | eleicao  
-  [Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em SP](https://www.infomoney.com.br/politica/lula-retira-lesao-de-pele-no-braco-e-faz-cirurgia-nas-palpebras-em-sp/)
-  rocedimentos foram realizados neste sábado (5), no Hospital Sírio-Libanês, em São Paulo; presidente deve retomar as atividades habituais na segunda-feira (7) The post Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em SP appeared first on InfoMoney .
