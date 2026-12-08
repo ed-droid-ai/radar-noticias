@@ -1,5 +1,280 @@
 [
  {
+  "id": "94978060f19c",
+  "data": "2026-12-08T20:21:21+00:00",
+  "fonte": "infomoney",
+  "titulo": "Motta diz que tem expectativa de que Congresso melhore o texto sobre o ajuste fiscal",
+  "resumo": "Declaração ocorre em meio a incerteza do governo sobre permanência de corte nas emendas parlamentares proposto no texto The post Motta diz que tem expectativa de que Congresso melhore o texto sobre o ajuste fiscal appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/motta-diz-que-tem-expectativa-de-que-congresso-melhore-o-texto-sobre-o-ajuste-fiscal/",
+  "temas": [
+   "fiscal_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "8660e9a8beec",
+  "data": "2026-12-08T20:20:03+00:00",
+  "fonte": "infomoney",
+  "titulo": "Motta anuncia Cláudio Cajadorelator de PL fiscal e Benevides relator de PEC",
+  "resumo": "Presidente da Câmara reforçou que deputados vão priorizar as propostas do governo e trabalhar em conjunto por um \"robusto\" pacote fiscal The post Motta anuncia Cláudio Cajadorelator de PL fiscal e Benevides relator de PEC appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/motta-anuncia-claudio-cajadorelator-de-pl-fiscal-e-benevides-relator-de-pec/",
+  "temas": [
+   "fiscal_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "0d778685dbc8",
+  "data": "2026-12-08T20:00:00+00:00",
+  "fonte": "moneytimes",
+  "titulo": "PIB negativo, inflação acima do teto e emprego: os dados que o BC tem em mãos para decidir a Selic",
+  "resumo": "O Comitê de Política Monetária (Copom) do Banco Central (BC) deu início nesta terça-feira (8) a última reunião de 2026 com novos sinais de que o aperto monetário está fazendo efeito sobre a economia brasileira. A inflação, no entanto, segue longe de dar o alívio necessário para a retomada do ciclo d",
+  "link": "https://www.moneytimes.com.br/pib-negativo-inflacao-acima-do-teto-e-emprego-os-dados-que-o-bc-tem-em-maos-para-decidir-a-selic-jcav/",
+  "temas": [
+   "selic_copom",
+   "inflacao_br"
+  ],
+  "score": 5,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "a5fcb2427716",
+  "data": "2026-12-08T19:56:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+  "resumo": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
+  "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+  "temas": [
+   "bolsa_eua",
+   "ia_semis"
+  ],
+  "score": 3,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "943f4527df7c",
+  "data": "2026-12-08T19:50:34+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Governo propõe taxar em 5% receitas de big techs",
+  "resumo": "O governo do presidente Luiz Inácio Lula da Silva propôs taxar em 5% a receita bruta das big techs que prestam serviços digitais no país, como parte do pacote fiscal anunciado na segunda-feira. A previsão é que a iniciativa gere uma receita de R$ 7 bilhões em 2027. Projeto apresentado pelo líder do ",
+  "link": "https://www.moneytimes.com.br/governo-propoe-taxar-em-5-receitas-de-big-techs-2/",
+  "temas": [
+   "fiscal_br",
+   "eleicao",
+   "ia_semis"
+  ],
+  "score": 7,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "111b162d80f9",
+  "data": "2026-12-08T19:43:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
+  "resumo": "President Trump jacked up tariffs to historic levels last year because he detests high trade deficits and views them as terrible for the economy. Yet the trade deficit remains as high as ever — and that’s not entirely a bad thing.",
+  "link": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
+  "temas": [
+   "fiscal_br",
+   "metais"
+  ],
+  "score": 4,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "b660d0d0fba9",
+  "data": "2026-12-08T19:29:47+00:00",
+  "fonte": "infomoney",
+  "titulo": "Executivos da Megaspeed tinham contato com agência de espionagem chinesa, diz NYT",
+  "resumo": "Revelação amplia escrutínio sobre a empresa de Singapura no centro da crise da Nvidia, após o caso envolvendo Alice Huang e Jensen Huang The post Executivos da Megaspeed tinham contato com agência de espionagem chinesa, diz NYT appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mundo/executivos-da-megaspeed-tinham-contato-com-agencia-de-espionagem-chinesa-diz-nyt/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "77e90e974662",
+  "data": "2026-12-08T19:19:25+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Ouro fecha em alta com decisão sobre juros dos EUA no radar",
+  "resumo": "O metal foi beneficiado pela busca por ativos considerados seguros",
+  "link": "https://www.moneytimes.com.br/ouro-fecha-em-alta-com-decisao-do-fed-sobre-juros-dos-eua-no-radar-davs/",
+  "temas": [
+   "metais"
+  ],
+  "score": 2,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "2bc0ed4cc1b1",
+  "data": "2026-12-08T19:19:13+00:00",
+  "fonte": "infomoney",
+  "titulo": "Bad Bunny diz que não autorizou Lula a utilizar música em campanha eleitoral",
+  "resumo": "Apesar de não ter autorizado, o cantor porto-riquenho se mostrou feliz com a utilização da música na disputa política do Brasil The post Bad Bunny diz que não autorizou Lula a utilizar música em campanha eleitoral appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/bad-bunny-diz-que-nao-autorizou-campanha-de-lula-a-utilizar-musica-em-campanha/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "3ce27e5a0feb",
+  "data": "2026-12-08T19:18:19+00:00",
+  "fonte": "infomoney",
+  "titulo": "Meta informa ao TSE que não conseguiu preservar dados em ação de Flávio contra Lula",
+  "resumo": "O caso está sob relatoria do ministro do TSE Ricardo Villas Bôas Cueva The post Meta informa ao TSE que não conseguiu preservar dados em ação de Flávio contra Lula appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/meta-informa-ao-tse-que-nao-conseguiu-preservar-dados-em-acao-de-flavio-contra-lula/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "b2efee0defe1",
+  "data": "2026-12-08T19:15:02+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Projeto de ajuste fiscal pode ser votado na Câmara na quarta-feira (9), diz Motta",
+  "resumo": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), disse nesta terça-feira (8) que o projeto de lei do ajuste fiscal elaborado pelo governo do presidente Luiz Inácio Lula da Silva pode ser votado já na quarta-feira (9) na Casa. “Nós iremos agora à reunião de líderes, nós iremos indi",
+  "link": "https://www.moneytimes.com.br/projeto-de-ajuste-fiscal-pode-ser-votado-na-camara-na-quarta-feira-diz-motta-mazv/",
+  "temas": [
+   "fiscal_br",
+   "eleicao"
+  ],
+  "score": 5,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "03165eb4d190",
+  "data": "2026-12-08T19:05:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "4 reasons inflation may have peaked",
+  "resumo": "Bond giant Pimco has made a bold contrarian call. Here’s what investors need to consider.",
+  "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+  "temas": [
+   "macro_eua"
+  ],
+  "score": 2,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "dd3cb302f35c",
+  "data": "2026-12-08T19:02:57+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Bolsa descontada, juros nas alturas: BB-BI vê Ibovespa abaixo dos 200 mil pontos em 2027",
+  "resumo": "A Bolsa não está cara, são os juros que estão “fora do lugar”. Pelo menos essa é a avaliação do BB Investimentos, que projeta uma valorização de 17% do Ibovespa (IBOV) nos próximos 12 meses frente ao níveis atuais – mas sem novos recordes. Para a equipe de analistas liderados por Victor Penna e Wesl",
+  "link": "https://www.moneytimes.com.br/bolsa-descontada-juros-nas-alturas-bb-bi-ve-ibovespa-abaixo-dos-200-mil-pontos-em-2027-lils/",
+  "temas": [
+   "bolsa_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "c1150272cd72",
+  "data": "2026-12-08T18:56:27+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Meta informa ao TSE que não conseguiu preservar dados de contas em ação de Flávio contra Lula",
+  "resumo": "A Meta, empresa dona de Facebook, WhatsApp e Instagram informou ao Tribunal Superior Eleitoral (TSE) que não conseguiu preservar parte de dados de contas que foram solicitados pela Corte em ação do senador e ex-candidato à Presidência da República, Flávio Bolsonaro (PL-RJ) contra o presidente Luiz I",
+  "link": "https://www.moneytimes.com.br/meta-informa-ao-tse-que-nao-conseguiu-preservar-dados-de-contas-em-acao-de-flavio-contra-lula/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "014c2f8ebf64",
+  "data": "2026-12-08T18:44:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+  "resumo": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
+  "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+  "temas": [
+   "fed",
+   "macro_eua",
+   "bolsa_eua"
+  ],
+  "score": 6,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "de99ccaf50e4",
+  "data": "2026-12-08T17:01:59+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+  "resumo": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.",
+  "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "fed",
+   "btc"
+  ],
+  "score": 6,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "121867ffd730",
+  "data": "2026-12-08T13:30:00+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+  "resumo": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
+  "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "fed",
+   "metais",
+   "btc"
+  ],
+  "score": 8,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "41f9ea2d63d4",
+  "data": "2026-12-08T12:33:11+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+  "resumo": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
+  "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "eth",
+   "cripto_regulacao"
+  ],
+  "score": 5,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "aa7c827df657",
+  "data": "2026-12-08T08:31:57+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+  "resumo": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
+  "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
+  "id": "6ebbf60de335",
+  "data": "2026-12-08T07:43:49+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+  "resumo": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
+  "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "ia_semis",
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 6,
+  "coletado": "2026-12-08T20:25:22+00:00"
+ },
+ {
   "id": "097a567592c7",
   "data": "2026-12-08T07:33:35+00:00",
   "fonte": "moneytimes",
@@ -396,237 +671,5 @@
   ],
   "score": 3,
   "coletado": "2026-12-06T23:21:31+00:00"
- },
- {
-  "id": "4ee7ba6bf951",
-  "data": "2026-12-06T19:47:28+00:00",
-  "fonte": "infomoney",
-  "titulo": "Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes",
-  "resumo": "Carlos, Eduardo e Flávio Bolsonaro criticaram nas redes sociais políticos de direita que, na avaliação deles, tentam se desvincular do legado do ex-presidente The post Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/filhos-bolsonaro-criticas-aliados-atritos-nikolas-ferreira/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-06T23:21:31+00:00"
- },
- {
-  "id": "487dddb11efa",
-  "data": "2026-12-06T19:21:59+00:00",
-  "fonte": "infomoney",
-  "titulo": "Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo",
-  "resumo": "Gestores recorrem a opções com vencimentos mais longos diante das incertezas envolvendo Nvidia, relações entre Estados Unidos e China e investimentos em inteligência artificial The post Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-06T23:21:31+00:00"
- },
- {
-  "id": "1be677b99603",
-  "data": "2026-12-06T18:11:41+00:00",
-  "fonte": "infomoney",
-  "titulo": "Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal",
-  "resumo": "Presidente descarta mudanças nos benefícios sociais, mas admite ampliar fiscalização; governo deve apresentar proposta de contenção de gastos nesta segunda-feira The post Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/lula-diz-que-nao-havera-cortes-na-saude-e-na-educacao-as-vesperas-de-ajuste-fiscal/",
-  "temas": [
-   "fiscal_br",
-   "eleicao"
-  ],
-  "score": 5,
-  "coletado": "2026-12-06T23:21:31+00:00"
- },
- {
-  "id": "be716f74aff4",
-  "data": "2026-12-06T17:04:58+00:00",
-  "fonte": "infomoney",
-  "titulo": "Lula diz que anunciará novos ministros nesta semana e conversará com partidos aliados",
-  "resumo": "Em live, presidente também deu detalhes sobre a conversa que teve com Luiz Carlos Trabuco quando o escolheu para comandar a Fazenda The post Lula diz que anunciará novos ministros nesta semana e conversará com partidos aliados appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/lula-diz-que-anunciara-novos-ministros-nesta-semana-e-conversara-com-partidos-aliados/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-06T17:07:45+00:00"
- },
- {
-  "id": "f2584d74e8d4",
-  "data": "2026-12-06T17:03:09+00:00",
-  "fonte": "infomoney",
-  "titulo": "Após cair quase 30% em quatro dias, Bitcoin sobe 8% com alívio sobre riscos da IA",
-  "resumo": "Criptomoeda chegou a US$ 47,2 mil neste domingo, após OpenAI e Anthropic anunciarem medidas para acelerar a adoção de novos padrões de criptografia The post Após cair quase 30% em quatro dias, Bitcoin sobe 8% com alívio sobre riscos da IA appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/onde-investir/bitcoin-hoje-alta-recuperacao-riscos-ia-criptografia-06122026/",
-  "temas": [
-   "ia_semis",
-   "btc"
-  ],
-  "score": 5,
-  "coletado": "2026-12-06T17:07:45+00:00"
- },
- {
-  "id": "c1ee9d267883",
-  "data": "2026-12-06T16:31:23+00:00",
-  "fonte": "coindesk",
-  "titulo": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
-  "resumo": "",
-  "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-06T17:07:45+00:00"
- },
- {
-  "id": "de949f96a69d",
-  "data": "2026-12-06T15:05:21+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Bitcoin (BTC) tenta recuperar as perdas recentes e sobe 7%; veja o que mexe com as criptomoedas hoje (6)",
-  "resumo": "O bitcoin (BTC) é negociado com alta de 7% nas últimas 24 horas, cotado a US$ 46 mil nas primeiras horas deste domingo (6), na tentativa de recuperar a derrocada das últimas sessões. As demais criptomoedas do mundo também ensaiam recuperação: o ethereum (ETH) sobe 8%, a solana (SOL) avança 10% e o X",
-  "link": "https://www.moneytimes.com.br/bitcoin-btc-tenta-recuperar-as-perdas-recentes-e-sobe-7-veja-o-que-mexe-com-as-criptomoedas-hoje-5-lils/",
-  "temas": [
-   "btc",
-   "eth",
-   "altcoins_carteira"
-  ],
-  "score": 9,
-  "coletado": "2026-12-06T17:07:45+00:00"
- },
- {
-  "id": "f103e6715176",
-  "data": "2026-12-06T14:45:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "A última Super Quarta do ano chegou: Copom, Fed e IPCA dominam a agenda da semana",
-  "resumo": "A agenda econômica da próxima semana será marcada pela última Superquarta de 2026, com as decisões de política monetária do Banco Central (BC) e do Federal Reserve (Fed), além da divulgação de indicadores de inflação e atividade econômica. No Brasil, o destaque fica para a decisão do Comitê de Polít",
-  "link": "https://www.moneytimes.com.br/a-ultima-superquarta-do-ano-chegou-copom-fed-e-ipca-dominam-a-agenda-da-semana-jcav/",
-  "temas": [
-   "selic_copom",
-   "inflacao_br",
-   "fed"
-  ],
-  "score": 8,
-  "coletado": "2026-12-06T17:07:45+00:00"
- },
- {
-  "id": "cc6d0ca1013d",
-  "data": "2026-12-06T14:00:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-  "resumo": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
-  "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
-  "temas": [
-   "fed",
-   "macro_eua"
-  ],
-  "score": 5,
-  "coletado": "2026-12-06T17:07:45+00:00"
- },
- {
-  "id": "9b8f628889cc",
-  "data": "2026-12-06T13:49:57+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Trabuco não basta: C6 Bank vê dólar a R$ 6 em 2027 e alerta para risco de disparada maior",
-  "resumo": "Com a desaceleração da economia, incertezas sobre as contas públicas e a perspectiva de juros mais altos nos Estados Unidos, o C6 Bank revisou as projeções para os principais indicadores econômicos. Entre as revisões, o banco elevou a projeção para o dólar no fim de 2026 de R$ 5,40 para R$ 5,50. A n",
-  "link": "https://www.moneytimes.com.br/trabuco-nao-basta-c6-bank-ve-dolar-a-r-6-em-2027-e-alerta-para-risco-de-disparada-maior-lils/",
-  "temas": [
-   "cambio"
-  ],
-  "score": 2,
-  "coletado": "2026-12-06T17:07:45+00:00"
- },
- {
-  "id": "c3460980dd7c",
-  "data": "2026-12-06T13:00:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "A partir de amanhã (7), estratégia que busca retornos com criptomoedas em meio ao ‘caos’ do mercado será liberada",
-  "resumo": "Em evento online e gratuito, a Empiricus apresenta a Nano IA, ferramenta que rastreia o mercado 24 horas por dia em busca de criptomoedas de alto potencial",
-  "link": "https://www.moneytimes.com.br/estrategia-que-busca-retornos-com-criptomoedas-em-meio-ao-caos-do-mercado-sera-liberada-lbrdaz287/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-06T17:07:45+00:00"
- },
- {
-  "id": "786ef3dc0c65",
-  "data": "2026-12-06T13:00:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-  "resumo": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
-  "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
-  "temas": [
-   "fed",
-   "macro_eua",
-   "cripto_mercado"
-  ],
-  "score": 6,
-  "coletado": "2026-12-06T17:07:45+00:00"
- },
- {
-  "id": "37abea1d0533",
-  "data": "2026-12-06T12:00:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
-  "resumo": "Earnings are due from Adobe and Broadcom this week.",
-  "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
-  "temas": [
-   "bolsa_eua",
-   "ia_semis"
-  ],
-  "score": 3,
-  "coletado": "2026-12-06T17:07:45+00:00"
- },
- {
-  "id": "08b389c4ab47",
-  "data": "2026-12-06T11:55:53+00:00",
-  "fonte": "moneytimes",
-  "titulo": "PIB acende alerta de recessão no Brasil — e BC pode ter pouco espaço para cortar juros em 2027",
-  "resumo": "Mais do que a fragilidade do nível de atividade observada no Produto Interno Bruto (PIB) do terceiro trimestre, a derrocada da demanda doméstica indicou um quadro preocupante para economistas e profissionais de mercado ouvidos pela Broadcast, sistema de notícias em tempo real do Grupo Estado. A retr",
-  "link": "https://www.moneytimes.com.br/pib-acende-alerta-de-recessao-no-brasil-e-bc-pode-ter-pouco-espaco-para-cortar-juros-em-2027/",
-  "temas": [
-   "macro_eua"
-  ],
-  "score": 2,
-  "coletado": "2026-12-06T17:07:45+00:00"
- },
- {
-  "id": "280a41e74872",
-  "data": "2026-12-06T11:47:54+00:00",
-  "fonte": "moneytimes",
-  "titulo": "OpenAI e a Anthropic aceleram esforços para prevenir ataques à criptografia após alerta",
-  "resumo": "A OpenAI e a Anthropic afirmaram neste sábado (5) que estão acelerando o trabalho em salvaguardas para seus modelos de inteligência artificial (IA) comerciais e internos, para que os sistemas não possam ser usados para atacar a criptografia que protege setores financeiros. As salvaguardas se aplicam",
-  "link": "https://www.moneytimes.com.br/openai-e-a-anthropic-aceleram-esforcos-para-prevenir-ataques-a-criptografia-apos-alerta/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-06T17:07:45+00:00"
- },
- {
-  "id": "eea49cfd8d2f",
-  "data": "2026-12-06T11:38:51+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Lula retira novo câncer de pele e passa por cirurgia nas pálpebras; veja o que se sabe",
-  "resumo": "O presidente Luiz Inácio Lula da Silva (PT) passou por dois procedimentos médicos neste sábado (5), no Hospital Sírio-Libanês, em São Paulo. Ele foi submetido à retirada de um câncer de pele no braço direito e a uma blefaroplastia bilateral inferior, cirurgia realizada nas pálpebras inferiores dos d",
-  "link": "https://www.moneytimes.com.br/lula-retira-novo-cancer-de-pele-e-passa-por-cirurgia-nas-palpebras-veja-o-que-se-sabe/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-06T17:07:45+00:00"
- },
- {
-  "id": "2c5cb35cf988",
-  "data": "2026-12-06T11:00:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Pequenas e potentes: 10 ações que podem saltar até 120% e estão na carteira de dezembro do BTG",
-  "resumo": "O BTG Pactual realizou duas mudanças em sua carteira recomendada de small caps para dezembro, após a seleção superar o desempenho do Ibovespa (IBOV) e do índice de empresas de menor capitalização (SMLL) em novembro. Para o último mês de 2026, o banco retirou Bemobi (BMOB3) e OceanPact (OPCT3) para d",
-  "link": "https://www.moneytimes.com.br/pequenas-e-potentes-10-acoes-que-podem-saltar-ate-103-que-estao-na-carteira-de-dezembro-segundo-o-btg-jcav/",
-  "temas": [
-   "bolsa_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-06T17:07:45+00:00"
  }
 ]

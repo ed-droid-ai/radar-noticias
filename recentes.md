@@ -1,6 +1,66 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-08 07:41 UTC. 46 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-08 20:25 UTC. 49 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-08 20:21 | infomoney | 2 | fiscal_br  
+  [Motta diz que tem expectativa de que Congresso melhore o texto sobre o ajuste fiscal](https://www.infomoney.com.br/politica/motta-diz-que-tem-expectativa-de-que-congresso-melhore-o-texto-sobre-o-ajuste-fiscal/)
+  Declaração ocorre em meio a incerteza do governo sobre permanência de corte nas emendas parlamentares proposto no texto The post Motta diz que tem expectativa de que Congresso melhore o texto sobre o ajuste fiscal appeared first on InfoMoney .
+- 12-08 20:20 | infomoney | 2 | fiscal_br  
+  [Motta anuncia Cláudio Cajadorelator de PL fiscal e Benevides relator de PEC](https://www.infomoney.com.br/politica/motta-anuncia-claudio-cajadorelator-de-pl-fiscal-e-benevides-relator-de-pec/)
+  Presidente da Câmara reforçou que deputados vão priorizar as propostas do governo e trabalhar em conjunto por um "robusto" pacote fiscal The post Motta anuncia Cláudio Cajadorelator de PL fiscal e Benevides relator de PEC appeared first on InfoMoney .
+- 12-08 20:00 | moneytimes | 5 | selic_copom, inflacao_br  
+  [PIB negativo, inflação acima do teto e emprego: os dados que o BC tem em mãos para decidir a Selic](https://www.moneytimes.com.br/pib-negativo-inflacao-acima-do-teto-e-emprego-os-dados-que-o-bc-tem-em-maos-para-decidir-a-selic-jcav/)
+  O Comitê de Política Monetária (Copom) do Banco Central (BC) deu início nesta terça-feira (8) a última reunião de 2026 com novos sinais de que o aperto monetário está fazendo efeito sobre a economia brasileira. A inflação, no entanto, segue longe de dar o alívio necessário para a retomada do ciclo d
+- 12-08 19:56 | marketwatch | 3 | bolsa_eua, ia_semis  
+  [DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.](https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories)
+  The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.
+- 12-08 19:50 | moneytimes | 7 | fiscal_br, eleicao, ia_semis  
+  [Governo propõe taxar em 5% receitas de big techs](https://www.moneytimes.com.br/governo-propoe-taxar-em-5-receitas-de-big-techs-2/)
+  O governo do presidente Luiz Inácio Lula da Silva propôs taxar em 5% a receita bruta das big techs que prestam serviços digitais no país, como parte do pacote fiscal anunciado na segunda-feira. A previsão é que a iniciativa gere uma receita de R$ 7 bilhões em 2027. Projeto apresentado pelo líder do 
+- 12-08 19:43 | marketwatch | 4 | fiscal_br, metais  
+  [Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy](https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories)
+  President Trump jacked up tariffs to historic levels last year because he detests high trade deficits and views them as terrible for the economy. Yet the trade deficit remains as high as ever — and that’s not entirely a bad thing.
+- 12-08 19:29 | infomoney | 2 | ia_semis  
+  [Executivos da Megaspeed tinham contato com agência de espionagem chinesa, diz NYT](https://www.infomoney.com.br/mundo/executivos-da-megaspeed-tinham-contato-com-agencia-de-espionagem-chinesa-diz-nyt/)
+  Revelação amplia escrutínio sobre a empresa de Singapura no centro da crise da Nvidia, após o caso envolvendo Alice Huang e Jensen Huang The post Executivos da Megaspeed tinham contato com agência de espionagem chinesa, diz NYT appeared first on InfoMoney .
+- 12-08 19:19 | moneytimes | 2 | metais  
+  [Ouro fecha em alta com decisão sobre juros dos EUA no radar](https://www.moneytimes.com.br/ouro-fecha-em-alta-com-decisao-do-fed-sobre-juros-dos-eua-no-radar-davs/)
+  O metal foi beneficiado pela busca por ativos considerados seguros
+- 12-08 19:19 | infomoney | 3 | eleicao  
+  [Bad Bunny diz que não autorizou Lula a utilizar música em campanha eleitoral](https://www.infomoney.com.br/politica/bad-bunny-diz-que-nao-autorizou-campanha-de-lula-a-utilizar-musica-em-campanha/)
+  Apesar de não ter autorizado, o cantor porto-riquenho se mostrou feliz com a utilização da música na disputa política do Brasil The post Bad Bunny diz que não autorizou Lula a utilizar música em campanha eleitoral appeared first on InfoMoney .
+- 12-08 19:18 | infomoney | 3 | eleicao  
+  [Meta informa ao TSE que não conseguiu preservar dados em ação de Flávio contra Lula](https://www.infomoney.com.br/politica/meta-informa-ao-tse-que-nao-conseguiu-preservar-dados-em-acao-de-flavio-contra-lula/)
+  O caso está sob relatoria do ministro do TSE Ricardo Villas Bôas Cueva The post Meta informa ao TSE que não conseguiu preservar dados em ação de Flávio contra Lula appeared first on InfoMoney .
+- 12-08 19:15 | moneytimes | 5 | fiscal_br, eleicao  
+  [Projeto de ajuste fiscal pode ser votado na Câmara na quarta-feira (9), diz Motta](https://www.moneytimes.com.br/projeto-de-ajuste-fiscal-pode-ser-votado-na-camara-na-quarta-feira-diz-motta-mazv/)
+  O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), disse nesta terça-feira (8) que o projeto de lei do ajuste fiscal elaborado pelo governo do presidente Luiz Inácio Lula da Silva pode ser votado já na quarta-feira (9) na Casa. “Nós iremos agora à reunião de líderes, nós iremos indi
+- 12-08 19:05 | marketwatch | 2 | macro_eua  
+  [4 reasons inflation may have peaked](https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories)
+  Bond giant Pimco has made a bold contrarian call. Here’s what investors need to consider.
+- 12-08 19:02 | moneytimes | 2 | bolsa_br  
+  [Bolsa descontada, juros nas alturas: BB-BI vê Ibovespa abaixo dos 200 mil pontos em 2027](https://www.moneytimes.com.br/bolsa-descontada-juros-nas-alturas-bb-bi-ve-ibovespa-abaixo-dos-200-mil-pontos-em-2027-lils/)
+  A Bolsa não está cara, são os juros que estão “fora do lugar”. Pelo menos essa é a avaliação do BB Investimentos, que projeta uma valorização de 17% do Ibovespa (IBOV) nos próximos 12 meses frente ao níveis atuais – mas sem novos recordes. Para a equipe de analistas liderados por Victor Penna e Wesl
+- 12-08 18:56 | moneytimes | 3 | eleicao  
+  [Meta informa ao TSE que não conseguiu preservar dados de contas em ação de Flávio contra Lula](https://www.moneytimes.com.br/meta-informa-ao-tse-que-nao-conseguiu-preservar-dados-de-contas-em-acao-de-flavio-contra-lula/)
+  A Meta, empresa dona de Facebook, WhatsApp e Instagram informou ao Tribunal Superior Eleitoral (TSE) que não conseguiu preservar parte de dados de contas que foram solicitados pela Corte em ação do senador e ex-candidato à Presidência da República, Flávio Bolsonaro (PL-RJ) contra o presidente Luiz I
+- 12-08 18:44 | marketwatch | 6 | fed, macro_eua, bolsa_eua  
+  [Fed likely to forge ahead with rate hikes despite warnings from Wall Street](https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories)
+  The central bank has been struggling for several years to bring inflation back to its 2% annual target.
+- 12-08 17:01 | cointelegraph | 6 | fed, btc  
+  [Bitcoin consolidates near $47K as traders await Fed’s tone on rates](https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.
+- 12-08 13:30 | cointelegraph | 8 | fed, metais, btc  
+  [Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu](https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.
+- 12-08 12:33 | cointelegraph | 5 | eth, cripto_regulacao  
+  [Qivalis begins euro stablecoin rollout on Ethereum with select partners](https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.
+- 12-08 08:31 | cointelegraph | 4 | btc, cripto_mercado  
+  [Fidelity’s $340M haul drags Bitcoin ETFs out of slump](https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.
+- 12-08 07:43 | cointelegraph | 6 | ia_semis, btc, cripto_mercado  
+  [Ionic Digital sells remaining Bitcoin for $175M to fund data center push](https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.
 - 12-08 07:33 | moneytimes | 3 | eleicao  
   [Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa](https://www.moneytimes.com.br/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa-fets/)
   Há mais de dois meses, as casas de apostas online, as bets, foram proibidas no Brasil com a publicação de uma medida provisória (MP) assinada pelo presidente Luiz Inácio Lula da Silva. A medida tem o apoio de 67% dos brasileiros. Entre as mulheres, esse número sobe para 72%. Os dados são da pesquisa
@@ -88,53 +148,3 @@ Atualizado em 2026-12-08 07:41 UTC. 46 itens. Formato: data UTC | fonte | score 
 - 12-06 22:33 | infomoney | 3 | eleicao  
   [Milei volta a criticar Lula em suas redes sociais](https://www.infomoney.com.br/mundo/milei-volta-a-criticar-lula-em-suas-redes-sociais/)
   O líder argentino aproveitou a oportunidade para dizer que Lula "pretende impor sua política protecionista que prejudica todo o Mercosul em favor de seus amigos" The post Milei volta a criticar Lula em suas redes sociais appeared first on InfoMoney .
-- 12-06 19:47 | infomoney | 3 | eleicao  
-  [Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes](https://www.infomoney.com.br/politica/filhos-bolsonaro-criticas-aliados-atritos-nikolas-ferreira/)
-  Carlos, Eduardo e Flávio Bolsonaro criticaram nas redes sociais políticos de direita que, na avaliação deles, tentam se desvincular do legado do ex-presidente The post Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes appeared first on InfoMoney .
-- 12-06 19:21 | infomoney | 2 | ia_semis  
-  [Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo](https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/)
-  Gestores recorrem a opções com vencimentos mais longos diante das incertezas envolvendo Nvidia, relações entre Estados Unidos e China e investimentos em inteligência artificial The post Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo appeared first on InfoMoney .
-- 12-06 18:11 | infomoney | 5 | fiscal_br, eleicao  
-  [Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal](https://www.infomoney.com.br/politica/lula-diz-que-nao-havera-cortes-na-saude-e-na-educacao-as-vesperas-de-ajuste-fiscal/)
-  Presidente descarta mudanças nos benefícios sociais, mas admite ampliar fiscalização; governo deve apresentar proposta de contenção de gastos nesta segunda-feira The post Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal appeared first on InfoMoney .
-- 12-06 17:04 | infomoney | 3 | eleicao  
-  [Lula diz que anunciará novos ministros nesta semana e conversará com partidos aliados](https://www.infomoney.com.br/politica/lula-diz-que-anunciara-novos-ministros-nesta-semana-e-conversara-com-partidos-aliados/)
-  Em live, presidente também deu detalhes sobre a conversa que teve com Luiz Carlos Trabuco quando o escolheu para comandar a Fazenda The post Lula diz que anunciará novos ministros nesta semana e conversará com partidos aliados appeared first on InfoMoney .
-- 12-06 17:03 | infomoney | 5 | ia_semis, btc  
-  [Após cair quase 30% em quatro dias, Bitcoin sobe 8% com alívio sobre riscos da IA](https://www.infomoney.com.br/onde-investir/bitcoin-hoje-alta-recuperacao-riscos-ia-criptografia-06122026/)
-  Criptomoeda chegou a US$ 47,2 mil neste domingo, após OpenAI e Anthropic anunciarem medidas para acelerar a adoção de novos padrões de criptografia The post Após cair quase 30% em quatro dias, Bitcoin sobe 8% com alívio sobre riscos da IA appeared first on InfoMoney .
-- 12-06 16:31 | coindesk | 4 | btc, cripto_mercado  
-  [Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week](https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week)
-- 12-06 15:05 | moneytimes | 9 | btc, eth, altcoins_carteira  
-  [Bitcoin (BTC) tenta recuperar as perdas recentes e sobe 7%; veja o que mexe com as criptomoedas hoje (6)](https://www.moneytimes.com.br/bitcoin-btc-tenta-recuperar-as-perdas-recentes-e-sobe-7-veja-o-que-mexe-com-as-criptomoedas-hoje-5-lils/)
-  O bitcoin (BTC) é negociado com alta de 7% nas últimas 24 horas, cotado a US$ 46 mil nas primeiras horas deste domingo (6), na tentativa de recuperar a derrocada das últimas sessões. As demais criptomoedas do mundo também ensaiam recuperação: o ethereum (ETH) sobe 8%, a solana (SOL) avança 10% e o X
-- 12-06 14:45 | moneytimes | 8 | selic_copom, inflacao_br, fed  
-  [A última Super Quarta do ano chegou: Copom, Fed e IPCA dominam a agenda da semana](https://www.moneytimes.com.br/a-ultima-superquarta-do-ano-chegou-copom-fed-e-ipca-dominam-a-agenda-da-semana-jcav/)
-  A agenda econômica da próxima semana será marcada pela última Superquarta de 2026, com as decisões de política monetária do Banco Central (BC) e do Federal Reserve (Fed), além da divulgação de indicadores de inflação e atividade econômica. No Brasil, o destaque fica para a decisão do Comitê de Polít
-- 12-06 14:00 | marketwatch | 5 | fed, macro_eua  
-  [Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates](https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories)
-  AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.
-- 12-06 13:49 | moneytimes | 2 | cambio  
-  [Trabuco não basta: C6 Bank vê dólar a R$ 6 em 2027 e alerta para risco de disparada maior](https://www.moneytimes.com.br/trabuco-nao-basta-c6-bank-ve-dolar-a-r-6-em-2027-e-alerta-para-risco-de-disparada-maior-lils/)
-  Com a desaceleração da economia, incertezas sobre as contas públicas e a perspectiva de juros mais altos nos Estados Unidos, o C6 Bank revisou as projeções para os principais indicadores econômicos. Entre as revisões, o banco elevou a projeção para o dólar no fim de 2026 de R$ 5,40 para R$ 5,50. A n
-- 12-06 13:00 | moneytimes | 2 | ia_semis  
-  [A partir de amanhã (7), estratégia que busca retornos com criptomoedas em meio ao ‘caos’ do mercado será liberada](https://www.moneytimes.com.br/estrategia-que-busca-retornos-com-criptomoedas-em-meio-ao-caos-do-mercado-sera-liberada-lbrdaz287/)
-  Em evento online e gratuito, a Empiricus apresenta a Nano IA, ferramenta que rastreia o mercado 24 horas por dia em busca de criptomoedas de alto potencial
-- 12-06 13:00 | marketwatch | 6 | fed, macro_eua, cripto_mercado  
-  [U.S. dollar rally faces a major test as the Fed and a key inflation report loom](https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories)
-  The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.
-- 12-06 12:00 | marketwatch | 3 | bolsa_eua, ia_semis  
-  [Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.](https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories)
-  Earnings are due from Adobe and Broadcom this week.
-- 12-06 11:55 | moneytimes | 2 | macro_eua  
-  [PIB acende alerta de recessão no Brasil — e BC pode ter pouco espaço para cortar juros em 2027](https://www.moneytimes.com.br/pib-acende-alerta-de-recessao-no-brasil-e-bc-pode-ter-pouco-espaco-para-cortar-juros-em-2027/)
-  Mais do que a fragilidade do nível de atividade observada no Produto Interno Bruto (PIB) do terceiro trimestre, a derrocada da demanda doméstica indicou um quadro preocupante para economistas e profissionais de mercado ouvidos pela Broadcast, sistema de notícias em tempo real do Grupo Estado. A retr
-- 12-06 11:47 | moneytimes | 2 | ia_semis  
-  [OpenAI e a Anthropic aceleram esforços para prevenir ataques à criptografia após alerta](https://www.moneytimes.com.br/openai-e-a-anthropic-aceleram-esforcos-para-prevenir-ataques-a-criptografia-apos-alerta/)
-  A OpenAI e a Anthropic afirmaram neste sábado (5) que estão acelerando o trabalho em salvaguardas para seus modelos de inteligência artificial (IA) comerciais e internos, para que os sistemas não possam ser usados para atacar a criptografia que protege setores financeiros. As salvaguardas se aplicam
-- 12-06 11:38 | moneytimes | 3 | eleicao  
-  [Lula retira novo câncer de pele e passa por cirurgia nas pálpebras; veja o que se sabe](https://www.moneytimes.com.br/lula-retira-novo-cancer-de-pele-e-passa-por-cirurgia-nas-palpebras-veja-o-que-se-sabe/)
-  O presidente Luiz Inácio Lula da Silva (PT) passou por dois procedimentos médicos neste sábado (5), no Hospital Sírio-Libanês, em São Paulo. Ele foi submetido à retirada de um câncer de pele no braço direito e a uma blefaroplastia bilateral inferior, cirurgia realizada nas pálpebras inferiores dos d
-- 12-06 11:00 | moneytimes | 2 | bolsa_br  
-  [Pequenas e potentes: 10 ações que podem saltar até 120% e estão na carteira de dezembro do BTG](https://www.moneytimes.com.br/pequenas-e-potentes-10-acoes-que-podem-saltar-ate-103-que-estao-na-carteira-de-dezembro-segundo-o-btg-jcav/)
-  O BTG Pactual realizou duas mudanças em sua carteira recomendada de small caps para dezembro, após a seleção superar o desempenho do Ibovespa (IBOV) e do índice de empresas de menor capitalização (SMLL) em novembro. Para o último mês de 2026, o banco retirou Bemobi (BMOB3) e OceanPact (OPCT3) para d
