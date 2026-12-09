@@ -1,6 +1,42 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-08 20:25 UTC. 49 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-09 05:43 UTC. 59 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-08 23:52 | infomoney | 5 | fiscal_br, eleicao  
+  [Oposição diz que vai propor mudanças no pacote fiscal de Lula por meio de emendas](https://www.infomoney.com.br/politica/oposicao-diz-que-vai-propor-mudancas-no-pacote-fiscal-de-lula-por-meio-de-emendas/)
+  Rogério Marinho pede prazo de ao menos 48 horas para análise das medidas e defende contribuição equilibrada dos três Poderes para o ajuste das contas públicas The post Oposição diz que vai propor mudanças no pacote fiscal de Lula por meio de emendas appeared first on InfoMoney .
+- 12-08 23:39 | infomoney | 2 | fiscal_br  
+  [Câmara aprova urgência para PL do ajuste fiscal por 318 votos a 153](https://www.infomoney.com.br/politica/camara-aprova-urgencia-para-pl-do-ajuste-fiscal-por-318-votos-a-153/)
+  Proposta poderá ser votada diretamente no plenário, o que deve acontecer nesta quarta-feira, 9 The post Câmara aprova urgência para PL do ajuste fiscal por 318 votos a 153 appeared first on InfoMoney .
+- 12-08 23:35 | cointelegraph | 5 | macro_eua, btc  
+  [GameStop empties Bitcoin holdings less than 18 months after first buy](https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.
+- 12-08 23:09 | infomoney | 2 | ia_semis  
+  [Tombo barateou ações de IA e monetização “será história de 2027”, diz JPMorgan Asset](https://www.infomoney.com.br/onde-investir/tombo-da-ia-esvaziou-a-bolha-e-deixou-bolsa-americana-atrativa-diz-j-p-morgan-asset/)
+  Para estrategista da gestora, 2027 será o ano da monetização da inteligência artificial; XP mantém renda fixa como protagonista e corta multimercados The post Tombo barateou ações de IA e monetização “será história de 2027”, diz JPMorgan Asset appeared first on InfoMoney .
+- 12-08 22:43 | moneytimes | 3 | eleicao  
+  [Márcio Elias nega conversa com Lula sobre assumir Ministério da Defesa](https://www.moneytimes.com.br/marcio-elias-nega-conversa-com-lula-sobre-assumir-ministerio-da-defesa-davs/)
+  Segundo o ministro, sua equipe segue focada no Ministério de Desenvolvimento, Indústria, Comércio e Serviços (MDIC)
+- 12-08 22:16 | marketwatch | 4 | bolsa_eua, ia_semis, cripto_mercado  
+  [Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter](https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories)
+  S&P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows
+- 12-08 21:43 | moneytimes | 4 | fed, bolsa_eua  
+  [Bolsas de Nova York fecham em alta com alívio no setor de tecnologia e à espera do Fed](https://www.moneytimes.com.br/bolsas-de-ny-fecham-em-alta-com-alivio-do-setor-de-tecnologia-e-a-espera-do-fed-davs/)
+  Embora Wall Street tenha vivido um dia de alívio, o estresse no setor de tecnologia pode não ter acabado ainda
+- 12-08 21:43 | moneytimes | 2 | inflacao_br  
+  [Comprar ou vender bolsa em 2027? XP diz o que fazer e elege as ações favoritas de cada setor](https://www.moneytimes.com.br/comprar-ou-vender-bolsa-em-2027-xp-diz-o-que-fazer-e-elege-as-acoes-favoritas-de-cada-setor-mlim/)
+  A XP Investimentos recomenda cautela para os investimentos em 2027. Diante de uma expectativa de crescimento econômico próximo de zero, inflação ainda elevada e juros altos, a corretora mantém posição neutra em ações brasileiras e vê os títulos atrelados à inflação como uma das principais oportunida
+- 12-08 21:34 | moneytimes | 4 | fiscal_br, bolsa_br  
+  [Ibovespa fecha em queda de 0,68% na esteira do pacote fiscal e completa 6º pregão com perdas](https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-068-e-completa-6o-pregao-negativo-com-novo-pacote-fiscal-davs/)
+  O Ibovespa (IBOV) completou o sexto pregão seguido no vermelho nesta terça-feira (8), enquanto os investidores locais ainda torcem o nariz para o segundo pacote de medidas fiscais anunciado pelo governo na véspera. O principal índice da bolsa brasileira terminou as negociações com queda de 0,68%, ao
+- 12-08 21:19 | moneytimes | 2 | bolsa_br  
+  [Banco do Brasil (BBAS3): o ‘combo’ que fez ação virar foguete e liderar ganhos do Ibovespa](https://www.moneytimes.com.br/banco-do-brasil-bbas3-o-combo-que-fez-acao-virar-foguete-e-liderar-ganhos-do-ibovespa/)
+  As ações do Banco do Brasil (BBAS3) dispararam mais de 7% nesta terça-feira (8), figurando entre as maiores altas do Ibovespa. O movimento foi impulsionado por dois fatores que animaram os investidores: a possível sucessão no comando do banco e um projeto do governo que pode aliviar a carga tributár
+- 12-08 21:19 | cointelegraph | 4 | btc, cripto_mercado  
+  [Nexo eyes 2 crypto exchange deals before year-end as funding tightens](https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.
+- 12-08 21:14 | moneytimes | 2 | cambio  
+  [Soja sobe em Chicago com demanda e chuvas excessivas no Sul do Brasil](https://www.moneytimes.com.br/soja-sobe-em-chicago-com-demanda-e-chuvas-excessivas-no-sul-do-brasil-pads/)
+  Os contratos futuros da soja nos EUA subiram nesta terça-feira, após três pregões de quedas, impulsionados pela boa demanda e pelas crescentes preocupações com as chuvas excessivas nas regiões de cultivo do Sul do Brasil, enquanto os futuros do milho caíram em meio à valorização do dólar norte-ameri
 - 12-08 20:21 | infomoney | 2 | fiscal_br  
   [Motta diz que tem expectativa de que Congresso melhore o texto sobre o ajuste fiscal](https://www.infomoney.com.br/politica/motta-diz-que-tem-expectativa-de-que-congresso-melhore-o-texto-sobre-o-ajuste-fiscal/)
   Declaração ocorre em meio a incerteza do governo sobre permanência de corte nas emendas parlamentares proposto no texto The post Motta diz que tem expectativa de que Congresso melhore o texto sobre o ajuste fiscal appeared first on InfoMoney .
@@ -142,9 +178,3 @@ Atualizado em 2026-12-08 20:25 UTC. 49 itens. Formato: data UTC | fonte | score 
 - 12-07 07:22 | moneytimes | 3 | eleicao  
   [Meloni e Le Pen buscam refazer laços enquanto direita europeia mira ganhos eleitorais](https://www.moneytimes.com.br/meloni-e-le-pen-buscam-refazer-lacos-enquanto-direita-europeia-mira-ganhos-eleitorais-fets/)
   A líder da extrema direita francesa, Marine Le Pen, e a primeira-ministra italiana, Giorgia Meloni, se encontraram em Roma neste domingo (6), após anos de relações tensas, enquanto ambas se preparam para as eleições do próximo ano, que podem redefinir o equilíbrio político da Europa. Le Pen, que lid
-- 12-07 02:37 | marketwatch | 3 | ia_semis, cripto_mercado  
-  [Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip](https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories)
-  Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.
-- 12-06 22:33 | infomoney | 3 | eleicao  
-  [Milei volta a criticar Lula em suas redes sociais](https://www.infomoney.com.br/mundo/milei-volta-a-criticar-lula-em-suas-redes-sociais/)
-  O líder argentino aproveitou a oportunidade para dizer que Lula "pretende impor sua política protecionista que prejudica todo o Mercosul em favor de seus amigos" The post Milei volta a criticar Lula em suas redes sociais appeared first on InfoMoney .
