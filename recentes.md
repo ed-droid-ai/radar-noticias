@@ -1,6 +1,75 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-09 05:43 UTC. 59 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-09 20:56 UTC. 75 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-09 20:56 | infomoney | 6 | selic_copom, fed  
+  [Taxas dos DIs fecham em baixa após Fed subir juros e antes de decisão do Copom](https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-baixa-apos-fed-subir-juros-e-antes-de-decisao-do-copom/)
+  Taxas se firmaram no território negativo já durante a manhã, com os investidores à espera das decisões sobre juros nos Estados Unidos The post Taxas dos DIs fecham em baixa após Fed subir juros e antes de decisão do Copom appeared first on InfoMoney .
+- 12-09 20:45 | infomoney | 8 | selic_copom, cambio, fed  
+  [Fed sobe juros nos EUA e sinaliza mais aperto em 2027, limitando corte da Selic](https://www.infomoney.com.br/economia/juros-nos-eua-fed-sobe-taxa-preve-novas-altas-2027/)
+  Alta para a faixa de 4% a 4,25% ao ano estava precificada, mas a revisão das projeções do banco central americano altera o cenário para o câmbio, a Selic e o crédito em 2027 The post Fed sobe juros nos EUA e sinaliza mais aperto em 2027, limitando corte da Selic appeared first on InfoMoney .
+- 12-09 20:33 | marketwatch | 3 | ia_semis, cripto_mercado  
+  [Micron’s stock is bouncing back from a bruising selloff](https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories)
+  The market “is barely giving credit” to long-term supply agreements that cushion the memory-chip maker against price volatility, an analyst says.
+- 12-09 20:30 | infomoney | 7 | inflacao_br, cambio, fed  
+  [Warsh diz que inflação segue elevada e sinaliza necessidade de mais ação do Fed](https://www.infomoney.com.br/mercados/warsh-diz-que-inflacao-segue-elevada-e-sinaliza-necessidade-de-mais-acao-do-fed/)
+  O chairman também destacou que a valorização do dólar observada desde a alta dos juros promovida pelo Fed em setembro ajudou a exercer pressão baixista sobre a inflação The post Warsh diz que inflação segue elevada e sinaliza necessidade de mais ação do Fed appeared first on InfoMoney .
+- 12-09 20:25 | moneytimes | 6 | selic_copom, fed  
+  [Warsh diz ter relação ‘muito boa’ com Trump, após nova alta de juros](https://www.moneytimes.com.br/warsh-diz-ter-relacao-muito-boa-com-trump-mas-reforca-independencia-do-fed-apos-nova-alta-de-juros-jcav/)
+  O presidente do Federal Reserve (Fed), Kevin Warsh, afirmou nesta quarta-feira (9) que mantém uma relação “muito boa” com o presidente dos Estados Unidos, Donald Trump, mas reforçou a independência do banco central na condução da política monetária. As declarações foram feitas durante coletiva de im
+- 12-09 20:23 | infomoney | 9 | selic_copom, cambio, fed, bolsa_eua  
+  [Fed surpreende Wall Street com sinalização de até três altas de juros em 2027](https://www.infomoney.com.br/mercados/fed-surpreende-wall-street-com-sinalizacao-de-ate-tres-altas-de-juros-em-2027/)
+  Executivo da JPMorgan Asset Management afirma que investidores estavam errados sobre a trajetória da política monetária; bolsas caem e dólar sobe após decisão The post Fed surpreende Wall Street com sinalização de até três altas de juros em 2027 appeared first on InfoMoney .
+- 12-09 20:17 | infomoney | 8 | selic_copom, cambio, fed  
+  [Dólar hoje cai e fecha abaixo dos R$ 5,70 após decisão do Fed e à espera do Copom](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-09122026/)
+  As atenções se concentram nas mensagens do Federal Reserve e do Copom sobre os próximos passos da política monetária em 2027 The post Dólar hoje cai e fecha abaixo dos R$ 5,70 após decisão do Fed e à espera do Copom appeared first on InfoMoney .
+- 12-09 20:03 | infomoney | 7 | selic_copom, inflacao_br, fiscal_br  
+  [Boulos defende mudar meta de inflação e mandato múltiplo para o Banco Central](https://www.infomoney.com.br/politica/boulos-defende-mudar-meta-de-inflacao-e-mandato-multiplo-para-o-banco-central/)
+  Ministro classificou atual meta de 3% como 'inexequível' e atribuiu a pressões do mercado a apresentação de um novo pacote de ajuste fiscal pelo governo The post Boulos defende mudar meta de inflação e mandato múltiplo para o Banco Central appeared first on InfoMoney .
+- 12-09 20:03 | moneytimes | 8 | selic_copom, cambio, fed  
+  [Dólar cai a R$ 5,68 com novas sinalizações do Fed na última ‘Super Quarta’ do ano](https://www.moneytimes.com.br/dolar-9-12-26-lils/)
+  O dólar ‘segurou as pontas’ e devolveu parte dos ganhos da véspera nesta quarta-feira (9), dia marcado por decisões de política monetária no Brasil e nos Estados Unidos. No mercado à vista, a moeda encerrou cotada a R$ 5,6867, com queda de 0,66%. O recuo, porém, foi limitado pelo desempenho do dólar
+- 12-09 19:37 | marketwatch | 3 | fed  
+  [Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.](https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories)
+  The Fed hiked its benchmark interest rate for the second time in 2026, and signaled more rate increases for next year
+- 12-09 19:05 | moneytimes | 3 | eleicao  
+  [Fim da escala 6×1: Dino sinaliza novos desdobramentos no STF ‘nos próximos dias’](https://www.moneytimes.com.br/dino-emenda-que-pos-fim-a-escala-6x1-nao-levou-em-conta-diferentes-realidades-economicas/)
+  O ministro Flávio Dino, do Supremo Tribunal Federal (STF), disse que o debate sobre o fim da escala 6×1 deve ser retomado “nos próximos dias”. Segundo o magistrado, o prazo para autoridades enviarem informações termina na sexta-feira, 11, e depois ele tem dois caminhos: submeter o caso ao plenário o
+- 12-09 19:05 | cointelegraph | 5 | fed, macro_eua  
+  [Fed raises rates by 25 basis points, projects further hikes in 2027](https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.
+- 12-09 19:05 | moneytimes | 3 | fed  
+  [Fed sobe juros nos EUA para 4% a 4,25% e sinaliza mais altas para 2027](https://www.moneytimes.com.br/fed-sobe-juros-nos-eua-para-4-a-435-jcav/)
+  O Comitê Federal de Mercado Aberto (Fomc, na sigla em inglês) subiu, nesta quarta-feira (9), os juros de referência dos Estados Unidos (EUA), para o intervalo entre 4% e 4,25% ao ano. A decisão foi unânime. Esta era a aposta majoritária para a reunião de dezembro, com 94,9% dos agentes do mercado pr
+- 12-09 19:02 | moneytimes | 5 | fed, metais  
+  [Ouro fecha em alta à espera de sinalizações da trajetória futura dos juros do Fed](https://www.moneytimes.com.br/ouro-9-12-26-lils/)
+  O metal foi beneficiado pela busca por ativos considerados seguros
+- 12-09 19:00 | fed | 6 | fed  
+  [Federal Reserve issues FOMC statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
+  Federal Reserve issues FOMC statement
+- 12-09 19:00 | fed | 6 | fed  
+  [Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm)
+  Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
+- 12-09 18:30 | marketwatch | 2 | metais  
+  [Private equity in your 401(k)? Trump says yes. Warren Buffett said no.](https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories)
+  Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.
+- 12-09 16:27 | cointelegraph | 7 | fed, btc, cripto_mercado  
+  [Bitcoin reclaims $50K as markets await Fed rate decision](https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.
+- 12-09 14:16 | cointelegraph | 4 | btc, cripto_mercado  
+  [Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines](https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.
+- 12-09 13:30 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin’s race to PQAI: Will it upgrade in time?](https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  ‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.
+- 12-09 11:05 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin’s realized price fell for a month before crash to $40.8K](https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.
+- 12-09 10:51 | cointelegraph | 6 | fmi_risco, altcoins_carteira, cripto_mercado  
+  [Hyperliquid weekly fees hit record $39M as HYPE price falls](https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.
+- 12-09 08:20 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows](https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.
 - 12-08 23:52 | infomoney | 5 | fiscal_br, eleicao  
   [Oposição diz que vai propor mudanças no pacote fiscal de Lula por meio de emendas](https://www.infomoney.com.br/politica/oposicao-diz-que-vai-propor-mudancas-no-pacote-fiscal-de-lula-por-meio-de-emendas/)
   Rogério Marinho pede prazo de ao menos 48 horas para análise das medidas e defende contribuição equilibrada dos três Poderes para o ajuste das contas públicas The post Oposição diz que vai propor mudanças no pacote fiscal de Lula por meio de emendas appeared first on InfoMoney .
@@ -157,24 +226,3 @@ Atualizado em 2026-12-09 05:43 UTC. 59 itens. Formato: data UTC | fonte | score 
 - 12-07 21:08 | infomoney | 2 | fiscal_br  
   [Taxas dos DIs viram para o positivo com reação ruim do mercado ao pacote fiscal](https://www.infomoney.com.br/mercados/taxas-dos-dis-viram-para-o-positivo-com-reacao-ruim-do-mercado-ao-pacote-fiscal/)
   Impacto total das medidas, conforme ‌estimativa do governo, é próximo de R$ 400 bilhões até 2030. The post Taxas dos DIs viram para o positivo com reação ruim do mercado ao pacote fiscal appeared first on InfoMoney .
-- 12-07 20:21 | moneytimes | 2 | fiscal_br  
-  [BBDC4, ITUB4, BBSA3, BPAC11: bancos aprofundam perdas com mais impostos pelo caminho; entenda](https://www.moneytimes.com.br/bbdc4-itub4-bbsa3-bpac11-bancos-aprofundam-perdas-com-mais-impostos-pelo-caminho-entenda/)
-  Os bancos aceleraram as perdas após o governo confirmar o pacote fiscal que prevê, entre outros pontos, o aumento das alíquotas de impostos pago. Por volta das 17h, o Itaú (ITUB4) tinha queda de 2,28%, a R$ 39,90, Bradesco (BBDC4) 2,93%, a R$ 13,92, Banco do Brasil (BBSA3) 1,57%, a R$ 15,09, e BTG P
-- 12-07 17:17 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse](https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.
-- 12-07 11:38 | cointelegraph | 6 | btc, cripto_mercado, cripto_regulacao  
-  [Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M](https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.
-- 12-07 10:36 | cointelegraph | 4 | btc, cripto_mercado  
-  [BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week](https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin recovered toward $50,000 after Sunday’s weekly close as the debate around crypto quantum attack resistance continued.
-- 12-07 08:40 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare](https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.
-- 12-07 08:00 | infomoney | 3 | bolsa_eua, ia_semis  
-  [IA volta a assustar Wall Street: as ações internacionais mais indicadas para dezembro](https://www.infomoney.com.br/onde-investir/ia-volta-a-assustar-wall-street-as-acoes-internacionais-mais-indicadas-para-dezembro/)
-  Big techs seguem no topo das recomendações, mas Coca-Cola e JPMorgan ganham espaço em carteiras que ficaram mais defensivas diante da volatilidade do setor The post IA volta a assustar Wall Street: as ações internacionais mais indicadas para dezembro appeared first on InfoMoney .
-- 12-07 07:22 | moneytimes | 3 | eleicao  
-  [Meloni e Le Pen buscam refazer laços enquanto direita europeia mira ganhos eleitorais](https://www.moneytimes.com.br/meloni-e-le-pen-buscam-refazer-lacos-enquanto-direita-europeia-mira-ganhos-eleitorais-fets/)
-  A líder da extrema direita francesa, Marine Le Pen, e a primeira-ministra italiana, Giorgia Meloni, se encontraram em Roma neste domingo (6), após anos de relações tensas, enquanto ambas se preparam para as eleições do próximo ano, que podem redefinir o equilíbrio político da Europa. Le Pen, que lid

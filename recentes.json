@@ -1,5 +1,330 @@
 [
  {
+  "id": "9a32a28e8a1a",
+  "data": "2026-12-09T20:56:29+00:00",
+  "fonte": "infomoney",
+  "titulo": "Taxas dos DIs fecham em baixa após Fed subir juros e antes de decisão do Copom",
+  "resumo": "Taxas se firmaram no território negativo já durante a manhã, com os investidores à espera das decisões sobre juros nos Estados Unidos The post Taxas dos DIs fecham em baixa após Fed subir juros e antes de decisão do Copom appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-baixa-apos-fed-subir-juros-e-antes-de-decisao-do-copom/",
+  "temas": [
+   "selic_copom",
+   "fed"
+  ],
+  "score": 6,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "8dd975070126",
+  "data": "2026-12-09T20:45:01+00:00",
+  "fonte": "infomoney",
+  "titulo": "Fed sobe juros nos EUA e sinaliza mais aperto em 2027, limitando corte da Selic",
+  "resumo": "Alta para a faixa de 4% a 4,25% ao ano estava precificada, mas a revisão das projeções do banco central americano altera o cenário para o câmbio, a Selic e o crédito em 2027 The post Fed sobe juros nos EUA e sinaliza mais aperto em 2027, limitando corte da Selic appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/economia/juros-nos-eua-fed-sobe-taxa-preve-novas-altas-2027/",
+  "temas": [
+   "selic_copom",
+   "cambio",
+   "fed"
+  ],
+  "score": 8,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "361680ba03af",
+  "data": "2026-12-09T20:33:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Micron’s stock is bouncing back from a bruising selloff",
+  "resumo": "The market “is barely giving credit” to long-term supply agreements that cushion the memory-chip maker against price volatility, an analyst says.",
+  "link": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories",
+  "temas": [
+   "ia_semis",
+   "cripto_mercado"
+  ],
+  "score": 3,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "5c48233ab70e",
+  "data": "2026-12-09T20:30:45+00:00",
+  "fonte": "infomoney",
+  "titulo": "Warsh diz que inflação segue elevada e sinaliza necessidade de mais ação do Fed",
+  "resumo": "O chairman também destacou que a valorização do dólar observada desde a alta dos juros promovida pelo Fed em setembro ajudou a exercer pressão baixista sobre a inflação The post Warsh diz que inflação segue elevada e sinaliza necessidade de mais ação do Fed appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/warsh-diz-que-inflacao-segue-elevada-e-sinaliza-necessidade-de-mais-acao-do-fed/",
+  "temas": [
+   "inflacao_br",
+   "cambio",
+   "fed"
+  ],
+  "score": 7,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "908e8dcf9ef2",
+  "data": "2026-12-09T20:25:44+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Warsh diz ter relação ‘muito boa’ com Trump, após nova alta de juros",
+  "resumo": "O presidente do Federal Reserve (Fed), Kevin Warsh, afirmou nesta quarta-feira (9) que mantém uma relação “muito boa” com o presidente dos Estados Unidos, Donald Trump, mas reforçou a independência do banco central na condução da política monetária. As declarações foram feitas durante coletiva de im",
+  "link": "https://www.moneytimes.com.br/warsh-diz-ter-relacao-muito-boa-com-trump-mas-reforca-independencia-do-fed-apos-nova-alta-de-juros-jcav/",
+  "temas": [
+   "selic_copom",
+   "fed"
+  ],
+  "score": 6,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "1fa161b214e2",
+  "data": "2026-12-09T20:23:52+00:00",
+  "fonte": "infomoney",
+  "titulo": "Fed surpreende Wall Street com sinalização de até três altas de juros em 2027",
+  "resumo": "Executivo da JPMorgan Asset Management afirma que investidores estavam errados sobre a trajetória da política monetária; bolsas caem e dólar sobe após decisão The post Fed surpreende Wall Street com sinalização de até três altas de juros em 2027 appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/fed-surpreende-wall-street-com-sinalizacao-de-ate-tres-altas-de-juros-em-2027/",
+  "temas": [
+   "selic_copom",
+   "cambio",
+   "fed",
+   "bolsa_eua"
+  ],
+  "score": 9,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "64b3c5ab2549",
+  "data": "2026-12-09T20:17:48+00:00",
+  "fonte": "infomoney",
+  "titulo": "Dólar hoje cai e fecha abaixo dos R$ 5,70 após decisão do Fed e à espera do Copom",
+  "resumo": "As atenções se concentram nas mensagens do Federal Reserve e do Copom sobre os próximos passos da política monetária em 2027 The post Dólar hoje cai e fecha abaixo dos R$ 5,70 após decisão do Fed e à espera do Copom appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-09122026/",
+  "temas": [
+   "selic_copom",
+   "cambio",
+   "fed"
+  ],
+  "score": 8,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "2335f2c11a15",
+  "data": "2026-12-09T20:03:49+00:00",
+  "fonte": "infomoney",
+  "titulo": "Boulos defende mudar meta de inflação e mandato múltiplo para o Banco Central",
+  "resumo": "Ministro classificou atual meta de 3% como 'inexequível' e atribuiu a pressões do mercado a apresentação de um novo pacote de ajuste fiscal pelo governo The post Boulos defende mudar meta de inflação e mandato múltiplo para o Banco Central appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/boulos-defende-mudar-meta-de-inflacao-e-mandato-multiplo-para-o-banco-central/",
+  "temas": [
+   "selic_copom",
+   "inflacao_br",
+   "fiscal_br"
+  ],
+  "score": 7,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "d48e555494df",
+  "data": "2026-12-09T20:03:43+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Dólar cai a R$ 5,68 com novas sinalizações do Fed na última ‘Super Quarta’ do ano",
+  "resumo": "O dólar ‘segurou as pontas’ e devolveu parte dos ganhos da véspera nesta quarta-feira (9), dia marcado por decisões de política monetária no Brasil e nos Estados Unidos. No mercado à vista, a moeda encerrou cotada a R$ 5,6867, com queda de 0,66%. O recuo, porém, foi limitado pelo desempenho do dólar",
+  "link": "https://www.moneytimes.com.br/dolar-9-12-26-lils/",
+  "temas": [
+   "selic_copom",
+   "cambio",
+   "fed"
+  ],
+  "score": 8,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "e65ff62049df",
+  "data": "2026-12-09T19:37:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
+  "resumo": "The Fed hiked its benchmark interest rate for the second time in 2026, and signaled more rate increases for next year",
+  "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+  "temas": [
+   "fed"
+  ],
+  "score": 3,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "a480626a8fef",
+  "data": "2026-12-09T19:05:57+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Fim da escala 6×1: Dino sinaliza novos desdobramentos no STF ‘nos próximos dias’",
+  "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), disse que o debate sobre o fim da escala 6×1 deve ser retomado “nos próximos dias”. Segundo o magistrado, o prazo para autoridades enviarem informações termina na sexta-feira, 11, e depois ele tem dois caminhos: submeter o caso ao plenário o",
+  "link": "https://www.moneytimes.com.br/dino-emenda-que-pos-fim-a-escala-6x1-nao-levou-em-conta-diferentes-realidades-economicas/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "90e2f2f70b00",
+  "data": "2026-12-09T19:05:45+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Fed raises rates by 25 basis points, projects further hikes in 2027",
+  "resumo": "The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.",
+  "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "fed",
+   "macro_eua"
+  ],
+  "score": 5,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "4c33392bee9c",
+  "data": "2026-12-09T19:05:03+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Fed sobe juros nos EUA para 4% a 4,25% e sinaliza mais altas para 2027",
+  "resumo": "O Comitê Federal de Mercado Aberto (Fomc, na sigla em inglês) subiu, nesta quarta-feira (9), os juros de referência dos Estados Unidos (EUA), para o intervalo entre 4% e 4,25% ao ano. A decisão foi unânime. Esta era a aposta majoritária para a reunião de dezembro, com 94,9% dos agentes do mercado pr",
+  "link": "https://www.moneytimes.com.br/fed-sobe-juros-nos-eua-para-4-a-435-jcav/",
+  "temas": [
+   "fed"
+  ],
+  "score": 3,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "843ecaecd313",
+  "data": "2026-12-09T19:02:00+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Ouro fecha em alta à espera de sinalizações da trajetória futura dos juros do Fed",
+  "resumo": "O metal foi beneficiado pela busca por ativos considerados seguros",
+  "link": "https://www.moneytimes.com.br/ouro-9-12-26-lils/",
+  "temas": [
+   "fed",
+   "metais"
+  ],
+  "score": 5,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "7d236629684d",
+  "data": "2026-12-09T19:00:00+00:00",
+  "fonte": "fed",
+  "titulo": "Federal Reserve issues FOMC statement",
+  "resumo": "Federal Reserve issues FOMC statement",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "temas": [
+   "fed"
+  ],
+  "score": 6,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "df5e436ca74d",
+  "data": "2026-12-09T19:00:00+00:00",
+  "fonte": "fed",
+  "titulo": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+  "resumo": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+  "temas": [
+   "fed"
+  ],
+  "score": 6,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "7af519f3b539",
+  "data": "2026-12-09T18:30:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+  "resumo": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.",
+  "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+  "temas": [
+   "metais"
+  ],
+  "score": 2,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "693c6f477826",
+  "data": "2026-12-09T16:27:50+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin reclaims $50K as markets await Fed rate decision",
+  "resumo": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
+  "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "fed",
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 7,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "5ccd86f49d0e",
+  "data": "2026-12-09T14:16:46+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+  "resumo": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.",
+  "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "55978d0696c3",
+  "data": "2026-12-09T13:30:00+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+  "resumo": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.",
+  "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "f45200928519",
+  "data": "2026-12-09T11:05:16+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+  "resumo": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.",
+  "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "bb65f7620681",
+  "data": "2026-12-09T10:51:03+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+  "resumo": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.",
+  "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "fmi_risco",
+   "altcoins_carteira",
+   "cripto_mercado"
+  ],
+  "score": 6,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
+  "id": "8f6b477dd738",
+  "data": "2026-12-09T08:20:00+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+  "resumo": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.",
+  "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-09T20:56:44+00:00"
+ },
+ {
   "id": "c22424a9ca0c",
   "data": "2026-12-08T23:52:53+00:00",
   "fonte": "infomoney",
@@ -710,102 +1035,5 @@
   ],
   "score": 2,
   "coletado": "2026-12-07T21:52:54+00:00"
- },
- {
-  "id": "ab4c2570c608",
-  "data": "2026-12-07T20:21:45+00:00",
-  "fonte": "moneytimes",
-  "titulo": "BBDC4, ITUB4, BBSA3, BPAC11: bancos aprofundam perdas com mais impostos pelo caminho; entenda",
-  "resumo": "Os bancos aceleraram as perdas após o governo confirmar o pacote fiscal que prevê, entre outros pontos, o aumento das alíquotas de impostos pago. Por volta das 17h, o Itaú (ITUB4) tinha queda de 2,28%, a R$ 39,90, Bradesco (BBDC4) 2,93%, a R$ 13,92, Banco do Brasil (BBSA3) 1,57%, a R$ 15,09, e BTG P",
-  "link": "https://www.moneytimes.com.br/bbdc4-itub4-bbsa3-bpac11-bancos-aprofundam-perdas-com-mais-impostos-pelo-caminho-entenda/",
-  "temas": [
-   "fiscal_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-07T21:52:54+00:00"
- },
- {
-  "id": "2499c6541e9c",
-  "data": "2026-12-07T17:17:35+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-  "resumo": "Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.",
-  "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-07T21:52:54+00:00"
- },
- {
-  "id": "2cf3b811c9d7",
-  "data": "2026-12-07T11:38:28+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
-  "resumo": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.",
-  "link": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado",
-   "cripto_regulacao"
-  ],
-  "score": 6,
-  "coletado": "2026-12-07T21:52:54+00:00"
- },
- {
-  "id": "d5dfaba2219e",
-  "data": "2026-12-07T10:36:57+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
-  "resumo": "Bitcoin recovered toward $50,000 after Sunday’s weekly close as the debate around crypto quantum attack resistance continued.",
-  "link": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-07T21:52:54+00:00"
- },
- {
-  "id": "2288cbd02e94",
-  "data": "2026-12-07T08:40:22+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-  "resumo": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
-  "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-07T21:52:54+00:00"
- },
- {
-  "id": "aae28ddbf1d6",
-  "data": "2026-12-07T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "IA volta a assustar Wall Street: as ações internacionais mais indicadas para dezembro",
-  "resumo": "Big techs seguem no topo das recomendações, mas Coca-Cola e JPMorgan ganham espaço em carteiras que ficaram mais defensivas diante da volatilidade do setor The post IA volta a assustar Wall Street: as ações internacionais mais indicadas para dezembro appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/onde-investir/ia-volta-a-assustar-wall-street-as-acoes-internacionais-mais-indicadas-para-dezembro/",
-  "temas": [
-   "bolsa_eua",
-   "ia_semis"
-  ],
-  "score": 3,
-  "coletado": "2026-12-07T08:08:09+00:00"
- },
- {
-  "id": "9efc30ba8dc3",
-  "data": "2026-12-07T07:22:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Meloni e Le Pen buscam refazer laços enquanto direita europeia mira ganhos eleitorais",
-  "resumo": "A líder da extrema direita francesa, Marine Le Pen, e a primeira-ministra italiana, Giorgia Meloni, se encontraram em Roma neste domingo (6), após anos de relações tensas, enquanto ambas se preparam para as eleições do próximo ano, que podem redefinir o equilíbrio político da Europa. Le Pen, que lid",
-  "link": "https://www.moneytimes.com.br/meloni-e-le-pen-buscam-refazer-lacos-enquanto-direita-europeia-mira-ganhos-eleitorais-fets/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-07T08:08:09+00:00"
  }
 ]
