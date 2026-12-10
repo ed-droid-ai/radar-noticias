@@ -1,6 +1,66 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-09 20:56 UTC. 75 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-10 09:36 UTC. 73 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-10 09:28 | marketwatch | 2 | ia_semis  
+  [Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client](https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories)
+  Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.
+- 12-10 09:18 | infomoney | 8 | selic_copom, inflacao_br, fed  
+  [Mercados repercutem Copom e Fed e acompanham inflação nos EUA nesta quinta](https://www.infomoney.com.br/mercados/mercados-repercutem-copom-fed-inflacao-eua-101222026/)
+  InfoMoney reúne as principais informações que devem movimentar os mercados nesta quinta-feira (10) The post Mercados repercutem Copom e Fed e acompanham inflação nos EUA nesta quinta appeared first on InfoMoney .
+- 12-10 09:05 | moneytimes | 5 | fed, ia_semis  
+  [Bolsas da Ásia fecham majoritariamente em alta, impulsionadas por ações de IA](https://www.moneytimes.com.br/bolsas-da-asia-fecham-majoritariamente-em-alta-impulsionadas-por-acoes-de-ia-fets/)
+  As bolsas asiáticas fecharam majoritariamente em alta nesta quinta-feira (10), com investidores assimilando a alta de juros pelo Federal Reserve (Fed) e ações ligadas à inteligência artificial em valorização. O índice japonês Nikkei 225 subiu 0,77%, para 59.814,04 pontos. As ações do SoftBank Group,
+- 12-10 09:00 | infomoney | 5 | selic_copom, inflacao_br  
+  [Após Copom manter Selic, desafio na renda fixa é dosar riscos, dizem XP e Monte Bravo](https://www.infomoney.com.br/onde-investir/apos-copom-manter-selic-desafio-na-renda-fixa-e-dosar-riscos-dizem-xp-e-monte-bravo/)
+  Especialistas veem títulos atrelados à inflação como peça central nos portfólios e recomendam seletividade no crédito privado The post Após Copom manter Selic, desafio na renda fixa é dosar riscos, dizem XP e Monte Bravo appeared first on InfoMoney .
+- 12-10 09:00 | infomoney | 2 | ia_semis  
+  [JPMorgan: IA reforça tendência de alta dos investimentos brasileiros em software](https://www.infomoney.com.br/business/jp-morgan-ia-reforca-tendencia-de-aumento-dos-investimentos-brasileiros-em-software/)
+  Participação de softwares e serviços de informação nos investimentos avançou na última década, enquanto as importações de bens tecnológicos cresceram e as exportações recuaram The post JPMorgan: IA reforça tendência de alta dos investimentos brasileiros em software appeared first on InfoMoney .
+- 12-10 08:52 | infomoney | 9 | selic_copom, inflacao_br, fed, bolsa_eua  
+  [Dow Jones Futuro cai após Fed indicar novas altas de juros em 2027](https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-apos-fed-indicar-novas-altas-de-juros-em-2027/)
+  Investidores repercutem a perspectiva de uma política monetária mais restritiva e aguardam dados de inflação que podem influenciar os próximos passos do banco central americano The post Dow Jones Futuro cai após Fed indicar novas altas de juros em 2027 appeared first on InfoMoney .
+- 12-10 08:27 | moneytimes | 3 | selic_copom  
+  [Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic](https://www.moneytimes.com.br/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic-fets/)
+  Entidades do setor produtivo e centrais sindicais criticaram a decisão do Comitê de Política Monetária (Copom) do Banco Central de manter a taxa básica de juros (Selic) em 13,75% ao ano. Para representantes da indústria, da construção civil e do mercado imobiliário, a medida prolonga um cenário rest
+- 12-10 08:11 | moneytimes | 4 | fiscal_br, ia_semis  
+  [Câmara aprova projeto de pacote fiscal do governo; texto segue para o Senado](https://www.moneytimes.com.br/camara-aprova-projeto-de-pacote-fiscal-do-governo-texto-segue-para-o-senado-fets/)
+  O plenário da Câmara dos Deputados aprovou na noite desta quarta-feira (9) o projeto de lei que institui parte do novo pacote fiscal apresentado pelo governo federal. A proposta prevê medidas de arrecadação que incluem a tributação das grandes plataformas digitais, as chamadas big techs, e o aumento
+- 12-10 08:00 | infomoney | 10 | selic_copom, cambio, bolsa_br, fed  
+  [Fed sobe juros, Copom mantém Selic: como Ibovespa e dólar podem reagir após decisões?](https://www.infomoney.com.br/mercados/fed-sobe-juros-copom-mantem-selic-como-ibovespa-e-dolar-podem-reagir-apos-decisoes/)
+  Embora as decisões não tenham surpreendido, a combinação de juros elevados nas duas economias pode limitar o apetite por risco e dificultar uma recuperação mais consistente dos ativos brasileiros The post Fed sobe juros, Copom mantém Selic: como Ibovespa e dólar podem reagir após decisões? appeared 
+- 12-10 08:00 | infomoney | 4 | fiscal_br, cripto_regulacao  
+  [Reforma tributária: incorporadoras pedem mais 90 dias para adaptação à CBS](https://www.infomoney.com.br/minhas-financas/reforma-tributaria-incorporadoras-pedem-mais-90-dias-para-adaptacao-a-cbs/)
+  Sistemas ainda não estão preparados para calcular os novos tributos, segundo a Abrainc, que volta a se reunir com a Receita Federal nesta quinta-feira (10) The post Reforma tributária: incorporadoras pedem mais 90 dias para adaptação à CBS appeared first on InfoMoney .
+- 12-10 08:00 | infomoney | 2 | fiscal_br  
+  [Minha Casa, Minha Vida: Abrainc discute nova faixa para imóveis de até R$ 1,4 milhão](https://www.infomoney.com.br/business/minha-casa-minha-vida-abrainc-discute-nova-faixa-para-imoveis-de-ate-r-14-milhao/)
+  Entidade avalia utilização de recursos do Fundo Social do Pré-Sal para ampliar crédito à classe média sem comprometer orçamento do FGTS The post Minha Casa, Minha Vida: Abrainc discute nova faixa para imóveis de até R$ 1,4 milhão appeared first on InfoMoney .
+- 12-10 08:00 | infomoney | 2 | fiscal_br  
+  [Reforma tributária e alta renda: como impostos afetam empresas e investidores em 2027](https://www.infomoney.com.br/onde-investir/onde-investir-2027-reforma-tributaria-alta-renda-sucessao/)
+  Quarta noite do Onde Investir InfoMoney 2027 trata dos efeitos da reforma tributária e de como a alta renda deve planejar investimentos e herança, com profissionais do Bichara Advogados, Mattos Filho e XP The post Reforma tributária e alta renda: como impostos afetam empresas e investidores em 2027 
+- 12-10 07:56 | moneytimes | 5 | eleicao, cripto_regulacao  
+  [Senado aprova regulamentação de streaming e cria cota e tributação para o setor; texto segue para sanção de Lula](https://www.moneytimes.com.br/senado-aprova-regulamentacao-de-streaming-e-cria-cota-e-tributacao-para-o-setor-texto-segue-para-sancao-de-lula-fets/)
+  O plenário do Senado aprovou nesta quarta-feira (9) um projeto de lei que regulamenta os serviços de streaming no Brasil , institui uma tributação para esse tipo de serviço e ainda prevê que essas empresas tenham que adotar uma cota progressiva de conteúdo brasileiro em suas plataformas. O texto, qu
+- 12-10 07:39 | moneytimes | 3 | cambio, commodities  
+  [Petróleo tem pouca variação com crescimento da oferta exercendo pressão de baixa](https://www.moneytimes.com.br/petroleo-tem-pouca-variacao-com-crescimento-da-oferta-exercendo-pressao-de-baixa-fets/)
+  Os preços do petróleo permaneceram praticamente estáveis nesta quinta-feira (10), em meio à persistente pressão de baixa provocada pelo crescimento da oferta e pelo fortalecimento do dólar, embora as tensões no Oriente Médio tenham estabelecido um piso para as cotações. Os contratos futuros do petró
+- 12-10 01:05 | marketwatch | 2 | ia_semis  
+  [Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q](https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories)
+  Nvidia was able to get the much-anticipated filing out by its extended deadline.
+- 12-09 23:24 | marketwatch | 4 | btc, cripto_mercado  
+  [Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’](https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories)
+  Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.
+- 12-09 22:52 | marketwatch | 2 | ia_semis  
+  [Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on](https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories)
+  The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.
+- 12-09 22:27 | marketwatch | 6 | fed, macro_eua, bolsa_eua  
+  [The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.](https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories)
+  The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.
+- 12-09 22:23 | cointelegraph | 10 | fed, macro_eua, commodities, btc, cripto_mercado  
+  [Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief](https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses.
+- 12-09 21:19 | cointelegraph | 4 | treasuries, bolsa_eua, cripto_mercado  
+  [Cypherpunk moves to shore up share price with reverse stock split](https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The Zcash treasury and mining company’s shares have fallen 41% over the past month, nearing Nasdaq’s $1 minimum bid price requirement.
 - 12-09 20:56 | infomoney | 6 | selic_copom, fed  
   [Taxas dos DIs fecham em baixa após Fed subir juros e antes de decisão do Copom](https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-baixa-apos-fed-subir-juros-e-antes-de-decisao-do-copom/)
   Taxas se firmaram no território negativo já durante a manhã, com os investidores à espera das decisões sobre juros nos Estados Unidos The post Taxas dos DIs fecham em baixa após Fed subir juros e antes de decisão do Copom appeared first on InfoMoney .
@@ -160,69 +220,3 @@ Atualizado em 2026-12-09 20:56 UTC. 75 itens. Formato: data UTC | fonte | score 
 - 12-08 12:33 | cointelegraph | 5 | eth, cripto_regulacao  
   [Qivalis begins euro stablecoin rollout on Ethereum with select partners](https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.
-- 12-08 08:31 | cointelegraph | 4 | btc, cripto_mercado  
-  [Fidelity’s $340M haul drags Bitcoin ETFs out of slump](https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.
-- 12-08 07:43 | cointelegraph | 6 | ia_semis, btc, cripto_mercado  
-  [Ionic Digital sells remaining Bitcoin for $175M to fund data center push](https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.
-- 12-08 07:33 | moneytimes | 3 | eleicao  
-  [Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa](https://www.moneytimes.com.br/fim-das-bets-tem-apoio-de-67-dos-brasileiros-aponta-pesquisa-fets/)
-  Há mais de dois meses, as casas de apostas online, as bets, foram proibidas no Brasil com a publicação de uma medida provisória (MP) assinada pelo presidente Luiz Inácio Lula da Silva. A medida tem o apoio de 67% dos brasileiros. Entre as mulheres, esse número sobe para 72%. Os dados são da pesquisa
-- 12-08 07:12 | moneytimes | 3 | selic_copom  
-  [Pix bate recorde e supera 330 milhões de transações em um dia](https://www.moneytimes.com.br/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia-fets/)
-  Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (4). Pela primeira vez, a modalidade superou a marca de 330 milhões de transações em 24 horas. Somente no último dia 4, foram feitas 330,5 milhões de transferências via Pix para usuários fina
-- 12-08 05:57 | cointelegraph | 4 | btc, cripto_mercado  
-  [Can Bitcoin ETFs meet redemptions during a quantum upgrade?](https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.
-- 12-08 00:57 | cointelegraph | 6 | treasuries, eth, cripto_mercado  
-  [Tornado Cash bleeds $44M after Ethereum’s cryptography warning](https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.
-- 12-07 22:49 | infomoney | 2 | fiscal_br  
-  [Juro alto é “anticorpo” contra irresponsabilidade fiscal, diz Gustavo Franco](https://www.infomoney.com.br/economia/gustavo-franco-juro-alto-anticorpo-irresponsabilidade-fiscal/)
-  Ao InfoMoney, ex-presidente do BC defende que governo deve provar que é possível unir equilíbrio das contas públicas e combate à pobreza, e faz críticas após anúncio de novo pacote fiscal The post Juro alto é “anticorpo” contra irresponsabilidade fiscal, diz Gustavo Franco appeared first on InfoMone
-- 12-07 22:17 | infomoney | 2 | fiscal_br  
-  [Pacote fiscal sozinho não estabiliza a dívida, diz Guilherme Mello, do Planejamento](https://www.infomoney.com.br/politica/pacote-fiscal-sozinho-nao-estabiliza-a-divida-diz-guilherme-mello-do-planejamento/)
-  A proposta de emenda à Constituição (PEC) limita a 1,8% ao ano o crescimento real das despesas, sempre que a dívida bruta subir em relação ao PIB The post Pacote fiscal sozinho não estabiliza a dívida, diz Guilherme Mello, do Planejamento appeared first on InfoMoney .
-- 12-07 21:51 | marketwatch | 3 | btc  
-  [Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?](https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories)
-  The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.
-- 12-07 21:38 | infomoney | 5 | fiscal_br, eleicao  
-  [Trabuco: não houve vetos de Lula a nenhuma medida, presidente fez expansão do debate](https://www.infomoney.com.br/politica/trabuco-nao-houve-vetos-de-lula-a-nenhuma-medida-presidente-fez-expansao-do-debate/)
-  Governo anunciou nesta segunda-feira (7) uma nova PEC para o ajuste fiscal a partir de 2027 The post Trabuco: não houve vetos de Lula a nenhuma medida, presidente fez expansão do debate appeared first on InfoMoney .
-- 12-07 21:37 | infomoney | 2 | fiscal_br  
-  [Itaú, Bradesco, BB: ações de bancos caem com proposta para elevar CSLL para 25%](https://www.infomoney.com.br/mercados/itau-bradesco-bb-acoes-de-bancos-caem-com-proposta-para-elevar-csll-para-25/)
-  Embora a medida tenha potencial de aumentar a arrecadação e ajudar a compor o pacote fiscal em discussão, pode atingir a lucratividade, os dividendos e as avaliações das instituições financeiras The post Itaú, Bradesco, BB: ações de bancos caem com proposta para elevar CSLL para 25% appeared first o
-- 12-07 21:35 | moneytimes | 6 | fiscal_br, cambio, bolsa_br  
-  [Ibovespa completa 5º pregão negativo com tombo de bancos após novo pacote fiscal; dólar cai a R$ 5,69](https://www.moneytimes.com.br/ibovespa-7-12-26-lils/)
-  Nesta segunda-feira (7), os investidores locais aumentaram o prêmio de risco com o anúncio do segundo pacote de medidas fiscais e o Ibovespa (IBOV) completou a quinta sessão consecutiva de perdas. O principal índice da bolsa brasileira terminou as negociações com queda de 0,83%, aos 168.866,78 ponto
-- 12-07 21:33 | infomoney | 2 | fiscal_br  
-  [Gustavo Franco: um dos “pais” do Real traça o panorama para 2027 AO VIVO; assista](https://www.infomoney.com.br/onde-investir/onde-investir-2027-economia-selic-inflacao/)
-  Primeira noite do evento gratuito do InfoMoney discute o cenário econômico e político do país no início do novo mandato, incluindo o novo pacote fiscal, com Guilherme Mello, Gustavo Franco, Jeferson Bittencourt e Caio Megale The post Gustavo Franco: um dos “pais” do Real traça o panorama para 2027 A
-- 12-07 21:28 | infomoney | 2 | cripto_regulacao  
-  [Governo propõe divulgação obrigatória de salários de agentes dos três Poderes](https://www.infomoney.com.br/politica/governo-propoe-divulgacao-obrigatoria-de-salarios-de-agentes-dos-tres-poderes/)
-  Medida busca dar transparência aos pagamentos acima do teto constitucional enquanto regulamentação dos supersalários deve ser tratada em outro projeto The post Governo propõe divulgação obrigatória de salários de agentes dos três Poderes appeared first on InfoMoney .
-- 12-07 21:25 | infomoney | 3 | bolsa_eua, ia_semis  
-  [Wall Street fecha em queda conforme aumentam preocupações com crescimento da IA](https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-recuam-com-preocupacoes-sobre-crescimento-da-ia/)
-  As ações da gigante de veículos elétricos caíam 11,2% depois que a empresa e a SpaceX falharam em chegar a um acordo sobre os termos The post Wall Street fecha em queda conforme aumentam preocupações com crescimento da IA appeared first on InfoMoney .
-- 12-07 21:23 | infomoney | 4 | fiscal_br, bolsa_br  
-  [Ibovespa: após subir 1%, por que índice fechou em queda com anúncio do pacote fiscal?](https://www.infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal/)
-  O governo apresentou nesta segunda-feira um novo conjunto de medidas fiscais, com iniciativas de contenção de despesas e de elevação de receitas, que terão impacto adicional de cerca de R$100 bilhões nas contas públicas no próximo ano The post Ibovespa: após subir 1%, por que índice fechou em queda 
-- 12-07 21:21 | cointelegraph | 7 | fed, btc, cripto_mercado  
-  [Bitcoin regains ground as investors weigh quantum risks, Fed decision](https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.
-- 12-07 21:20 | marketwatch | 3 | metais, cripto_mercado  
-  [Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’](https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories)
-  “Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.
-- 12-07 21:17 | moneytimes | 3 | eleicao  
-  [Stuhlberger aumenta posição em ações brasileiras com Trabuco na Fazenda: ‘perspectivas menos negativas’](https://www.moneytimes.com.br/luis-stuhlberger-aumenta-posicao-em-acoes-brasileiras-com-trabuco-na-fazenda-mlim/)
-  Para Luis Stuhlberger, CEO e CIO da Verde Asset, e gestor do Fundo Verde, o presidente Lula surpreendeu a todos com a indicação de Luiz Carlos Trabuco à Fazenda e conseguiu melhorar significativamente a visão dos agentes financeiros sobre os próximos quatro anos do governo petista. Em carta divulgad
-- 12-07 21:11 | marketwatch | 3 | ia_semis, cripto_mercado  
-  [Nvidia’s stock drops as 10-Q delay raises fresh questions for investors](https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories)
-  Analysts will be looking out for additional risk factors and financial disclosures on Wednesday, which is the extended deadline for Nvidia’s quarterly filing.
-- 12-07 21:08 | moneytimes | 4 | bolsa_eua, ia_semis, cripto_mercado  
-  [Nvidia e Tesla despencam e deixam Wall Street no vermelho](https://www.moneytimes.com.br/wall-street-7-12-26-lils/)
-  Wall Street encerrou o pregão desta segunda-feira (7) em forte queda com a pressão vendedora sobre o seto de tecnologia. Confira o fechamento dos índices: O que mexe com Wall Street hoje? A liquidação das ações do setor de tecnologia manteve Wall Street sob pressão. Desta vez, o gatilho foi o anúnci
-- 12-07 21:08 | infomoney | 2 | fiscal_br  
-  [Taxas dos DIs viram para o positivo com reação ruim do mercado ao pacote fiscal](https://www.infomoney.com.br/mercados/taxas-dos-dis-viram-para-o-positivo-com-reacao-ruim-do-mercado-ao-pacote-fiscal/)
-  Impacto total das medidas, conforme ‌estimativa do governo, é próximo de R$ 400 bilhões até 2030. The post Taxas dos DIs viram para o positivo com reação ruim do mercado ao pacote fiscal appeared first on InfoMoney .
