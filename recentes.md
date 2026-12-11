@@ -1,6 +1,63 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-11 03:26 UTC. 65 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-11 20:51 UTC. 62 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-11 20:49 | infomoney | 3 | eleicao  
+  [Lula convida líder do MDB para articulação política e deputado petista para Secom](https://www.infomoney.com.br/politica/lula-convida-lider-do-mdb-para-articulacao-politica-e-deputado-petista-para-secom/)
+  Presidente se reuniu separadamente com os dois parlamentares no Palácio da Alvorada The post Lula convida líder do MDB para articulação política e deputado petista para Secom appeared first on InfoMoney .
+- 12-11 20:31 | marketwatch | 2 | ia_semis  
+  [Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?](https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories)
+  Commerce Secretary Howard Lutnick also faces pressure and is due to appear on Capitol Hill next week.
+- 12-11 20:30 | infomoney | 4 | inflacao_br, treasuries  
+  [Taxas dos DIs caem sob influência do exterior em dia de IPCA e IBC-Br](https://www.infomoney.com.br/mercados/taxas-dos-dis-caem-sob-influencia-do-exterior-em-dia-de-ipca-e-ibc-br/)
+  Recuo das taxas no Brasil esteve em sintonia com a baixa dos rendimentos dos Treasuries no exterior The post Taxas dos DIs caem sob influência do exterior em dia de IPCA e IBC-Br appeared first on InfoMoney .
+- 12-11 20:28 | moneytimes | 2 | fiscal_br  
+  [Governo confirma novo salário mínimo de 2027; confira valor](https://www.moneytimes.com.br/governo-confirma-novo-salario-minimo-de-2027-confira-valor-lils/)
+  O Ministério do Planejamento e Orçamento (MPO) confirmou que o salário mínimo será de R$ 1.743 a partir de 1º de janeiro de 2027. O novo piso nacional foi definido após a divulgação do Índice Nacional de Preços ao Consumidor (INPC) de novembro pelo Instituto Brasileiro de Geografia e Estatística (IB
+- 12-11 20:24 | moneytimes | 2 | cambio  
+  [Dólar fecha em queda de 0,54% com alívio externo; na semana, moeda americana subiu](https://www.moneytimes.com.br/dolar-fecha-em-queda-de-054-e-recua-para-r-57506-com-alivio-externo-davs/)
+  O dólar à vista encerrou a sessão desta sexta-feira (11) em queda de 0,54%, cotado a R$ 5,7506. O recuo da moeda norte-americana frente ao real acompanhou a desvalorização global da divisa. “O dólar caiu de modo geral, e o real só acompanhou”, disse Emerson Junior, head de câmbio e contas internacio
+- 12-11 20:18 | infomoney | 2 | cambio  
+  [Dólar hoje cai a R$ 5,75, seguindo queda no exterior; na semana, alta é de 0,74%](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/)
+  Dólar subiu quase 2% e se aproximou dos R$ 5,80 na sessão passada The post Dólar hoje cai a R$ 5,75, seguindo queda no exterior; na semana, alta é de 0,74% appeared first on InfoMoney .
+- 12-11 20:13 | moneytimes | 2 | cripto_regulacao  
+  [CVM rejeita proposta de acordo da Seara em processo sobre manipulação de preços do milho](https://www.moneytimes.com.br/cvm-rejeita-proposta-de-acordo-da-seara-em-processo-sobre-manipulacao-de-precos-do-milho/)
+  O Colegiado da Comissão de Valores Mobiliários (CVM) rejeitou a proposta de acordo apresentada pela Seara Alimentos e por Jefferson Fernandes Araújo Cardoso, emissor das ordens, para encerrar processo administrativo sancionador que apura possível manipulação de preços em contratos futuros de milho c
+- 12-11 19:59 | cointelegraph | 7 | btc, custodia_propria  
+  [Ledger finds 7 more apps affected by private key vulnerability](https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.
+- 12-11 19:45 | infomoney | 6 | inflacao_br, fiscal_br, bolsa_br  
+  [Brasil sob pressão: pacote fiscal frustra, juros seguem altos e Bolsa perde força](https://www.infomoney.com.br/mercados/brasil-sob-pressao-pacote-fiscal-frustra-juros-seguem-altos-e-bolsa-perde-forca/)
+  Ibovespa acumula perdas na semana em meio à desconfiança com ajuste fiscal, enquanto inflação resistente e atividade econômica fraca complicam cenário para 2027; BofA, JPMorgan e Ashmore alertam para riscos, mas ainda enxergam oportunidades nos ativos brasileiros The post Brasil sob pressão: pacote 
+- 12-11 19:41 | moneytimes | 2 | bolsa_eua, cripto_mercado  
+  [Banco do Brasil (BBSA3): S&P tesoura perfil de crédito e vê 2027 mais difícil](https://www.moneytimes.com.br/banco-do-brasil-bbsa3-sp-tesoura-perfil-de-credito-e-ve-2027-mais-dificil/)
+  Depois de analistas de mercado cortarem o preço-alvo do Banco do Brasil (BBAS3), chegou a vez das agências de rating recalcularem a rota para o perfil de crédito da estatal. No caso, a S&P, que rebaixou o perfil de crédito do banco em dois níveis, de BBB para BB+. A classificação de crédito, por out
+- 12-11 19:32 | moneytimes | 8 | selic_copom, fed, metais  
+  [Ouro fecha em leve queda de 0,06% com perspectiva de política monetária mais restritiva nos EUA](https://www.moneytimes.com.br/ouro-fecha-em-leve-queda-de-006-com-perspectiva-de-politica-monetaria-mais-restritiva-nos-eua-davs/)
+  O metal precioso recuou desde o início da sessão desta sexta-feira (11) em meio à expectativa de novas altas dos juros nos EUA
+- 12-11 18:45 | moneytimes | 2 | bolsa_br  
+  [Volume de Cédulas de Produto Rural cresce 90% na B3 em 2026 e se aproxima do mercado de CRAs](https://www.moneytimes.com.br/volume-de-cpr-cedulas-de-produto-rural-cresce-90-na-b3-em-2026-e-se-aproxima-do-mercado-de-cras-mlim/)
+  As Cédulas de Produto Rural (CPRs) distribuídas por meio de ofertas públicas ganharam tração em 2026 e começam a disputar espaço com os tradicionais Certificados de Recebíveis do Agronegócio (CRAs). Dados da B3 mostram que as emissões públicas de CPRs alcançaram R$ 11,4 bilhões neste ano, alta de 90
+- 12-11 18:15 | marketwatch | 2 | commodities, cripto_mercado  
+  [Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war](https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories)
+  Brent and West Texas Intermediate crude prices are poised for their biggest one-day percentage drops since early November.
+- 12-11 18:01 | marketwatch | 5 | fed, macro_eua  
+  [What made the Fed change its tune on inflation — and start talking tough about raising rates](https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories)
+  Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.
+- 12-11 17:49 | marketwatch | 3 | fed  
+  [Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.](https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories)
+  As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish.
+- 12-11 17:43 | cointelegraph | 5 | commodities, btc, cripto_mercado  
+  [Bitcoin eyes $45K as oil tumbles, tech stocks rebound](https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.
+- 12-11 16:00 | fed | 6 | fed  
+  [Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm)
+  Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank
+- 12-11 11:52 | cointelegraph | 7 | btc, custodia_propria  
+  [Ledger says Bitcoin Taproot flaw was patched in November](https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.
+- 12-11 07:58 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin extends losses as AI financing fears hit Asian stocks](https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.
 - 12-11 02:33 | infomoney | 5 | fiscal_br, eleicao  
   [Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo Lula](https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/)
   Segundo turno da votação ocorrerá na sexta-feira (11) The post Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo Lula appeared first on InfoMoney .
@@ -130,69 +187,3 @@ Atualizado em 2026-12-11 03:26 UTC. 65 itens. Formato: data UTC | fonte | score 
 - 12-09 20:56 | infomoney | 6 | selic_copom, fed  
   [Taxas dos DIs fecham em baixa após Fed subir juros e antes de decisão do Copom](https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-baixa-apos-fed-subir-juros-e-antes-de-decisao-do-copom/)
   Taxas se firmaram no território negativo já durante a manhã, com os investidores à espera das decisões sobre juros nos Estados Unidos The post Taxas dos DIs fecham em baixa após Fed subir juros e antes de decisão do Copom appeared first on InfoMoney .
-- 12-09 20:45 | infomoney | 8 | selic_copom, cambio, fed  
-  [Fed sobe juros nos EUA e sinaliza mais aperto em 2027, limitando corte da Selic](https://www.infomoney.com.br/economia/juros-nos-eua-fed-sobe-taxa-preve-novas-altas-2027/)
-  Alta para a faixa de 4% a 4,25% ao ano estava precificada, mas a revisão das projeções do banco central americano altera o cenário para o câmbio, a Selic e o crédito em 2027 The post Fed sobe juros nos EUA e sinaliza mais aperto em 2027, limitando corte da Selic appeared first on InfoMoney .
-- 12-09 20:33 | marketwatch | 3 | ia_semis, cripto_mercado  
-  [Micron’s stock is bouncing back from a bruising selloff](https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories)
-  The market “is barely giving credit” to long-term supply agreements that cushion the memory-chip maker against price volatility, an analyst says.
-- 12-09 20:30 | infomoney | 7 | inflacao_br, cambio, fed  
-  [Warsh diz que inflação segue elevada e sinaliza necessidade de mais ação do Fed](https://www.infomoney.com.br/mercados/warsh-diz-que-inflacao-segue-elevada-e-sinaliza-necessidade-de-mais-acao-do-fed/)
-  O chairman também destacou que a valorização do dólar observada desde a alta dos juros promovida pelo Fed em setembro ajudou a exercer pressão baixista sobre a inflação The post Warsh diz que inflação segue elevada e sinaliza necessidade de mais ação do Fed appeared first on InfoMoney .
-- 12-09 20:25 | moneytimes | 6 | selic_copom, fed  
-  [Warsh diz ter relação ‘muito boa’ com Trump, após nova alta de juros](https://www.moneytimes.com.br/warsh-diz-ter-relacao-muito-boa-com-trump-mas-reforca-independencia-do-fed-apos-nova-alta-de-juros-jcav/)
-  O presidente do Federal Reserve (Fed), Kevin Warsh, afirmou nesta quarta-feira (9) que mantém uma relação “muito boa” com o presidente dos Estados Unidos, Donald Trump, mas reforçou a independência do banco central na condução da política monetária. As declarações foram feitas durante coletiva de im
-- 12-09 20:23 | infomoney | 9 | selic_copom, cambio, fed, bolsa_eua  
-  [Fed surpreende Wall Street com sinalização de até três altas de juros em 2027](https://www.infomoney.com.br/mercados/fed-surpreende-wall-street-com-sinalizacao-de-ate-tres-altas-de-juros-em-2027/)
-  Executivo da JPMorgan Asset Management afirma que investidores estavam errados sobre a trajetória da política monetária; bolsas caem e dólar sobe após decisão The post Fed surpreende Wall Street com sinalização de até três altas de juros em 2027 appeared first on InfoMoney .
-- 12-09 20:17 | infomoney | 8 | selic_copom, cambio, fed  
-  [Dólar hoje cai e fecha abaixo dos R$ 5,70 após decisão do Fed e à espera do Copom](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-09122026/)
-  As atenções se concentram nas mensagens do Federal Reserve e do Copom sobre os próximos passos da política monetária em 2027 The post Dólar hoje cai e fecha abaixo dos R$ 5,70 após decisão do Fed e à espera do Copom appeared first on InfoMoney .
-- 12-09 20:03 | infomoney | 7 | selic_copom, inflacao_br, fiscal_br  
-  [Boulos defende mudar meta de inflação e mandato múltiplo para o Banco Central](https://www.infomoney.com.br/politica/boulos-defende-mudar-meta-de-inflacao-e-mandato-multiplo-para-o-banco-central/)
-  Ministro classificou atual meta de 3% como 'inexequível' e atribuiu a pressões do mercado a apresentação de um novo pacote de ajuste fiscal pelo governo The post Boulos defende mudar meta de inflação e mandato múltiplo para o Banco Central appeared first on InfoMoney .
-- 12-09 20:03 | moneytimes | 8 | selic_copom, cambio, fed  
-  [Dólar cai a R$ 5,68 com novas sinalizações do Fed na última ‘Super Quarta’ do ano](https://www.moneytimes.com.br/dolar-9-12-26-lils/)
-  O dólar ‘segurou as pontas’ e devolveu parte dos ganhos da véspera nesta quarta-feira (9), dia marcado por decisões de política monetária no Brasil e nos Estados Unidos. No mercado à vista, a moeda encerrou cotada a R$ 5,6867, com queda de 0,66%. O recuo, porém, foi limitado pelo desempenho do dólar
-- 12-09 19:37 | marketwatch | 3 | fed  
-  [Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.](https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories)
-  The Fed hiked its benchmark interest rate for the second time in 2026, and signaled more rate increases for next year
-- 12-09 19:05 | moneytimes | 3 | eleicao  
-  [Fim da escala 6×1: Dino sinaliza novos desdobramentos no STF ‘nos próximos dias’](https://www.moneytimes.com.br/dino-emenda-que-pos-fim-a-escala-6x1-nao-levou-em-conta-diferentes-realidades-economicas/)
-  O ministro Flávio Dino, do Supremo Tribunal Federal (STF), disse que o debate sobre o fim da escala 6×1 deve ser retomado “nos próximos dias”. Segundo o magistrado, o prazo para autoridades enviarem informações termina na sexta-feira, 11, e depois ele tem dois caminhos: submeter o caso ao plenário o
-- 12-09 19:05 | cointelegraph | 5 | fed, macro_eua  
-  [Fed raises rates by 25 basis points, projects further hikes in 2027](https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.
-- 12-09 19:05 | moneytimes | 3 | fed  
-  [Fed sobe juros nos EUA para 4% a 4,25% e sinaliza mais altas para 2027](https://www.moneytimes.com.br/fed-sobe-juros-nos-eua-para-4-a-435-jcav/)
-  O Comitê Federal de Mercado Aberto (Fomc, na sigla em inglês) subiu, nesta quarta-feira (9), os juros de referência dos Estados Unidos (EUA), para o intervalo entre 4% e 4,25% ao ano. A decisão foi unânime. Esta era a aposta majoritária para a reunião de dezembro, com 94,9% dos agentes do mercado pr
-- 12-09 19:02 | moneytimes | 5 | fed, metais  
-  [Ouro fecha em alta à espera de sinalizações da trajetória futura dos juros do Fed](https://www.moneytimes.com.br/ouro-9-12-26-lils/)
-  O metal foi beneficiado pela busca por ativos considerados seguros
-- 12-09 19:00 | fed | 6 | fed  
-  [Federal Reserve issues FOMC statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
-  Federal Reserve issues FOMC statement
-- 12-09 19:00 | fed | 6 | fed  
-  [Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm)
-  Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
-- 12-09 18:30 | marketwatch | 2 | metais  
-  [Private equity in your 401(k)? Trump says yes. Warren Buffett said no.](https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories)
-  Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.
-- 12-09 16:27 | cointelegraph | 7 | fed, btc, cripto_mercado  
-  [Bitcoin reclaims $50K as markets await Fed rate decision](https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.
-- 12-09 14:16 | cointelegraph | 4 | btc, cripto_mercado  
-  [Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines](https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.
-- 12-09 13:30 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin’s race to PQAI: Will it upgrade in time?](https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  ‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.
-- 12-09 11:05 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin’s realized price fell for a month before crash to $40.8K](https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.
-- 12-09 10:51 | cointelegraph | 6 | fmi_risco, altcoins_carteira, cripto_mercado  
-  [Hyperliquid weekly fees hit record $39M as HYPE price falls](https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.
-- 12-09 08:20 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows](https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.
