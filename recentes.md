@@ -1,6 +1,39 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-11 20:51 UTC. 62 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-12 11:04 UTC. 52 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-12 10:00 | infomoney | 7 | selic_copom, fiscal_br, ia_semis  
+  [Manutenção da Selic, pacote fiscal e IA; veja os destaques da semana](https://www.infomoney.com.br/onde-investir/manutencao-da-selic-pacote-fiscal-e-ia-veja-os-destaques-da-semana/)
+  Renda fixa lidera foco com juros altos até 2028, enquanto o avanço da IA acelera a corrida pela criptografia pós-quântica The post Manutenção da Selic, pacote fiscal e IA; veja os destaques da semana appeared first on InfoMoney .
+- 12-12 10:00 | infomoney | 5 | cambio, fundos_br  
+  [Genoa vê Bolsa e dólar sob pressão em 2027 e mantém aposta em juros](https://www.infomoney.com.br/onde-investir/genoa-ve-bolsa-e-dolar-sob-pressao-em-2027-e-mantem-aposta-em-juros/)
+  O cenário conômico brasileiro deve atravessar um período desafiador em 2027, segundo André Raduan, gestor da Genoa Capital The post Genoa vê Bolsa e dólar sob pressão em 2027 e mantém aposta em juros appeared first on InfoMoney .
+- 12-12 09:13 | cointelegraph | 4 | btc, cripto_mercado  
+  [Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report](https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.
+- 12-12 09:00 | infomoney | 2 | ia_semis  
+  [Das máquinas de escrever à IA: como a Selbetti se reinventou e mira R$ 1 bilhão](https://www.infomoney.com.br/business/das-maquinas-de-escrever-a-ia-como-a-selbetti-se-reinventou-e-mira-r-1-bilhao/)
+  Criada como revendedora da Olivetti em Joinville, a Selbetti transformou copiadoras em serviços e ampliou o negócio com software e aquisições; agora mira faturar R$ 1 bilhão em 2027 The post Das máquinas de escrever à IA: como a Selbetti se reinventou e mira R$ 1 bilhão appeared first on InfoMoney .
+- 12-12 08:25 | moneytimes | 3 | eleicao  
+  [Lula vai anunciar novos ministros ainda hoje? Veja quem já foi confirmado e os nomes cotados](https://www.moneytimes.com.br/lula-vai-anunciar-novos-ministros-ainda-hoje-veja-quem-ja-foi-confirmado-e-os-nomes-cotados-davs/)
+  No quarto mandato de Lula, o principal desafio será a articulação política com um Congresso Nacional mais conservador do que o anterior
+- 12-12 08:00 | infomoney | 2 | ia_semis  
+  [A tragédia pessoal que levou Dario Amodei a apostar na IA para curar doenças](https://www.infomoney.com.br/business/global/a-tragedia-pessoal-que-levou-dario-amodei-a-apostar-na-ia-para-curar-doencas/)
+  Após perder o pai para uma doença hoje curável em 95% dos casos e superar um câncer, CEO da Anthropic acredita que a inteligência artificial pode acelerar décadas de avanços médicos The post A tragédia pessoal que levou Dario Amodei a apostar na IA para curar doenças appeared first on InfoMoney .
+- 12-11 22:33 | marketwatch | 3 | bolsa_eua, ia_semis  
+  [19 stocks that were up at least 5% as the S&P 500 sank this week](https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories)
+  Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.
+- 12-11 22:27 | marketwatch | 4 | fiscal_br, ia_semis  
+  [Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.](https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories)
+  The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.
+- 12-11 22:03 | moneytimes | 2 | bolsa_eua, commodities  
+  [Dow Jones cai, enquanto S&P 500 e Nasdaq sobem; entenda o que mexeu com a bolsa de NY hoje](https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-sem-direcao-unica-com-queda-do-petroleo-e-alivio-no-setor-de-tecnologia-dav/)
+  As bolsas de Nova York fecharam sem sinal único nesta sexta-feira (11), em uma tentativa de recuperar as perdas da véspera. No entanto, a forte queda nos preços do petróleo pressionou o índice Dow Jones, que fechou em queda de 0,31%, aos 48.993,88 pontos. Já o S&P 500 avançou 0,28%, aos 7.066,17 pon
+- 12-11 21:46 | moneytimes | 4 | fiscal_br, bolsa_br  
+  [Ibovespa cai 0,24% com aprovação do pacote fiscal na Câmara e queda da Petrobras; perda é maior na semana](https://www.moneytimes.com.br/ibovespa-cai-x-com-aprovacao-do-pacote-fiscal-na-camara-e-queda-da-petrobras-davs/)
+  O Ibovespa (IBOV) até tentou voltar para o campo positivo na sessão desta sexta-feira (11), mas finalizou o dia no vermelho. O principal índice da bolsa brasileira terminou as negociações com queda de 0,24%, aos 165.174,38 pontos, pressionado pela aprovação do pacote de ajuste fiscal na Câmara, embo
+- 12-11 21:41 | marketwatch | 6 | fed, treasuries, cripto_mercado  
+  [The 10-year Treasury yield is falling fast in December as investors flip between relief and fear](https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories)
+  The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked
 - 12-11 20:49 | infomoney | 3 | eleicao  
   [Lula convida líder do MDB para articulação política e deputado petista para Secom](https://www.infomoney.com.br/politica/lula-convida-lider-do-mdb-para-articulacao-politica-e-deputado-petista-para-secom/)
   Presidente se reuniu separadamente com os dois parlamentares no Palácio da Alvorada The post Lula convida líder do MDB para articulação política e deputado petista para Secom appeared first on InfoMoney .
@@ -124,66 +157,3 @@ Atualizado em 2026-12-11 20:51 UTC. 62 itens. Formato: data UTC | fonte | score 
 - 12-10 11:34 | cointelegraph | 7 | fed, btc, cripto_mercado  
   [Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures](https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.
-- 12-10 09:28 | marketwatch | 2 | ia_semis  
-  [Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client](https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories)
-  Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.
-- 12-10 09:18 | infomoney | 8 | selic_copom, inflacao_br, fed  
-  [Mercados repercutem Copom e Fed e acompanham inflação nos EUA nesta quinta](https://www.infomoney.com.br/mercados/mercados-repercutem-copom-fed-inflacao-eua-101222026/)
-  InfoMoney reúne as principais informações que devem movimentar os mercados nesta quinta-feira (10) The post Mercados repercutem Copom e Fed e acompanham inflação nos EUA nesta quinta appeared first on InfoMoney .
-- 12-10 09:05 | moneytimes | 5 | fed, ia_semis  
-  [Bolsas da Ásia fecham majoritariamente em alta, impulsionadas por ações de IA](https://www.moneytimes.com.br/bolsas-da-asia-fecham-majoritariamente-em-alta-impulsionadas-por-acoes-de-ia-fets/)
-  As bolsas asiáticas fecharam majoritariamente em alta nesta quinta-feira (10), com investidores assimilando a alta de juros pelo Federal Reserve (Fed) e ações ligadas à inteligência artificial em valorização. O índice japonês Nikkei 225 subiu 0,77%, para 59.814,04 pontos. As ações do SoftBank Group,
-- 12-10 09:00 | infomoney | 5 | selic_copom, inflacao_br  
-  [Após Copom manter Selic, desafio na renda fixa é dosar riscos, dizem XP e Monte Bravo](https://www.infomoney.com.br/onde-investir/apos-copom-manter-selic-desafio-na-renda-fixa-e-dosar-riscos-dizem-xp-e-monte-bravo/)
-  Especialistas veem títulos atrelados à inflação como peça central nos portfólios e recomendam seletividade no crédito privado The post Após Copom manter Selic, desafio na renda fixa é dosar riscos, dizem XP e Monte Bravo appeared first on InfoMoney .
-- 12-10 09:00 | infomoney | 2 | ia_semis  
-  [JPMorgan: IA reforça tendência de alta dos investimentos brasileiros em software](https://www.infomoney.com.br/business/jp-morgan-ia-reforca-tendencia-de-aumento-dos-investimentos-brasileiros-em-software/)
-  Participação de softwares e serviços de informação nos investimentos avançou na última década, enquanto as importações de bens tecnológicos cresceram e as exportações recuaram The post JPMorgan: IA reforça tendência de alta dos investimentos brasileiros em software appeared first on InfoMoney .
-- 12-10 08:52 | infomoney | 9 | selic_copom, inflacao_br, fed, bolsa_eua  
-  [Dow Jones Futuro cai após Fed indicar novas altas de juros em 2027](https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-apos-fed-indicar-novas-altas-de-juros-em-2027/)
-  Investidores repercutem a perspectiva de uma política monetária mais restritiva e aguardam dados de inflação que podem influenciar os próximos passos do banco central americano The post Dow Jones Futuro cai após Fed indicar novas altas de juros em 2027 appeared first on InfoMoney .
-- 12-10 08:27 | moneytimes | 3 | selic_copom  
-  [Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic](https://www.moneytimes.com.br/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic-fets/)
-  Entidades do setor produtivo e centrais sindicais criticaram a decisão do Comitê de Política Monetária (Copom) do Banco Central de manter a taxa básica de juros (Selic) em 13,75% ao ano. Para representantes da indústria, da construção civil e do mercado imobiliário, a medida prolonga um cenário rest
-- 12-10 08:11 | moneytimes | 4 | fiscal_br, ia_semis  
-  [Câmara aprova projeto de pacote fiscal do governo; texto segue para o Senado](https://www.moneytimes.com.br/camara-aprova-projeto-de-pacote-fiscal-do-governo-texto-segue-para-o-senado-fets/)
-  O plenário da Câmara dos Deputados aprovou na noite desta quarta-feira (9) o projeto de lei que institui parte do novo pacote fiscal apresentado pelo governo federal. A proposta prevê medidas de arrecadação que incluem a tributação das grandes plataformas digitais, as chamadas big techs, e o aumento
-- 12-10 08:00 | infomoney | 10 | selic_copom, cambio, bolsa_br, fed  
-  [Fed sobe juros, Copom mantém Selic: como Ibovespa e dólar podem reagir após decisões?](https://www.infomoney.com.br/mercados/fed-sobe-juros-copom-mantem-selic-como-ibovespa-e-dolar-podem-reagir-apos-decisoes/)
-  Embora as decisões não tenham surpreendido, a combinação de juros elevados nas duas economias pode limitar o apetite por risco e dificultar uma recuperação mais consistente dos ativos brasileiros The post Fed sobe juros, Copom mantém Selic: como Ibovespa e dólar podem reagir após decisões? appeared 
-- 12-10 08:00 | infomoney | 4 | fiscal_br, cripto_regulacao  
-  [Reforma tributária: incorporadoras pedem mais 90 dias para adaptação à CBS](https://www.infomoney.com.br/minhas-financas/reforma-tributaria-incorporadoras-pedem-mais-90-dias-para-adaptacao-a-cbs/)
-  Sistemas ainda não estão preparados para calcular os novos tributos, segundo a Abrainc, que volta a se reunir com a Receita Federal nesta quinta-feira (10) The post Reforma tributária: incorporadoras pedem mais 90 dias para adaptação à CBS appeared first on InfoMoney .
-- 12-10 08:00 | infomoney | 2 | fiscal_br  
-  [Minha Casa, Minha Vida: Abrainc discute nova faixa para imóveis de até R$ 1,4 milhão](https://www.infomoney.com.br/business/minha-casa-minha-vida-abrainc-discute-nova-faixa-para-imoveis-de-ate-r-14-milhao/)
-  Entidade avalia utilização de recursos do Fundo Social do Pré-Sal para ampliar crédito à classe média sem comprometer orçamento do FGTS The post Minha Casa, Minha Vida: Abrainc discute nova faixa para imóveis de até R$ 1,4 milhão appeared first on InfoMoney .
-- 12-10 08:00 | infomoney | 2 | fiscal_br  
-  [Reforma tributária e alta renda: como impostos afetam empresas e investidores em 2027](https://www.infomoney.com.br/onde-investir/onde-investir-2027-reforma-tributaria-alta-renda-sucessao/)
-  Quarta noite do Onde Investir InfoMoney 2027 trata dos efeitos da reforma tributária e de como a alta renda deve planejar investimentos e herança, com profissionais do Bichara Advogados, Mattos Filho e XP The post Reforma tributária e alta renda: como impostos afetam empresas e investidores em 2027 
-- 12-10 07:56 | moneytimes | 5 | eleicao, cripto_regulacao  
-  [Senado aprova regulamentação de streaming e cria cota e tributação para o setor; texto segue para sanção de Lula](https://www.moneytimes.com.br/senado-aprova-regulamentacao-de-streaming-e-cria-cota-e-tributacao-para-o-setor-texto-segue-para-sancao-de-lula-fets/)
-  O plenário do Senado aprovou nesta quarta-feira (9) um projeto de lei que regulamenta os serviços de streaming no Brasil , institui uma tributação para esse tipo de serviço e ainda prevê que essas empresas tenham que adotar uma cota progressiva de conteúdo brasileiro em suas plataformas. O texto, qu
-- 12-10 07:39 | moneytimes | 3 | cambio, commodities  
-  [Petróleo tem pouca variação com crescimento da oferta exercendo pressão de baixa](https://www.moneytimes.com.br/petroleo-tem-pouca-variacao-com-crescimento-da-oferta-exercendo-pressao-de-baixa-fets/)
-  Os preços do petróleo permaneceram praticamente estáveis nesta quinta-feira (10), em meio à persistente pressão de baixa provocada pelo crescimento da oferta e pelo fortalecimento do dólar, embora as tensões no Oriente Médio tenham estabelecido um piso para as cotações. Os contratos futuros do petró
-- 12-10 01:05 | marketwatch | 2 | ia_semis  
-  [Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q](https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories)
-  Nvidia was able to get the much-anticipated filing out by its extended deadline.
-- 12-09 23:24 | marketwatch | 4 | btc, cripto_mercado  
-  [Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’](https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories)
-  Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.
-- 12-09 22:52 | marketwatch | 2 | ia_semis  
-  [Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on](https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories)
-  The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.
-- 12-09 22:27 | marketwatch | 6 | fed, macro_eua, bolsa_eua  
-  [The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.](https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories)
-  The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control.
-- 12-09 22:23 | cointelegraph | 10 | fed, macro_eua, commodities, btc, cripto_mercado  
-  [Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief](https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses.
-- 12-09 21:19 | cointelegraph | 4 | treasuries, bolsa_eua, cripto_mercado  
-  [Cypherpunk moves to shore up share price with reverse stock split](https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The Zcash treasury and mining company’s shares have fallen 41% over the past month, nearing Nasdaq’s $1 minimum bid price requirement.
-- 12-09 20:56 | infomoney | 6 | selic_copom, fed  
-  [Taxas dos DIs fecham em baixa após Fed subir juros e antes de decisão do Copom](https://www.infomoney.com.br/mercados/taxas-dos-dis-fecham-em-baixa-apos-fed-subir-juros-e-antes-de-decisao-do-copom/)
-  Taxas se firmaram no território negativo já durante a manhã, com os investidores à espera das decisões sobre juros nos Estados Unidos The post Taxas dos DIs fecham em baixa após Fed subir juros e antes de decisão do Copom appeared first on InfoMoney .
