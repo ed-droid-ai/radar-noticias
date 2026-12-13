@@ -1,6 +1,45 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-13 02:53 UTC. 38 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-13 17:40 UTC. 48 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-13 15:48 | infomoney | 2 | ia_semis  
+  [Autor de 100 livros aponta 3 descobertas sobre a escrita que a IA não pode reproduzir](https://www.infomoney.com.br/business/global/autor-de-100-livros-aponta-3-descobertas-sobre-a-escrita-que-a-ia-nao-pode-reproduzi/)
+  Deepak Chopra diz que atenção, esforço e consciência dão sentido à escrita humana The post Autor de 100 livros aponta 3 descobertas sobre a escrita que a IA não pode reproduzir appeared first on InfoMoney .
+- 12-13 15:35 | infomoney | 3 | eleicao  
+  [Escala 5×2: AGU defende no STF regras editadas pelo governo e se opõe a adiamento](https://www.infomoney.com.br/politica/escala-5x2-agu-defende-no-stf-regras-editadas-pelo-governo-e-se-opoe-a-adiamento/)
+  Na sexta-feira, Procuradoria-Geral da República pediu adiamento da escala; presidente Lula defendeu que regras entrem em vigor no dia 16 The post Escala 5×2: AGU defende no STF regras editadas pelo governo e se opõe a adiamento appeared first on InfoMoney .
+- 12-13 15:20 | infomoney | 3 | eleicao  
+  [Lula embarca para reunião do G20 e volta a defender multilateralismo](https://www.infomoney.com.br/politica/lula-embarca-para-reuniao-do-g20-e-volta-a-defender-multilateralismo/)
+  Em publicação nas redes sociais, presidente afirmou pretender defender a cooperação internacional The post Lula embarca para reunião do G20 e volta a defender multilateralismo appeared first on InfoMoney .
+- 12-13 15:00 | marketwatch | 3 | bolsa_eua, ia_semis  
+  [Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.](https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories)
+  Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.
+- 12-13 14:45 | moneytimes | 3 | selic_copom  
+  [Ata do Copom e nova rodada de decisões de juros pelo mundo movimentam a semana; confira a agenda](https://www.moneytimes.com.br/ata-do-copom-e-nova-rodada-de-decisoes-de-juros-pelo-mundo-movimentam-a-semana-confira-a-agenda-jcav/)
+  Após a última Super Quarta do ano, a agenda econômica da semana de 14 a 18 de dezembro segue concentrada na política monetária. No Brasil, o destaque é a divulgação da ata do Comitê de Política Monetária (Copom), na terça-feira (15), que detalhará a decisão de manter a Selic em 13,75% ao ano. Na qui
+- 12-13 14:28 | moneytimes | 3 | eleicao  
+  [Lula viaja aos EUA com agenda de reuniões com China, México e Canadá; encontro com Trump está no radar](https://www.moneytimes.com.br/lula-viaja-aos-eua-com-agenda-de-reunioes-com-china-mexico-e-canada-encontro-com-trump-esta-no-radar-igdl/)
+  O presidente Luiz Inácio Lula da Silva (PT) embarca neste domingo (13) para Miami, nos Estados Unidos, onde participa da cúpula do G20, marcada para segunda-feira (14) e terça-feira (15). A previsão é que o avião presidencial decole de Brasília nesta manhã, com retorno ao Brasil na madrugada de quar
+- 12-13 14:00 | marketwatch | 3 | fed  
+  [Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.](https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories)
+  Financial markets are flashing several warning signs about the U.S. economy’s resilience.
+- 12-13 13:00 | moneytimes | 2 | bolsa_br  
+  [Estratégia busca ‘turbinar’ dividendos de Petrobras (PETR4), Vale (VALE3), Itaú (ITUB4) e mais; conheça](https://www.moneytimes.com.br/estrategia-busca-turbinar-dividendos-de-petrobras-petr4-vale-vale3-itau-itub4-e-mais-conheca-lbrdbb120/)
+  Petrobras (PETR4), Vale (VALE3) e Itaú (ITUB4) são algumas das ações preferidas dos investidores focados em gerar renda extra com proventos. Isso não é à toa, afinal trata-se das empresas da B3 que mais distribuíram dividendos e juros sobre capital próprio (JCP) nos últimos 5 anos. A informação é de
+- 12-13 12:49 | moneytimes | 3 | btc  
+  [Bitcoin (BTC) segura os US$ 47 mil, mas ainda acumula perdas de 30% em um mês; veja preços hoje (13)](https://www.moneytimes.com.br/bitcoin-btc-segura-os-us-47-mil-mas-ainda-acumula-perdas-de-30-em-um-mes-veja-precos-hoje-13-igdl/)
+  O bitcoin (BTC) é negociado na casa dos US$ 47,6 mil na manhã deste domingo (13), com leve queda de 0,1% nas últimas 24 horas, conforme dados da plataforma Coingecko. Apesar do recuo diário, a maior criptomoeda do mundo acumula alta de 6,1% na semana. No entanto, ainda registra perdas próximas de 30
+- 12-13 12:07 | moneytimes | 7 | selic_copom, fed, bolsa_eua  
+  [Quanto o S&P 500 precisa ‘afundar’ para fazer o Fed mudar o rumo da política monetária](https://www.moneytimes.com.br/sp-500-teria-de-cair-mais-10-para-fed-considerar-mudanca-de-rumo-diz-pesquisador-igdl/)
+  O Federal Reserve (FED, o banco central dos Estados Unidos) provavelmente precisaria assistir a uma queda adicional de cerca de 10% do S&P 500 para considerar uma mudança significativa na condução da política monetária, avalia o pesquisador sênior da Brookings Institution e ex-economista-chefe do In
+- 12-13 11:33 | moneytimes | 3 | eleicao  
+  [Lula diz que quer um governo de coalizão e ‘o mais democrático possível’](https://www.moneytimes.com.br/lula-diz-que-quer-um-governo-de-coalizao-e-o-mais-democratico-possivel-igdl/)
+  O presidente Luiz Inácio Lula da Silva (PT) disse na noite de sábado (12), em Brasília, que está tentando estabelecer um governo de coalizão para seu quarto e último mandato e que governa até com quem “trabalhou contra” sua vitória eleitoral. Ele discursou na abertura da primeira edição do Natal do 
+- 12-13 11:00 | moneytimes | 3 | eleicao  
+  [‘Lulapalooza’: de Roger Waters a Zeca Pagodinho, Janja anuncia mais atrações da posse de Lula](https://www.moneytimes.com.br/lulapalooza-de-roger-waters-a-zeca-pagodinho-janja-anuncia-mais-atracoes-da-posse-de-lula-jcav/)
+  Do rock internacional ao pagode, passando pelo rap e pela MPB, a posse do presidente Luiz Inácio Lula da Silva (PT), em 5 de janeiro de 2027, terá uma programação musical que reúne diferentes gerações e estilos. A primeira-dama, Rosângela da Silva, a Janja, anunciou neste sábado (12) novos nomes que
+- 12-13 07:07 | cointelegraph | 4 | altcoins_carteira, cripto_mercado  
+  [Hylo offers 10% bounty to recover funds after $9.86M Solana exploit](https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.
 - 12-12 21:15 | infomoney | 3 | eleicao  
   [Michelle rebate cobrança de Flávio por apoio a Marinho e diz estar cuidando do marido](https://www.infomoney.com.br/politica/michelle-rebate-cobranca-de-flavio-por-apoio-a-marinho-e-diz-estar-cuidando-do-marido/)
   Senador questionou a lealdade da ex-primeira-dama a Bolsonaro em meio à disputa pela presidência do Senado e do agravamento da crise no PL The post Michelle rebate cobrança de Flávio por apoio a Marinho e diz estar cuidando do marido appeared first on InfoMoney .
@@ -106,12 +145,3 @@ Atualizado em 2026-12-13 02:53 UTC. 38 itens. Formato: data UTC | fonte | score 
 - 12-11 17:43 | cointelegraph | 5 | commodities, btc, cripto_mercado  
   [Bitcoin eyes $45K as oil tumbles, tech stocks rebound](https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.
-- 12-11 16:00 | fed | 6 | fed  
-  [Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm)
-  Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank
-- 12-11 11:52 | cointelegraph | 7 | btc, custodia_propria  
-  [Ledger says Bitcoin Taproot flaw was patched in November](https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.
-- 12-11 07:58 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin extends losses as AI financing fears hit Asian stocks](https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.
