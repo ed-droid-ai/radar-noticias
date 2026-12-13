@@ -1,6 +1,30 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-12 11:04 UTC. 52 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-13 02:53 UTC. 38 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-12 21:15 | infomoney | 3 | eleicao  
+  [Michelle rebate cobrança de Flávio por apoio a Marinho e diz estar cuidando do marido](https://www.infomoney.com.br/politica/michelle-rebate-cobranca-de-flavio-por-apoio-a-marinho-e-diz-estar-cuidando-do-marido/)
+  Senador questionou a lealdade da ex-primeira-dama a Bolsonaro em meio à disputa pela presidência do Senado e do agravamento da crise no PL The post Michelle rebate cobrança de Flávio por apoio a Marinho e diz estar cuidando do marido appeared first on InfoMoney .
+- 12-12 19:50 | marketwatch | 5 | fed, macro_eua  
+  [The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.](https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories)
+  Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.
+- 12-12 16:24 | moneytimes | 3 | eleicao  
+  [O mercado esperava ministros, recebeu Zeca Pagodinho e torcida pelo Palmeiras: o que Lula sinalizou na live](https://www.moneytimes.com.br/o-mercado-esperava-ministros-recebeu-zeca-pagodinho-e-torcida-pelo-palmeiras-o-que-lula-sinalizou-na-live-jcav/)
+  A imprensa brasileira passou parte do sábado (12) de olho na transmissão ao vivo do presidente Luiz Inácio Lula da Silva (PT) com o deputado federal André Janones. A expectativa, mencionada inclusive pelo próprio presidente, era pelo anúncio dos ministros que integrarão o próximo governo. O que se v
+- 12-12 16:10 | moneytimes | 3 | eleicao  
+  [Lula termina live sem anúncios de ministros; definição fica para a próxima semana](https://www.moneytimes.com.br/lula-termina-live-sem-anuncios-de-ministros-definicao-fica-para-a-proxima-semana-jcav/)
+  Quem acompanhou a transmissão ao vivo do presidente Luiz Inácio Lula da Silva (PT) com o deputado federal André Janones neste sábado (12) à espera do anúncio de novos ministros terá de esperar mais alguns dias. Desde o início da live, a expectativa em torno da divulgação dos nomes que integrarão o p
+- 12-12 15:28 | moneytimes | 3 | eleicao  
+  [‘Vamos parar de falar bobagem’: Lula rebate críticas de empresários ao fim da escala 6×1 e rejeita adiamento](https://www.moneytimes.com.br/vamos-parar-de-falar-bobagem-lula-rebate-criticas-de-empresarios-ao-fim-da-escala-6x1-e-rejeita-adiamento-jcav/)
+  O presidente Luiz Inácio Lula da Silva (PT) rebateu, neste sábado (12), as críticas de empresários ao fim da escala de trabalho 6×1 e descartou a necessidade de adiar a entrada em vigor das novas regras. Durante uma transmissão ao vivo com o deputado federal André Janones, Lula criticou a judicializ
+- 12-12 15:20 | moneytimes | 5 | fiscal_br, eleicao  
+  [Lula diz que ajuste fiscal é para ter ‘mais dinheiro sobrando’ e descarta mexer na Previdência](https://www.moneytimes.com.br/lula-diz-que-ajuste-fiscal-e-para-ter-mais-dinheiro-sobrando-e-descarta-mexer-nos-beneficios-da-previdencia-jcav/)
+  O presidente Luiz Inácio Lula da Silva (PT) defendeu, neste sábado (12), o pacote de ajuste fiscal e afirmou que as medidas têm como objetivo abrir espaço no Orçamento da União para ampliar os investimentos públicos. O petista, no entanto, voltou a descartar mudanças que comprometam os benefícios so
+- 12-12 14:13 | moneytimes | 4 | inflacao_br, fiscal_br  
+  [Comida mais barata, contas mais caras: o efeito colateral da reforma tributária em 2027 na inflação](https://www.moneytimes.com.br/comida-mais-barata-contas-mais-caras-o-efeito-colateral-da-reforma-tributaria-em-2027-na-inflacao-jcav/)
+  A reforma tributária pode se tornar mais um fator de pressão sobre a inflação brasileira em 2027. Em relatório divulgado recentemente, o Itaú BBA estima que a substituição do PIS/Cofins pela Contribuição sobre Bens e Serviços (CBS) deve acrescentar 0,55 ponto percentual ao Índice Nacional de Preços 
+- 12-12 13:24 | moneytimes | 3 | eleicao  
+  [Flávio Bolsonaro está isolado e família perde influência, diz Financial Times](https://www.moneytimes.com.br/flavio-bolsonaro-esta-isolado-e-familia-perde-influencia-diz-financial-times-jcav/)
+  O senador Flávio Bolsonaro enfrenta dificuldades para manter a influência da família sobre a direita brasileira enquanto permanece nos Estados Unidos, segundo análise publicada pelo jornal britânico Financial Times neste sábado, 12. Em artigo intitulado “A insuportável solidão de Flávio Bolsonaro”, 
 - 12-12 10:00 | infomoney | 7 | selic_copom, fiscal_br, ia_semis  
   [Manutenção da Selic, pacote fiscal e IA; veja os destaques da semana](https://www.infomoney.com.br/onde-investir/manutencao-da-selic-pacote-fiscal-e-ia-veja-os-destaques-da-semana/)
   Renda fixa lidera foco com juros altos até 2028, enquanto o avanço da IA acelera a corrida pela criptografia pós-quântica The post Manutenção da Selic, pacote fiscal e IA; veja os destaques da semana appeared first on InfoMoney .
@@ -91,69 +115,3 @@ Atualizado em 2026-12-12 11:04 UTC. 52 itens. Formato: data UTC | fonte | score 
 - 12-11 07:58 | cointelegraph | 4 | btc, cripto_mercado  
   [Bitcoin extends losses as AI financing fears hit Asian stocks](https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.
-- 12-11 02:33 | infomoney | 5 | fiscal_br, eleicao  
-  [Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo Lula](https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/)
-  Segundo turno da votação ocorrerá na sexta-feira (11) The post Câmara aprova em primeiro turno PEC do ajuste fiscal proposta pelo governo Lula appeared first on InfoMoney .
-- 12-11 00:55 | cointelegraph | 7 | btc, eth, cripto_mercado  
-  [Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading](https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.
-- 12-11 00:54 | infomoney | 2 | fiscal_br  
-  [Câmara discute PEC fiscal que pode levar a uma economia de cerca de R$ 70 bi em 2027](https://www.infomoney.com.br/politica/camara-discute-pec-fiscal-que-pode-levar-a-uma-economia-de-cerca-de-r-70-bi-em-2027/)
-  Texto previa economia de ao menos R$ 78.4 bilhões por ano, mas foi enxugado na relatoria do Senado The post Câmara discute PEC fiscal que pode levar a uma economia de cerca de R$ 70 bi em 2027 appeared first on InfoMoney .
-- 12-11 00:11 | cointelegraph | 7 | btc, custodia_propria  
-  [Ledger users warned of potential Bitcoin Taproot security flaw](https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.
-- 12-10 22:55 | infomoney | 3 | eleicao  
-  [Urnas, fundão e elogios a Motta e Alcolumbre: os recados de Lula em diplomação](https://www.infomoney.com.br/politica/urnas-fundao-e-elogios-a-motta-e-alcolumbre-os-recados-de-lula-em-diplomacao/)
-  Presidente participou de cerimônia no TSE que precede a posse para o quarto mandato The post Urnas, fundão e elogios a Motta e Alcolumbre: os recados de Lula em diplomação appeared first on InfoMoney .
-- 12-10 22:49 | moneytimes | 2 | fiscal_br  
-  [O tamanho do ajuste: pacote fiscal de R$ 100 bilhões é desidratado, e economistas veem medidas como insuficientes](https://www.moneytimes.com.br/o-tamanho-do-ajuste-pacote-fiscal-de-r-100-bilhoes-e-desidratado-e-economistas-veem-medidas-como-insuficientes/)
-  O pacote de ajuste fiscal aprovado pelo Senado nesta quinta-feira (10) deve melhorar as contas públicas bem menos do que o governo anunciou. Segundo economistas ouvidos pelo Money Times, quase nada da economia sai das despesas do próprio Executivo — nas contas da Ativa Investimentos, na prática, os 
-- 12-10 22:41 | marketwatch | 2 | ia_semis  
-  [Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return](https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories)
-  The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.
-- 12-10 22:25 | marketwatch | 2 | ia_semis  
-  [Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more](https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories)
-  Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier.
-- 12-10 22:11 | infomoney | 3 | eleicao  
-  [Rafael Fonteles é convidado para o MEC e ganha espaço na sucessão de Lula](https://www.infomoney.com.br/politica/rafael-fonteles-e-convidado-para-o-mec-e-ganha-espaco-na-sucessao-de-lula/)
-  Mudança pode abrir disputa com Camilo Santana pela indicação do PT à Presidência em 2030 The post Rafael Fonteles é convidado para o MEC e ganha espaço na sucessão de Lula appeared first on InfoMoney .
-- 12-10 22:10 | moneytimes | 8 | inflacao_br, fed, bolsa_eua, ia_semis  
-  [Wall Street fecha sessão em queda de 3% com perspectivas de um Fed mais agressivo em 2027](https://www.moneytimes.com.br/wall-street-fecha-sessao-em-queda-de-cerca-de-3-com-perspectivas-de-um-fed-mais-agressivo-em-2027-davs/)
-  Temores sobre a expansão acelerada da inteligência artificial (IA) e a inflação persistente nos Estados Unidos abalaram Wall Street e levaram os principais índices de Nova York para o vermelho. As bolsas norte-americana fecharam a sessão desta quinta-feira (10) em queda de 3%, pressionadas pela pers
-- 12-10 22:05 | moneytimes | 3 | eleicao  
-  [Lula escolhe Rafael Fonteles para MEC e abre disputa por sua sucessão no PT](https://www.moneytimes.com.br/lula-escolhe-rafael-fonteles-para-mec-e-abre-disputa-por-sua-sucessao-no-pt/)
-  O presidente Luiz Inácio Lula da Silva convidou o governador reeleito do Piauí, Rafael Fonteles, para assumir o Ministério da Educação. O anúncio será feito por Lula nos próximos dias. A entrada de Fonteles na equipe do presidente abre caminho para que ele dispute com Camilo Santana (PT-CE), futuro 
-- 12-10 21:49 | moneytimes | 2 | fiscal_br  
-  [Senado restringe ao agro o uso de créditos tributários, e Banco do Brasil (BBAS3) deve ser principal beneficiado](https://www.moneytimes.com.br/senado-restringe-ao-agro-o-uso-de-creditos-tributarios-e-banco-do-brasil-bbas3-deve-ser-principal-beneficiado-mazv/)
-  O Senado aprovou nesta quinta-feira (10) uma mudança no pacote fiscal que limita às perdas com o crédito rural uma regra que permitiria aos bancos usar o efeito tributário dos calotes para pagar impostos federais. Na versão da Câmara, todo o setor financeiro tinha acesso ao mecanismo. Com o recorte,
-- 12-10 21:39 | marketwatch | 4 | fed, bolsa_eua  
-  [Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.](https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories)
-  Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.
-- 12-10 21:30 | moneytimes | 7 | fiscal_br, cambio, bolsa_br, bolsa_eua  
-  [Ibovespa cai 1,5% com pacote fiscal ‘desidratado’ e tombo de Wall Street; dólar sobe a R$ 5,78](https://www.moneytimes.com.br/ibovespa-10-12-26-lils/)
-  Depois da breve alta da véspera, o Ibovespa (IBOV) voltou ao território negativo, puxado pelo tombo dos índices de Wall Street e incertezas sobre o cenário fiscal doméstico. Nesta quinta-feira (10), o principal índice da bolsa brasileira terminou as negociações com queda de 1,51%, aos 165.566,43 pon
-- 12-10 21:29 | cointelegraph | 6 | btc, cripto_mercado, cripto_regulacao  
-  [Coinbase sets January deadline for Bitcoin quantum security upgrades](https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.
-- 12-10 21:07 | moneytimes | 2 | cripto_regulacao  
-  [Barreirinhas será mantido no cargo de secretário da Receita, diz Fazenda](https://www.moneytimes.com.br/barreirinhas-sera-mantido-no-cargo-de-secretario-da-receita-diz-fazenda-davs/)
-  O Ministério da Fazenda informou em nota nesta quinta-feira (10) que o secretário da Receita Federal, Robinson Barreirinhas, e a procuradora-geral da Fazenda Nacional, Anelize Ruas de Almeida, permanecerão em seus cargos na gestão do futuro ministro Luiz Carlos Trabuco. Os dois foram nomeados pelo e
-- 12-10 20:52 | cointelegraph | 4 | eth, cripto_mercado  
-  [Ethereum weighs greater power for large validators to counter quantum threats](https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.
-- 12-10 17:30 | cointelegraph | 5 | fed, macro_eua  
-  [US inflation holds at 3.7%, offers little relief for battered crypto markets](https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  US consumer prices fell 0.1% in November, but persistent inflation and the prospect of further Fed rate hikes in 2027 could weigh on crypto markets.
-- 12-10 16:45 | cointelegraph | 11 | fed, macro_eua, fmi_risco, btc, cripto_mercado  
-  [Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets](https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.
-- 12-10 16:45 | fed | 3 | fed  
-  [Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm)
-  Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system
-- 12-10 13:20 | cointelegraph | 4 | eth, cripto_mercado  
-  [Ethereum Foundation sets first Kernel funding review for Q2 2027](https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.
-- 12-10 11:34 | cointelegraph | 7 | fed, btc, cripto_mercado  
-  [Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures](https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400.
