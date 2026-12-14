@@ -1,6 +1,24 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-13 17:40 UTC. 48 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-14 07:52 UTC. 33 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-14 07:36 | cointelegraph | 7 | fed, btc, cripto_mercado  
+  [Bitcoin ETFs draw $571M in first weekly inflows in seven weeks](https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.
+- 12-13 23:16 | cointelegraph | 6 | btc, eth  
+  [Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest](https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.
+- 12-13 22:20 | infomoney | 3 | eleicao  
+  [Lula viaja para reunião do G20 e prevê reuniões com líderes da China, Canadá e México](https://www.infomoney.com.br/politica/lula-viaja-para-reuniao-do-g20-e-preve-reunioes-com-lideres-da-china-canada-e-mexico/)
+  Conversa com Trump não está prevista na agenda anunciada pelo presidente; com a ida ao exterior, o petista adiou os anúncios dos ministros escolhidos para ocupar a Esplanada a partir do ano que vem The post Lula viaja para reunião do G20 e prevê reuniões com líderes da China, Canadá e México appeare
+- 12-13 21:30 | infomoney | 2 | ia_semis  
+  [Presidente da Microsoft pede que Congresso acelere regras para IA](https://www.infomoney.com.br/business/presidente-da-microsoft-pede-que-congresso-acelere-regras-para-ia/)
+  Executivo defendeu salvaguardas legais para dar aos americanos confiança de que a IA pode ser uma força para o bem The post Presidente da Microsoft pede que Congresso acelere regras para IA appeared first on InfoMoney .
+- 12-13 20:30 | infomoney | 3 | eleicao  
+  [Michelle nutre suspense sobre voto na eleição do Senado mesmo após cobrança de Flávio](https://www.infomoney.com.br/politica/michelle-nutre-suspense-sobre-voto-na-eleicao-do-senado-mesmo-apos-cobranca-de-flavio/)
+  Ex-primeira-dama tem deixado em aberto escolha entre Rogério Marinho (PL) e Tereza Cristina (PP) na disputa pela presidência da Casa; silêncio motivou críticas do filho de Bolsonaro The post Michelle nutre suspense sobre voto na eleição do Senado mesmo após cobrança de Flávio appeared first on InfoM
+- 12-13 20:00 | infomoney | 3 | selic_copom  
+  [Calendário econômico: ata do Copom e Relatório de Política Monetária são destaques](https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/)
+  Tudo o que o investidor precisa saber antes de operar na semana The post Calendário econômico: ata do Copom e Relatório de Política Monetária são destaques appeared first on InfoMoney .
 - 12-13 15:48 | infomoney | 2 | ia_semis  
   [Autor de 100 livros aponta 3 descobertas sobre a escrita que a IA não pode reproduzir](https://www.infomoney.com.br/business/global/autor-de-100-livros-aponta-3-descobertas-sobre-a-escrita-que-a-ia-nao-pode-reproduzi/)
   Deepak Chopra diz que atenção, esforço e consciência dão sentido à escrita humana The post Autor de 100 livros aponta 3 descobertas sobre a escrita que a IA não pode reproduzir appeared first on InfoMoney .
@@ -82,66 +100,3 @@ Atualizado em 2026-12-13 17:40 UTC. 48 itens. Formato: data UTC | fonte | score 
 - 12-12 08:00 | infomoney | 2 | ia_semis  
   [A tragédia pessoal que levou Dario Amodei a apostar na IA para curar doenças](https://www.infomoney.com.br/business/global/a-tragedia-pessoal-que-levou-dario-amodei-a-apostar-na-ia-para-curar-doencas/)
   Após perder o pai para uma doença hoje curável em 95% dos casos e superar um câncer, CEO da Anthropic acredita que a inteligência artificial pode acelerar décadas de avanços médicos The post A tragédia pessoal que levou Dario Amodei a apostar na IA para curar doenças appeared first on InfoMoney .
-- 12-11 22:33 | marketwatch | 3 | bolsa_eua, ia_semis  
-  [19 stocks that were up at least 5% as the S&P 500 sank this week](https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories)
-  Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.
-- 12-11 22:27 | marketwatch | 4 | fiscal_br, ia_semis  
-  [Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.](https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories)
-  The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.
-- 12-11 22:03 | moneytimes | 2 | bolsa_eua, commodities  
-  [Dow Jones cai, enquanto S&P 500 e Nasdaq sobem; entenda o que mexeu com a bolsa de NY hoje](https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-sem-direcao-unica-com-queda-do-petroleo-e-alivio-no-setor-de-tecnologia-dav/)
-  As bolsas de Nova York fecharam sem sinal único nesta sexta-feira (11), em uma tentativa de recuperar as perdas da véspera. No entanto, a forte queda nos preços do petróleo pressionou o índice Dow Jones, que fechou em queda de 0,31%, aos 48.993,88 pontos. Já o S&P 500 avançou 0,28%, aos 7.066,17 pon
-- 12-11 21:46 | moneytimes | 4 | fiscal_br, bolsa_br  
-  [Ibovespa cai 0,24% com aprovação do pacote fiscal na Câmara e queda da Petrobras; perda é maior na semana](https://www.moneytimes.com.br/ibovespa-cai-x-com-aprovacao-do-pacote-fiscal-na-camara-e-queda-da-petrobras-davs/)
-  O Ibovespa (IBOV) até tentou voltar para o campo positivo na sessão desta sexta-feira (11), mas finalizou o dia no vermelho. O principal índice da bolsa brasileira terminou as negociações com queda de 0,24%, aos 165.174,38 pontos, pressionado pela aprovação do pacote de ajuste fiscal na Câmara, embo
-- 12-11 21:41 | marketwatch | 6 | fed, treasuries, cripto_mercado  
-  [The 10-year Treasury yield is falling fast in December as investors flip between relief and fear](https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories)
-  The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked
-- 12-11 20:49 | infomoney | 3 | eleicao  
-  [Lula convida líder do MDB para articulação política e deputado petista para Secom](https://www.infomoney.com.br/politica/lula-convida-lider-do-mdb-para-articulacao-politica-e-deputado-petista-para-secom/)
-  Presidente se reuniu separadamente com os dois parlamentares no Palácio da Alvorada The post Lula convida líder do MDB para articulação política e deputado petista para Secom appeared first on InfoMoney .
-- 12-11 20:31 | marketwatch | 2 | ia_semis  
-  [Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?](https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories)
-  Commerce Secretary Howard Lutnick also faces pressure and is due to appear on Capitol Hill next week.
-- 12-11 20:30 | infomoney | 4 | inflacao_br, treasuries  
-  [Taxas dos DIs caem sob influência do exterior em dia de IPCA e IBC-Br](https://www.infomoney.com.br/mercados/taxas-dos-dis-caem-sob-influencia-do-exterior-em-dia-de-ipca-e-ibc-br/)
-  Recuo das taxas no Brasil esteve em sintonia com a baixa dos rendimentos dos Treasuries no exterior The post Taxas dos DIs caem sob influência do exterior em dia de IPCA e IBC-Br appeared first on InfoMoney .
-- 12-11 20:28 | moneytimes | 2 | fiscal_br  
-  [Governo confirma novo salário mínimo de 2027; confira valor](https://www.moneytimes.com.br/governo-confirma-novo-salario-minimo-de-2027-confira-valor-lils/)
-  O Ministério do Planejamento e Orçamento (MPO) confirmou que o salário mínimo será de R$ 1.743 a partir de 1º de janeiro de 2027. O novo piso nacional foi definido após a divulgação do Índice Nacional de Preços ao Consumidor (INPC) de novembro pelo Instituto Brasileiro de Geografia e Estatística (IB
-- 12-11 20:24 | moneytimes | 2 | cambio  
-  [Dólar fecha em queda de 0,54% com alívio externo; na semana, moeda americana subiu](https://www.moneytimes.com.br/dolar-fecha-em-queda-de-054-e-recua-para-r-57506-com-alivio-externo-davs/)
-  O dólar à vista encerrou a sessão desta sexta-feira (11) em queda de 0,54%, cotado a R$ 5,7506. O recuo da moeda norte-americana frente ao real acompanhou a desvalorização global da divisa. “O dólar caiu de modo geral, e o real só acompanhou”, disse Emerson Junior, head de câmbio e contas internacio
-- 12-11 20:18 | infomoney | 2 | cambio  
-  [Dólar hoje cai a R$ 5,75, seguindo queda no exterior; na semana, alta é de 0,74%](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/)
-  Dólar subiu quase 2% e se aproximou dos R$ 5,80 na sessão passada The post Dólar hoje cai a R$ 5,75, seguindo queda no exterior; na semana, alta é de 0,74% appeared first on InfoMoney .
-- 12-11 20:13 | moneytimes | 2 | cripto_regulacao  
-  [CVM rejeita proposta de acordo da Seara em processo sobre manipulação de preços do milho](https://www.moneytimes.com.br/cvm-rejeita-proposta-de-acordo-da-seara-em-processo-sobre-manipulacao-de-precos-do-milho/)
-  O Colegiado da Comissão de Valores Mobiliários (CVM) rejeitou a proposta de acordo apresentada pela Seara Alimentos e por Jefferson Fernandes Araújo Cardoso, emissor das ordens, para encerrar processo administrativo sancionador que apura possível manipulação de preços em contratos futuros de milho c
-- 12-11 19:59 | cointelegraph | 7 | btc, custodia_propria  
-  [Ledger finds 7 more apps affected by private key vulnerability](https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.
-- 12-11 19:45 | infomoney | 6 | inflacao_br, fiscal_br, bolsa_br  
-  [Brasil sob pressão: pacote fiscal frustra, juros seguem altos e Bolsa perde força](https://www.infomoney.com.br/mercados/brasil-sob-pressao-pacote-fiscal-frustra-juros-seguem-altos-e-bolsa-perde-forca/)
-  Ibovespa acumula perdas na semana em meio à desconfiança com ajuste fiscal, enquanto inflação resistente e atividade econômica fraca complicam cenário para 2027; BofA, JPMorgan e Ashmore alertam para riscos, mas ainda enxergam oportunidades nos ativos brasileiros The post Brasil sob pressão: pacote 
-- 12-11 19:41 | moneytimes | 2 | bolsa_eua, cripto_mercado  
-  [Banco do Brasil (BBSA3): S&P tesoura perfil de crédito e vê 2027 mais difícil](https://www.moneytimes.com.br/banco-do-brasil-bbsa3-sp-tesoura-perfil-de-credito-e-ve-2027-mais-dificil/)
-  Depois de analistas de mercado cortarem o preço-alvo do Banco do Brasil (BBAS3), chegou a vez das agências de rating recalcularem a rota para o perfil de crédito da estatal. No caso, a S&P, que rebaixou o perfil de crédito do banco em dois níveis, de BBB para BB+. A classificação de crédito, por out
-- 12-11 19:32 | moneytimes | 8 | selic_copom, fed, metais  
-  [Ouro fecha em leve queda de 0,06% com perspectiva de política monetária mais restritiva nos EUA](https://www.moneytimes.com.br/ouro-fecha-em-leve-queda-de-006-com-perspectiva-de-politica-monetaria-mais-restritiva-nos-eua-davs/)
-  O metal precioso recuou desde o início da sessão desta sexta-feira (11) em meio à expectativa de novas altas dos juros nos EUA
-- 12-11 18:45 | moneytimes | 2 | bolsa_br  
-  [Volume de Cédulas de Produto Rural cresce 90% na B3 em 2026 e se aproxima do mercado de CRAs](https://www.moneytimes.com.br/volume-de-cpr-cedulas-de-produto-rural-cresce-90-na-b3-em-2026-e-se-aproxima-do-mercado-de-cras-mlim/)
-  As Cédulas de Produto Rural (CPRs) distribuídas por meio de ofertas públicas ganharam tração em 2026 e começam a disputar espaço com os tradicionais Certificados de Recebíveis do Agronegócio (CRAs). Dados da B3 mostram que as emissões públicas de CPRs alcançaram R$ 11,4 bilhões neste ano, alta de 90
-- 12-11 18:15 | marketwatch | 2 | commodities, cripto_mercado  
-  [Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war](https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories)
-  Brent and West Texas Intermediate crude prices are poised for their biggest one-day percentage drops since early November.
-- 12-11 18:01 | marketwatch | 5 | fed, macro_eua  
-  [What made the Fed change its tune on inflation — and start talking tough about raising rates](https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories)
-  Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.
-- 12-11 17:49 | marketwatch | 3 | fed  
-  [Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.](https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories)
-  As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish.
-- 12-11 17:43 | cointelegraph | 5 | commodities, btc, cripto_mercado  
-  [Bitcoin eyes $45K as oil tumbles, tech stocks rebound](https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.

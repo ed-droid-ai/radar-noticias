@@ -1,5 +1,86 @@
 [
  {
+  "id": "d1bb6ac6e143",
+  "data": "2026-12-14T07:36:02+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+  "resumo": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
+  "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "fed",
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 7,
+  "coletado": "2026-12-14T07:52:41+00:00"
+ },
+ {
+  "id": "4c79cc6fefca",
+  "data": "2026-12-13T23:16:27+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+  "resumo": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
+  "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "btc",
+   "eth"
+  ],
+  "score": 6,
+  "coletado": "2026-12-14T07:52:41+00:00"
+ },
+ {
+  "id": "91ef94a6fd16",
+  "data": "2026-12-13T22:20:55+00:00",
+  "fonte": "infomoney",
+  "titulo": "Lula viaja para reunião do G20 e prevê reuniões com líderes da China, Canadá e México",
+  "resumo": "Conversa com Trump não está prevista na agenda anunciada pelo presidente; com a ida ao exterior, o petista adiou os anúncios dos ministros escolhidos para ocupar a Esplanada a partir do ano que vem The post Lula viaja para reunião do G20 e prevê reuniões com líderes da China, Canadá e México appeare",
+  "link": "https://www.infomoney.com.br/politica/lula-viaja-para-reuniao-do-g20-e-preve-reunioes-com-lideres-da-china-canada-e-mexico/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-14T07:52:41+00:00"
+ },
+ {
+  "id": "d0414508a7d2",
+  "data": "2026-12-13T21:30:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Presidente da Microsoft pede que Congresso acelere regras para IA",
+  "resumo": "Executivo defendeu salvaguardas legais para dar aos americanos confiança de que a IA pode ser uma força para o bem The post Presidente da Microsoft pede que Congresso acelere regras para IA appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/business/presidente-da-microsoft-pede-que-congresso-acelere-regras-para-ia/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-14T07:52:41+00:00"
+ },
+ {
+  "id": "ab28a3f861f7",
+  "data": "2026-12-13T20:30:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Michelle nutre suspense sobre voto na eleição do Senado mesmo após cobrança de Flávio",
+  "resumo": "Ex-primeira-dama tem deixado em aberto escolha entre Rogério Marinho (PL) e Tereza Cristina (PP) na disputa pela presidência da Casa; silêncio motivou críticas do filho de Bolsonaro The post Michelle nutre suspense sobre voto na eleição do Senado mesmo após cobrança de Flávio appeared first on InfoM",
+  "link": "https://www.infomoney.com.br/politica/michelle-nutre-suspense-sobre-voto-na-eleicao-do-senado-mesmo-apos-cobranca-de-flavio/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-14T07:52:41+00:00"
+ },
+ {
+  "id": "7de83ce7299b",
+  "data": "2026-12-13T20:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Calendário econômico: ata do Copom e Relatório de Política Monetária são destaques",
+  "resumo": "Tudo o que o investidor precisa saber antes de operar na semana The post Calendário econômico: ata do Copom e Relatório de Política Monetária são destaques appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-copom-e-relatorio-de-politica-monetaria-sao-destaques/",
+  "temas": [
+   "selic_copom"
+  ],
+  "score": 3,
+  "coletado": "2026-12-14T07:52:41+00:00"
+ },
+ {
   "id": "2cec39950f2d",
   "data": "2026-12-13T15:48:44+00:00",
   "fonte": "infomoney",
@@ -360,295 +441,5 @@
   ],
   "score": 2,
   "coletado": "2026-12-12T11:04:17+00:00"
- },
- {
-  "id": "c4229bf51d4b",
-  "data": "2026-12-11T22:33:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-  "resumo": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
-  "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-  "temas": [
-   "bolsa_eua",
-   "ia_semis"
-  ],
-  "score": 3,
-  "coletado": "2026-12-12T11:04:17+00:00"
- },
- {
-  "id": "ada6f0e7b421",
-  "data": "2026-12-11T22:27:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-  "resumo": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
-  "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-  "temas": [
-   "fiscal_br",
-   "ia_semis"
-  ],
-  "score": 4,
-  "coletado": "2026-12-12T11:04:17+00:00"
- },
- {
-  "id": "5159d007aef5",
-  "data": "2026-12-11T22:03:14+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Dow Jones cai, enquanto S&P 500 e Nasdaq sobem; entenda o que mexeu com a bolsa de NY hoje",
-  "resumo": "As bolsas de Nova York fecharam sem sinal único nesta sexta-feira (11), em uma tentativa de recuperar as perdas da véspera. No entanto, a forte queda nos preços do petróleo pressionou o índice Dow Jones, que fechou em queda de 0,31%, aos 48.993,88 pontos. Já o S&P 500 avançou 0,28%, aos 7.066,17 pon",
-  "link": "https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-sem-direcao-unica-com-queda-do-petroleo-e-alivio-no-setor-de-tecnologia-dav/",
-  "temas": [
-   "bolsa_eua",
-   "commodities"
-  ],
-  "score": 2,
-  "coletado": "2026-12-12T11:04:17+00:00"
- },
- {
-  "id": "7261ddc95a6e",
-  "data": "2026-12-11T21:46:06+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Ibovespa cai 0,24% com aprovação do pacote fiscal na Câmara e queda da Petrobras; perda é maior na semana",
-  "resumo": "O Ibovespa (IBOV) até tentou voltar para o campo positivo na sessão desta sexta-feira (11), mas finalizou o dia no vermelho. O principal índice da bolsa brasileira terminou as negociações com queda de 0,24%, aos 165.174,38 pontos, pressionado pela aprovação do pacote de ajuste fiscal na Câmara, embo",
-  "link": "https://www.moneytimes.com.br/ibovespa-cai-x-com-aprovacao-do-pacote-fiscal-na-camara-e-queda-da-petrobras-davs/",
-  "temas": [
-   "fiscal_br",
-   "bolsa_br"
-  ],
-  "score": 4,
-  "coletado": "2026-12-12T11:04:17+00:00"
- },
- {
-  "id": "5dd7e787395d",
-  "data": "2026-12-11T21:41:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-  "resumo": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
-  "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-  "temas": [
-   "fed",
-   "treasuries",
-   "cripto_mercado"
-  ],
-  "score": 6,
-  "coletado": "2026-12-12T11:04:17+00:00"
- },
- {
-  "id": "5d753c1620e7",
-  "data": "2026-12-11T20:49:22+00:00",
-  "fonte": "infomoney",
-  "titulo": "Lula convida líder do MDB para articulação política e deputado petista para Secom",
-  "resumo": "Presidente se reuniu separadamente com os dois parlamentares no Palácio da Alvorada The post Lula convida líder do MDB para articulação política e deputado petista para Secom appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/lula-convida-lider-do-mdb-para-articulacao-politica-e-deputado-petista-para-secom/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-11T20:51:28+00:00"
- },
- {
-  "id": "8dafa2a37eb7",
-  "data": "2026-12-11T20:31:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
-  "resumo": "Commerce Secretary Howard Lutnick also faces pressure and is due to appear on Capitol Hill next week.",
-  "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-11T20:51:28+00:00"
- },
- {
-  "id": "44e987d76e27",
-  "data": "2026-12-11T20:30:10+00:00",
-  "fonte": "infomoney",
-  "titulo": "Taxas dos DIs caem sob influência do exterior em dia de IPCA e IBC-Br",
-  "resumo": "Recuo das taxas no Brasil esteve em sintonia com a baixa dos rendimentos dos Treasuries no exterior The post Taxas dos DIs caem sob influência do exterior em dia de IPCA e IBC-Br appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/taxas-dos-dis-caem-sob-influencia-do-exterior-em-dia-de-ipca-e-ibc-br/",
-  "temas": [
-   "inflacao_br",
-   "treasuries"
-  ],
-  "score": 4,
-  "coletado": "2026-12-11T20:51:28+00:00"
- },
- {
-  "id": "fde31295cc3e",
-  "data": "2026-12-11T20:28:03+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Governo confirma novo salário mínimo de 2027; confira valor",
-  "resumo": "O Ministério do Planejamento e Orçamento (MPO) confirmou que o salário mínimo será de R$ 1.743 a partir de 1º de janeiro de 2027. O novo piso nacional foi definido após a divulgação do Índice Nacional de Preços ao Consumidor (INPC) de novembro pelo Instituto Brasileiro de Geografia e Estatística (IB",
-  "link": "https://www.moneytimes.com.br/governo-confirma-novo-salario-minimo-de-2027-confira-valor-lils/",
-  "temas": [
-   "fiscal_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-11T20:51:28+00:00"
- },
- {
-  "id": "6c2402d6645c",
-  "data": "2026-12-11T20:24:50+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Dólar fecha em queda de 0,54% com alívio externo; na semana, moeda americana subiu",
-  "resumo": "O dólar à vista encerrou a sessão desta sexta-feira (11) em queda de 0,54%, cotado a R$ 5,7506. O recuo da moeda norte-americana frente ao real acompanhou a desvalorização global da divisa. “O dólar caiu de modo geral, e o real só acompanhou”, disse Emerson Junior, head de câmbio e contas internacio",
-  "link": "https://www.moneytimes.com.br/dolar-fecha-em-queda-de-054-e-recua-para-r-57506-com-alivio-externo-davs/",
-  "temas": [
-   "cambio"
-  ],
-  "score": 2,
-  "coletado": "2026-12-11T20:51:28+00:00"
- },
- {
-  "id": "6b5bbd0a799d",
-  "data": "2026-12-11T20:18:40+00:00",
-  "fonte": "infomoney",
-  "titulo": "Dólar hoje cai a R$ 5,75, seguindo queda no exterior; na semana, alta é de 0,74%",
-  "resumo": "Dólar subiu quase 2% e se aproximou dos R$ 5,80 na sessão passada The post Dólar hoje cai a R$ 5,75, seguindo queda no exterior; na semana, alta é de 0,74% appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-11122026/",
-  "temas": [
-   "cambio"
-  ],
-  "score": 2,
-  "coletado": "2026-12-11T20:51:28+00:00"
- },
- {
-  "id": "b3f8ddda6df5",
-  "data": "2026-12-11T20:13:48+00:00",
-  "fonte": "moneytimes",
-  "titulo": "CVM rejeita proposta de acordo da Seara em processo sobre manipulação de preços do milho",
-  "resumo": "O Colegiado da Comissão de Valores Mobiliários (CVM) rejeitou a proposta de acordo apresentada pela Seara Alimentos e por Jefferson Fernandes Araújo Cardoso, emissor das ordens, para encerrar processo administrativo sancionador que apura possível manipulação de preços em contratos futuros de milho c",
-  "link": "https://www.moneytimes.com.br/cvm-rejeita-proposta-de-acordo-da-seara-em-processo-sobre-manipulacao-de-precos-do-milho/",
-  "temas": [
-   "cripto_regulacao"
-  ],
-  "score": 2,
-  "coletado": "2026-12-11T20:51:28+00:00"
- },
- {
-  "id": "65684cc501b5",
-  "data": "2026-12-11T19:59:39+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Ledger finds 7 more apps affected by private key vulnerability",
-  "resumo": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.",
-  "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "custodia_propria"
-  ],
-  "score": 7,
-  "coletado": "2026-12-11T20:51:28+00:00"
- },
- {
-  "id": "79964b8879ec",
-  "data": "2026-12-11T19:45:24+00:00",
-  "fonte": "infomoney",
-  "titulo": "Brasil sob pressão: pacote fiscal frustra, juros seguem altos e Bolsa perde força",
-  "resumo": "Ibovespa acumula perdas na semana em meio à desconfiança com ajuste fiscal, enquanto inflação resistente e atividade econômica fraca complicam cenário para 2027; BofA, JPMorgan e Ashmore alertam para riscos, mas ainda enxergam oportunidades nos ativos brasileiros The post Brasil sob pressão: pacote ",
-  "link": "https://www.infomoney.com.br/mercados/brasil-sob-pressao-pacote-fiscal-frustra-juros-seguem-altos-e-bolsa-perde-forca/",
-  "temas": [
-   "inflacao_br",
-   "fiscal_br",
-   "bolsa_br"
-  ],
-  "score": 6,
-  "coletado": "2026-12-11T20:51:28+00:00"
- },
- {
-  "id": "42f62e47e452",
-  "data": "2026-12-11T19:41:58+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Banco do Brasil (BBSA3): S&P tesoura perfil de crédito e vê 2027 mais difícil",
-  "resumo": "Depois de analistas de mercado cortarem o preço-alvo do Banco do Brasil (BBAS3), chegou a vez das agências de rating recalcularem a rota para o perfil de crédito da estatal. No caso, a S&P, que rebaixou o perfil de crédito do banco em dois níveis, de BBB para BB+. A classificação de crédito, por out",
-  "link": "https://www.moneytimes.com.br/banco-do-brasil-bbsa3-sp-tesoura-perfil-de-credito-e-ve-2027-mais-dificil/",
-  "temas": [
-   "bolsa_eua",
-   "cripto_mercado"
-  ],
-  "score": 2,
-  "coletado": "2026-12-11T20:51:28+00:00"
- },
- {
-  "id": "b94685df0b77",
-  "data": "2026-12-11T19:32:42+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Ouro fecha em leve queda de 0,06% com perspectiva de política monetária mais restritiva nos EUA",
-  "resumo": "O metal precioso recuou desde o início da sessão desta sexta-feira (11) em meio à expectativa de novas altas dos juros nos EUA",
-  "link": "https://www.moneytimes.com.br/ouro-fecha-em-leve-queda-de-006-com-perspectiva-de-politica-monetaria-mais-restritiva-nos-eua-davs/",
-  "temas": [
-   "selic_copom",
-   "fed",
-   "metais"
-  ],
-  "score": 8,
-  "coletado": "2026-12-11T20:51:28+00:00"
- },
- {
-  "id": "7cc80e8f598a",
-  "data": "2026-12-11T18:45:15+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Volume de Cédulas de Produto Rural cresce 90% na B3 em 2026 e se aproxima do mercado de CRAs",
-  "resumo": "As Cédulas de Produto Rural (CPRs) distribuídas por meio de ofertas públicas ganharam tração em 2026 e começam a disputar espaço com os tradicionais Certificados de Recebíveis do Agronegócio (CRAs). Dados da B3 mostram que as emissões públicas de CPRs alcançaram R$ 11,4 bilhões neste ano, alta de 90",
-  "link": "https://www.moneytimes.com.br/volume-de-cpr-cedulas-de-produto-rural-cresce-90-na-b3-em-2026-e-se-aproxima-do-mercado-de-cras-mlim/",
-  "temas": [
-   "bolsa_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-11T20:51:28+00:00"
- },
- {
-  "id": "3229786ef3ba",
-  "data": "2026-12-11T18:15:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
-  "resumo": "Brent and West Texas Intermediate crude prices are poised for their biggest one-day percentage drops since early November.",
-  "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
-  "temas": [
-   "commodities",
-   "cripto_mercado"
-  ],
-  "score": 2,
-  "coletado": "2026-12-11T20:51:28+00:00"
- },
- {
-  "id": "82db8ab05a08",
-  "data": "2026-12-11T18:01:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-  "resumo": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
-  "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-  "temas": [
-   "fed",
-   "macro_eua"
-  ],
-  "score": 5,
-  "coletado": "2026-12-11T20:51:28+00:00"
- },
- {
-  "id": "a7c55ba1eb72",
-  "data": "2026-12-11T17:49:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
-  "resumo": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish.",
-  "link": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
-  "temas": [
-   "fed"
-  ],
-  "score": 3,
-  "coletado": "2026-12-11T20:51:28+00:00"
- },
- {
-  "id": "dfc3a13ae56b",
-  "data": "2026-12-11T17:43:44+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-  "resumo": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
-  "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "commodities",
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 5,
-  "coletado": "2026-12-11T20:51:28+00:00"
  }
 ]
