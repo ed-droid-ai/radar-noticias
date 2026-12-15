@@ -1,6 +1,48 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-14 07:52 UTC. 33 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-15 05:05 UTC. 33 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-15 00:07 | marketwatch | 2 | ia_semis  
+  [Why Oracle’s earnings beat could bring good news for the AI trade](https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories)
+  Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online
+- 12-14 23:39 | cointelegraph | 4 | custodia_propria  
+  [Trezor says more data leaked from Skladon, affecting 114K customers](https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Trezor warned users to watch out for phishing by phone, text, email and post, as well as “potential risks to physical security.”
+- 12-14 23:03 | infomoney | 2 | fiscal_br  
+  [Comissão eleva em R$ 15,1 bi receita do Orçamento de 2027 após pacote fiscal](https://www.infomoney.com.br/economia/comissao-eleva-em-r-151-bi-receita-do-orcamento-de-2027-apos-pacote-fiscal/)
+  Valor fica abaixo dos R$ 22 bilhões que o governo espera arrecadar com projeto de lei The post Comissão eleva em R$ 15,1 bi receita do Orçamento de 2027 após pacote fiscal appeared first on InfoMoney .
+- 12-14 23:00 | infomoney | 3 | eleicao  
+  [Economia e segurança são áreas mais mal-avaliadas do governo Lula, diz pesquisa](https://www.infomoney.com.br/politica/economia-e-seguranca-sao-areas-mais-mal-avaliadas-do-governo-lula-diz-pesquisa/)
+  Em oito áreas, a avaliação negativa supera a positiva, com exceção da educação The post Economia e segurança são áreas mais mal-avaliadas do governo Lula, diz pesquisa appeared first on InfoMoney .
+- 12-14 22:10 | moneytimes | 5 | selic_copom, cambio  
+  [Santander: ‘2027 será com sabor estagflação’, diz economista-chefe; o que esperar da Selic e dólar?](https://www.moneytimes.com.br/santander-2027-sera-com-sabor-estagflacao-diz-economista-chefe-veja-projecoes-para-selic-e-dolar/)
+  O próximo ano será desafiador e terá um “sabor de estagflação”, afirmou o economista-chefe do Santander, Marco Antonio Caruso, em conversa com jornalistas nesta segunda-feira (14), na sede do banco, em São Paulo. Na prática, isso significa que, ao mesmo tempo que o Brasil terá de conviver com uma in
+- 12-14 22:05 | moneytimes | 2 | bolsa_br  
+  [Ibovespa: ‘É preciso olhar debaixo do capô’: Santander revela estratégia para aproveitar rali de 15%](https://www.moneytimes.com.br/ibovespa-e-preciso-olhar-debaixo-do-capo-santander-revela-estrategia-para-aproveitar-rali-de-15-rnda/)
+  A estrategista de ações do Santander, Aline Cardoso, não está tão otimista com o Ibovespa em 2027, o que não significa falta de oportunidades na renda variável. “É preciso olhar debaixo do capô”, brinca em almoço com jornalistas na sede do banco. Ela recorda que enquanto o índice subiu 40% nos últim
+- 12-14 22:00 | moneytimes | 2 | bolsa_br  
+  [Ibovespa (IBOV): Santander corta projeção para 2027; veja o que esperar](https://www.moneytimes.com.br/ibovespa-ibov-santander-corta-projecao-para-2027-veja-o-que-esperar/)
+  O Santander reduziu sua projeção para o Ibovespa ao final de 2027, de 206 mil para 195 mil pontos. Apesar do corte, o banco ainda enxerga espaço para valorização da bolsa brasileira, mas alerta que o próximo ano deve ser marcado por mais dúvidas do que certezas. No relatório Melhores Investimentos 2
+- 12-14 21:59 | marketwatch | 2 | fmi_risco  
+  [Why this stock-market correction still hasn’t hit bottom](https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories)
+  A contrarian analysis of stock-market timers’ sentiment indicates things need to get worse before they’ll get better
+- 12-14 21:55 | moneytimes | 4 | fed, bolsa_eua  
+  [Wall Street fecha em queda de mais de 1% com alta dos juros nos EUA e pressão do setor de tecnologia](https://www.moneytimes.com.br/wall-street-fecha-em-queda-de-mais-de-1-com-alta-dos-juros-nos-eua-e-pressao-do-setor-de-tecnologia-davs/)
+  As bolsas de Nova York fecharam no vermelho nesta segunda-feira (14), ampliando as perdas da semana anterior. Embora Wall Street tenha começado a sessão no campo positivo, a cautela diante da expectativa de juros elevados por mais tempo nos EUA pesou sobre os índices. Os investidores também estão à 
+- 12-14 21:52 | marketwatch | 2 | bolsa_eua, cripto_mercado  
+  [Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead](https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories)
+  The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&P 500 and the Nasdaq Composite past a critical, make-or-break threshold.
+- 12-14 21:43 | infomoney | 7 | fiscal_br, bolsa_br, fed  
+  [Ibovespa fecha em queda de 1% e renova mínimas desde janeiro com pressão de Vale](https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/)
+  Aceno do Fed a novas altas de juros em 2027 e o ceticismo com o efeito do pacote fiscal aprovado no Brasil também estão no radar dos investidores The post Ibovespa fecha em queda de 1% e renova mínimas desde janeiro com pressão de Vale appeared first on InfoMoney .
+- 12-14 21:33 | moneytimes | 4 | cambio, bolsa_br  
+  [Ibovespa fecha em queda de 0,98% com pressão de Vale (VALE3) e bancos; dólar sobe](https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-098-com-pressao-de-vale-vale3-e-bancos-dolar-sobe-davs/)
+  O Ibovespa encerrou o pregão desta segunda-feira (14) no vermelho, pressionado pela queda das ações da Vale (VALE3) e dos grandes bancos, em meio à deterioração das expectativas econômicas no Brasil. O principal índice da B3 fechou a sessão com recuo de 0,98%, aos 163.550,43 pontos. Já o dólar à vis
+- 12-14 21:25 | marketwatch | 2 | ia_semis  
+  [Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says](https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories)
+  An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with financing.
+- 12-14 17:27 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks](https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.
 - 12-14 07:36 | cointelegraph | 7 | fed, btc, cripto_mercado  
   [Bitcoin ETFs draw $571M in first weekly inflows in seven weeks](https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.
@@ -58,45 +100,3 @@ Atualizado em 2026-12-14 07:52 UTC. 33 itens. Formato: data UTC | fonte | score 
 - 12-13 07:07 | cointelegraph | 4 | altcoins_carteira, cripto_mercado  
   [Hylo offers 10% bounty to recover funds after $9.86M Solana exploit](https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.
-- 12-12 21:15 | infomoney | 3 | eleicao  
-  [Michelle rebate cobrança de Flávio por apoio a Marinho e diz estar cuidando do marido](https://www.infomoney.com.br/politica/michelle-rebate-cobranca-de-flavio-por-apoio-a-marinho-e-diz-estar-cuidando-do-marido/)
-  Senador questionou a lealdade da ex-primeira-dama a Bolsonaro em meio à disputa pela presidência do Senado e do agravamento da crise no PL The post Michelle rebate cobrança de Flávio por apoio a Marinho e diz estar cuidando do marido appeared first on InfoMoney .
-- 12-12 19:50 | marketwatch | 5 | fed, macro_eua  
-  [The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.](https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories)
-  Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.
-- 12-12 16:24 | moneytimes | 3 | eleicao  
-  [O mercado esperava ministros, recebeu Zeca Pagodinho e torcida pelo Palmeiras: o que Lula sinalizou na live](https://www.moneytimes.com.br/o-mercado-esperava-ministros-recebeu-zeca-pagodinho-e-torcida-pelo-palmeiras-o-que-lula-sinalizou-na-live-jcav/)
-  A imprensa brasileira passou parte do sábado (12) de olho na transmissão ao vivo do presidente Luiz Inácio Lula da Silva (PT) com o deputado federal André Janones. A expectativa, mencionada inclusive pelo próprio presidente, era pelo anúncio dos ministros que integrarão o próximo governo. O que se v
-- 12-12 16:10 | moneytimes | 3 | eleicao  
-  [Lula termina live sem anúncios de ministros; definição fica para a próxima semana](https://www.moneytimes.com.br/lula-termina-live-sem-anuncios-de-ministros-definicao-fica-para-a-proxima-semana-jcav/)
-  Quem acompanhou a transmissão ao vivo do presidente Luiz Inácio Lula da Silva (PT) com o deputado federal André Janones neste sábado (12) à espera do anúncio de novos ministros terá de esperar mais alguns dias. Desde o início da live, a expectativa em torno da divulgação dos nomes que integrarão o p
-- 12-12 15:28 | moneytimes | 3 | eleicao  
-  [‘Vamos parar de falar bobagem’: Lula rebate críticas de empresários ao fim da escala 6×1 e rejeita adiamento](https://www.moneytimes.com.br/vamos-parar-de-falar-bobagem-lula-rebate-criticas-de-empresarios-ao-fim-da-escala-6x1-e-rejeita-adiamento-jcav/)
-  O presidente Luiz Inácio Lula da Silva (PT) rebateu, neste sábado (12), as críticas de empresários ao fim da escala de trabalho 6×1 e descartou a necessidade de adiar a entrada em vigor das novas regras. Durante uma transmissão ao vivo com o deputado federal André Janones, Lula criticou a judicializ
-- 12-12 15:20 | moneytimes | 5 | fiscal_br, eleicao  
-  [Lula diz que ajuste fiscal é para ter ‘mais dinheiro sobrando’ e descarta mexer na Previdência](https://www.moneytimes.com.br/lula-diz-que-ajuste-fiscal-e-para-ter-mais-dinheiro-sobrando-e-descarta-mexer-nos-beneficios-da-previdencia-jcav/)
-  O presidente Luiz Inácio Lula da Silva (PT) defendeu, neste sábado (12), o pacote de ajuste fiscal e afirmou que as medidas têm como objetivo abrir espaço no Orçamento da União para ampliar os investimentos públicos. O petista, no entanto, voltou a descartar mudanças que comprometam os benefícios so
-- 12-12 14:13 | moneytimes | 4 | inflacao_br, fiscal_br  
-  [Comida mais barata, contas mais caras: o efeito colateral da reforma tributária em 2027 na inflação](https://www.moneytimes.com.br/comida-mais-barata-contas-mais-caras-o-efeito-colateral-da-reforma-tributaria-em-2027-na-inflacao-jcav/)
-  A reforma tributária pode se tornar mais um fator de pressão sobre a inflação brasileira em 2027. Em relatório divulgado recentemente, o Itaú BBA estima que a substituição do PIS/Cofins pela Contribuição sobre Bens e Serviços (CBS) deve acrescentar 0,55 ponto percentual ao Índice Nacional de Preços 
-- 12-12 13:24 | moneytimes | 3 | eleicao  
-  [Flávio Bolsonaro está isolado e família perde influência, diz Financial Times](https://www.moneytimes.com.br/flavio-bolsonaro-esta-isolado-e-familia-perde-influencia-diz-financial-times-jcav/)
-  O senador Flávio Bolsonaro enfrenta dificuldades para manter a influência da família sobre a direita brasileira enquanto permanece nos Estados Unidos, segundo análise publicada pelo jornal britânico Financial Times neste sábado, 12. Em artigo intitulado “A insuportável solidão de Flávio Bolsonaro”, 
-- 12-12 10:00 | infomoney | 7 | selic_copom, fiscal_br, ia_semis  
-  [Manutenção da Selic, pacote fiscal e IA; veja os destaques da semana](https://www.infomoney.com.br/onde-investir/manutencao-da-selic-pacote-fiscal-e-ia-veja-os-destaques-da-semana/)
-  Renda fixa lidera foco com juros altos até 2028, enquanto o avanço da IA acelera a corrida pela criptografia pós-quântica The post Manutenção da Selic, pacote fiscal e IA; veja os destaques da semana appeared first on InfoMoney .
-- 12-12 10:00 | infomoney | 5 | cambio, fundos_br  
-  [Genoa vê Bolsa e dólar sob pressão em 2027 e mantém aposta em juros](https://www.infomoney.com.br/onde-investir/genoa-ve-bolsa-e-dolar-sob-pressao-em-2027-e-mantem-aposta-em-juros/)
-  O cenário conômico brasileiro deve atravessar um período desafiador em 2027, segundo André Raduan, gestor da Genoa Capital The post Genoa vê Bolsa e dólar sob pressão em 2027 e mantém aposta em juros appeared first on InfoMoney .
-- 12-12 09:13 | cointelegraph | 4 | btc, cripto_mercado  
-  [Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report](https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.
-- 12-12 09:00 | infomoney | 2 | ia_semis  
-  [Das máquinas de escrever à IA: como a Selbetti se reinventou e mira R$ 1 bilhão](https://www.infomoney.com.br/business/das-maquinas-de-escrever-a-ia-como-a-selbetti-se-reinventou-e-mira-r-1-bilhao/)
-  Criada como revendedora da Olivetti em Joinville, a Selbetti transformou copiadoras em serviços e ampliou o negócio com software e aquisições; agora mira faturar R$ 1 bilhão em 2027 The post Das máquinas de escrever à IA: como a Selbetti se reinventou e mira R$ 1 bilhão appeared first on InfoMoney .
-- 12-12 08:25 | moneytimes | 3 | eleicao  
-  [Lula vai anunciar novos ministros ainda hoje? Veja quem já foi confirmado e os nomes cotados](https://www.moneytimes.com.br/lula-vai-anunciar-novos-ministros-ainda-hoje-veja-quem-ja-foi-confirmado-e-os-nomes-cotados-davs/)
-  No quarto mandato de Lula, o principal desafio será a articulação política com um Congresso Nacional mais conservador do que o anterior
-- 12-12 08:00 | infomoney | 2 | ia_semis  
-  [A tragédia pessoal que levou Dario Amodei a apostar na IA para curar doenças](https://www.infomoney.com.br/business/global/a-tragedia-pessoal-que-levou-dario-amodei-a-apostar-na-ia-para-curar-doencas/)
-  Após perder o pai para uma doença hoje curável em 95% dos casos e superar um câncer, CEO da Anthropic acredita que a inteligência artificial pode acelerar décadas de avanços médicos The post A tragédia pessoal que levou Dario Amodei a apostar na IA para curar doenças appeared first on InfoMoney .
