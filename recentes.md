@@ -1,6 +1,42 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-16 12:23 UTC. 42 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-16 21:43 UTC. 51 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-16 21:40 | moneytimes | 4 | cambio, bolsa_br  
+  [Ibovespa fecha em alta de 0,70% e interrompe sequência de quatro quedas; saiba o que impulsionou a bolsa](https://www.moneytimes.com.br/ibovespa-fecha-em-alta-de-070-e-interrompe-sequencia-de-quatro-quedas-veja-o-que-impulsionou-a-bolsa-davs/)
+  O Ibovespa encerrou o pregão desta quarta-feira (18) no azul, interrompendo uma sequência de quatro quedas consecutivas. O principal índice da B3 foi impulsionado pelo desempenho positivo dos grandes bancos. O Ibovespa fechou a sessão com avanço de 0,70%, aos 163.610,00 pontos. Já o dólar à vista en
+- 12-16 21:31 | infomoney | 5 | cambio, btc  
+  [Bitcoin tem nova queda com dólar forte e expectativas de juros elevados nos EUA](https://www.infomoney.com.br/mercados/bitcoin-tem-nova-queda-com-dolar-forte-e-expectativas-de-juros-elevados-nos-eua/)
+  A movimentação das criptomoedas acontece em meio à continuidade da valorização do dólar, que bateu o nível mais alto desde fevereiro de 2025 The post Bitcoin tem nova queda com dólar forte e expectativas de juros elevados nos EUA appeared first on InfoMoney .
+- 12-16 21:19 | cointelegraph | 4 | commodities, altcoins_carteira  
+  [Commodity markets split on 24/7 trading as crypto platforms gain ground](https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.
+- 12-16 21:11 | moneytimes | 2 | fmi_risco  
+  [FMI libera US$ 900 milhões para a Argentina em revisão de programa de empréstimo](https://www.moneytimes.com.br/fmi-libera-us-900-milhoes-para-a-argentina-em-revisao-de-programa-de-emprestimo/)
+  O Fundo Monetário Internacional (FMI) aprovou um desembolso de aproximadamente US$ 900 milhões para a Argentina, após a conclusão da terceira revisão do programa de assistência financeira vigente. O repasse eleva o financiamento total liberado sob o acordo de Extended Fund Facility (EFF), aprovado e
+- 12-16 20:20 | moneytimes | 2 | cambio  
+  [Dólar tem leve alta e fecha o dia a R$ 5,7774 com avanço global da moeda e expectativa de aperto monetário nos EUA](https://www.moneytimes.com.br/dolar-fecha-em-leve-alta-de-009-com-avanco-global-da-moeda-e-expectativa-de-aperto-monetario-nos-eua-davs/)
+  O dólar à vista encerrou a sessão desta segunda-feira (14) em alta de 0,09%, cotado a R$ 5,7774, acompanhando a valorização da moeda norte-americana no exterior. A divisa chegou a inverter o sinal ao longo do pregão, oscilando entre avanços e recuos, em um movimento de leve recuperação dos mercados 
+- 12-16 19:18 | moneytimes | 2 | cripto_regulacao  
+  [Santander avança com OPA de permuta após ‘ok’ da CVM; veja o que muda para investidor](https://www.moneytimes.com.br/santander-avanca-com-opa-de-permuta-apos-ok-da-cvm-veja-o-que-muda-para-investidor/)
+  O Santander (SANB11) deu mais um passo rumo à sua oferta pública de aquisição de ações (OPA) por permuta. Na última terça-feira (15), a Comissão de Valores Mobiliários (CVM) concedeu o registro do Santander Espanha como emissor estrangeiro, categoria A. A operação prevê a troca de até a totalidade d
+- 12-16 18:54 | cointelegraph | 4 | btc, cripto_mercado  
+  [Gemini seeks $50M debt raise, flags potential Bitcoin sales](https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.
+- 12-16 18:30 | marketwatch | 4 | btc, cripto_mercado  
+  [Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.](https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories)
+  Is bitcoin’s slump an AI-driven existential threat or just normal market noise?
+- 12-16 18:15 | marketwatch | 2 | ia_semis  
+  [The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.](https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories)
+  The Commerce Secretary is widely seen as being at risk of getting pushed out of his post.
+- 12-16 16:24 | cointelegraph | 6 | fed, btc  
+  [Bitcoin sinks below $43K as investors pull $780M from ETFs](https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.
+- 12-16 13:15 | cointelegraph | 4 | eth, cripto_mercado  
+  [Ethereum staking holds up despite 1.5M ETH exit queue: Figment](https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.
+- 12-16 13:05 | cointelegraph | 4 | btc, cripto_mercado  
+  [AI paper claims cryptographic advance, poses no immediate Bitcoin threat](https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.
 - 12-16 12:22 | infomoney | 4 | cambio, ia_semis  
   [Dólar hoje avança e se aproxima dos R$ 5,80 sob influência do exterior](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-16122026/)
   Operadores buscam a segurança do dólar em meio a preocupações com o setor de inteligência artificial e à perspectiva de aumentos de juros em 2027 The post Dólar hoje avança e se aproxima dos R$ 5,80 sob influência do exterior appeared first on InfoMoney .
@@ -118,12 +154,3 @@ Atualizado em 2026-12-16 12:23 UTC. 42 itens. Formato: data UTC | fonte | score 
 - 12-14 21:43 | infomoney | 7 | fiscal_br, bolsa_br, fed  
   [Ibovespa fecha em queda de 1% e renova mínimas desde janeiro com pressão de Vale](https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/)
   Aceno do Fed a novas altas de juros em 2027 e o ceticismo com o efeito do pacote fiscal aprovado no Brasil também estão no radar dos investidores The post Ibovespa fecha em queda de 1% e renova mínimas desde janeiro com pressão de Vale appeared first on InfoMoney .
-- 12-14 21:33 | moneytimes | 4 | cambio, bolsa_br  
-  [Ibovespa fecha em queda de 0,98% com pressão de Vale (VALE3) e bancos; dólar sobe](https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-098-com-pressao-de-vale-vale3-e-bancos-dolar-sobe-davs/)
-  O Ibovespa encerrou o pregão desta segunda-feira (14) no vermelho, pressionado pela queda das ações da Vale (VALE3) e dos grandes bancos, em meio à deterioração das expectativas econômicas no Brasil. O principal índice da B3 fechou a sessão com recuo de 0,98%, aos 163.550,43 pontos. Já o dólar à vis
-- 12-14 21:25 | marketwatch | 2 | ia_semis  
-  [Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says](https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories)
-  An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with financing.
-- 12-14 17:27 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks](https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.
