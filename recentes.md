@@ -1,6 +1,51 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-16 01:10 UTC. 28 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-16 12:23 UTC. 42 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-16 12:22 | infomoney | 4 | cambio, ia_semis  
+  [Dólar hoje avança e se aproxima dos R$ 5,80 sob influência do exterior](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-16122026/)
+  Operadores buscam a segurança do dólar em meio a preocupações com o setor de inteligência artificial e à perspectiva de aumentos de juros em 2027 The post Dólar hoje avança e se aproxima dos R$ 5,80 sob influência do exterior appeared first on InfoMoney .
+- 12-16 12:14 | infomoney | 5 | bolsa_br, ia_semis, cripto_mercado  
+  [Ibovespa Futuro recua com incertezas no exterior e cenário de juros altos em 2027](https://www.infomoney.com.br/mercados/ibovespa-futuro-hoje-abertura-fechamento-16122026/)
+  Preocupações com o setor de inteligência artificial e a perspectiva de juros mais altos em 2027 pressionam os mercados, enquanto investidores acompanham o vencimento de opções e a agenda política em Brasília The post Ibovespa Futuro recua com incertezas no exterior e cenário de juros altos em 2027 a
+- 12-16 12:05 | infomoney | 4 | cambio, bolsa_br  
+  [Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/)
+  Índices futuros dos EUA avançam juntos The post Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta appeared first on InfoMoney .
+- 12-16 12:05 | marketwatch | 2 | ia_semis  
+  [Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show](https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3?mod=mw_rss_topstories)
+  One analyst has recalculated numbers to show just how cozy those relationship are.
+- 12-16 11:49 | infomoney | 3 | eleicao  
+  [Lula sobre comunicado do G20: ‘Documento inoperante’ e ‘decisões inúteis’](https://www.infomoney.com.br/mundo/lula-sobre-comunicado-do-g20-documento-inoperante-e-decisoes-inuteis/)
+  Presidente brasileiro ainda revelou descontamento por Trump não ter reconhecido a sua vitória na eleição The post Lula sobre comunicado do G20: ‘Documento inoperante’ e ‘decisões inúteis’ appeared first on InfoMoney .
+- 12-16 11:48 | infomoney | 5 | eleicao, ia_semis  
+  [Senado analisa nesta quarta-feira projeto sobre atuação econômica das big techs](https://www.infomoney.com.br/politica/senado-analisa-nesta-quarta-feira-projeto-sobre-atuacao-economica-das-big-techs/)
+  Prioridade do governo Lula, proposta amplia poderes do Cade e estabelece regras para grandes plataformas digitais The post Senado analisa nesta quarta-feira projeto sobre atuação econômica das big techs appeared first on InfoMoney .
+- 12-16 11:47 | moneytimes | 2 | bolsa_br  
+  [Ibovespa 2027: Vale (VALE3) ganha peso e duas ações entram na carteira](https://www.moneytimes.com.br/ibovespa-2027-vale-vale3-ganha-peso-e-duas-acoes-entram-na-carteira-jcav/)
+  A B3 divulgou, nesta quarta-feira (16), a segunda prévia da carteira teórica do Ibovespa (IBOV) que entrará em vigor em janeiro de 2027. Assim como na primeira prévia, a nova composição prevê a entrada das ações ordinárias do Itaú (ITUB3) e da Movida (MOVI3), sem a exclusão de nenhum ativo. Com isso
+- 12-16 11:45 | infomoney | 2 | ia_semis  
+  [China e EUA concordam com cooperação no setor de chips em conversas entre Xi e Trump](https://www.infomoney.com.br/mundo/china-e-eua-concordam-com-cooperacao-no-setor-de-chips-em-conversas-entre-xi-e-trump/)
+  Os dois países devem ​respeitar os interesses fundamentais e as ​principais preocupações um do outro e “manter o compromisso com sua relação ‌construtiva de estabilidade ​estratégica”, afirmou o presidente chinês, Xi Jinping The post China e EUA concordam com cooperação no setor de chips em conversa
+- 12-16 10:49 | marketwatch | 2 | ia_semis  
+  [The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs](https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories)
+  Todd Combs, former one-time Berkshire Hathaway heir appointee, reflects on what he learned from Warren Buffett.
+- 12-16 10:46 | moneytimes | 4 | cambio, bolsa_br  
+  [Mercados reagem a índices de atividade dos EUA e da Europa e Bolsa perto do 0 a 0; Ibovespa em dólar sobe nesta quarta-feira (16)](https://www.moneytimes.com.br/mercados-reagem-a-indices-de-atividade-dos-eua-e-da-europa-e-bolsa-perto-do-0-a-0-ibovespa-em-dolar-sobe-nesta-quarta-feira-16-jcav/)
+  Os investidores reagem nesta quarta-feira (16) a uma sucessão de índices de atividade das economias desenvolvidas. Diante da agenda local fraca, os participantes do mercado estão de olho principalmente nos PMIs de Estados Unidos, zona do euro, Alemanha e Reino Unido. Enquanto a proximidade do fim do
+- 12-16 10:28 | marketwatch | 5 | fed, bolsa_eua, cripto_mercado  
+  [Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist](https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories)
+  Traders’ worries regarding the artificial-intelligence trade and a hawkish Federal Reserve are overstated, according to Yardeni Research.
+- 12-16 10:11 | marketwatch | 3 | metais, commodities  
+  [The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom](https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084?mod=mw_rss_topstories)
+  With the unpredictability of geopolitics and markets’ reaction to them in mind, Indosuez Wealth Management outlined a list of potential surprises that might wrongfoot investors in 2027.
+- 12-16 10:00 | moneytimes | 2 | bolsa_br  
+  [Rali de Natal ameaçado? Ibovespa contraria ‘tradição’ de dezembro e tem cada vez menos tempo para reagir](https://www.moneytimes.com.br/rali-de-natal-ameacado-ibovespa-contraria-tradicao-de-dezembro-e-tem-cada-vez-menos-tempo-para-reagir-mlem/)
+  O rali de Natal é uma das “tradições” mais conhecidas do mercado financeiro nacional. Ano após ano, investidores alimentam a expectativa de uma valorização das bolsas na reta final de dezembro. E o retrospecto mostra que não se trata apenas de uma crença. Um levantamento da Elos Ayta revela que, ent
+- 12-16 09:59 | moneytimes | 3 | eleicao  
+  [Começa hoje: STF forma maioria para iniciar escala 5×2 nesta quarta-feira (16)](https://www.moneytimes.com.br/comeca-hoje-stf-forma-maioria-para-iniciar-escala-5x2-nesta-quarta-feira-16-rens/)
+  A maioria do plenário do Supremo Tribunal Federal (STF) votou por manter a entrada em vigor na quarta-feira (16) da nova escala 5×2, com cinco dias de trabalho e dois dias de folga na semana. Prevalece o voto do relator, ministro Flávio Dino, que manteve a entrada em vigor da nova escala para o 16 [
+- 12-16 09:23 | marketwatch | 4 | fed, bolsa_eua  
+  [Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.](https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories)
+  The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own members projected two or possibly three more increases.
 - 12-15 23:54 | infomoney | 2 | ia_semis  
   [Salvaguardas para IA podem ser um tema-chave nas discussões com Xi, da China](https://www.infomoney.com.br/mundo/salvaguardas-para-ia-podem-ser-um-tema-chave-nas-discussoes-com-xi-da-china/)
   Trump também tratou das relações com o presidente da Rússia, Vladimir Putin, dizendo que elas eram "positivas" The post Salvaguardas para IA podem ser um tema-chave nas discussões com Xi, da China appeared first on InfoMoney .
@@ -82,6 +127,3 @@ Atualizado em 2026-12-16 01:10 UTC. 28 itens. Formato: data UTC | fonte | score 
 - 12-14 17:27 | cointelegraph | 4 | btc, cripto_mercado  
   [Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks](https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.
-- 12-14 07:36 | cointelegraph | 7 | fed, btc, cripto_mercado  
-  [Bitcoin ETFs draw $571M in first weekly inflows in seven weeks](https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.
