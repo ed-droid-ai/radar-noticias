@@ -1,5 +1,31 @@
 [
  {
+  "id": "9aff98bb5cf1",
+  "data": "2026-12-17T01:51:38+00:00",
+  "fonte": "infomoney",
+  "titulo": "TSE julga caso Deltan nesta quinta, horas antes da diplomação, a pedido de Fachin",
+  "resumo": "Nunes Marques pautou o caso para a manhã de quinta, depois que Dino suspendeu a diplomação do senador eleito pelo Paraná e Fux derrubou a decisão; cerimônia está marcada para as 15h The post TSE julga caso Deltan nesta quinta, horas antes da diplomação, a pedido de Fachin appeared first on InfoMoney",
+  "link": "https://www.infomoney.com.br/politica/kassio-pauta-caso-de-deltan-no-tse-em-meio-a-impasse-entre-fux-e-dino/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-17T02:24:13+00:00"
+ },
+ {
+  "id": "e31d76b492cf",
+  "data": "2026-12-16T22:46:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+  "resumo": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
+  "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-17T02:24:13+00:00"
+ },
+ {
   "id": "1e8cc254ec8b",
   "data": "2026-12-16T21:40:26+00:00",
   "fonte": "moneytimes",
@@ -551,153 +577,5 @@
   ],
   "score": 6,
   "coletado": "2026-12-16T01:10:10+00:00"
- },
- {
-  "id": "78d5d80336d5",
-  "data": "2026-12-15T00:07:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Why Oracle’s earnings beat could bring good news for the AI trade",
-  "resumo": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
-  "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-15T05:05:59+00:00"
- },
- {
-  "id": "ebc8335df670",
-  "data": "2026-12-14T23:39:02+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Trezor says more data leaked from Skladon, affecting 114K customers",
-  "resumo": "Trezor warned users to watch out for phishing by phone, text, email and post, as well as “potential risks to physical security.”",
-  "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "custodia_propria"
-  ],
-  "score": 4,
-  "coletado": "2026-12-15T05:05:59+00:00"
- },
- {
-  "id": "0c6e10c60ebb",
-  "data": "2026-12-14T23:03:16+00:00",
-  "fonte": "infomoney",
-  "titulo": "Comissão eleva em R$ 15,1 bi receita do Orçamento de 2027 após pacote fiscal",
-  "resumo": "Valor fica abaixo dos R$ 22 bilhões que o governo espera arrecadar com projeto de lei The post Comissão eleva em R$ 15,1 bi receita do Orçamento de 2027 após pacote fiscal appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/economia/comissao-eleva-em-r-151-bi-receita-do-orcamento-de-2027-apos-pacote-fiscal/",
-  "temas": [
-   "fiscal_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-15T05:05:59+00:00"
- },
- {
-  "id": "86802aeed3fc",
-  "data": "2026-12-14T23:00:55+00:00",
-  "fonte": "infomoney",
-  "titulo": "Economia e segurança são áreas mais mal-avaliadas do governo Lula, diz pesquisa",
-  "resumo": "Em oito áreas, a avaliação negativa supera a positiva, com exceção da educação The post Economia e segurança são áreas mais mal-avaliadas do governo Lula, diz pesquisa appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/economia-e-seguranca-sao-areas-mais-mal-avaliadas-do-governo-lula-diz-pesquisa/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-15T05:05:59+00:00"
- },
- {
-  "id": "9942ee66f093",
-  "data": "2026-12-14T22:10:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Santander: ‘2027 será com sabor estagflação’, diz economista-chefe; o que esperar da Selic e dólar?",
-  "resumo": "O próximo ano será desafiador e terá um “sabor de estagflação”, afirmou o economista-chefe do Santander, Marco Antonio Caruso, em conversa com jornalistas nesta segunda-feira (14), na sede do banco, em São Paulo. Na prática, isso significa que, ao mesmo tempo que o Brasil terá de conviver com uma in",
-  "link": "https://www.moneytimes.com.br/santander-2027-sera-com-sabor-estagflacao-diz-economista-chefe-veja-projecoes-para-selic-e-dolar/",
-  "temas": [
-   "selic_copom",
-   "cambio"
-  ],
-  "score": 5,
-  "coletado": "2026-12-15T05:05:59+00:00"
- },
- {
-  "id": "ea5c8269c4e1",
-  "data": "2026-12-14T22:05:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Ibovespa: ‘É preciso olhar debaixo do capô’: Santander revela estratégia para aproveitar rali de 15%",
-  "resumo": "A estrategista de ações do Santander, Aline Cardoso, não está tão otimista com o Ibovespa em 2027, o que não significa falta de oportunidades na renda variável. “É preciso olhar debaixo do capô”, brinca em almoço com jornalistas na sede do banco. Ela recorda que enquanto o índice subiu 40% nos últim",
-  "link": "https://www.moneytimes.com.br/ibovespa-e-preciso-olhar-debaixo-do-capo-santander-revela-estrategia-para-aproveitar-rali-de-15-rnda/",
-  "temas": [
-   "bolsa_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-15T05:05:59+00:00"
- },
- {
-  "id": "e4868053b416",
-  "data": "2026-12-14T22:00:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Ibovespa (IBOV): Santander corta projeção para 2027; veja o que esperar",
-  "resumo": "O Santander reduziu sua projeção para o Ibovespa ao final de 2027, de 206 mil para 195 mil pontos. Apesar do corte, o banco ainda enxerga espaço para valorização da bolsa brasileira, mas alerta que o próximo ano deve ser marcado por mais dúvidas do que certezas. No relatório Melhores Investimentos 2",
-  "link": "https://www.moneytimes.com.br/ibovespa-ibov-santander-corta-projecao-para-2027-veja-o-que-esperar/",
-  "temas": [
-   "bolsa_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-15T05:05:59+00:00"
- },
- {
-  "id": "829e4e9c2949",
-  "data": "2026-12-14T21:59:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Why this stock-market correction still hasn’t hit bottom",
-  "resumo": "A contrarian analysis of stock-market timers’ sentiment indicates things need to get worse before they’ll get better",
-  "link": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
-  "temas": [
-   "fmi_risco"
-  ],
-  "score": 2,
-  "coletado": "2026-12-15T05:05:59+00:00"
- },
- {
-  "id": "e3477ef1e31e",
-  "data": "2026-12-14T21:55:13+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Wall Street fecha em queda de mais de 1% com alta dos juros nos EUA e pressão do setor de tecnologia",
-  "resumo": "As bolsas de Nova York fecharam no vermelho nesta segunda-feira (14), ampliando as perdas da semana anterior. Embora Wall Street tenha começado a sessão no campo positivo, a cautela diante da expectativa de juros elevados por mais tempo nos EUA pesou sobre os índices. Os investidores também estão à ",
-  "link": "https://www.moneytimes.com.br/wall-street-fecha-em-queda-de-mais-de-1-com-alta-dos-juros-nos-eua-e-pressao-do-setor-de-tecnologia-davs/",
-  "temas": [
-   "fed",
-   "bolsa_eua"
-  ],
-  "score": 4,
-  "coletado": "2026-12-15T05:05:59+00:00"
- },
- {
-  "id": "c3caed8e54d5",
-  "data": "2026-12-14T21:52:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
-  "resumo": "The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&P 500 and the Nasdaq Composite past a critical, make-or-break threshold.",
-  "link": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
-  "temas": [
-   "bolsa_eua",
-   "cripto_mercado"
-  ],
-  "score": 2,
-  "coletado": "2026-12-15T05:05:59+00:00"
- },
- {
-  "id": "0d928aa17ef7",
-  "data": "2026-12-14T21:43:50+00:00",
-  "fonte": "infomoney",
-  "titulo": "Ibovespa fecha em queda de 1% e renova mínimas desde janeiro com pressão de Vale",
-  "resumo": "Aceno do Fed a novas altas de juros em 2027 e o ceticismo com o efeito do pacote fiscal aprovado no Brasil também estão no radar dos investidores The post Ibovespa fecha em queda de 1% e renova mínimas desde janeiro com pressão de Vale appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/",
-  "temas": [
-   "fiscal_br",
-   "bolsa_br",
-   "fed"
-  ],
-  "score": 7,
-  "coletado": "2026-12-15T05:05:59+00:00"
  }
 ]

@@ -1,6 +1,12 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-16 21:43 UTC. 51 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-17 02:24 UTC. 42 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-17 01:51 | infomoney | 3 | eleicao  
+  [TSE julga caso Deltan nesta quinta, horas antes da diplomação, a pedido de Fachin](https://www.infomoney.com.br/politica/kassio-pauta-caso-de-deltan-no-tse-em-meio-a-impasse-entre-fux-e-dino/)
+  Nunes Marques pautou o caso para a manhã de quinta, depois que Dino suspendeu a diplomação do senador eleito pelo Paraná e Fux derrubou a decisão; cerimônia está marcada para as 15h The post TSE julga caso Deltan nesta quinta, horas antes da diplomação, a pedido de Fachin appeared first on InfoMoney
+- 12-16 22:46 | marketwatch | 2 | ia_semis  
+  [Nvidia’s stock edges higher, but the company’s challenges are mounting](https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories)
+  Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.
 - 12-16 21:40 | moneytimes | 4 | cambio, bolsa_br  
   [Ibovespa fecha em alta de 0,70% e interrompe sequência de quatro quedas; saiba o que impulsionou a bolsa](https://www.moneytimes.com.br/ibovespa-fecha-em-alta-de-070-e-interrompe-sequencia-de-quatro-quedas-veja-o-que-impulsionou-a-bolsa-davs/)
   O Ibovespa encerrou o pregão desta quarta-feira (18) no azul, interrompendo uma sequência de quatro quedas consecutivas. O principal índice da B3 foi impulsionado pelo desempenho positivo dos grandes bancos. O Ibovespa fechou a sessão com avanço de 0,70%, aos 163.610,00 pontos. Já o dólar à vista en
@@ -121,36 +127,3 @@ Atualizado em 2026-12-16 21:43 UTC. 51 itens. Formato: data UTC | fonte | score 
 - 12-15 07:49 | cointelegraph | 6 | fmi_risco, btc, cripto_mercado  
   [Bitcoin falls below $45K as tech sell-off spreads to Asia](https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.
-- 12-15 00:07 | marketwatch | 2 | ia_semis  
-  [Why Oracle’s earnings beat could bring good news for the AI trade](https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories)
-  Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online
-- 12-14 23:39 | cointelegraph | 4 | custodia_propria  
-  [Trezor says more data leaked from Skladon, affecting 114K customers](https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Trezor warned users to watch out for phishing by phone, text, email and post, as well as “potential risks to physical security.”
-- 12-14 23:03 | infomoney | 2 | fiscal_br  
-  [Comissão eleva em R$ 15,1 bi receita do Orçamento de 2027 após pacote fiscal](https://www.infomoney.com.br/economia/comissao-eleva-em-r-151-bi-receita-do-orcamento-de-2027-apos-pacote-fiscal/)
-  Valor fica abaixo dos R$ 22 bilhões que o governo espera arrecadar com projeto de lei The post Comissão eleva em R$ 15,1 bi receita do Orçamento de 2027 após pacote fiscal appeared first on InfoMoney .
-- 12-14 23:00 | infomoney | 3 | eleicao  
-  [Economia e segurança são áreas mais mal-avaliadas do governo Lula, diz pesquisa](https://www.infomoney.com.br/politica/economia-e-seguranca-sao-areas-mais-mal-avaliadas-do-governo-lula-diz-pesquisa/)
-  Em oito áreas, a avaliação negativa supera a positiva, com exceção da educação The post Economia e segurança são áreas mais mal-avaliadas do governo Lula, diz pesquisa appeared first on InfoMoney .
-- 12-14 22:10 | moneytimes | 5 | selic_copom, cambio  
-  [Santander: ‘2027 será com sabor estagflação’, diz economista-chefe; o que esperar da Selic e dólar?](https://www.moneytimes.com.br/santander-2027-sera-com-sabor-estagflacao-diz-economista-chefe-veja-projecoes-para-selic-e-dolar/)
-  O próximo ano será desafiador e terá um “sabor de estagflação”, afirmou o economista-chefe do Santander, Marco Antonio Caruso, em conversa com jornalistas nesta segunda-feira (14), na sede do banco, em São Paulo. Na prática, isso significa que, ao mesmo tempo que o Brasil terá de conviver com uma in
-- 12-14 22:05 | moneytimes | 2 | bolsa_br  
-  [Ibovespa: ‘É preciso olhar debaixo do capô’: Santander revela estratégia para aproveitar rali de 15%](https://www.moneytimes.com.br/ibovespa-e-preciso-olhar-debaixo-do-capo-santander-revela-estrategia-para-aproveitar-rali-de-15-rnda/)
-  A estrategista de ações do Santander, Aline Cardoso, não está tão otimista com o Ibovespa em 2027, o que não significa falta de oportunidades na renda variável. “É preciso olhar debaixo do capô”, brinca em almoço com jornalistas na sede do banco. Ela recorda que enquanto o índice subiu 40% nos últim
-- 12-14 22:00 | moneytimes | 2 | bolsa_br  
-  [Ibovespa (IBOV): Santander corta projeção para 2027; veja o que esperar](https://www.moneytimes.com.br/ibovespa-ibov-santander-corta-projecao-para-2027-veja-o-que-esperar/)
-  O Santander reduziu sua projeção para o Ibovespa ao final de 2027, de 206 mil para 195 mil pontos. Apesar do corte, o banco ainda enxerga espaço para valorização da bolsa brasileira, mas alerta que o próximo ano deve ser marcado por mais dúvidas do que certezas. No relatório Melhores Investimentos 2
-- 12-14 21:59 | marketwatch | 2 | fmi_risco  
-  [Why this stock-market correction still hasn’t hit bottom](https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories)
-  A contrarian analysis of stock-market timers’ sentiment indicates things need to get worse before they’ll get better
-- 12-14 21:55 | moneytimes | 4 | fed, bolsa_eua  
-  [Wall Street fecha em queda de mais de 1% com alta dos juros nos EUA e pressão do setor de tecnologia](https://www.moneytimes.com.br/wall-street-fecha-em-queda-de-mais-de-1-com-alta-dos-juros-nos-eua-e-pressao-do-setor-de-tecnologia-davs/)
-  As bolsas de Nova York fecharam no vermelho nesta segunda-feira (14), ampliando as perdas da semana anterior. Embora Wall Street tenha começado a sessão no campo positivo, a cautela diante da expectativa de juros elevados por mais tempo nos EUA pesou sobre os índices. Os investidores também estão à 
-- 12-14 21:52 | marketwatch | 2 | bolsa_eua, cripto_mercado  
-  [Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead](https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories)
-  The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&P 500 and the Nasdaq Composite past a critical, make-or-break threshold.
-- 12-14 21:43 | infomoney | 7 | fiscal_br, bolsa_br, fed  
-  [Ibovespa fecha em queda de 1% e renova mínimas desde janeiro com pressão de Vale](https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/)
-  Aceno do Fed a novas altas de juros em 2027 e o ceticismo com o efeito do pacote fiscal aprovado no Brasil também estão no radar dos investidores The post Ibovespa fecha em queda de 1% e renova mínimas desde janeiro com pressão de Vale appeared first on InfoMoney .
