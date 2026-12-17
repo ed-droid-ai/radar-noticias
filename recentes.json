@@ -1,5 +1,180 @@
 [
  {
+  "id": "554e27d97434",
+  "data": "2026-12-17T20:34:17+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Dólar fecha em queda de 1,72% com retorno do apetite por risco global",
+  "resumo": "O dólar à vista fechou a sessão desta quinta-feira (17) em queda de 1,72%, a R$ 5,6781. O movimento ocorreu em um pregão positivo para os ativos de risco, em meio à retomada do apetite dos investidores nos mercados internacionais. A queda da divisa frente ao real acompanhou o desempenho do dólar glo",
+  "link": "https://www.moneytimes.com.br/dolar-fecha-em-queda-de-172-a-r-56781-com-retorno-do-apetite-por-risco-global-davs/",
+  "temas": [
+   "cambio"
+  ],
+  "score": 2,
+  "coletado": "2026-12-17T21:12:42+00:00"
+ },
+ {
+  "id": "b4314e635f40",
+  "data": "2026-12-17T20:30:00+00:00",
+  "fonte": "fed",
+  "titulo": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+  "resumo": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+  "temas": [
+   "fed"
+  ],
+  "score": 6,
+  "coletado": "2026-12-17T21:12:42+00:00"
+ },
+ {
+  "id": "e3c5d9232b2e",
+  "data": "2026-12-17T20:28:10+00:00",
+  "fonte": "infomoney",
+  "titulo": "Dólar hoje cai 1,7% e fecha a R$ 5,67, em meio à busca global por ativos de risco",
+  "resumo": "Na quarta-feira o dólar à vista encerrou a sessão com variação positiva de 0,07%, cotado a R$5,7773. The post Dólar hoje cai 1,7% e fecha a R$ 5,67, em meio à busca global por ativos de risco appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/",
+  "temas": [
+   "cambio"
+  ],
+  "score": 2,
+  "coletado": "2026-12-17T21:12:42+00:00"
+ },
+ {
+  "id": "a4bda62b9f4b",
+  "data": "2026-12-17T20:22:44+00:00",
+  "fonte": "infomoney",
+  "titulo": "TSE aprova o registro da federação entre PSB e PDT",
+  "resumo": "As duas legendas terão uma bancada conjunta de 21 deputados federais e cinco senadores The post TSE aprova o registro da federação entre PSB e PDT appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/tse-aprova-o-registro-da-federacao-entre-psb-e-pdt/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-17T21:12:42+00:00"
+ },
+ {
+  "id": "74ea59e49f83",
+  "data": "2026-12-17T20:13:48+00:00",
+  "fonte": "infomoney",
+  "titulo": "Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar",
+  "resumo": "A moeda digital passou a avançar já durante a sessão asiática, oscilando entre US$ 45 mil e US$ 46 mil The post Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/criptomoedas-bitcoin-sobe-com-maior-apetite-por-risco-e-alivio-no-dolar/",
+  "temas": [
+   "cambio",
+   "btc"
+  ],
+  "score": 5,
+  "coletado": "2026-12-17T21:12:42+00:00"
+ },
+ {
+  "id": "5ca315e530af",
+  "data": "2026-12-17T20:11:23+00:00",
+  "fonte": "infomoney",
+  "titulo": "Eduardo Braga: Orçamento aprovado é realista, factível e com viés de conservadorismo",
+  "resumo": "Projeto deve ser votado ainda nesta quinta-feira (17) pelo Congresso The post Eduardo Braga: Orçamento aprovado é realista, factível e com viés de conservadorismo appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/eduardo-braga-orcamento-aprovado-e-realista-factivel-e-com-vies-de-conservadorismo/",
+  "temas": [
+   "fiscal_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-17T21:12:42+00:00"
+ },
+ {
+  "id": "38edd06baea4",
+  "data": "2026-12-17T20:05:58+00:00",
+  "fonte": "infomoney",
+  "titulo": "Dallagnol é diplomado pelo TRE-PR enquanto TSE ainda julga candidatura",
+  "resumo": "Corte formou maioria para indeferir o registro, mas sessão foi suspensa após pedido de vista; liminar de Luiz Fux mantém autorização para a diplomação The post Dallagnol é diplomado pelo TRE-PR enquanto TSE ainda julga candidatura appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/dallagnol-e-diplomado-pelo-tre-pr-enquanto-tse-ainda-julga-candidatura/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-17T21:12:42+00:00"
+ },
+ {
+  "id": "86c9e8807b9e",
+  "data": "2026-12-17T20:05:06+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+  "resumo": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
+  "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "bolsa_eua",
+   "eth",
+   "altcoins_carteira"
+  ],
+  "score": 7,
+  "coletado": "2026-12-17T21:12:42+00:00"
+ },
+ {
+  "id": "ffc5854a9b76",
+  "data": "2026-12-17T19:53:13+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Lula agradece a Múcio em almoço com generais e diz que missão foi ‘uma das mais complexas’",
+  "resumo": "O presidente Luiz Inácio Lula da Silva (PT) agradeceu ao ministro da Defesa, José Múcio, pelo trabalho cumprido à frente da pasta responsável pelas Forças Armadas e disse que ela foi “uma das missões mais complexas do governo” àquela altura. Múcio assumiu o Ministério da Defesa em 2023. Ao longo do ",
+  "link": "https://www.moneytimes.com.br/lula-agradece-a-mucio-em-almoco-com-generais-e-diz-que-missao-foi-uma-das-mais-complexas/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-17T21:12:42+00:00"
+ },
+ {
+  "id": "5cb9d31042f3",
+  "data": "2026-12-17T19:33:35+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Crescimento de assinantes do Microsoft 365 Copilot desacelera drasticamente",
+  "resumo": "A Microsoft tinha cerca de 38 milhões de assinantes de seu assistente de IA Microsoft 365 Copilot no final de setembro, em uma forte desaceleração do crescimento trimestral, informou o The Information nesta quinta-feira, citando duas pessoas com conhecimento dos números. A empresa não divulgou esse ",
+  "link": "https://www.moneytimes.com.br/crescimento-de-assinantes-do-microsoft-365-copilot-desacelera-drasticamente/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-17T21:12:42+00:00"
+ },
+ {
+  "id": "9c9d286a0c4a",
+  "data": "2026-12-17T19:32:59+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Fim da sintonia? BoE e BCE dão sinais de pausa, enquanto Fed prepara novas altas de juros em 2027",
+  "resumo": "O esperado aperto generalizado da política monetária por parte dos principais Bancos Centrais sofreu uma pausa nesta quinta-feira (17), quando o Banco da Inglaterra (BoE, na sigla em inglês) surpreendeu ao manter a taxa de juros inalterada e revisou para baixo suas projeções de inflação. O Comitê de",
+  "link": "https://www.moneytimes.com.br/fim-da-sintonia-boe-e-bce-dao-sinais-de-pausa-enquanto-fed-prepara-novas-altas-de-juros-lils/",
+  "temas": [
+   "selic_copom",
+   "inflacao_br",
+   "fed"
+  ],
+  "score": 8,
+  "coletado": "2026-12-17T21:12:42+00:00"
+ },
+ {
+  "id": "8a2dc6020d49",
+  "data": "2026-12-17T19:19:27+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Ouro recupera fôlego e fecha em alta de 2,63%; entenda o que mexeu com os preços",
+  "resumo": "O metal dourado recuperou as perdas registradas na véspera, quando atingiu o menor nível em duas semanas",
+  "link": "https://www.moneytimes.com.br/ouro-recupera-folego-e-fecha-em-alta-de-263-com-dolar-fraco-davs/",
+  "temas": [
+   "metais"
+  ],
+  "score": 2,
+  "coletado": "2026-12-17T21:12:42+00:00"
+ },
+ {
+  "id": "d3182fd4d41c",
+  "data": "2026-12-17T17:35:38+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+  "resumo": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
+  "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 4,
+  "coletado": "2026-12-17T21:12:42+00:00"
+ },
+ {
   "id": "d4e1c6086bfd",
   "data": "2026-12-17T16:33:17+00:00",
   "fonte": "infomoney",
@@ -845,89 +1020,6 @@
    "ia_semis"
   ],
   "score": 11,
-  "coletado": "2026-12-16T01:10:10+00:00"
- },
- {
-  "id": "9c590e006ed6",
-  "data": "2026-12-15T21:07:11+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Trump rejeita regras globais para IA, e G20 termina com declaração sem apoio do Brasil",
-  "resumo": "O presidente dos Estados Unidos, Donald Trump, rejeitou nesta terça-feira (15) a criação de regras globais para a inteligência artificial (IA) e disse que discutirá possíveis salvaguardas com o presidente da China, Xi Jinping. A declaração foi feita no último dia da cúpula do G20, em Miami, encerrad",
-  "link": "https://www.moneytimes.com.br/trump-rejeita-regras-globais-para-ia-e-g20-termina-com-declaracao-sem-apoio-do-brasil-mazv/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-16T01:10:10+00:00"
- },
- {
-  "id": "4f3eb036f7e1",
-  "data": "2026-12-15T20:56:47+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Mais da metade dos gestores veem o Ibovespa acima dos 180 mil pontos e apostam em queda da Selic em 2027, diz BofA",
-  "resumo": "Os gestores de fundos da América Latina permanecem cautelosos em relação ao Brasil e esperam crescimento e lucros mais fracos, de acordo com pesquisa mensal do Bank of America (BofA) divulgada nesta terça-feira (15). Apesar da piora das expectativas diante do cenário atual, o percentual de entrevist",
-  "link": "https://www.moneytimes.com.br/mais-da-metade-dos-gestores-veem-ibovespa-acima-dos-180-mil-pontos-e-apostam-em-queda-da-selic-em-2027-diz-bofa-lils/",
-  "temas": [
-   "selic_copom",
-   "bolsa_br"
-  ],
-  "score": 5,
-  "coletado": "2026-12-16T01:10:10+00:00"
- },
- {
-  "id": "840b17a95331",
-  "data": "2026-12-15T20:36:43+00:00",
-  "fonte": "moneytimes",
-  "titulo": "No G20, Lula critica tarifaço de Trump e diz que Brasil busca novos parceiros comerciais",
-  "resumo": "O presidente Luiz Inácio Lula da Silva afirmou nesta terça-feira (15) que o tarifaço imposto por Donald Trump mexeu com o comércio mundial “de forma violenta” e levou o Brasil a procurar outros parceiros. A declaração foi feita durante a cúpula do G20, em Miami, no mesmo dia em que Brasil e Canadá a",
-  "link": "https://www.moneytimes.com.br/no-g20-lula-critica-tarifaco-de-trump-e-diz-que-brasil-busca-novos-parceiros-comerciais/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-16T01:10:10+00:00"
- },
- {
-  "id": "e103494573e8",
-  "data": "2026-12-15T20:28:42+00:00",
-  "fonte": "moneytimes",
-  "titulo": "JBS (JBSS32): Wesley Batista assume presidência do conselho e filho será CEO global",
-  "resumo": "Os acionistas da JBS (JBSS32) aprovaram, nesta terça-feira (15), a eleição de Wesley Batista para a presidência do conselho de administração e confirmaram Wesley Batista Filho como próximo CEO global da companhia. As mudanças entram em vigor em 1º de janeiro de 2027. As decisões foram tomadas durant",
-  "link": "https://www.moneytimes.com.br/jbs-jbss32-wesley-batista-assume-presidencia-do-conselho-e-filho-sera-ceo-global/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-16T01:10:10+00:00"
- },
- {
-  "id": "36e4370004a4",
-  "data": "2026-12-15T19:10:43+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-  "resumo": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
-  "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "eth",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-16T01:10:10+00:00"
- },
- {
-  "id": "32d8f82d7add",
-  "data": "2026-12-15T18:03:32+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "US producer prices fall less than expected as Bitcoin slides to $44K",
-  "resumo": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
-  "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "inflacao_br",
-   "fed",
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 9,
   "coletado": "2026-12-16T01:10:10+00:00"
  }
 ]

@@ -1,6 +1,45 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-17 16:33 UTC. 68 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-17 21:12 UTC. 75 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-17 20:34 | moneytimes | 2 | cambio  
+  [Dólar fecha em queda de 1,72% com retorno do apetite por risco global](https://www.moneytimes.com.br/dolar-fecha-em-queda-de-172-a-r-56781-com-retorno-do-apetite-por-risco-global-davs/)
+  O dólar à vista fechou a sessão desta quinta-feira (17) em queda de 1,72%, a R$ 5,6781. O movimento ocorreu em um pregão positivo para os ativos de risco, em meio à retomada do apetite dos investidores nos mercados internacionais. A queda da divisa frente ao real acompanhou o desempenho do dólar glo
+- 12-17 20:30 | fed | 6 | fed  
+  [Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm)
+  Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy
+- 12-17 20:28 | infomoney | 2 | cambio  
+  [Dólar hoje cai 1,7% e fecha a R$ 5,67, em meio à busca global por ativos de risco](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/)
+  Na quarta-feira o dólar à vista encerrou a sessão com variação positiva de 0,07%, cotado a R$5,7773. The post Dólar hoje cai 1,7% e fecha a R$ 5,67, em meio à busca global por ativos de risco appeared first on InfoMoney .
+- 12-17 20:22 | infomoney | 3 | eleicao  
+  [TSE aprova o registro da federação entre PSB e PDT](https://www.infomoney.com.br/politica/tse-aprova-o-registro-da-federacao-entre-psb-e-pdt/)
+  As duas legendas terão uma bancada conjunta de 21 deputados federais e cinco senadores The post TSE aprova o registro da federação entre PSB e PDT appeared first on InfoMoney .
+- 12-17 20:13 | infomoney | 5 | cambio, btc  
+  [Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar](https://www.infomoney.com.br/mercados/criptomoedas-bitcoin-sobe-com-maior-apetite-por-risco-e-alivio-no-dolar/)
+  A moeda digital passou a avançar já durante a sessão asiática, oscilando entre US$ 45 mil e US$ 46 mil The post Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar appeared first on InfoMoney .
+- 12-17 20:11 | infomoney | 2 | fiscal_br  
+  [Eduardo Braga: Orçamento aprovado é realista, factível e com viés de conservadorismo](https://www.infomoney.com.br/politica/eduardo-braga-orcamento-aprovado-e-realista-factivel-e-com-vies-de-conservadorismo/)
+  Projeto deve ser votado ainda nesta quinta-feira (17) pelo Congresso The post Eduardo Braga: Orçamento aprovado é realista, factível e com viés de conservadorismo appeared first on InfoMoney .
+- 12-17 20:05 | infomoney | 3 | eleicao  
+  [Dallagnol é diplomado pelo TRE-PR enquanto TSE ainda julga candidatura](https://www.infomoney.com.br/politica/dallagnol-e-diplomado-pelo-tre-pr-enquanto-tse-ainda-julga-candidatura/)
+  Corte formou maioria para indeferir o registro, mas sessão foi suspensa após pedido de vista; liminar de Luiz Fux mantém autorização para a diplomação The post Dallagnol é diplomado pelo TRE-PR enquanto TSE ainda julga candidatura appeared first on InfoMoney .
+- 12-17 20:05 | cointelegraph | 7 | bolsa_eua, eth, altcoins_carteira  
+  [S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base](https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.
+- 12-17 19:53 | moneytimes | 3 | eleicao  
+  [Lula agradece a Múcio em almoço com generais e diz que missão foi ‘uma das mais complexas’](https://www.moneytimes.com.br/lula-agradece-a-mucio-em-almoco-com-generais-e-diz-que-missao-foi-uma-das-mais-complexas/)
+  O presidente Luiz Inácio Lula da Silva (PT) agradeceu ao ministro da Defesa, José Múcio, pelo trabalho cumprido à frente da pasta responsável pelas Forças Armadas e disse que ela foi “uma das missões mais complexas do governo” àquela altura. Múcio assumiu o Ministério da Defesa em 2023. Ao longo do 
+- 12-17 19:33 | moneytimes | 2 | ia_semis  
+  [Crescimento de assinantes do Microsoft 365 Copilot desacelera drasticamente](https://www.moneytimes.com.br/crescimento-de-assinantes-do-microsoft-365-copilot-desacelera-drasticamente/)
+  A Microsoft tinha cerca de 38 milhões de assinantes de seu assistente de IA Microsoft 365 Copilot no final de setembro, em uma forte desaceleração do crescimento trimestral, informou o The Information nesta quinta-feira, citando duas pessoas com conhecimento dos números. A empresa não divulgou esse 
+- 12-17 19:32 | moneytimes | 8 | selic_copom, inflacao_br, fed  
+  [Fim da sintonia? BoE e BCE dão sinais de pausa, enquanto Fed prepara novas altas de juros em 2027](https://www.moneytimes.com.br/fim-da-sintonia-boe-e-bce-dao-sinais-de-pausa-enquanto-fed-prepara-novas-altas-de-juros-lils/)
+  O esperado aperto generalizado da política monetária por parte dos principais Bancos Centrais sofreu uma pausa nesta quinta-feira (17), quando o Banco da Inglaterra (BoE, na sigla em inglês) surpreendeu ao manter a taxa de juros inalterada e revisou para baixo suas projeções de inflação. O Comitê de
+- 12-17 19:19 | moneytimes | 2 | metais  
+  [Ouro recupera fôlego e fecha em alta de 2,63%; entenda o que mexeu com os preços](https://www.moneytimes.com.br/ouro-recupera-folego-e-fecha-em-alta-de-263-com-dolar-fraco-davs/)
+  O metal dourado recuperou as perdas registradas na véspera, quando atingiu o menor nível em duas semanas
+- 12-17 17:35 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin holds above $45K as tech stocks rally, ECB raises rates](https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.
 - 12-17 16:33 | infomoney | 3 | eleicao  
   [Lula mantém Padilha na Saúde e diz que ministeriado “está 99% pronto”](https://www.infomoney.com.br/politica/lula-mantem-padilha-na-saude-e-diz-que-ministeriado-esta-99-pronto/)
   Mais cedo, presidente anunciou que Márcio Elias Rosa para o Ministério da Defesa The post Lula mantém Padilha na Saúde e diz que ministeriado “está 99% pronto” appeared first on InfoMoney .
@@ -187,21 +226,3 @@ Atualizado em 2026-12-17 16:33 UTC. 68 itens. Formato: data UTC | fonte | score 
 - 12-15 21:29 | moneytimes | 11 | selic_copom, inflacao_br, fed, bolsa_eua, ia_semis  
   [Bolsas de NY fecham em queda com Fed no radar; Nvidia (NVDA) renova mínima do ano](https://www.moneytimes.com.br/bolsas-de-ny-fecham-em-queda-com-fed-no-radar-nvidia-nvda-renova-minima-do-ano/)
   No vermelho. Foi assim que os índices de Wall Street encerraram as negociações nesta terça-feira (15) após dados de inflação reforçarem a aposta de novas altas nos juros pelo Federal Reserve (Fed, o Banco Central dos Estados Unidos). Nvidia (NVDA) também estendeu as perdas, frustrando a tentativa de
-- 12-15 21:07 | moneytimes | 2 | ia_semis  
-  [Trump rejeita regras globais para IA, e G20 termina com declaração sem apoio do Brasil](https://www.moneytimes.com.br/trump-rejeita-regras-globais-para-ia-e-g20-termina-com-declaracao-sem-apoio-do-brasil-mazv/)
-  O presidente dos Estados Unidos, Donald Trump, rejeitou nesta terça-feira (15) a criação de regras globais para a inteligência artificial (IA) e disse que discutirá possíveis salvaguardas com o presidente da China, Xi Jinping. A declaração foi feita no último dia da cúpula do G20, em Miami, encerrad
-- 12-15 20:56 | moneytimes | 5 | selic_copom, bolsa_br  
-  [Mais da metade dos gestores veem o Ibovespa acima dos 180 mil pontos e apostam em queda da Selic em 2027, diz BofA](https://www.moneytimes.com.br/mais-da-metade-dos-gestores-veem-ibovespa-acima-dos-180-mil-pontos-e-apostam-em-queda-da-selic-em-2027-diz-bofa-lils/)
-  Os gestores de fundos da América Latina permanecem cautelosos em relação ao Brasil e esperam crescimento e lucros mais fracos, de acordo com pesquisa mensal do Bank of America (BofA) divulgada nesta terça-feira (15). Apesar da piora das expectativas diante do cenário atual, o percentual de entrevist
-- 12-15 20:36 | moneytimes | 3 | eleicao  
-  [No G20, Lula critica tarifaço de Trump e diz que Brasil busca novos parceiros comerciais](https://www.moneytimes.com.br/no-g20-lula-critica-tarifaco-de-trump-e-diz-que-brasil-busca-novos-parceiros-comerciais/)
-  O presidente Luiz Inácio Lula da Silva afirmou nesta terça-feira (15) que o tarifaço imposto por Donald Trump mexeu com o comércio mundial “de forma violenta” e levou o Brasil a procurar outros parceiros. A declaração foi feita durante a cúpula do G20, em Miami, no mesmo dia em que Brasil e Canadá a
-- 12-15 20:28 | moneytimes | 3 | eleicao  
-  [JBS (JBSS32): Wesley Batista assume presidência do conselho e filho será CEO global](https://www.moneytimes.com.br/jbs-jbss32-wesley-batista-assume-presidencia-do-conselho-e-filho-sera-ceo-global/)
-  Os acionistas da JBS (JBSS32) aprovaram, nesta terça-feira (15), a eleição de Wesley Batista para a presidência do conselho de administração e confirmaram Wesley Batista Filho como próximo CEO global da companhia. As mudanças entram em vigor em 1º de janeiro de 2027. As decisões foram tomadas durant
-- 12-15 19:10 | cointelegraph | 4 | eth, cripto_mercado  
-  [Ethereum tests faster staking exits as $2B in ETH awaits withdrawal](https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.
-- 12-15 18:03 | cointelegraph | 9 | inflacao_br, fed, btc, cripto_mercado  
-  [US producer prices fall less than expected as Bitcoin slides to $44K](https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.
