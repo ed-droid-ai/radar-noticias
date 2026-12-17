@@ -1,6 +1,36 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-17 02:24 UTC. 42 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-17 09:48 UTC. 51 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-17 09:30 | moneytimes | 5 | selic_copom, cambio  
+  [Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta quinta-feira (17)](https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-a-bolsa-e-o-dolar-nesta-quinta-feira-mlem-5/)
+  A agenda econômica desta quinta-feira (17) tem como destaque as decisões de política monetária do Banco da Inglaterra e do Banco Central Europeu (BCE), além da divulgação do Relatório de Política Monetária do Banco Central brasileiro. Além disso, acontece a reunião do Conselho Monetário Nacional (CM
+- 12-17 09:15 | infomoney | 5 | selic_copom, fiscal_br  
+  [Relatório de Política Monetária, Orçamento 2027, BCE, BoJ e mais destaques desta 5ª](https://www.infomoney.com.br/mercados/relatorio-politica-monetaria-orcamento-2027-bce-boj-agenda-17122026/)
+  InfoMoney reúne as principais informações que devem movimentar os mercados nesta quinta-feira (17) The post Relatório de Política Monetária, Orçamento 2027, BCE, BoJ e mais destaques desta 5ª appeared first on InfoMoney .
+- 12-17 09:09 | moneytimes | 3 | bolsa_eua, ia_semis  
+  [Bolsas da Ásia fecham majoritariamente em alta, puxadas por ações de tecnologia](https://www.moneytimes.com.br/bolsas-da-asia-fecham-majoritariamente-em-alta-puxadas-por-acoes-de-tecnologia-fets/)
+  As bolsas asiáticas fecharam majoritariamente em alta nesta quinta-feira (17), impulsionadas por ações de tecnologia e pelo forte avanço de Wall Street na véspera. No Japão, o Nikkei 225 saltou 2,99%, para 59.765,96 pontos. As ações do SoftBank Group, investidor da OpenAI, dispararam 11,2%. Já os pa
+- 12-17 09:01 | moneytimes | 3 | eleicao  
+  [Deputados aprovam projeto que pune bancos por discriminação contra políticos; texto vai para sanção de Lula](https://www.moneytimes.com.br/deputsdaos-aprovam-projeto-que-pune-bancos-por-discriminacao-contra-politicos-e-texto-vai-para-sancao-de-lula-fets/)
+  A Câmara dos Deputados aprovou nesta quarta-feira (16) projeto de lei que prevê punições a instituições financeiras que discriminarem políticos e outras autoridades ao negar a abertura ou manutenção de contas bancárias ou a concessão de crédito. O texto, que segue para a sanção presidencial, também 
+- 12-17 09:00 | moneytimes | 5 | selic_copom, bolsa_br  
+  [Tempo real: Ibovespa acompanha RPM e decisões de juros na Europa](https://www.moneytimes.com.br/tempo-real-17-12-26-lils-davs/)
+  Resumo: O Ibovespa (IBOV) acompanha o Relatório de Política Monetária (RPM) do Banco Central com as projeções e expectativas do BC para a economia brasileira em 2027. No exterior, os investidores acompanham novas decisões sobre juros na zona do euro e na Inglaterra. Destaques: Confira os principais 
+- 12-17 08:19 | moneytimes | 2 | energia_utilities  
+  [Aneel aprova redução de 27,7% em tarifa provisória de Itaipu](https://www.moneytimes.com.br/aneel-aprova-reducao-de-277-em-tarifa-provisoria-de-itaipu-fets/)
+  A tarifa cobrada pela energia da usina hidrelétrica de Itaipu foi fixada em US$ 12,76 / kW.mês para 2027, valor provisório que será aplicado aos consumidores enquanto os governos do Brasil e Paraguai discutem uma tarifa definitiva, segundo decisão da Agência Nacional de Energia Elétrica (Aneel) nest
+- 12-17 08:17 | cointelegraph | 6 | ia_semis, btc, cripto_mercado  
+  [Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism](https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.
+- 12-17 08:02 | moneytimes | 2 | ia_semis  
+  [Senado conclui votação de projeto que amplia poderes do Cade sobre big techs, que segue para sanção](https://www.moneytimes.com.br/senado-conclui-votacao-de-projeto-que-amplia-poderes-do-cade-sobre-big-techs-que-segue-para-sancao-fets/)
+  O Senado aprovou nesta quarta-feira (16) projeto que amplia ​os poderes do Conselho Administrativo de Defesa Econômica (Cade) para que o órgão de defesa da concorrência possa coibir com mais eficácia eventuais práticas abusivas das chamadas ‘big techs’, o que pode abrir um novo campo de embate com o
+- 12-17 08:00 | infomoney | 2 | ia_semis  
+  [Coreia do Sul dá agentes de IA grátis a 52 milhões em aposta para virar potência](https://www.infomoney.com.br/business/global/agentes-de-ia-de-graca-coreia-do-sul-quer-ser-potencia-em-inteligencia-artificial/)
+  Serviço usa modelos de IA desenvolvidos no país e funciona por telefone, SMS, aplicativos e TV, mas avaliação independente mostra que eles ficam muito atrás dos líderes globais The post Coreia do Sul dá agentes de IA grátis a 52 milhões em aposta para virar potência appeared first on InfoMoney .
+- 12-17 08:00 | infomoney | 2 | ia_semis  
+  [Ações de IA ainda puxarão ganhos em 2027? Gestora vê fim do “cheque em branco”](https://www.infomoney.com.br/onde-investir/acoes-de-ia-ainda-puxarao-ganhos-em-2027-gestora-ve-fim-do-cheque-em-branco/)
+  Janus Henderson espera que ganhos se espalhem para além da tecnologia, mas diz que mercado agora cobra retorno dos investimentos em data centers The post Ações de IA ainda puxarão ganhos em 2027? Gestora vê fim do “cheque em branco” appeared first on InfoMoney .
 - 12-17 01:51 | infomoney | 3 | eleicao  
   [TSE julga caso Deltan nesta quinta, horas antes da diplomação, a pedido de Fachin](https://www.infomoney.com.br/politica/kassio-pauta-caso-de-deltan-no-tse-em-meio-a-impasse-entre-fux-e-dino/)
   Nunes Marques pautou o caso para a manhã de quinta, depois que Dino suspendeu a diplomação do senador eleito pelo Paraná e Fux derrubou a decisão; cerimônia está marcada para as 15h The post TSE julga caso Deltan nesta quinta, horas antes da diplomação, a pedido de Fachin appeared first on InfoMoney
@@ -124,6 +154,3 @@ Atualizado em 2026-12-17 02:24 UTC. 42 itens. Formato: data UTC | fonte | score 
 - 12-15 12:49 | cointelegraph | 5 | cripto_mercado, custodia_propria  
   [Ledger traces private key vulnerability to operating system bug](https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.
-- 12-15 07:49 | cointelegraph | 6 | fmi_risco, btc, cripto_mercado  
-  [Bitcoin falls below $45K as tech sell-off spreads to Asia](https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.
