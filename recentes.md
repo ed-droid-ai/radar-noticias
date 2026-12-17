@@ -1,6 +1,60 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-17 09:48 UTC. 51 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-17 16:33 UTC. 68 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-17 16:33 | infomoney | 3 | eleicao  
+  [Lula mantém Padilha na Saúde e diz que ministeriado “está 99% pronto”](https://www.infomoney.com.br/politica/lula-mantem-padilha-na-saude-e-diz-que-ministeriado-esta-99-pronto/)
+  Mais cedo, presidente anunciou que Márcio Elias Rosa para o Ministério da Defesa The post Lula mantém Padilha na Saúde e diz que ministeriado “está 99% pronto” appeared first on InfoMoney .
+- 12-17 16:29 | infomoney | 2 | cripto_regulacao  
+  [FII tem cotas e ativos bloqueados por ordem judicial; operações são suspensas](https://www.infomoney.com.br/onde-investir/fii-tem-cotas-e-ativos-bloqueados-por-ordem-judicial-operacoes-sao-suspensas/)
+  O SEQR11 (Sequóia III Renda Imobiliária) teve suas operações suspensas após receber uma comunicação da Comissão de Valores Mobiliários (CVM) The post FII tem cotas e ativos bloqueados por ordem judicial; operações são suspensas appeared first on InfoMoney .
+- 12-17 16:28 | marketwatch | 2 | ia_semis  
+  [Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t](https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories)
+  Broadcom has an opportunity to reverse its severe underperformance, according to an analyst.
+- 12-17 16:27 | infomoney | 2 | fiscal_br  
+  [Orçamento 2027: Bancada do Amazonas, Estado do relator, será campeã de emendas](https://www.infomoney.com.br/politica/orcamento-2027-bancada-do-amazonas-estado-do-relator-sera-campea-de-emendas/)
+  Parecer de Eduardo Braga deve ser votado nesta quinta-feira (17) The post Orçamento 2027: Bancada do Amazonas, Estado do relator, será campeã de emendas appeared first on InfoMoney .
+- 12-17 16:25 | infomoney | 4 | inflacao_br, fiscal_br  
+  [Fitch reafirma rating do Japão em ‘A’, com perspectiva estável](https://www.infomoney.com.br/mundo/fitch-reafirma-rating-do-japao-em-a-com-perspectiva-estavel/)
+  Normalização da inflação nos últimos anos tem apoiado reduções acentuadas no déficit fiscal e na dívida governamental no país The post Fitch reafirma rating do Japão em ‘A’, com perspectiva estável appeared first on InfoMoney .
+- 12-17 16:24 | infomoney | 3 | eleicao  
+  [Quem é Márcio Elias Rosa, que assumirá o Ministério da Defesa no governo Lula](https://www.infomoney.com.br/politica/quem-e-marcio-elias-rosa-que-assumira-o-ministerio-da-defesa-no-governo-lula/)
+  Indicação de vice-presidente para o comando da Segurança Pública também é vista como um ativo para a nova função de Márcio Elias, o que amplia a interlocução entre as duas pastas The post Quem é Márcio Elias Rosa, que assumirá o Ministério da Defesa no governo Lula appeared first on InfoMoney .
+- 12-17 16:24 | moneytimes | 4 | inflacao_br, curva_juros_br  
+  [Tesouro IPCA+: ajuste pode destravar ganhos de até 30% nos títulos](https://www.moneytimes.com.br/tesouro-ipca-ajuste-fiscal-pode-destravar-ganhos-de-ate-30-nos-titulos-publicos-mlim/)
+  Os títulos públicos indexados à inflação, NTN-Bs ou Tesouro IPCA+ na plataforma do Tesouro Direto, podem registrar uma valorização de até 30% caso os juros reais recuem dois pontos percentuais em 2027, segundo cálculos do Centro de Estudos em Finanças da Fundação Getulio Vargas (FGVcef). A simulação
+- 12-17 16:22 | infomoney | 5 | fiscal_br, eleicao  
+  [Resultado primário de 2026 deve ser déficit de 0,4% do PIB, calcula Durigan](https://www.infomoney.com.br/economia/resultado-primario-de-2026-deve-ser-deficit-de-04-do-pib-calcula-durigan/)
+  Segundo o ministro, se nos próximos quatro anos do governo Lula for feito o mesmo esforço, "a gente resolve o problema fiscal no Brasil" The post Resultado primário de 2026 deve ser déficit de 0,4% do PIB, calcula Durigan appeared first on InfoMoney .
+- 12-17 16:18 | moneytimes | 5 | selic_copom, fiscal_br  
+  [‘Não somos sommeliers de política fiscal’: Galípolo fala sobre pacote do governo e expõe desafios de Trabuco](https://www.moneytimes.com.br/nao-somos-sommeliers-de-politica-fiscal-galipolo-fala-sobre-pacote-do-governo-e-expoe-desafios-de-trabuco-jcav/)
+  A chegada de Luiz Carlos Trabuco ao Ministério da Fazenda e os anúncios de medidas de ajuste das contas públicas melhoraram a percepção do mercado sobre o cenário fiscal brasileiro. O movimento foi reconhecido pelo presidente do Banco Central (BC), Gabriel Galípolo, nesta quinta-feira (17), durante 
+- 12-17 16:17 | moneytimes | 3 | eleicao  
+  [Lula confirma Padilha na Saúde e diz que Esplanada está ‘99% pronta’](https://www.moneytimes.com.br/lula-confirma-permanencia-de-padilha-na-saude-e-diz-que-esplanada-esta-99-pronta-mazv/)
+  O presidente Luiz Inácio Lula da Silva (PT) confirmou em discurso nesta quinta-feira (17) que Alexandre Padilha seguirá como Ministro da Saúde no quarto mandato dele à frente da Presidência. O discurso foi feito em uma cerimônia voltada ao Sistema Único de Saúde (SUS), no Palácio do Planalto. “Mexam
+- 12-17 16:03 | moneytimes | 5 | selic_copom, inflacao_br  
+  [O que poderia fazer o Banco Central voltar a subir a Selic? Dirigentes explicam cenário para 2027](https://www.moneytimes.com.br/o-que-poderia-fazer-o-banco-central-voltar-a-subir-a-selic-o-pesadelo-do-bc-para-2027-jcav/)
+  O Banco Central (BC) interrompeu o ciclo de cortes da Selic em meio à deterioração das expectativas de inflação. Mas, diante de uma economia que desacelera de forma mais acentuada e de uma sequência de choques inflacionários, o que poderia levar a autoridade monetária a voltar a subir os juros? Ques
+- 12-17 15:57 | marketwatch | 4 | macro_eua, commodities, cripto_mercado  
+  [AI boom is driving up the cost of critical U.S. imports at the fastest pace on record](https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories)
+  The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment boom in artificial intelligence is making inflation worse.
+- 12-17 15:47 | marketwatch | 2 | ia_semis  
+  [Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing](https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories)
+  Commerce secretary says an indictment is coming “very soon” for former Megaspeed executive Alice Huang.
+- 12-17 15:35 | marketwatch | 2 | ia_semis  
+  [Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return](https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories)
+  Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.
+- 12-17 15:04 | moneytimes | 4 | selic_copom, cripto_mercado  
+  [BC anuncia liquidação do BK Bank, fintech apontada como peça-chave em esquema do PCC](https://www.moneytimes.com.br/bc-decreta-liquidacao-do-bk-bank-fintech-apontada-como-peca-chave-em-esquema-de-lavagem-do-pcc-mazv/)
+  O Banco Central anunciou nesta quinta-feira (17) a decretação da liquidação extrajudicial do BK Bank, fintech apontada por fontes do Ministério Público de São Paulo como peça importante de supostos esquemas de lavagem de dinheiro do Primeiro Comando da Capital (PCC). Conforme duas fontes do MP pauli
+- 12-17 14:50 | moneytimes | 3 | bolsa_eua, ia_semis  
+  [Wall Street sobe pelo 2ª dia consecutivo com Nvidia (NVDA) em foco; Nasdaq tem alta de quase 3%](https://www.moneytimes.com.br/wall-street-abertura-17-12-26-lils/)
+  Os índices de Wall Street engatam o segundo de ganhos consecutivos com impulso do setor de tecnologia, em meio à recuperação das ações da Nvidia (NDVA). Por volta de 11h40 (horário de Brasília), Dow Jones subia 1,03%, aos 48.411,62 pontos; S&P 500 operava com alta de 1,92%, aos 7.108,75 pontos e Nas
+- 12-17 14:45 | moneytimes | 2 | cambio  
+  [Renda em dólar: Veja como se beneficiar de cenário com juros altos nos EUA](https://www.moneytimes.com.br/renda-em-dolar-veja-como-se-beneficiar-de-cenario-com-juros-altos-nos-eua-lbrdbb122/)
+  A possibilidade de um dólar forte em 2027 merece atenção dos brasileiros. Em um cenário de juros elevados nos Estados Unidos e incertezas sobre a economia nacional, quem concentra renda e patrimônio apenas em reais e não considera a diversificação, pode enfrentar desafios. Isso porque a moeda norte-
+- 12-17 13:13 | cointelegraph | 7 | btc, eth, cripto_mercado  
+  [Crypto ETFs face uncertain 2027 recovery after billions in US outflows](https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.
 - 12-17 09:30 | moneytimes | 5 | selic_copom, cambio  
   [Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta quinta-feira (17)](https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-a-bolsa-e-o-dolar-nesta-quinta-feira-mlem-5/)
   A agenda econômica desta quinta-feira (17) tem como destaque as decisões de política monetária do Banco da Inglaterra e do Banco Central Europeu (BCE), além da divulgação do Relatório de Política Monetária do Banco Central brasileiro. Além disso, acontece a reunião do Conselho Monetário Nacional (CM
@@ -151,6 +205,3 @@ Atualizado em 2026-12-17 09:48 UTC. 51 itens. Formato: data UTC | fonte | score 
 - 12-15 18:03 | cointelegraph | 9 | inflacao_br, fed, btc, cripto_mercado  
   [US producer prices fall less than expected as Bitcoin slides to $44K](https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.
-- 12-15 12:49 | cointelegraph | 5 | cripto_mercado, custodia_propria  
-  [Ledger traces private key vulnerability to operating system bug](https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.
