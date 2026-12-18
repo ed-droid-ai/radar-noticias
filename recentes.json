@@ -1,5 +1,101 @@
 [
  {
+  "id": "f252ebe8e0af",
+  "data": "2026-12-17T23:54:29+00:00",
+  "fonte": "infomoney",
+  "titulo": "Congresso derruba veto que impedia municípios receberem recursos com contas pendentes",
+  "resumo": "Mudança na Lei de Responsabilidade Fiscal pode facilitar o repasse de emendas parlamentares a cidades com até 65 mil habitantes The post Congresso derruba veto que impedia municípios receberem recursos com contas pendentes appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/congresso-derruba-veto-que-impedia-municipios-receberem-recursos-com-contas-pendentes/",
+  "temas": [
+   "fiscal_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-18T00:34:12+00:00"
+ },
+ {
+  "id": "54158fc0fe63",
+  "data": "2026-12-17T23:11:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+  "resumo": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
+  "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+  "temas": [
+   "ia_semis",
+   "cripto_mercado"
+  ],
+  "score": 3,
+  "coletado": "2026-12-18T00:34:12+00:00"
+ },
+ {
+  "id": "3e55b3e0af05",
+  "data": "2026-12-17T22:50:50+00:00",
+  "fonte": "infomoney",
+  "titulo": "Congresso derruba vetos de Lula a reajustes salariais de servidores",
+  "resumo": "Com a decisão, aumentos para servidores do Judiciário, Senado, TCU e MPU podem elevar as despesas em R$ 2,25 bilhões em 2027 The post Congresso derruba vetos de Lula a reajustes salariais de servidores appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/congresso-derruba-vetos-de-lula-a-reajustes-salariais-de-servidores/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-18T00:34:12+00:00"
+ },
+ {
+  "id": "4cc18dd45f8f",
+  "data": "2026-12-17T22:27:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+  "resumo": "Revenue drops again, with particular weakness in Greater China.",
+  "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+  "temas": [
+   "bolsa_eua",
+   "cripto_mercado"
+  ],
+  "score": 2,
+  "coletado": "2026-12-18T00:34:12+00:00"
+ },
+ {
+  "id": "bbfc205797eb",
+  "data": "2026-12-17T22:11:29+00:00",
+  "fonte": "infomoney",
+  "titulo": "Nike frustra com queda de 31% no lucro no segundo tri fiscal de 2027 e ação cai",
+  "resumo": "A companhia mantém a expectativa de que a receita no ano fiscal de 2027 recue na casa de um dígito alto (entre 7% e 9%) The post Nike frustra com queda de 31% no lucro no segundo tri fiscal de 2027 e ação cai appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/nike-frustra-com-queda-de-31-no-lucro-no-segundo-tri-fiscal-de-2027-e-acao-cai/",
+  "temas": [
+   "fiscal_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-18T00:34:12+00:00"
+ },
+ {
+  "id": "a6e5a84920a8",
+  "data": "2026-12-17T21:44:08+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+  "resumo": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
+  "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "eth",
+   "cripto_mercado",
+   "custodia_propria"
+  ],
+  "score": 8,
+  "coletado": "2026-12-18T00:34:12+00:00"
+ },
+ {
+  "id": "1cbcada49673",
+  "data": "2026-12-17T21:34:53+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Ibovespa pega carona com Wall Street e fecha em alta de 0,87%",
+  "resumo": "O Ibovespa encerrou o pregão desta quinta-feira (17) em alta, completando o segundo dia consecutivo de ganhos. O principal índice da bolsa brasileira foi impulsionado pelo maior apetite por risco no exterior e pelo desempenho positivo de grandes bancos, Vale (VALE3) e Petrobras (PETR4; PETR3). O Ibo",
+  "link": "https://www.moneytimes.com.br/ibovespa-pega-carona-com-wall-street-e-fecha-em-alta-de-087-davs/",
+  "temas": [
+   "bolsa_br",
+   "bolsa_eua"
+  ],
+  "score": 3,
+  "coletado": "2026-12-18T00:34:12+00:00"
+ },
+ {
   "id": "554e27d97434",
   "data": "2026-12-17T20:34:17+00:00",
   "fonte": "moneytimes",
@@ -949,77 +1045,5 @@
   ],
   "score": 4,
   "coletado": "2026-12-16T12:23:15+00:00"
- },
- {
-  "id": "de407954c6fe",
-  "data": "2026-12-15T23:54:16+00:00",
-  "fonte": "infomoney",
-  "titulo": "Salvaguardas para IA podem ser um tema-chave nas discussões com Xi, da China",
-  "resumo": "Trump também tratou das relações com o presidente da Rússia, Vladimir Putin, dizendo que elas eram \"positivas\" The post Salvaguardas para IA podem ser um tema-chave nas discussões com Xi, da China appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mundo/salvaguardas-para-ia-podem-ser-um-tema-chave-nas-discussoes-com-xi-da-china/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-16T01:10:10+00:00"
- },
- {
-  "id": "e3beefe83364",
-  "data": "2026-12-15T23:07:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-  "resumo": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.",
-  "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-16T01:10:10+00:00"
- },
- {
-  "id": "7e67de29e0d4",
-  "data": "2026-12-15T22:50:28+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Americanas (AMER3) faz acordo com a Receita Federal sobre dívida de R$ 7,5 bilhões",
-  "resumo": "A Americanas (AMER3) anunciou nesta terça-feira (15) acordo com a Receita Federal para reduzir de maneira significativa os desembolsos de caixa para pagar uma dívida tributária de R$7,5 bilhões. A companhia vai desembolsar ao longo de 10 anos cerca de R$1,2 bilhão, com o restante sendo quitado por m",
-  "link": "https://www.moneytimes.com.br/americanas-amer3-faz-acordo-com-a-receita-federal-sobre-divida-de-r-75-bilhoes/",
-  "temas": [
-   "cripto_regulacao"
-  ],
-  "score": 2,
-  "coletado": "2026-12-16T01:10:10+00:00"
- },
- {
-  "id": "5abc6b915f69",
-  "data": "2026-12-15T21:53:13+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Ibovespa cai 0,66% com ata do Copom e pressão de NY; dólar sobe",
-  "resumo": "Em mais um pregão negativo, o Ibovespa (IBOV) foi pressionado pela expectativa de política monetária ainda restritiva no início de 2027 e por Wall Street. Nesta terça-feira (15), o principal índice da bolsa brasileira terminou as negociações com queda de 0,66%, aos 162.465,66 pontos, na mínima intra",
-  "link": "https://www.moneytimes.com.br/ibovespa-15-12-26-lils/",
-  "temas": [
-   "selic_copom",
-   "cambio",
-   "bolsa_br",
-   "bolsa_eua"
-  ],
-  "score": 8,
-  "coletado": "2026-12-16T01:10:10+00:00"
- },
- {
-  "id": "cfb189e0fe2e",
-  "data": "2026-12-15T21:29:13+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Bolsas de NY fecham em queda com Fed no radar; Nvidia (NVDA) renova mínima do ano",
-  "resumo": "No vermelho. Foi assim que os índices de Wall Street encerraram as negociações nesta terça-feira (15) após dados de inflação reforçarem a aposta de novas altas nos juros pelo Federal Reserve (Fed, o Banco Central dos Estados Unidos). Nvidia (NVDA) também estendeu as perdas, frustrando a tentativa de",
-  "link": "https://www.moneytimes.com.br/bolsas-de-ny-fecham-em-queda-com-fed-no-radar-nvidia-nvda-renova-minima-do-ano/",
-  "temas": [
-   "selic_copom",
-   "inflacao_br",
-   "fed",
-   "bolsa_eua",
-   "ia_semis"
-  ],
-  "score": 11,
-  "coletado": "2026-12-16T01:10:10+00:00"
  }
 ]

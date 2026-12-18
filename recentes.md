@@ -1,6 +1,27 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-17 21:12 UTC. 75 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-18 00:34 UTC. 77 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-17 23:54 | infomoney | 2 | fiscal_br  
+  [Congresso derruba veto que impedia municípios receberem recursos com contas pendentes](https://www.infomoney.com.br/politica/congresso-derruba-veto-que-impedia-municipios-receberem-recursos-com-contas-pendentes/)
+  Mudança na Lei de Responsabilidade Fiscal pode facilitar o repasse de emendas parlamentares a cidades com até 65 mil habitantes The post Congresso derruba veto que impedia municípios receberem recursos com contas pendentes appeared first on InfoMoney .
+- 12-17 23:11 | marketwatch | 3 | ia_semis, cripto_mercado  
+  [Chip stocks just entered a new bull market. Here’s what history says could happen next.](https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories)
+  A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.
+- 12-17 22:50 | infomoney | 3 | eleicao  
+  [Congresso derruba vetos de Lula a reajustes salariais de servidores](https://www.infomoney.com.br/politica/congresso-derruba-vetos-de-lula-a-reajustes-salariais-de-servidores/)
+  Com a decisão, aumentos para servidores do Judiciário, Senado, TCU e MPU podem elevar as despesas em R$ 2,25 bilhões em 2027 The post Congresso derruba vetos de Lula a reajustes salariais de servidores appeared first on InfoMoney .
+- 12-17 22:27 | marketwatch | 2 | bolsa_eua, cripto_mercado  
+  [Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest](https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories)
+  Revenue drops again, with particular weakness in Greater China.
+- 12-17 22:11 | infomoney | 2 | fiscal_br  
+  [Nike frustra com queda de 31% no lucro no segundo tri fiscal de 2027 e ação cai](https://www.infomoney.com.br/mercados/nike-frustra-com-queda-de-31-no-lucro-no-segundo-tri-fiscal-de-2027-e-acao-cai/)
+  A companhia mantém a expectativa de que a receita no ano fiscal de 2027 recue na casa de um dígito alto (entre 7% e 9%) The post Nike frustra com queda de 31% no lucro no segundo tri fiscal de 2027 e ação cai appeared first on InfoMoney .
+- 12-17 21:44 | cointelegraph | 8 | eth, cripto_mercado, custodia_propria  
+  [Base forms quantum security group with Coinbase, Ledger and Uniswap](https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.
+- 12-17 21:34 | moneytimes | 3 | bolsa_br, bolsa_eua  
+  [Ibovespa pega carona com Wall Street e fecha em alta de 0,87%](https://www.moneytimes.com.br/ibovespa-pega-carona-com-wall-street-e-fecha-em-alta-de-087-davs/)
+  O Ibovespa encerrou o pregão desta quinta-feira (17) em alta, completando o segundo dia consecutivo de ganhos. O principal índice da bolsa brasileira foi impulsionado pelo maior apetite por risco no exterior e pelo desempenho positivo de grandes bancos, Vale (VALE3) e Petrobras (PETR4; PETR3). O Ibo
 - 12-17 20:34 | moneytimes | 2 | cambio  
   [Dólar fecha em queda de 1,72% com retorno do apetite por risco global](https://www.moneytimes.com.br/dolar-fecha-em-queda-de-172-a-r-56781-com-retorno-do-apetite-por-risco-global-davs/)
   O dólar à vista fechou a sessão desta quinta-feira (17) em queda de 1,72%, a R$ 5,6781. O movimento ocorreu em um pregão positivo para os ativos de risco, em meio à retomada do apetite dos investidores nos mercados internacionais. A queda da divisa frente ao real acompanhou o desempenho do dólar glo
@@ -211,18 +232,3 @@ Atualizado em 2026-12-17 21:12 UTC. 75 itens. Formato: data UTC | fonte | score 
 - 12-16 09:23 | marketwatch | 4 | fed, bolsa_eua  
   [Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.](https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories)
   The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own members projected two or possibly three more increases.
-- 12-15 23:54 | infomoney | 2 | ia_semis  
-  [Salvaguardas para IA podem ser um tema-chave nas discussões com Xi, da China](https://www.infomoney.com.br/mundo/salvaguardas-para-ia-podem-ser-um-tema-chave-nas-discussoes-com-xi-da-china/)
-  Trump também tratou das relações com o presidente da Rússia, Vladimir Putin, dizendo que elas eram "positivas" The post Salvaguardas para IA podem ser um tema-chave nas discussões com Xi, da China appeared first on InfoMoney .
-- 12-15 23:07 | marketwatch | 2 | ia_semis  
-  [Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’](https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories)
-  Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.
-- 12-15 22:50 | moneytimes | 2 | cripto_regulacao  
-  [Americanas (AMER3) faz acordo com a Receita Federal sobre dívida de R$ 7,5 bilhões](https://www.moneytimes.com.br/americanas-amer3-faz-acordo-com-a-receita-federal-sobre-divida-de-r-75-bilhoes/)
-  A Americanas (AMER3) anunciou nesta terça-feira (15) acordo com a Receita Federal para reduzir de maneira significativa os desembolsos de caixa para pagar uma dívida tributária de R$7,5 bilhões. A companhia vai desembolsar ao longo de 10 anos cerca de R$1,2 bilhão, com o restante sendo quitado por m
-- 12-15 21:53 | moneytimes | 8 | selic_copom, cambio, bolsa_br, bolsa_eua  
-  [Ibovespa cai 0,66% com ata do Copom e pressão de NY; dólar sobe](https://www.moneytimes.com.br/ibovespa-15-12-26-lils/)
-  Em mais um pregão negativo, o Ibovespa (IBOV) foi pressionado pela expectativa de política monetária ainda restritiva no início de 2027 e por Wall Street. Nesta terça-feira (15), o principal índice da bolsa brasileira terminou as negociações com queda de 0,66%, aos 162.465,66 pontos, na mínima intra
-- 12-15 21:29 | moneytimes | 11 | selic_copom, inflacao_br, fed, bolsa_eua, ia_semis  
-  [Bolsas de NY fecham em queda com Fed no radar; Nvidia (NVDA) renova mínima do ano](https://www.moneytimes.com.br/bolsas-de-ny-fecham-em-queda-com-fed-no-radar-nvidia-nvda-renova-minima-do-ano/)
-  No vermelho. Foi assim que os índices de Wall Street encerraram as negociações nesta terça-feira (15) após dados de inflação reforçarem a aposta de novas altas nos juros pelo Federal Reserve (Fed, o Banco Central dos Estados Unidos). Nvidia (NVDA) também estendeu as perdas, frustrando a tentativa de
