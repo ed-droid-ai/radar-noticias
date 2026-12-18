@@ -1,6 +1,45 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-18 06:34 UTC. 82 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-18 13:51 UTC. 78 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-18 13:44 | infomoney | 2 | fiscal_br  
+  [CNM:1 em cada 4 prefeituras deve fechar as contas no vermelho em 2026](https://www.infomoney.com.br/politica/cnm1-em-cada-4-prefeituras-deve-fechar-as-contas-no-vermelho-em-2026/)
+  Apesar do déficit, derrubada de veto que impedia repasses a municípios no vermelho pode reequilibrar contas em 2027 The post CNM:1 em cada 4 prefeituras deve fechar as contas no vermelho em 2026 appeared first on InfoMoney .
+- 12-18 13:41 | infomoney | 2 | curva_juros_br  
+  [Renda Fixa Hoje: confira as taxas de CDBs, LCIs e LCAs na XP nesta sexta-feira (18)](https://www.infomoney.com.br/onde-investir/renda-fixa-hoje-confira-as-taxas-de-cdbs-lcis-e-lcas-na-xp-nesta-sexta-feira-18/)
+  Conheça as taxas de investimentos prefixados, pós-fixados e híbridos em renda fixa The post Renda Fixa Hoje: confira as taxas de CDBs, LCIs e LCAs na XP nesta sexta-feira (18) appeared first on InfoMoney .
+- 12-18 13:25 | moneytimes | 3 | eleicao  
+  [Deltan Dallagnol (Novo-PR) pode virar senador? Entenda a disputa que envolve TSE e STF](https://www.moneytimes.com.br/deltan-dallagnol-pode-virar-senador-entenda-a-disputa-que-envolve-tse-e-stf-mazv/)
+  Deltan Dallagnol (Novo-PR) recebeu na quinta-feira (17) o diploma de senador eleito pelo Paraná, mas ainda não tem garantia de que vai assumir o mandato, em 1º de fevereiro. O Tribunal Superior Eleitoral (TSE) já tem maioria para rejeitar o registro de candidatura do ex-procurador da Lava Jato, mas 
+- 12-18 13:21 | infomoney | 2 | bolsa_br  
+  [Ibovespa Hoje Ao Vivo: Bolsa cai com exterior e perde os 164 mil pontos](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/)
+  Índices futuros dos EUA operam de forma mista The post Ibovespa Hoje Ao Vivo: Bolsa cai com exterior e perde os 164 mil pontos appeared first on InfoMoney .
+- 12-18 13:15 | moneytimes | 5 | fiscal_br, bolsa_br, cripto_mercado  
+  [Ibovespa cai com Orçamento de 2027 em foco; 5 coisas para saber antes de investir hoje (18)](https://www.moneytimes.com.br/ibovespa-5-coisas-18-12-26-lils/)
+  O Ibovespa (IBOV) inicia o pregão desta sexta-feira (18) em queda, interrompendo a sequência de dois dias de ganhos, com vencimento de opções e cautela sobre o cenário fiscal após a aprovação do Orçamento de 2027 pelo Congresso. Por volta de 10h10 (horário de Brasília), o principal índice da bolsa b
+- 12-18 13:00 | moneytimes | 2 | cambio  
+  [Descubra como buscar renda semanal em dólar sem precisar sair do Brasil](https://www.moneytimes.com.br/descubra-como-buscar-renda-semanal-em-dolar-sem-precisar-sair-do-brasil-lbrdgm114/)
+  Estratégia permite realizar investimentos em reais para buscar ganhos de até US$ 343 por semana; entenda
+- 12-18 12:53 | moneytimes | 9 | btc, eth, altcoins_carteira  
+  [Bitcoin (BTC) cai, volta aos US$ 44 mil e aprofunda perdas anuais para quase 50%; veja preços das criptomoedas hoje (18)](https://www.moneytimes.com.br/bitcoin-btc-cai-volta-aos-us-44-mil-e-aprofunda-perdas-anuais-para-quase-50-veja-precos-das-criptomoedas-hoje-18-rens/)
+  O bitcoin (BTC) é negociado em queda de 2,02% nas últimas 24 horas, cotado a US$ 44.230,00. As demais criptomoedas do mundo operam mistas, com o ethereum (ETH) em alta de 0,83%, a US$ 1.422,72, enquanto solana (SOL) cai 2,83%, XRP (XRP) recua 0,18% e o Tether fica praticamente estável. O movimento n
+- 12-18 12:35 | infomoney | 5 | cambio, eleicao  
+  [Estrangeiros retiram R$ 25,5 bi da Bolsa após eleições e JPMorgan vê 2027 difícil](https://www.infomoney.com.br/mercados/estrangeiros-retiram-r-255-bi-da-bolsa-apos-eleicoes-e-jpmorgan-ve-2027-dificil/)
+  Banco aponta reversão dos fluxos após início de ano recorde e prevê primeiro semestre desafiador, com juros elevados, dólar forte e desaceleração econômica The post Estrangeiros retiram R$ 25,5 bi da Bolsa após eleições e JPMorgan vê 2027 difícil appeared first on InfoMoney .
+- 12-18 12:27 | infomoney | 4 | fiscal_br, cambio  
+  [Dólar hoje ronda estabilidade com exterior e quadro fiscal no radar](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-18122026/)
+  Em Brasília, o Congresso aprovou na noite de quinta-feira as propostas da Lei de Diretrizes Orçamentárias (LDO) e do Orçamento para 2027, com previsão de despesas de R$ 7,5 trilhões The post Dólar hoje ronda estabilidade com exterior e quadro fiscal no radar appeared first on InfoMoney .
+- 12-18 12:24 | moneytimes | 3 | eleicao  
+  [Após reunião com Lula, Erika Hilton confirma que vai se filiar ao PT](https://www.moneytimes.com.br/erika-hilton-confirma-filiacao-ao-pt-apos-reuniao-com-lula-mazv/)
+  A deputada federal reeleita Erika Hilton anunciou nesta quinta-feira (17) que deixará o PSOL para se filiar ao PT. A confirmação foi feita em suas redes sociais. Na última semana, ela havia dito que aguardava um encontro com o presidente Luiz Inácio Lula da Silva (PT) para definir sua ida ao partido
+- 12-18 12:00 | cointelegraph | 8 | treasuries, fmi_risco, eth, cripto_mercado  
+  [Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum](https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.
+- 12-18 09:07 | marketwatch | 2 | bolsa_eua, cripto_mercado  
+  [Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade](https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories)
+  Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.
+- 12-18 07:24 | cointelegraph | 7 | btc, eth, cripto_mercado  
+  [Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K](https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.
 - 12-18 04:43 | cointelegraph | 4 | eth, cripto_mercado  
   [Crypto firms make case for flexibility in Ethereum’s quantum upgrade](https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.
@@ -196,54 +235,3 @@ Atualizado em 2026-12-18 06:34 UTC. 82 itens. Formato: data UTC | fonte | score 
 - 12-16 16:24 | cointelegraph | 6 | fed, btc  
   [Bitcoin sinks below $43K as investors pull $780M from ETFs](https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.
-- 12-16 13:15 | cointelegraph | 4 | eth, cripto_mercado  
-  [Ethereum staking holds up despite 1.5M ETH exit queue: Figment](https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.
-- 12-16 13:05 | cointelegraph | 4 | btc, cripto_mercado  
-  [AI paper claims cryptographic advance, poses no immediate Bitcoin threat](https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.
-- 12-16 12:22 | infomoney | 4 | cambio, ia_semis  
-  [Dólar hoje avança e se aproxima dos R$ 5,80 sob influência do exterior](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-16122026/)
-  Operadores buscam a segurança do dólar em meio a preocupações com o setor de inteligência artificial e à perspectiva de aumentos de juros em 2027 The post Dólar hoje avança e se aproxima dos R$ 5,80 sob influência do exterior appeared first on InfoMoney .
-- 12-16 12:14 | infomoney | 5 | bolsa_br, ia_semis, cripto_mercado  
-  [Ibovespa Futuro recua com incertezas no exterior e cenário de juros altos em 2027](https://www.infomoney.com.br/mercados/ibovespa-futuro-hoje-abertura-fechamento-16122026/)
-  Preocupações com o setor de inteligência artificial e a perspectiva de juros mais altos em 2027 pressionam os mercados, enquanto investidores acompanham o vencimento de opções e a agenda política em Brasília The post Ibovespa Futuro recua com incertezas no exterior e cenário de juros altos em 2027 a
-- 12-16 12:05 | infomoney | 4 | cambio, bolsa_br  
-  [Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-16122026/)
-  Índices futuros dos EUA avançam juntos The post Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta appeared first on InfoMoney .
-- 12-16 12:05 | marketwatch | 2 | ia_semis  
-  [Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show](https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3?mod=mw_rss_topstories)
-  One analyst has recalculated numbers to show just how cozy those relationship are.
-- 12-16 11:49 | infomoney | 3 | eleicao  
-  [Lula sobre comunicado do G20: ‘Documento inoperante’ e ‘decisões inúteis’](https://www.infomoney.com.br/mundo/lula-sobre-comunicado-do-g20-documento-inoperante-e-decisoes-inuteis/)
-  Presidente brasileiro ainda revelou descontamento por Trump não ter reconhecido a sua vitória na eleição The post Lula sobre comunicado do G20: ‘Documento inoperante’ e ‘decisões inúteis’ appeared first on InfoMoney .
-- 12-16 11:48 | infomoney | 5 | eleicao, ia_semis  
-  [Senado analisa nesta quarta-feira projeto sobre atuação econômica das big techs](https://www.infomoney.com.br/politica/senado-analisa-nesta-quarta-feira-projeto-sobre-atuacao-economica-das-big-techs/)
-  Prioridade do governo Lula, proposta amplia poderes do Cade e estabelece regras para grandes plataformas digitais The post Senado analisa nesta quarta-feira projeto sobre atuação econômica das big techs appeared first on InfoMoney .
-- 12-16 11:47 | moneytimes | 2 | bolsa_br  
-  [Ibovespa 2027: Vale (VALE3) ganha peso e duas ações entram na carteira](https://www.moneytimes.com.br/ibovespa-2027-vale-vale3-ganha-peso-e-duas-acoes-entram-na-carteira-jcav/)
-  A B3 divulgou, nesta quarta-feira (16), a segunda prévia da carteira teórica do Ibovespa (IBOV) que entrará em vigor em janeiro de 2027. Assim como na primeira prévia, a nova composição prevê a entrada das ações ordinárias do Itaú (ITUB3) e da Movida (MOVI3), sem a exclusão de nenhum ativo. Com isso
-- 12-16 11:45 | infomoney | 2 | ia_semis  
-  [China e EUA concordam com cooperação no setor de chips em conversas entre Xi e Trump](https://www.infomoney.com.br/mundo/china-e-eua-concordam-com-cooperacao-no-setor-de-chips-em-conversas-entre-xi-e-trump/)
-  Os dois países devem ​respeitar os interesses fundamentais e as ​principais preocupações um do outro e “manter o compromisso com sua relação ‌construtiva de estabilidade ​estratégica”, afirmou o presidente chinês, Xi Jinping The post China e EUA concordam com cooperação no setor de chips em conversa
-- 12-16 10:49 | marketwatch | 2 | ia_semis  
-  [The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs](https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories)
-  Todd Combs, former one-time Berkshire Hathaway heir appointee, reflects on what he learned from Warren Buffett.
-- 12-16 10:46 | moneytimes | 4 | cambio, bolsa_br  
-  [Mercados reagem a índices de atividade dos EUA e da Europa e Bolsa perto do 0 a 0; Ibovespa em dólar sobe nesta quarta-feira (16)](https://www.moneytimes.com.br/mercados-reagem-a-indices-de-atividade-dos-eua-e-da-europa-e-bolsa-perto-do-0-a-0-ibovespa-em-dolar-sobe-nesta-quarta-feira-16-jcav/)
-  Os investidores reagem nesta quarta-feira (16) a uma sucessão de índices de atividade das economias desenvolvidas. Diante da agenda local fraca, os participantes do mercado estão de olho principalmente nos PMIs de Estados Unidos, zona do euro, Alemanha e Reino Unido. Enquanto a proximidade do fim do
-- 12-16 10:28 | marketwatch | 5 | fed, bolsa_eua, cripto_mercado  
-  [Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist](https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories)
-  Traders’ worries regarding the artificial-intelligence trade and a hawkish Federal Reserve are overstated, according to Yardeni Research.
-- 12-16 10:11 | marketwatch | 3 | metais, commodities  
-  [The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom](https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084?mod=mw_rss_topstories)
-  With the unpredictability of geopolitics and markets’ reaction to them in mind, Indosuez Wealth Management outlined a list of potential surprises that might wrongfoot investors in 2027.
-- 12-16 10:00 | moneytimes | 2 | bolsa_br  
-  [Rali de Natal ameaçado? Ibovespa contraria ‘tradição’ de dezembro e tem cada vez menos tempo para reagir](https://www.moneytimes.com.br/rali-de-natal-ameacado-ibovespa-contraria-tradicao-de-dezembro-e-tem-cada-vez-menos-tempo-para-reagir-mlem/)
-  O rali de Natal é uma das “tradições” mais conhecidas do mercado financeiro nacional. Ano após ano, investidores alimentam a expectativa de uma valorização das bolsas na reta final de dezembro. E o retrospecto mostra que não se trata apenas de uma crença. Um levantamento da Elos Ayta revela que, ent
-- 12-16 09:59 | moneytimes | 3 | eleicao  
-  [Começa hoje: STF forma maioria para iniciar escala 5×2 nesta quarta-feira (16)](https://www.moneytimes.com.br/comeca-hoje-stf-forma-maioria-para-iniciar-escala-5x2-nesta-quarta-feira-16-rens/)
-  A maioria do plenário do Supremo Tribunal Federal (STF) votou por manter a entrada em vigor na quarta-feira (16) da nova escala 5×2, com cinco dias de trabalho e dois dias de folga na semana. Prevalece o voto do relator, ministro Flávio Dino, que manteve a entrada em vigor da nova escala para o 16 [
-- 12-16 09:23 | marketwatch | 4 | fed, bolsa_eua  
-  [Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.](https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories)
-  The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank’s own members projected two or possibly three more increases.
