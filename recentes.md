@@ -1,6 +1,30 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-18 13:51 UTC. 78 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-18 18:53 UTC. 83 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-18 18:37 | infomoney | 2 | fiscal_br  
+  [Tesouro prevê que dívida pública federal crescerá para até R$ 11,5 tri em 2027](https://www.infomoney.com.br/economia/tesouro-preve-que-divida-publica-federal-crescera-para-ate-r-115-tri-em-2027/)
+  A tendência de elevação do estoque do endividamento é influenciada pelo nível elevado dos juros no país, que pressionam as despesas do governo com a dívida pública The post Tesouro prevê que dívida pública federal crescerá para até R$ 11,5 tri em 2027 appeared first on InfoMoney .
+- 12-18 18:00 | infomoney | 2 | inflacao_br  
+  [Brasil deve chegar a R$ 4 tri em impostos em 2026 na 3ª feira. O que puxou a alta?](https://www.infomoney.com.br/economia/impostometro-brasil-4-trilhoes-tributos-2026/)
+  Marca deve ser batida nesta terça-feira (22), 85 dias após chegar aos R$ 3 trilhões; Inflação, emprego, juros e mudanças nas leis explicam a alta, diz economista da ACSP The post Brasil deve chegar a R$ 4 tri em impostos em 2026 na 3ª feira. O que puxou a alta? appeared first on InfoMoney .
+- 12-18 17:40 | cointelegraph | 7 | fed, btc, cripto_mercado  
+  [Bitcoin reclaims $45K as Japan raises interest rates to 31-year high](https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.
+- 12-18 17:30 | infomoney | 2 | inflacao_br  
+  [Piso nacional de R$ 6,5 mil para farmacêuticos: quais os impactos para o setor?](https://www.infomoney.com.br/mercados/piso-nacional-de-r-65-mil-para-farmaceuticos-quais-os-impactos-para-o-setor/)
+  Caso a proposta entre em vigor, o piso de R$ 6.500 será corrigido pela inflação acumulada pelo Índice Nacional de Preços ao Consumidor (INPC) desde junho de 2022 The post Piso nacional de R$ 6,5 mil para farmacêuticos: quais os impactos para o setor? appeared first on InfoMoney .
+- 12-18 17:21 | infomoney | 2 | ia_semis  
+  [Menos IA, mais Europa: por que analistas apostam nas Bolsas da região para 2027?](https://www.infomoney.com.br/mercados/menos-ia-mais-europa-por-que-analistas-apostam-nas-bolsas-da-regiao-para-2027/)
+  O índice Stoxx Europe 600 deverá fechar o próximo ano em 707 pontos, segundo a previsão mediana de 18 analistas de mercado The post Menos IA, mais Europa: por que analistas apostam nas Bolsas da região para 2027? appeared first on InfoMoney .
+- 12-18 17:18 | moneytimes | 2 | inflacao_br  
+  [Bolsas da Europa fecham em alta de olho na trajetória dos juros](https://www.moneytimes.com.br/europa-18-12-26-davs/)
+  As bolsas europeias fecharam em alta nesta sexta-feira (18), estendendo os ganhos da véspera, enquanto os investidores avaliam as possíveis trajetórias dos juros na região, em meio aos esforços dos bancos centrais para controlar a inflação. O mercado também repercutiu notícias relacionadas à intelig
+- 12-18 14:41 | moneytimes | 2 | bolsa_eua, cripto_mercado  
+  [Wall Street tem tom misto em dia de ‘triple witching’; Nasdaq cai sob pressão de Micron](https://www.moneytimes.com.br/wall-street-abertura-18-12-26-lils/)
+  Os índices de Wall Street operam sem direção única, em dia de maior volatilidade devido ao vencimento de opções sobre ações, índices e contratos futuros de índices – também chamado nos EUA de ‘triple witching‘ (“bruxaria tripla”, na tradução literal). Por volta de 11h40 (horário de Brasília), Dow Jo
+- 12-18 14:32 | moneytimes | 5 | fiscal_br, eleicao  
+  [O tamanho do desafio de Trabuco: dívida pública pode chegar a 172% do PIB e ajuste fiscal necessário aumenta, diz IFI](https://www.moneytimes.com.br/o-tamanho-do-desafio-de-trabuco-divida-publica-pode-chegar-a-172-do-pib-e-ajuste-fiscal-necessario-aumenta-diz-ifi-jcav/)
+  O governo do presidente Luiz Inácio Lula da Silva (PT) e seu futuro ministro da Fazenda, Luiz Carlos Trabuco, terão uma conta ainda mais difícil de fechar nos próximos anos. Apesar das recentes medidas de ajuste fiscal e da melhora nas perspectivas para as contas públicas, o esforço necessário para 
 - 12-18 13:44 | infomoney | 2 | fiscal_br  
   [CNM:1 em cada 4 prefeituras deve fechar as contas no vermelho em 2026](https://www.infomoney.com.br/politica/cnm1-em-cada-4-prefeituras-deve-fechar-as-contas-no-vermelho-em-2026/)
   Apesar do déficit, derrubada de veto que impedia repasses a municípios no vermelho pode reequilibrar contas em 2027 The post CNM:1 em cada 4 prefeituras deve fechar as contas no vermelho em 2026 appeared first on InfoMoney .
@@ -226,12 +250,3 @@ Atualizado em 2026-12-18 13:51 UTC. 78 itens. Formato: data UTC | fonte | score 
 - 12-16 18:54 | cointelegraph | 4 | btc, cripto_mercado  
   [Gemini seeks $50M debt raise, flags potential Bitcoin sales](https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.
-- 12-16 18:30 | marketwatch | 4 | btc, cripto_mercado  
-  [Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.](https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories)
-  Is bitcoin’s slump an AI-driven existential threat or just normal market noise?
-- 12-16 18:15 | marketwatch | 2 | ia_semis  
-  [The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.](https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories)
-  The Commerce Secretary is widely seen as being at risk of getting pushed out of his post.
-- 12-16 16:24 | cointelegraph | 6 | fed, btc  
-  [Bitcoin sinks below $43K as investors pull $780M from ETFs](https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.

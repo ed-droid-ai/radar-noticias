@@ -1,5 +1,113 @@
 [
  {
+  "id": "473ee37124c6",
+  "data": "2026-12-18T18:37:45+00:00",
+  "fonte": "infomoney",
+  "titulo": "Tesouro prevê que dívida pública federal crescerá para até R$ 11,5 tri em 2027",
+  "resumo": "A tendência de elevação do estoque do endividamento é influenciada pelo nível elevado dos juros no país, que pressionam as despesas do governo com a dívida pública The post Tesouro prevê que dívida pública federal crescerá para até R$ 11,5 tri em 2027 appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/economia/tesouro-preve-que-divida-publica-federal-crescera-para-ate-r-115-tri-em-2027/",
+  "temas": [
+   "fiscal_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-18T18:53:56+00:00"
+ },
+ {
+  "id": "c5fffedc1250",
+  "data": "2026-12-18T18:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Brasil deve chegar a R$ 4 tri em impostos em 2026 na 3ª feira. O que puxou a alta?",
+  "resumo": "Marca deve ser batida nesta terça-feira (22), 85 dias após chegar aos R$ 3 trilhões; Inflação, emprego, juros e mudanças nas leis explicam a alta, diz economista da ACSP The post Brasil deve chegar a R$ 4 tri em impostos em 2026 na 3ª feira. O que puxou a alta? appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/economia/impostometro-brasil-4-trilhoes-tributos-2026/",
+  "temas": [
+   "inflacao_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-18T18:53:56+00:00"
+ },
+ {
+  "id": "9d2e417a5aaa",
+  "data": "2026-12-18T17:40:44+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+  "resumo": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
+  "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "fed",
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 7,
+  "coletado": "2026-12-18T18:53:56+00:00"
+ },
+ {
+  "id": "8079f6c70e75",
+  "data": "2026-12-18T17:30:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Piso nacional de R$ 6,5 mil para farmacêuticos: quais os impactos para o setor?",
+  "resumo": "Caso a proposta entre em vigor, o piso de R$ 6.500 será corrigido pela inflação acumulada pelo Índice Nacional de Preços ao Consumidor (INPC) desde junho de 2022 The post Piso nacional de R$ 6,5 mil para farmacêuticos: quais os impactos para o setor? appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/piso-nacional-de-r-65-mil-para-farmaceuticos-quais-os-impactos-para-o-setor/",
+  "temas": [
+   "inflacao_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-18T18:53:56+00:00"
+ },
+ {
+  "id": "4288580d7edd",
+  "data": "2026-12-18T17:21:07+00:00",
+  "fonte": "infomoney",
+  "titulo": "Menos IA, mais Europa: por que analistas apostam nas Bolsas da região para 2027?",
+  "resumo": "O índice Stoxx Europe 600 deverá fechar o próximo ano em 707 pontos, segundo a previsão mediana de 18 analistas de mercado The post Menos IA, mais Europa: por que analistas apostam nas Bolsas da região para 2027? appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/menos-ia-mais-europa-por-que-analistas-apostam-nas-bolsas-da-regiao-para-2027/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-18T18:53:56+00:00"
+ },
+ {
+  "id": "f1819b9f28df",
+  "data": "2026-12-18T17:18:37+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Bolsas da Europa fecham em alta de olho na trajetória dos juros",
+  "resumo": "As bolsas europeias fecharam em alta nesta sexta-feira (18), estendendo os ganhos da véspera, enquanto os investidores avaliam as possíveis trajetórias dos juros na região, em meio aos esforços dos bancos centrais para controlar a inflação. O mercado também repercutiu notícias relacionadas à intelig",
+  "link": "https://www.moneytimes.com.br/europa-18-12-26-davs/",
+  "temas": [
+   "inflacao_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-18T18:53:56+00:00"
+ },
+ {
+  "id": "4fb32af79fbf",
+  "data": "2026-12-18T14:41:28+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Wall Street tem tom misto em dia de ‘triple witching’; Nasdaq cai sob pressão de Micron",
+  "resumo": "Os índices de Wall Street operam sem direção única, em dia de maior volatilidade devido ao vencimento de opções sobre ações, índices e contratos futuros de índices – também chamado nos EUA de ‘triple witching‘ (“bruxaria tripla”, na tradução literal). Por volta de 11h40 (horário de Brasília), Dow Jo",
+  "link": "https://www.moneytimes.com.br/wall-street-abertura-18-12-26-lils/",
+  "temas": [
+   "bolsa_eua",
+   "cripto_mercado"
+  ],
+  "score": 2,
+  "coletado": "2026-12-18T18:53:56+00:00"
+ },
+ {
+  "id": "184176f916b5",
+  "data": "2026-12-18T14:32:09+00:00",
+  "fonte": "moneytimes",
+  "titulo": "O tamanho do desafio de Trabuco: dívida pública pode chegar a 172% do PIB e ajuste fiscal necessário aumenta, diz IFI",
+  "resumo": "O governo do presidente Luiz Inácio Lula da Silva (PT) e seu futuro ministro da Fazenda, Luiz Carlos Trabuco, terão uma conta ainda mais difícil de fechar nos próximos anos. Apesar das recentes medidas de ajuste fiscal e da melhora nas perspectivas para as contas públicas, o esforço necessário para ",
+  "link": "https://www.moneytimes.com.br/o-tamanho-do-desafio-de-trabuco-divida-publica-pode-chegar-a-172-do-pib-e-ajuste-fiscal-necessario-aumenta-diz-ifi-jcav/",
+  "temas": [
+   "fiscal_br",
+   "eleicao"
+  ],
+  "score": 5,
+  "coletado": "2026-12-18T18:53:56+00:00"
+ },
+ {
   "id": "a1655f6ed455",
   "data": "2026-12-18T13:44:29+00:00",
   "fonte": "infomoney",
@@ -1017,47 +1125,6 @@
    "cripto_mercado"
   ],
   "score": 4,
-  "coletado": "2026-12-16T21:43:31+00:00"
- },
- {
-  "id": "56f7acafa423",
-  "data": "2026-12-16T18:30:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
-  "resumo": "Is bitcoin’s slump an AI-driven existential threat or just normal market noise?",
-  "link": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-16T21:43:31+00:00"
- },
- {
-  "id": "e0288f6a8e6e",
-  "data": "2026-12-16T18:15:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
-  "resumo": "The Commerce Secretary is widely seen as being at risk of getting pushed out of his post.",
-  "link": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-16T21:43:31+00:00"
- },
- {
-  "id": "9709e2376de6",
-  "data": "2026-12-16T16:24:15+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-  "resumo": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
-  "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "fed",
-   "btc"
-  ],
-  "score": 6,
   "coletado": "2026-12-16T21:43:31+00:00"
  }
 ]
