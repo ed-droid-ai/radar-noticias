@@ -1,6 +1,36 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-18 18:53 UTC. 83 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-18 22:47 UTC. 85 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-18 22:38 | infomoney | 2 | ia_semis  
+  [Pesquisadores da OpenAI acertam só 51% das decisões importantes tomadas por IA](https://www.infomoney.com.br/business/pesquisadores-da-openai-acertam-so-51-das-decisoes-importantes-tomadas-por-ia/)
+  Estudo revela dificuldades para acompanhar escolhas feitas pelo Codex, ferramenta que automatiza tarefas de programação e pesquisa The post Pesquisadores da OpenAI acertam só 51% das decisões importantes tomadas por IA appeared first on InfoMoney .
+- 12-18 22:36 | infomoney | 6 | selic_copom, fed  
+  [Trump diz que gostaria de demitir Lisa Cook, diretora do Fed](https://www.infomoney.com.br/mundo/trump-diz-que-gostaria-de-demitir-lisa-cook-diretora-do-fed/)
+  Presidente americano já tentou afastar Cook em 2025, mas Suprema Corte estabeleceu critérios rigorosos para a destituição de dirigentes do banco central The post Trump diz que gostaria de demitir Lisa Cook, diretora do Fed appeared first on InfoMoney .
+- 12-18 22:08 | moneytimes | 2 | bolsa_eua, cripto_mercado  
+  [Bolsas de Nova York fecham no azul em sessão com volume recorde de vencimento de opções](https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-no-azul-em-sessao-com-volume-recorde-de-vencimento-de-opcoes-davs/)
+  As bolsas de Nova York fecharam em alta nesta sexta-feira (18), avançando pela terceira sessão consecutiva. Wall Street foi impulsionado pela recuperação das ações de tecnologia ao longo da sessão, apesar de resultados corporativos mistos. O dia foi marcado pelo maior triple witching da história, te
+- 12-18 22:05 | infomoney | 3 | eleicao  
+  [Quero fazer o melhor mandato da minha vida, tenho muita energia, diz Lula](https://www.infomoney.com.br/politica/quero-fazer-o-melhor-mandato-da-minha-vida-tenho-muita-energia-diz-lula/)
+  No discurso, Lula disse que terá como tarefa neste quarto mandato a geração de mais empregos e prometeu fazer mais investimentos The post Quero fazer o melhor mandato da minha vida, tenho muita energia, diz Lula appeared first on InfoMoney .
+- 12-18 21:53 | moneytimes | 4 | fiscal_br, bolsa_br  
+  [Ibovespa fecha em leve alta de 0,02% com temores fiscais no radar; confira como foi a semana do índice](https://www.moneytimes.com.br/ibovespa-fecha-em-leve-alta-de-002-com-temores-fiscais-no-radar-davs/)
+  O Ibovespa encerrou o pregão desta sexta-feira (18) no azul, estendendo os ganhos da véspera, em uma sequência de três dias de alta. Apesar de ter finalizado a sessão no campo positivo, o principal índice da bolsa brasileira passou boa parte do dia em queda, pressionado pela aprovação do Orçamento d
+- 12-18 21:47 | marketwatch | 2 | ia_semis  
+  [How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards](https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories)
+  Nvidia’s stock performance ranks second-to-last in a major chip index for the year.
+- 12-18 21:26 | moneytimes | 2 | bolsa_br  
+  [B3 (B3SA3) vai pagar quase R$ 1 bilhão em JCP em janeiro](https://www.moneytimes.com.br/b3-b3sa3-vai-pagar-quase-r-1-bilhao-em-jcp-em-janeiro/)
+  O conselho de administração da B3 (B3SA3) aprovou pagamentos de juros sobre capital próprio em janeiro que ficam perto de um valor total de R$ 925 milhões, segundo ata da reunião do colegiado divulgada nesta sexta-feira. O conselho autorizou pagamento de JCP de R$425 milhões, equivalentes a R$0,086 
+- 12-18 21:09 | cointelegraph | 7 | ia_semis, energia_utilities, btc  
+  [Texas adopts new power grid fees for Bitcoin miners, AI data centers](https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.
+- 12-18 20:54 | moneytimes | 2 | cambio  
+  [Dólar fecha em queda de 0,31%; saiba o que mexeu com o câmbio hoje](https://www.moneytimes.com.br/dolar-ignora-preocupacoes-fiscais-e-fecha-em-queda-de-031-a-r-56603-davs/)
+  O dólar à vista fechou esta sexta-feira (18) em queda de 0,31%, a R$ 5,6603, estendendo as perdas da véspera. A moeda brasileira resistiu à valorização do dólar no exterior e à cautela no cenário doméstico. “Hoje foi um dia de consolidação: o mercado digeriu o tombo de quinta-feira e não encontrou u
+- 12-18 20:47 | marketwatch | 2 | bolsa_eua, cripto_mercado  
+  [Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk](https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories)
+  You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.
 - 12-18 18:37 | infomoney | 2 | fiscal_br  
   [Tesouro prevê que dívida pública federal crescerá para até R$ 11,5 tri em 2027](https://www.infomoney.com.br/economia/tesouro-preve-que-divida-publica-federal-crescera-para-ate-r-115-tri-em-2027/)
   A tendência de elevação do estoque do endividamento é influenciada pelo nível elevado dos juros no país, que pressionam as despesas do governo com a dívida pública The post Tesouro prevê que dívida pública federal crescerá para até R$ 11,5 tri em 2027 appeared first on InfoMoney .
@@ -226,27 +256,3 @@ Atualizado em 2026-12-18 18:53 UTC. 83 itens. Formato: data UTC | fonte | score 
 - 12-17 01:51 | infomoney | 3 | eleicao  
   [TSE julga caso Deltan nesta quinta, horas antes da diplomação, a pedido de Fachin](https://www.infomoney.com.br/politica/kassio-pauta-caso-de-deltan-no-tse-em-meio-a-impasse-entre-fux-e-dino/)
   Nunes Marques pautou o caso para a manhã de quinta, depois que Dino suspendeu a diplomação do senador eleito pelo Paraná e Fux derrubou a decisão; cerimônia está marcada para as 15h The post TSE julga caso Deltan nesta quinta, horas antes da diplomação, a pedido de Fachin appeared first on InfoMoney
-- 12-16 22:46 | marketwatch | 2 | ia_semis  
-  [Nvidia’s stock edges higher, but the company’s challenges are mounting](https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories)
-  Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.
-- 12-16 21:40 | moneytimes | 4 | cambio, bolsa_br  
-  [Ibovespa fecha em alta de 0,70% e interrompe sequência de quatro quedas; saiba o que impulsionou a bolsa](https://www.moneytimes.com.br/ibovespa-fecha-em-alta-de-070-e-interrompe-sequencia-de-quatro-quedas-veja-o-que-impulsionou-a-bolsa-davs/)
-  O Ibovespa encerrou o pregão desta quarta-feira (18) no azul, interrompendo uma sequência de quatro quedas consecutivas. O principal índice da B3 foi impulsionado pelo desempenho positivo dos grandes bancos. O Ibovespa fechou a sessão com avanço de 0,70%, aos 163.610,00 pontos. Já o dólar à vista en
-- 12-16 21:31 | infomoney | 5 | cambio, btc  
-  [Bitcoin tem nova queda com dólar forte e expectativas de juros elevados nos EUA](https://www.infomoney.com.br/mercados/bitcoin-tem-nova-queda-com-dolar-forte-e-expectativas-de-juros-elevados-nos-eua/)
-  A movimentação das criptomoedas acontece em meio à continuidade da valorização do dólar, que bateu o nível mais alto desde fevereiro de 2025 The post Bitcoin tem nova queda com dólar forte e expectativas de juros elevados nos EUA appeared first on InfoMoney .
-- 12-16 21:19 | cointelegraph | 4 | commodities, altcoins_carteira  
-  [Commodity markets split on 24/7 trading as crypto platforms gain ground](https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.
-- 12-16 21:11 | moneytimes | 2 | fmi_risco  
-  [FMI libera US$ 900 milhões para a Argentina em revisão de programa de empréstimo](https://www.moneytimes.com.br/fmi-libera-us-900-milhoes-para-a-argentina-em-revisao-de-programa-de-emprestimo/)
-  O Fundo Monetário Internacional (FMI) aprovou um desembolso de aproximadamente US$ 900 milhões para a Argentina, após a conclusão da terceira revisão do programa de assistência financeira vigente. O repasse eleva o financiamento total liberado sob o acordo de Extended Fund Facility (EFF), aprovado e
-- 12-16 20:20 | moneytimes | 2 | cambio  
-  [Dólar tem leve alta e fecha o dia a R$ 5,7774 com avanço global da moeda e expectativa de aperto monetário nos EUA](https://www.moneytimes.com.br/dolar-fecha-em-leve-alta-de-009-com-avanco-global-da-moeda-e-expectativa-de-aperto-monetario-nos-eua-davs/)
-  O dólar à vista encerrou a sessão desta segunda-feira (14) em alta de 0,09%, cotado a R$ 5,7774, acompanhando a valorização da moeda norte-americana no exterior. A divisa chegou a inverter o sinal ao longo do pregão, oscilando entre avanços e recuos, em um movimento de leve recuperação dos mercados 
-- 12-16 19:18 | moneytimes | 2 | cripto_regulacao  
-  [Santander avança com OPA de permuta após ‘ok’ da CVM; veja o que muda para investidor](https://www.moneytimes.com.br/santander-avanca-com-opa-de-permuta-apos-ok-da-cvm-veja-o-que-muda-para-investidor/)
-  O Santander (SANB11) deu mais um passo rumo à sua oferta pública de aquisição de ações (OPA) por permuta. Na última terça-feira (15), a Comissão de Valores Mobiliários (CVM) concedeu o registro do Santander Espanha como emissor estrangeiro, categoria A. A operação prevê a troca de até a totalidade d
-- 12-16 18:54 | cointelegraph | 4 | btc, cripto_mercado  
-  [Gemini seeks $50M debt raise, flags potential Bitcoin sales](https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.
