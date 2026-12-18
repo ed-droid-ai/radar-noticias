@@ -1,6 +1,21 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-18 00:34 UTC. 77 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-18 06:34 UTC. 82 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-18 04:43 | cointelegraph | 4 | eth, cripto_mercado  
+  [Crypto firms make case for flexibility in Ethereum’s quantum upgrade](https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.
+- 12-18 01:07 | marketwatch | 2 | ia_semis  
+  [Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure](https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories)
+  Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.
+- 12-18 01:01 | infomoney | 2 | fiscal_br  
+  [STF forma maioria para manter início da reforma tributária em 1º de janeiro](https://www.infomoney.com.br/politica/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/)
+  Se mantido o texto, a reforma terá transição gradual até 2033 The post STF forma maioria para manter início da reforma tributária em 1º de janeiro appeared first on InfoMoney .
+- 12-18 00:48 | infomoney | 2 | ia_semis  
+  [Motta marca votação sobre IA para sexta e diz que não há acordo no Simples Nacional](https://www.infomoney.com.br/mercados/motta-marca-votacao-sobre-ia-para-sexta-e-diz-que-nao-ha-acordo-no-simples-nacional/)
+  Sessão ocorreria nesta quinta-feira (17), mas foi postergada após demora na sessão conjunta do Congresso The post Motta marca votação sobre IA para sexta e diz que não há acordo no Simples Nacional appeared first on InfoMoney .
+- 12-18 00:43 | infomoney | 3 | eleicao  
+  [Fux cassa decisão do TSE e mantém diplomação de Deltan Dallagnol](https://www.infomoney.com.br/politica/fux-cassa-decisao-do-tse-e-mantem-diplomacao-de-deltan-dallagnol/)
+  Apesar da diplomação, Deltan ainda aguarda um desfecho do julgamento no TSE, paralisado após pedido de vista do ministro André Mendonça The post Fux cassa decisão do TSE e mantém diplomação de Deltan Dallagnol appeared first on InfoMoney .
 - 12-17 23:54 | infomoney | 2 | fiscal_br  
   [Congresso derruba veto que impedia municípios receberem recursos com contas pendentes](https://www.infomoney.com.br/politica/congresso-derruba-veto-que-impedia-municipios-receberem-recursos-com-contas-pendentes/)
   Mudança na Lei de Responsabilidade Fiscal pode facilitar o repasse de emendas parlamentares a cidades com até 65 mil habitantes The post Congresso derruba veto que impedia municípios receberem recursos com contas pendentes appeared first on InfoMoney .
