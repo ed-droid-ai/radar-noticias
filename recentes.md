@@ -1,6 +1,12 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-19 18:24 UTC. 71 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-19 22:07 UTC. 59 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-19 20:15 | infomoney | 2 | fiscal_br  
+  [Os argumentos das empresas para convencer o governo a adiar a reforma tributária](https://www.infomoney.com.br/business/os-argumentos-das-empresas-para-convencer-o-governo-a-adiar-a-reforma-tributaria/)
+  Na quinta-feira, 18, o STF havia rejeitado o pedido das confederações para adiar o início da reforma tributária, com um placar de 7 a 3 The post Os argumentos das empresas para convencer o governo a adiar a reforma tributária appeared first on InfoMoney .
+- 12-19 19:07 | infomoney | 2 | fiscal_br  
+  [Governo propõe acordo para adiar novos impostos da reforma tributária para março](https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/)
+  Nova data ainda depende de aval do STF; medida atende a pedido de confederações empresariais The post Governo propõe acordo para adiar novos impostos da reforma tributária para março appeared first on InfoMoney .
 - 12-19 17:11 | infomoney | 3 | eleicao  
   [STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE](https://www.infomoney.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/)
   A Procuradoria-Geral da República acusou o perito de violação de sigilo funcional, coação no curso do processo, obstrução de investigação envolvendo organização criminosa e tentativa de abolição do Estado democrático de direito The post STF condena ex-assessor de Moraes que vazou informações de gabi
@@ -172,45 +178,3 @@ Atualizado em 2026-12-19 18:24 UTC. 71 itens. Formato: data UTC | fonte | score 
 - 12-17 22:11 | infomoney | 2 | fiscal_br  
   [Nike frustra com queda de 31% no lucro no segundo tri fiscal de 2027 e ação cai](https://www.infomoney.com.br/mercados/nike-frustra-com-queda-de-31-no-lucro-no-segundo-tri-fiscal-de-2027-e-acao-cai/)
   A companhia mantém a expectativa de que a receita no ano fiscal de 2027 recue na casa de um dígito alto (entre 7% e 9%) The post Nike frustra com queda de 31% no lucro no segundo tri fiscal de 2027 e ação cai appeared first on InfoMoney .
-- 12-17 21:44 | cointelegraph | 8 | eth, cripto_mercado, custodia_propria  
-  [Base forms quantum security group with Coinbase, Ledger and Uniswap](https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.
-- 12-17 21:34 | moneytimes | 3 | bolsa_br, bolsa_eua  
-  [Ibovespa pega carona com Wall Street e fecha em alta de 0,87%](https://www.moneytimes.com.br/ibovespa-pega-carona-com-wall-street-e-fecha-em-alta-de-087-davs/)
-  O Ibovespa encerrou o pregão desta quinta-feira (17) em alta, completando o segundo dia consecutivo de ganhos. O principal índice da bolsa brasileira foi impulsionado pelo maior apetite por risco no exterior e pelo desempenho positivo de grandes bancos, Vale (VALE3) e Petrobras (PETR4; PETR3). O Ibo
-- 12-17 20:34 | moneytimes | 2 | cambio  
-  [Dólar fecha em queda de 1,72% com retorno do apetite por risco global](https://www.moneytimes.com.br/dolar-fecha-em-queda-de-172-a-r-56781-com-retorno-do-apetite-por-risco-global-davs/)
-  O dólar à vista fechou a sessão desta quinta-feira (17) em queda de 1,72%, a R$ 5,6781. O movimento ocorreu em um pregão positivo para os ativos de risco, em meio à retomada do apetite dos investidores nos mercados internacionais. A queda da divisa frente ao real acompanhou o desempenho do dólar glo
-- 12-17 20:30 | fed | 6 | fed  
-  [Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm)
-  Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy
-- 12-17 20:28 | infomoney | 2 | cambio  
-  [Dólar hoje cai 1,7% e fecha a R$ 5,67, em meio à busca global por ativos de risco](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-17122026/)
-  Na quarta-feira o dólar à vista encerrou a sessão com variação positiva de 0,07%, cotado a R$5,7773. The post Dólar hoje cai 1,7% e fecha a R$ 5,67, em meio à busca global por ativos de risco appeared first on InfoMoney .
-- 12-17 20:22 | infomoney | 3 | eleicao  
-  [TSE aprova o registro da federação entre PSB e PDT](https://www.infomoney.com.br/politica/tse-aprova-o-registro-da-federacao-entre-psb-e-pdt/)
-  As duas legendas terão uma bancada conjunta de 21 deputados federais e cinco senadores The post TSE aprova o registro da federação entre PSB e PDT appeared first on InfoMoney .
-- 12-17 20:13 | infomoney | 5 | cambio, btc  
-  [Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar](https://www.infomoney.com.br/mercados/criptomoedas-bitcoin-sobe-com-maior-apetite-por-risco-e-alivio-no-dolar/)
-  A moeda digital passou a avançar já durante a sessão asiática, oscilando entre US$ 45 mil e US$ 46 mil The post Criptomoedas: bitcoin sobe com maior apetite por risco e alívio no dólar appeared first on InfoMoney .
-- 12-17 20:11 | infomoney | 2 | fiscal_br  
-  [Eduardo Braga: Orçamento aprovado é realista, factível e com viés de conservadorismo](https://www.infomoney.com.br/politica/eduardo-braga-orcamento-aprovado-e-realista-factivel-e-com-vies-de-conservadorismo/)
-  Projeto deve ser votado ainda nesta quinta-feira (17) pelo Congresso The post Eduardo Braga: Orçamento aprovado é realista, factível e com viés de conservadorismo appeared first on InfoMoney .
-- 12-17 20:05 | infomoney | 3 | eleicao  
-  [Dallagnol é diplomado pelo TRE-PR enquanto TSE ainda julga candidatura](https://www.infomoney.com.br/politica/dallagnol-e-diplomado-pelo-tre-pr-enquanto-tse-ainda-julga-candidatura/)
-  Corte formou maioria para indeferir o registro, mas sessão foi suspensa após pedido de vista; liminar de Luiz Fux mantém autorização para a diplomação The post Dallagnol é diplomado pelo TRE-PR enquanto TSE ainda julga candidatura appeared first on InfoMoney .
-- 12-17 20:05 | cointelegraph | 7 | bolsa_eua, eth, altcoins_carteira  
-  [S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base](https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.
-- 12-17 19:53 | moneytimes | 3 | eleicao  
-  [Lula agradece a Múcio em almoço com generais e diz que missão foi ‘uma das mais complexas’](https://www.moneytimes.com.br/lula-agradece-a-mucio-em-almoco-com-generais-e-diz-que-missao-foi-uma-das-mais-complexas/)
-  O presidente Luiz Inácio Lula da Silva (PT) agradeceu ao ministro da Defesa, José Múcio, pelo trabalho cumprido à frente da pasta responsável pelas Forças Armadas e disse que ela foi “uma das missões mais complexas do governo” àquela altura. Múcio assumiu o Ministério da Defesa em 2023. Ao longo do 
-- 12-17 19:33 | moneytimes | 2 | ia_semis  
-  [Crescimento de assinantes do Microsoft 365 Copilot desacelera drasticamente](https://www.moneytimes.com.br/crescimento-de-assinantes-do-microsoft-365-copilot-desacelera-drasticamente/)
-  A Microsoft tinha cerca de 38 milhões de assinantes de seu assistente de IA Microsoft 365 Copilot no final de setembro, em uma forte desaceleração do crescimento trimestral, informou o The Information nesta quinta-feira, citando duas pessoas com conhecimento dos números. A empresa não divulgou esse 
-- 12-17 19:32 | moneytimes | 8 | selic_copom, inflacao_br, fed  
-  [Fim da sintonia? BoE e BCE dão sinais de pausa, enquanto Fed prepara novas altas de juros em 2027](https://www.moneytimes.com.br/fim-da-sintonia-boe-e-bce-dao-sinais-de-pausa-enquanto-fed-prepara-novas-altas-de-juros-lils/)
-  O esperado aperto generalizado da política monetária por parte dos principais Bancos Centrais sofreu uma pausa nesta quinta-feira (17), quando o Banco da Inglaterra (BoE, na sigla em inglês) surpreendeu ao manter a taxa de juros inalterada e revisou para baixo suas projeções de inflação. O Comitê de
-- 12-17 19:19 | moneytimes | 2 | metais  
-  [Ouro recupera fôlego e fecha em alta de 2,63%; entenda o que mexeu com os preços](https://www.moneytimes.com.br/ouro-recupera-folego-e-fecha-em-alta-de-263-com-dolar-fraco-davs/)
-  O metal dourado recuperou as perdas registradas na véspera, quando atingiu o menor nível em duas semanas
