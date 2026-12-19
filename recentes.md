@@ -1,6 +1,9 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-18 22:47 UTC. 85 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-19 02:08 UTC. 85 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-18 22:47 | infomoney | 3 | eleicao  
+  [Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco](https://www.infomoney.com.br/business/bradesco-escolhe-alexandre-gluher-para-presidir-conselho-apos-saida-de-trabuco/)
+  Executivo com cinco décadas de atuação no banco substitui Trabuco, que deixou o cargo para assumir o Ministério da Fazenda no governo Lula The post Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco appeared first on InfoMoney .
 - 12-18 22:38 | infomoney | 2 | ia_semis  
   [Pesquisadores da OpenAI acertam só 51% das decisões importantes tomadas por IA](https://www.infomoney.com.br/business/pesquisadores-da-openai-acertam-so-51-das-decisoes-importantes-tomadas-por-ia/)
   Estudo revela dificuldades para acompanhar escolhas feitas pelo Codex, ferramenta que automatiza tarefas de programação e pesquisa The post Pesquisadores da OpenAI acertam só 51% das decisões importantes tomadas por IA appeared first on InfoMoney .
@@ -253,6 +256,3 @@ Atualizado em 2026-12-18 22:47 UTC. 85 itens. Formato: data UTC | fonte | score 
 - 12-17 08:00 | infomoney | 2 | ia_semis  
   [Ações de IA ainda puxarão ganhos em 2027? Gestora vê fim do “cheque em branco”](https://www.infomoney.com.br/onde-investir/acoes-de-ia-ainda-puxarao-ganhos-em-2027-gestora-ve-fim-do-cheque-em-branco/)
   Janus Henderson espera que ganhos se espalhem para além da tecnologia, mas diz que mercado agora cobra retorno dos investimentos em data centers The post Ações de IA ainda puxarão ganhos em 2027? Gestora vê fim do “cheque em branco” appeared first on InfoMoney .
-- 12-17 01:51 | infomoney | 3 | eleicao  
-  [TSE julga caso Deltan nesta quinta, horas antes da diplomação, a pedido de Fachin](https://www.infomoney.com.br/politica/kassio-pauta-caso-de-deltan-no-tse-em-meio-a-impasse-entre-fux-e-dino/)
-  Nunes Marques pautou o caso para a manhã de quinta, depois que Dino suspendeu a diplomação do senador eleito pelo Paraná e Fux derrubou a decisão; cerimônia está marcada para as 15h The post TSE julga caso Deltan nesta quinta, horas antes da diplomação, a pedido de Fachin appeared first on InfoMoney
