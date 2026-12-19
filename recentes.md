@@ -1,5 +1,5 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-19 02:08 UTC. 85 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-19 07:53 UTC. 85 itens. Formato: data UTC | fonte | score | temas.
 
 - 12-18 22:47 | infomoney | 3 | eleicao  
   [Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco](https://www.infomoney.com.br/business/bradesco-escolhe-alexandre-gluher-para-presidir-conselho-apos-saida-de-trabuco/)
