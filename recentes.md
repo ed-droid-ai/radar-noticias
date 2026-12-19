@@ -1,6 +1,39 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-19 07:53 UTC. 85 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-19 14:09 UTC. 85 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-19 14:03 | infomoney | 2 | ia_semis  
+  [Nvidia falou com governo Trump antes de reconduzir Huang ao cargo, diz carta](https://www.infomoney.com.br/business/nvidia-falou-com-governo-trump-antes-de-reconduzir-huang-ao-cargo-diz-carta/)
+  Conselho ouviu Scott Bessent e Jay Clayton nos 11 dias entre a renúncia e a volta do CEO; senador democrata diz que resposta omite papel do presidente The post Nvidia falou com governo Trump antes de reconduzir Huang ao cargo, diz carta appeared first on InfoMoney .
+- 12-19 14:00 | marketwatch | 5 | fed, macro_eua  
+  [The economy is beset by high inflation and an AI backlash. Will the new year be better?](https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories)
+  High inflation, rising interest rates and AI anxiety pose obstacles to growth
+- 12-19 13:34 | infomoney | 2 | ia_semis  
+  [Como um “mês de graça” ajudou a Engemon a criar um negócio de R$ 200 milhões](https://www.infomoney.com.br/business/manutencao-da-engemon-mes-gratis/)
+  Estratégia abriu caminho para a empresa de manutenção do grupo, que hoje também aposta em data centers e projeta faturar R$ 2 bilhões em 2026 The post Como um “mês de graça” ajudou a Engemon a criar um negócio de R$ 200 milhões appeared first on InfoMoney .
+- 12-19 13:31 | marketwatch | 2 | bolsa_eua, cripto_mercado  
+  [Why this bond-market indicator suggests the stock market’s selloff has further to go](https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories)
+  Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500
+- 12-19 13:20 | marketwatch | 4 | bolsa_eua, ia_semis, commodities  
+  [Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw](https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories)
+  Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil.
+- 12-19 13:07 | infomoney | 2 | ia_semis  
+  [Chefe da aviação dos EUA quer IA em parte do controle de tráfego aéreo](https://www.infomoney.com.br/business/global/chefe-da-aviacao-dos-eua-quer-ia-em-parte-do-controle-de-trafego-aereo/)
+  Plano vai além do que a FAA divulgou e prevê humanos como supervisores em grandes altitudes; agência nega que vá substituir controladores The post Chefe da aviação dos EUA quer IA em parte do controle de tráfego aéreo appeared first on InfoMoney .
+- 12-19 13:02 | moneytimes | 2 | ia_semis  
+  [Nvidia detalha bastidores da recondução de Jensen Huang a CEO sob pressão do Congresso](https://www.moneytimes.com.br/nvidia-detalha-bastidores-da-reconducao-de-jensen-huang-a-ceo-sob-pressao-do-congresso/)
+  Nos 11 dias que separaram a renúncia de Jensen Huang e seu retorno ao cargo de CEO da Nvidia no mês passado, o conselho da empresa manteve contatos com autoridades do governo Trump. Segundo uma carta enviada ao senador democrata Cory Booker, de Nova Jersey, representantes da companhia dialogaram com
+- 12-19 12:30 | moneytimes | 2 | fiscal_br  
+  [Análise: O pacote fiscal passou, mas o Orçamento expôs seus limites](https://www.moneytimes.com.br/analise-o-pacote-fiscal-passou-mas-o-orcamento-expos-seus-limites/)
+  Durou menos de uma semana a impressão de que a aprovação do pacote fiscal encerraria a parte mais difícil do ajuste brasileiro. Na quinta-feira, 17 de dezembro, o Congresso aprovou o Orçamento e a Lei de Diretrizes Orçamentárias (LDO) de 2027, ao mesmo tempo em que derrubou vetos a reajustes de serv
+- 12-19 11:53 | moneytimes | 2 | fiscal_br  
+  [Moretti rebate projeções do IFI e vê chance de superávit de R$ 80 bi em 2027](https://www.moneytimes.com.br/moretti-rebate-projecoes-do-ifi-e-ve-chance-de-superavit-de-r-80-bi-em-2027/)
+  O ministro do Planejamento, Bruno Moretti, rebateu as projeções do Instituto Fiscal Independente (IFI) para o impacto das medidas fiscais do governo sobre as contas públicas. O órgão, ligado ao Senado, prevê uma melhora de R$ 21,6 bilhões no resultado primário em 2027, cerca de metade do que a equip
+- 12-19 11:22 | moneytimes | 4 | fiscal_br, bolsa_br  
+  [Ibovespa mantém sequência negativa em dezembro; Assaí (ASAI3) e MRV (MRVE3) são os destaques da semana](https://www.moneytimes.com.br/ibovespa-destaque-da-semana-51-lils/)
+  O Ibovespa (IBOV) teve mais uma semana negativa, com o índice próximo do zero a zero, enquanto persistem as incertezas sobre o cenário fiscal e a perspectiva de juros elevados por mais tempo nas maiores economias do mundo. O principal índice da bolsa brasileira acumulou queda de 0,07% na semana e en
+- 12-19 11:00 | moneytimes | 5 | inflacao_br, eleicao  
+  [Bolsa brasileira fica mais concentrada e perde valor real durante o terceiro mandato de Lula](https://www.moneytimes.com.br/bolsa-brasileira-fica-mais-concentrada-e-perde-valor-real-durante-o-terceiro-mandato-de-lula/)
+  O mercado acionário brasileiro chega às últimas semanas do terceiro mandato do presidente Luiz Inácio Lula da Silva com uma maior concentração setorial do valor de mercado e um crescimento nominal inferior à inflação acumulada no período. Levantamento elaborado pela Elos Ayta, considerando 287 empre
 - 12-18 22:47 | infomoney | 3 | eleicao  
   [Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco](https://www.infomoney.com.br/business/bradesco-escolhe-alexandre-gluher-para-presidir-conselho-apos-saida-de-trabuco/)
   Executivo com cinco décadas de atuação no banco substitui Trabuco, que deixou o cargo para assumir o Ministério da Fazenda no governo Lula The post Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco appeared first on InfoMoney .
@@ -223,36 +256,3 @@ Atualizado em 2026-12-19 07:53 UTC. 85 itens. Formato: data UTC | fonte | score 
 - 12-17 14:45 | moneytimes | 2 | cambio  
   [Renda em dólar: Veja como se beneficiar de cenário com juros altos nos EUA](https://www.moneytimes.com.br/renda-em-dolar-veja-como-se-beneficiar-de-cenario-com-juros-altos-nos-eua-lbrdbb122/)
   A possibilidade de um dólar forte em 2027 merece atenção dos brasileiros. Em um cenário de juros elevados nos Estados Unidos e incertezas sobre a economia nacional, quem concentra renda e patrimônio apenas em reais e não considera a diversificação, pode enfrentar desafios. Isso porque a moeda norte-
-- 12-17 13:13 | cointelegraph | 7 | btc, eth, cripto_mercado  
-  [Crypto ETFs face uncertain 2027 recovery after billions in US outflows](https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.
-- 12-17 09:30 | moneytimes | 5 | selic_copom, cambio  
-  [Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta quinta-feira (17)](https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-a-bolsa-e-o-dolar-nesta-quinta-feira-mlem-5/)
-  A agenda econômica desta quinta-feira (17) tem como destaque as decisões de política monetária do Banco da Inglaterra e do Banco Central Europeu (BCE), além da divulgação do Relatório de Política Monetária do Banco Central brasileiro. Além disso, acontece a reunião do Conselho Monetário Nacional (CM
-- 12-17 09:15 | infomoney | 5 | selic_copom, fiscal_br  
-  [Relatório de Política Monetária, Orçamento 2027, BCE, BoJ e mais destaques desta 5ª](https://www.infomoney.com.br/mercados/relatorio-politica-monetaria-orcamento-2027-bce-boj-agenda-17122026/)
-  InfoMoney reúne as principais informações que devem movimentar os mercados nesta quinta-feira (17) The post Relatório de Política Monetária, Orçamento 2027, BCE, BoJ e mais destaques desta 5ª appeared first on InfoMoney .
-- 12-17 09:09 | moneytimes | 3 | bolsa_eua, ia_semis  
-  [Bolsas da Ásia fecham majoritariamente em alta, puxadas por ações de tecnologia](https://www.moneytimes.com.br/bolsas-da-asia-fecham-majoritariamente-em-alta-puxadas-por-acoes-de-tecnologia-fets/)
-  As bolsas asiáticas fecharam majoritariamente em alta nesta quinta-feira (17), impulsionadas por ações de tecnologia e pelo forte avanço de Wall Street na véspera. No Japão, o Nikkei 225 saltou 2,99%, para 59.765,96 pontos. As ações do SoftBank Group, investidor da OpenAI, dispararam 11,2%. Já os pa
-- 12-17 09:01 | moneytimes | 3 | eleicao  
-  [Deputados aprovam projeto que pune bancos por discriminação contra políticos; texto vai para sanção de Lula](https://www.moneytimes.com.br/deputsdaos-aprovam-projeto-que-pune-bancos-por-discriminacao-contra-politicos-e-texto-vai-para-sancao-de-lula-fets/)
-  A Câmara dos Deputados aprovou nesta quarta-feira (16) projeto de lei que prevê punições a instituições financeiras que discriminarem políticos e outras autoridades ao negar a abertura ou manutenção de contas bancárias ou a concessão de crédito. O texto, que segue para a sanção presidencial, também 
-- 12-17 09:00 | moneytimes | 5 | selic_copom, bolsa_br  
-  [Tempo real: Ibovespa acompanha RPM e decisões de juros na Europa](https://www.moneytimes.com.br/tempo-real-17-12-26-lils-davs/)
-  Resumo: O Ibovespa (IBOV) acompanha o Relatório de Política Monetária (RPM) do Banco Central com as projeções e expectativas do BC para a economia brasileira em 2027. No exterior, os investidores acompanham novas decisões sobre juros na zona do euro e na Inglaterra. Destaques: Confira os principais 
-- 12-17 08:19 | moneytimes | 2 | energia_utilities  
-  [Aneel aprova redução de 27,7% em tarifa provisória de Itaipu](https://www.moneytimes.com.br/aneel-aprova-reducao-de-277-em-tarifa-provisoria-de-itaipu-fets/)
-  A tarifa cobrada pela energia da usina hidrelétrica de Itaipu foi fixada em US$ 12,76 / kW.mês para 2027, valor provisório que será aplicado aos consumidores enquanto os governos do Brasil e Paraguai discutem uma tarifa definitiva, segundo decisão da Agência Nacional de Energia Elétrica (Aneel) nest
-- 12-17 08:17 | cointelegraph | 6 | ia_semis, btc, cripto_mercado  
-  [Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism](https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.
-- 12-17 08:02 | moneytimes | 2 | ia_semis  
-  [Senado conclui votação de projeto que amplia poderes do Cade sobre big techs, que segue para sanção](https://www.moneytimes.com.br/senado-conclui-votacao-de-projeto-que-amplia-poderes-do-cade-sobre-big-techs-que-segue-para-sancao-fets/)
-  O Senado aprovou nesta quarta-feira (16) projeto que amplia ​os poderes do Conselho Administrativo de Defesa Econômica (Cade) para que o órgão de defesa da concorrência possa coibir com mais eficácia eventuais práticas abusivas das chamadas ‘big techs’, o que pode abrir um novo campo de embate com o
-- 12-17 08:00 | infomoney | 2 | ia_semis  
-  [Coreia do Sul dá agentes de IA grátis a 52 milhões em aposta para virar potência](https://www.infomoney.com.br/business/global/agentes-de-ia-de-graca-coreia-do-sul-quer-ser-potencia-em-inteligencia-artificial/)
-  Serviço usa modelos de IA desenvolvidos no país e funciona por telefone, SMS, aplicativos e TV, mas avaliação independente mostra que eles ficam muito atrás dos líderes globais The post Coreia do Sul dá agentes de IA grátis a 52 milhões em aposta para virar potência appeared first on InfoMoney .
-- 12-17 08:00 | infomoney | 2 | ia_semis  
-  [Ações de IA ainda puxarão ganhos em 2027? Gestora vê fim do “cheque em branco”](https://www.infomoney.com.br/onde-investir/acoes-de-ia-ainda-puxarao-ganhos-em-2027-gestora-ve-fim-do-cheque-em-branco/)
-  Janus Henderson espera que ganhos se espalhem para além da tecnologia, mas diz que mercado agora cobra retorno dos investimentos em data centers The post Ações de IA ainda puxarão ganhos em 2027? Gestora vê fim do “cheque em branco” appeared first on InfoMoney .

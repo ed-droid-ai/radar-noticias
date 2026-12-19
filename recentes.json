@@ -1,5 +1,154 @@
 [
  {
+  "id": "d3db79f5d460",
+  "data": "2026-12-19T14:03:12+00:00",
+  "fonte": "infomoney",
+  "titulo": "Nvidia falou com governo Trump antes de reconduzir Huang ao cargo, diz carta",
+  "resumo": "Conselho ouviu Scott Bessent e Jay Clayton nos 11 dias entre a renúncia e a volta do CEO; senador democrata diz que resposta omite papel do presidente The post Nvidia falou com governo Trump antes de reconduzir Huang ao cargo, diz carta appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/business/nvidia-falou-com-governo-trump-antes-de-reconduzir-huang-ao-cargo-diz-carta/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-19T14:09:30+00:00"
+ },
+ {
+  "id": "aff77686e1ea",
+  "data": "2026-12-19T14:00:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+  "resumo": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
+  "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+  "temas": [
+   "fed",
+   "macro_eua"
+  ],
+  "score": 5,
+  "coletado": "2026-12-19T14:09:30+00:00"
+ },
+ {
+  "id": "dba61b064d52",
+  "data": "2026-12-19T13:34:20+00:00",
+  "fonte": "infomoney",
+  "titulo": "Como um “mês de graça” ajudou a Engemon a criar um negócio de R$ 200 milhões",
+  "resumo": "Estratégia abriu caminho para a empresa de manutenção do grupo, que hoje também aposta em data centers e projeta faturar R$ 2 bilhões em 2026 The post Como um “mês de graça” ajudou a Engemon a criar um negócio de R$ 200 milhões appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/business/manutencao-da-engemon-mes-gratis/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-19T14:09:30+00:00"
+ },
+ {
+  "id": "62fc15764914",
+  "data": "2026-12-19T13:31:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+  "resumo": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500",
+  "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+  "temas": [
+   "bolsa_eua",
+   "cripto_mercado"
+  ],
+  "score": 2,
+  "coletado": "2026-12-19T14:09:30+00:00"
+ },
+ {
+  "id": "a850bf3a34f9",
+  "data": "2026-12-19T13:20:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
+  "resumo": "Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil.",
+  "link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+  "temas": [
+   "bolsa_eua",
+   "ia_semis",
+   "commodities"
+  ],
+  "score": 4,
+  "coletado": "2026-12-19T14:09:30+00:00"
+ },
+ {
+  "id": "90e61839a7c7",
+  "data": "2026-12-19T13:07:22+00:00",
+  "fonte": "infomoney",
+  "titulo": "Chefe da aviação dos EUA quer IA em parte do controle de tráfego aéreo",
+  "resumo": "Plano vai além do que a FAA divulgou e prevê humanos como supervisores em grandes altitudes; agência nega que vá substituir controladores The post Chefe da aviação dos EUA quer IA em parte do controle de tráfego aéreo appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/business/global/chefe-da-aviacao-dos-eua-quer-ia-em-parte-do-controle-de-trafego-aereo/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-19T14:09:30+00:00"
+ },
+ {
+  "id": "7b963682cba8",
+  "data": "2026-12-19T13:02:45+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Nvidia detalha bastidores da recondução de Jensen Huang a CEO sob pressão do Congresso",
+  "resumo": "Nos 11 dias que separaram a renúncia de Jensen Huang e seu retorno ao cargo de CEO da Nvidia no mês passado, o conselho da empresa manteve contatos com autoridades do governo Trump. Segundo uma carta enviada ao senador democrata Cory Booker, de Nova Jersey, representantes da companhia dialogaram com",
+  "link": "https://www.moneytimes.com.br/nvidia-detalha-bastidores-da-reconducao-de-jensen-huang-a-ceo-sob-pressao-do-congresso/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-19T14:09:30+00:00"
+ },
+ {
+  "id": "0e6e10eca90a",
+  "data": "2026-12-19T12:30:00+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Análise: O pacote fiscal passou, mas o Orçamento expôs seus limites",
+  "resumo": "Durou menos de uma semana a impressão de que a aprovação do pacote fiscal encerraria a parte mais difícil do ajuste brasileiro. Na quinta-feira, 17 de dezembro, o Congresso aprovou o Orçamento e a Lei de Diretrizes Orçamentárias (LDO) de 2027, ao mesmo tempo em que derrubou vetos a reajustes de serv",
+  "link": "https://www.moneytimes.com.br/analise-o-pacote-fiscal-passou-mas-o-orcamento-expos-seus-limites/",
+  "temas": [
+   "fiscal_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-19T14:09:30+00:00"
+ },
+ {
+  "id": "bc0bf1da1d60",
+  "data": "2026-12-19T11:53:54+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Moretti rebate projeções do IFI e vê chance de superávit de R$ 80 bi em 2027",
+  "resumo": "O ministro do Planejamento, Bruno Moretti, rebateu as projeções do Instituto Fiscal Independente (IFI) para o impacto das medidas fiscais do governo sobre as contas públicas. O órgão, ligado ao Senado, prevê uma melhora de R$ 21,6 bilhões no resultado primário em 2027, cerca de metade do que a equip",
+  "link": "https://www.moneytimes.com.br/moretti-rebate-projecoes-do-ifi-e-ve-chance-de-superavit-de-r-80-bi-em-2027/",
+  "temas": [
+   "fiscal_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-19T14:09:30+00:00"
+ },
+ {
+  "id": "e46be43daff2",
+  "data": "2026-12-19T11:22:00+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Ibovespa mantém sequência negativa em dezembro; Assaí (ASAI3) e MRV (MRVE3) são os destaques da semana",
+  "resumo": "O Ibovespa (IBOV) teve mais uma semana negativa, com o índice próximo do zero a zero, enquanto persistem as incertezas sobre o cenário fiscal e a perspectiva de juros elevados por mais tempo nas maiores economias do mundo. O principal índice da bolsa brasileira acumulou queda de 0,07% na semana e en",
+  "link": "https://www.moneytimes.com.br/ibovespa-destaque-da-semana-51-lils/",
+  "temas": [
+   "fiscal_br",
+   "bolsa_br"
+  ],
+  "score": 4,
+  "coletado": "2026-12-19T14:09:30+00:00"
+ },
+ {
+  "id": "e7ef49026c96",
+  "data": "2026-12-19T11:00:00+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Bolsa brasileira fica mais concentrada e perde valor real durante o terceiro mandato de Lula",
+  "resumo": "O mercado acionário brasileiro chega às últimas semanas do terceiro mandato do presidente Luiz Inácio Lula da Silva com uma maior concentração setorial do valor de mercado e um crescimento nominal inferior à inflação acumulada no período. Levantamento elaborado pela Elos Ayta, considerando 287 empre",
+  "link": "https://www.moneytimes.com.br/bolsa-brasileira-fica-mais-concentrada-e-perde-valor-real-durante-o-terceiro-mandato-de-lula/",
+  "temas": [
+   "inflacao_br",
+   "eleicao"
+  ],
+  "score": 5,
+  "coletado": "2026-12-19T14:09:30+00:00"
+ },
+ {
   "id": "064618610e11",
   "data": "2026-12-18T22:47:07+00:00",
   "fonte": "infomoney",
@@ -1003,156 +1152,5 @@
   ],
   "score": 2,
   "coletado": "2026-12-17T16:33:39+00:00"
- },
- {
-  "id": "65d953660212",
-  "data": "2026-12-17T13:13:17+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-  "resumo": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
-  "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "eth",
-   "cripto_mercado"
-  ],
-  "score": 7,
-  "coletado": "2026-12-17T16:33:39+00:00"
- },
- {
-  "id": "65f5b89e8af3",
-  "data": "2026-12-17T09:30:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta quinta-feira (17)",
-  "resumo": "A agenda econômica desta quinta-feira (17) tem como destaque as decisões de política monetária do Banco da Inglaterra e do Banco Central Europeu (BCE), além da divulgação do Relatório de Política Monetária do Banco Central brasileiro. Além disso, acontece a reunião do Conselho Monetário Nacional (CM",
-  "link": "https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-a-bolsa-e-o-dolar-nesta-quinta-feira-mlem-5/",
-  "temas": [
-   "selic_copom",
-   "cambio"
-  ],
-  "score": 5,
-  "coletado": "2026-12-17T09:48:32+00:00"
- },
- {
-  "id": "67e729266377",
-  "data": "2026-12-17T09:15:39+00:00",
-  "fonte": "infomoney",
-  "titulo": "Relatório de Política Monetária, Orçamento 2027, BCE, BoJ e mais destaques desta 5ª",
-  "resumo": "InfoMoney reúne as principais informações que devem movimentar os mercados nesta quinta-feira (17) The post Relatório de Política Monetária, Orçamento 2027, BCE, BoJ e mais destaques desta 5ª appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/relatorio-politica-monetaria-orcamento-2027-bce-boj-agenda-17122026/",
-  "temas": [
-   "selic_copom",
-   "fiscal_br"
-  ],
-  "score": 5,
-  "coletado": "2026-12-17T09:48:32+00:00"
- },
- {
-  "id": "ae571bc38f67",
-  "data": "2026-12-17T09:09:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Bolsas da Ásia fecham majoritariamente em alta, puxadas por ações de tecnologia",
-  "resumo": "As bolsas asiáticas fecharam majoritariamente em alta nesta quinta-feira (17), impulsionadas por ações de tecnologia e pelo forte avanço de Wall Street na véspera. No Japão, o Nikkei 225 saltou 2,99%, para 59.765,96 pontos. As ações do SoftBank Group, investidor da OpenAI, dispararam 11,2%. Já os pa",
-  "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-majoritariamente-em-alta-puxadas-por-acoes-de-tecnologia-fets/",
-  "temas": [
-   "bolsa_eua",
-   "ia_semis"
-  ],
-  "score": 3,
-  "coletado": "2026-12-17T09:48:32+00:00"
- },
- {
-  "id": "332eba1de62e",
-  "data": "2026-12-17T09:01:29+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Deputados aprovam projeto que pune bancos por discriminação contra políticos; texto vai para sanção de Lula",
-  "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira (16) projeto de lei que prevê punições a instituições financeiras que discriminarem políticos e outras autoridades ao negar a abertura ou manutenção de contas bancárias ou a concessão de crédito. O texto, que segue para a sanção presidencial, também ",
-  "link": "https://www.moneytimes.com.br/deputsdaos-aprovam-projeto-que-pune-bancos-por-discriminacao-contra-politicos-e-texto-vai-para-sancao-de-lula-fets/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-17T09:48:32+00:00"
- },
- {
-  "id": "4290ddc1c208",
-  "data": "2026-12-17T09:00:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Tempo real: Ibovespa acompanha RPM e decisões de juros na Europa",
-  "resumo": "Resumo: O Ibovespa (IBOV) acompanha o Relatório de Política Monetária (RPM) do Banco Central com as projeções e expectativas do BC para a economia brasileira em 2027. No exterior, os investidores acompanham novas decisões sobre juros na zona do euro e na Inglaterra. Destaques: Confira os principais ",
-  "link": "https://www.moneytimes.com.br/tempo-real-17-12-26-lils-davs/",
-  "temas": [
-   "selic_copom",
-   "bolsa_br"
-  ],
-  "score": 5,
-  "coletado": "2026-12-17T09:48:32+00:00"
- },
- {
-  "id": "6d8614aed953",
-  "data": "2026-12-17T08:19:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Aneel aprova redução de 27,7% em tarifa provisória de Itaipu",
-  "resumo": "A tarifa cobrada pela energia da usina hidrelétrica de Itaipu foi fixada em US$ 12,76 / kW.mês para 2027, valor provisório que será aplicado aos consumidores enquanto os governos do Brasil e Paraguai discutem uma tarifa definitiva, segundo decisão da Agência Nacional de Energia Elétrica (Aneel) nest",
-  "link": "https://www.moneytimes.com.br/aneel-aprova-reducao-de-277-em-tarifa-provisoria-de-itaipu-fets/",
-  "temas": [
-   "energia_utilities"
-  ],
-  "score": 2,
-  "coletado": "2026-12-17T09:48:32+00:00"
- },
- {
-  "id": "ea2f6d4f364d",
-  "data": "2026-12-17T08:17:35+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-  "resumo": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
-  "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "ia_semis",
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 6,
-  "coletado": "2026-12-17T09:48:32+00:00"
- },
- {
-  "id": "90c1ebc66f64",
-  "data": "2026-12-17T08:02:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Senado conclui votação de projeto que amplia poderes do Cade sobre big techs, que segue para sanção",
-  "resumo": "O Senado aprovou nesta quarta-feira (16) projeto que amplia ​os poderes do Conselho Administrativo de Defesa Econômica (Cade) para que o órgão de defesa da concorrência possa coibir com mais eficácia eventuais práticas abusivas das chamadas ‘big techs’, o que pode abrir um novo campo de embate com o",
-  "link": "https://www.moneytimes.com.br/senado-conclui-votacao-de-projeto-que-amplia-poderes-do-cade-sobre-big-techs-que-segue-para-sancao-fets/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-17T09:48:32+00:00"
- },
- {
-  "id": "fe8b26216d11",
-  "data": "2026-12-17T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Coreia do Sul dá agentes de IA grátis a 52 milhões em aposta para virar potência",
-  "resumo": "Serviço usa modelos de IA desenvolvidos no país e funciona por telefone, SMS, aplicativos e TV, mas avaliação independente mostra que eles ficam muito atrás dos líderes globais The post Coreia do Sul dá agentes de IA grátis a 52 milhões em aposta para virar potência appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/business/global/agentes-de-ia-de-graca-coreia-do-sul-quer-ser-potencia-em-inteligencia-artificial/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-17T09:48:32+00:00"
- },
- {
-  "id": "50af332591af",
-  "data": "2026-12-17T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Ações de IA ainda puxarão ganhos em 2027? Gestora vê fim do “cheque em branco”",
-  "resumo": "Janus Henderson espera que ganhos se espalhem para além da tecnologia, mas diz que mercado agora cobra retorno dos investimentos em data centers The post Ações de IA ainda puxarão ganhos em 2027? Gestora vê fim do “cheque em branco” appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/onde-investir/acoes-de-ia-ainda-puxarao-ganhos-em-2027-gestora-ve-fim-do-cheque-em-branco/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-17T09:48:32+00:00"
  }
 ]
