@@ -1,6 +1,33 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-20 13:18 UTC. 55 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-20 18:21 UTC. 53 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-20 18:03 | infomoney | 5 | cambio, fed  
+  [Da Pimco à BlackRock, as principais apostas em emergentes para 2027, incluindo Brasil](https://www.infomoney.com.br/onde-investir/da-pimco-a-blackrock-as-principais-apostas-em-emergentes-para-2027-incluindo-brasil/)
+  Juros locais do Brasil e da Colômbia aparecem entre as apostas de maior convicção, enquanto a alta de juros nos EUA e o dólar forte pesam sobre a classe de ativos The post Da Pimco à BlackRock, as principais apostas em emergentes para 2027, incluindo Brasil appeared first on InfoMoney .
+- 12-20 17:34 | infomoney | 3 | eleicao  
+  [“Se o povo confiou no torneiro, por que não posso confiar no banqueiro?”, diz Lula](https://www.infomoney.com.br/politica/se-o-povo-confiou-no-torneiro-por-que-nao-posso-confiar-no-banqueiro-diz-lula/)
+  Presidente defendeu a escolha de Luiz Carlos Trabuco para a Fazenda e destacou a trajetória profissional do executivo no Bradesco The post “Se o povo confiou no torneiro, por que não posso confiar no banqueiro?”, diz Lula appeared first on InfoMoney .
+- 12-20 17:12 | infomoney | 5 | fiscal_br, eleicao  
+  [Haddad diz ter entregado mais do que Lula esperava e deixa futuro político em aberto](https://www.infomoney.com.br/politica/haddad-diz-ter-entregado-mais-do-que-lula-esperava-e-deixa-futuro-politico-em-aberto/)
+  Fora do próximo governo, ex-ministro da Fazenda pretende retomar carreira acadêmica e considera prematuro discutir a sucessão presidencial de 2030 The post Haddad diz ter entregado mais do que Lula esperava e deixa futuro político em aberto appeared first on InfoMoney .
+- 12-20 16:10 | infomoney | 5 | eleicao, ia_semis  
+  [Lula diz que não quis se misturar com donos de big techs em jantar de Trump](https://www.infomoney.com.br/politica/lula-diz-que-nao-quis-se-misturar-com-donos-de-big-techs-em-jantar-de-trump/)
+  O presidente brasileiro criticou o Escudo das Américas, iniciativa de proteção regional promovida por Trump The post Lula diz que não quis se misturar com donos de big techs em jantar de Trump appeared first on InfoMoney .
+- 12-20 16:09 | infomoney | 5 | fed, ia_semis  
+  [Estrategistas veem caminho acidentado para ganhos em ações americanas em 2027](https://www.infomoney.com.br/onde-investir/estrategistas-veem-caminho-acidentado-para-ganhos-em-acoes-americanas-em-2027/)
+  Média de 22 estrategistas aponta o índice em 8.250 pontos no fim do próximo ano; hyperscalers são as favoritas, enquanto novas altas de juros do Fed preocupam The post Estrategistas veem caminho acidentado para ganhos em ações americanas em 2027 appeared first on InfoMoney .
+- 12-20 15:48 | moneytimes | 3 | eleicao  
+  [Lula anuncia permanência de 3 ministros e confirma Faleiro em Relações Exteriores](https://www.moneytimes.com.br/lula-anuncia-permanencia-de-3-ministros-veja-quais-rnda/)
+  O presidente Luiz Inácio Lula da Silva anunciou, neste domingo (20), a permanência de três ministros em seu próximo governo, que começa em janeiro de 2027. Durante uma transmissão ao vivo com o deputado federal André Janones (Rede-MG), o petista confirmou a continuidade de Margareth Menezes, Luiz Ma
+- 12-20 15:39 | moneytimes | 5 | eleicao, ia_semis  
+  [Lula quer investimento de até 21% do PIB e aposta em Trabuco na Fazenda: ‘surpresa extraordinária’](https://www.moneytimes.com.br/lula-quer-investimento-de-ate-21-do-pib-e-aposta-em-trabuco-na-fazenda-surpresa-extraordinaria/)
+  O presidente Luiz Inácio Lula da Silva afirmou, neste domingo (20), que o Brasil precisa alcançar uma taxa de investimento equivalente a 20% a 21% do Produto Interno Bruto (PIB) para impulsionar o crescimento econômico, com recursos destinados a novas fábricas, inteligência artificial, economia digi
+- 12-20 15:01 | marketwatch | 3 | bolsa_eua, ia_semis  
+  [How Micron morphed into one of America’s biggest moneymakers — in three charts](https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories)
+  Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.
+- 12-20 14:40 | moneytimes | 2 | inflacao_br  
+  [Ainda não acabou: IPCA-15 e inflação nos EUA; o que esperar da semana de Natal nos mercados](https://www.moneytimes.com.br/ainda-nao-acabou-ipca-15-e-inflacao-nos-eua-o-que-esperar-da-semana-de-natal-nos-mercados-jcav/)
+  A semana de Natal (21 a 25 de dezembro) será mais curta para os mercados financeiros, mas não menos importante para os investidores. Os últimos dias antes do feriado reservam divulgações relevantes para as perspectivas de juros no Brasil e nos Estados Unidos em 2027. Por aqui, o destaque da agenda e
 - 12-20 13:00 | marketwatch | 3 | fmi_risco, cripto_mercado  
   [Stocks just surged out of correction territory — why that’s actually bad news for the bulls](https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories)
   Contrarian analysts continue to believe the market’s trend is down
@@ -133,36 +160,3 @@ Atualizado em 2026-12-20 13:18 UTC. 55 itens. Formato: data UTC | fonte | score 
 - 12-18 18:37 | infomoney | 2 | fiscal_br  
   [Tesouro prevê que dívida pública federal crescerá para até R$ 11,5 tri em 2027](https://www.infomoney.com.br/economia/tesouro-preve-que-divida-publica-federal-crescera-para-ate-r-115-tri-em-2027/)
   A tendência de elevação do estoque do endividamento é influenciada pelo nível elevado dos juros no país, que pressionam as despesas do governo com a dívida pública The post Tesouro prevê que dívida pública federal crescerá para até R$ 11,5 tri em 2027 appeared first on InfoMoney .
-- 12-18 18:00 | infomoney | 2 | inflacao_br  
-  [Brasil deve chegar a R$ 4 tri em impostos em 2026 na 3ª feira. O que puxou a alta?](https://www.infomoney.com.br/economia/impostometro-brasil-4-trilhoes-tributos-2026/)
-  Marca deve ser batida nesta terça-feira (22), 85 dias após chegar aos R$ 3 trilhões; Inflação, emprego, juros e mudanças nas leis explicam a alta, diz economista da ACSP The post Brasil deve chegar a R$ 4 tri em impostos em 2026 na 3ª feira. O que puxou a alta? appeared first on InfoMoney .
-- 12-18 17:40 | cointelegraph | 7 | fed, btc, cripto_mercado  
-  [Bitcoin reclaims $45K as Japan raises interest rates to 31-year high](https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.
-- 12-18 17:30 | infomoney | 2 | inflacao_br  
-  [Piso nacional de R$ 6,5 mil para farmacêuticos: quais os impactos para o setor?](https://www.infomoney.com.br/mercados/piso-nacional-de-r-65-mil-para-farmaceuticos-quais-os-impactos-para-o-setor/)
-  Caso a proposta entre em vigor, o piso de R$ 6.500 será corrigido pela inflação acumulada pelo Índice Nacional de Preços ao Consumidor (INPC) desde junho de 2022 The post Piso nacional de R$ 6,5 mil para farmacêuticos: quais os impactos para o setor? appeared first on InfoMoney .
-- 12-18 17:21 | infomoney | 2 | ia_semis  
-  [Menos IA, mais Europa: por que analistas apostam nas Bolsas da região para 2027?](https://www.infomoney.com.br/mercados/menos-ia-mais-europa-por-que-analistas-apostam-nas-bolsas-da-regiao-para-2027/)
-  O índice Stoxx Europe 600 deverá fechar o próximo ano em 707 pontos, segundo a previsão mediana de 18 analistas de mercado The post Menos IA, mais Europa: por que analistas apostam nas Bolsas da região para 2027? appeared first on InfoMoney .
-- 12-18 17:18 | moneytimes | 2 | inflacao_br  
-  [Bolsas da Europa fecham em alta de olho na trajetória dos juros](https://www.moneytimes.com.br/europa-18-12-26-davs/)
-  As bolsas europeias fecharam em alta nesta sexta-feira (18), estendendo os ganhos da véspera, enquanto os investidores avaliam as possíveis trajetórias dos juros na região, em meio aos esforços dos bancos centrais para controlar a inflação. O mercado também repercutiu notícias relacionadas à intelig
-- 12-18 14:41 | moneytimes | 2 | bolsa_eua, cripto_mercado  
-  [Wall Street tem tom misto em dia de ‘triple witching’; Nasdaq cai sob pressão de Micron](https://www.moneytimes.com.br/wall-street-abertura-18-12-26-lils/)
-  Os índices de Wall Street operam sem direção única, em dia de maior volatilidade devido ao vencimento de opções sobre ações, índices e contratos futuros de índices – também chamado nos EUA de ‘triple witching‘ (“bruxaria tripla”, na tradução literal). Por volta de 11h40 (horário de Brasília), Dow Jo
-- 12-18 14:32 | moneytimes | 5 | fiscal_br, eleicao  
-  [O tamanho do desafio de Trabuco: dívida pública pode chegar a 172% do PIB e ajuste fiscal necessário aumenta, diz IFI](https://www.moneytimes.com.br/o-tamanho-do-desafio-de-trabuco-divida-publica-pode-chegar-a-172-do-pib-e-ajuste-fiscal-necessario-aumenta-diz-ifi-jcav/)
-  O governo do presidente Luiz Inácio Lula da Silva (PT) e seu futuro ministro da Fazenda, Luiz Carlos Trabuco, terão uma conta ainda mais difícil de fechar nos próximos anos. Apesar das recentes medidas de ajuste fiscal e da melhora nas perspectivas para as contas públicas, o esforço necessário para 
-- 12-18 13:44 | infomoney | 2 | fiscal_br  
-  [CNM:1 em cada 4 prefeituras deve fechar as contas no vermelho em 2026](https://www.infomoney.com.br/politica/cnm1-em-cada-4-prefeituras-deve-fechar-as-contas-no-vermelho-em-2026/)
-  Apesar do déficit, derrubada de veto que impedia repasses a municípios no vermelho pode reequilibrar contas em 2027 The post CNM:1 em cada 4 prefeituras deve fechar as contas no vermelho em 2026 appeared first on InfoMoney .
-- 12-18 13:41 | infomoney | 2 | curva_juros_br  
-  [Renda Fixa Hoje: confira as taxas de CDBs, LCIs e LCAs na XP nesta sexta-feira (18)](https://www.infomoney.com.br/onde-investir/renda-fixa-hoje-confira-as-taxas-de-cdbs-lcis-e-lcas-na-xp-nesta-sexta-feira-18/)
-  Conheça as taxas de investimentos prefixados, pós-fixados e híbridos em renda fixa The post Renda Fixa Hoje: confira as taxas de CDBs, LCIs e LCAs na XP nesta sexta-feira (18) appeared first on InfoMoney .
-- 12-18 13:25 | moneytimes | 3 | eleicao  
-  [Deltan Dallagnol (Novo-PR) pode virar senador? Entenda a disputa que envolve TSE e STF](https://www.moneytimes.com.br/deltan-dallagnol-pode-virar-senador-entenda-a-disputa-que-envolve-tse-e-stf-mazv/)
-  Deltan Dallagnol (Novo-PR) recebeu na quinta-feira (17) o diploma de senador eleito pelo Paraná, mas ainda não tem garantia de que vai assumir o mandato, em 1º de fevereiro. O Tribunal Superior Eleitoral (TSE) já tem maioria para rejeitar o registro de candidatura do ex-procurador da Lava Jato, mas 
-- 12-18 13:21 | infomoney | 2 | bolsa_br  
-  [Ibovespa Hoje Ao Vivo: Bolsa cai com exterior e perde os 164 mil pontos](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/)
-  Índices futuros dos EUA operam de forma mista The post Ibovespa Hoje Ao Vivo: Bolsa cai com exterior e perde os 164 mil pontos appeared first on InfoMoney .
