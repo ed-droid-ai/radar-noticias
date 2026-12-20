@@ -1,6 +1,12 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-19 22:07 UTC. 59 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-20 00:56 UTC. 54 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-19 23:09 | infomoney | 2 | fiscal_br  
+  [Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos](https://www.infomoney.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly-do-podemos/)
+  "Fomos pegos de surpresa", disse o deputado Luiz Carlos Hauly, que é um dos idealizadores da Reforma The post Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos appeared first on InfoMoney .
+- 12-19 22:30 | infomoney | 3 | eleicao  
+  [Lula publica MP para viabilizar acordo de socorro ao BRB homologado pelo STF](https://www.infomoney.com.br/mercados/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf/)
+  Medida autoriza empréstimo de R$ 3 bilhões da Caixa ao banco e estabelece contrapartidas do Distrito Federal The post Lula publica MP para viabilizar acordo de socorro ao BRB homologado pelo STF appeared first on InfoMoney .
 - 12-19 20:15 | infomoney | 2 | fiscal_br  
   [Os argumentos das empresas para convencer o governo a adiar a reforma tributária](https://www.infomoney.com.br/business/os-argumentos-das-empresas-para-convencer-o-governo-a-adiar-a-reforma-tributaria/)
   Na quinta-feira, 18, o STF havia rejeitado o pedido das confederações para adiar o início da reforma tributária, com um placar de 7 a 3 The post Os argumentos das empresas para convencer o governo a adiar a reforma tributária appeared first on InfoMoney .
@@ -157,24 +163,3 @@ Atualizado em 2026-12-19 22:07 UTC. 59 itens. Formato: data UTC | fonte | score 
 - 12-18 01:01 | infomoney | 2 | fiscal_br  
   [STF forma maioria para manter início da reforma tributária em 1º de janeiro](https://www.infomoney.com.br/politica/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/)
   Se mantido o texto, a reforma terá transição gradual até 2033 The post STF forma maioria para manter início da reforma tributária em 1º de janeiro appeared first on InfoMoney .
-- 12-18 00:48 | infomoney | 2 | ia_semis  
-  [Motta marca votação sobre IA para sexta e diz que não há acordo no Simples Nacional](https://www.infomoney.com.br/mercados/motta-marca-votacao-sobre-ia-para-sexta-e-diz-que-nao-ha-acordo-no-simples-nacional/)
-  Sessão ocorreria nesta quinta-feira (17), mas foi postergada após demora na sessão conjunta do Congresso The post Motta marca votação sobre IA para sexta e diz que não há acordo no Simples Nacional appeared first on InfoMoney .
-- 12-18 00:43 | infomoney | 3 | eleicao  
-  [Fux cassa decisão do TSE e mantém diplomação de Deltan Dallagnol](https://www.infomoney.com.br/politica/fux-cassa-decisao-do-tse-e-mantem-diplomacao-de-deltan-dallagnol/)
-  Apesar da diplomação, Deltan ainda aguarda um desfecho do julgamento no TSE, paralisado após pedido de vista do ministro André Mendonça The post Fux cassa decisão do TSE e mantém diplomação de Deltan Dallagnol appeared first on InfoMoney .
-- 12-17 23:54 | infomoney | 2 | fiscal_br  
-  [Congresso derruba veto que impedia municípios receberem recursos com contas pendentes](https://www.infomoney.com.br/politica/congresso-derruba-veto-que-impedia-municipios-receberem-recursos-com-contas-pendentes/)
-  Mudança na Lei de Responsabilidade Fiscal pode facilitar o repasse de emendas parlamentares a cidades com até 65 mil habitantes The post Congresso derruba veto que impedia municípios receberem recursos com contas pendentes appeared first on InfoMoney .
-- 12-17 23:11 | marketwatch | 3 | ia_semis, cripto_mercado  
-  [Chip stocks just entered a new bull market. Here’s what history says could happen next.](https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories)
-  A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.
-- 12-17 22:50 | infomoney | 3 | eleicao  
-  [Congresso derruba vetos de Lula a reajustes salariais de servidores](https://www.infomoney.com.br/politica/congresso-derruba-vetos-de-lula-a-reajustes-salariais-de-servidores/)
-  Com a decisão, aumentos para servidores do Judiciário, Senado, TCU e MPU podem elevar as despesas em R$ 2,25 bilhões em 2027 The post Congresso derruba vetos de Lula a reajustes salariais de servidores appeared first on InfoMoney .
-- 12-17 22:27 | marketwatch | 2 | bolsa_eua, cripto_mercado  
-  [Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest](https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories)
-  Revenue drops again, with particular weakness in Greater China.
-- 12-17 22:11 | infomoney | 2 | fiscal_br  
-  [Nike frustra com queda de 31% no lucro no segundo tri fiscal de 2027 e ação cai](https://www.infomoney.com.br/mercados/nike-frustra-com-queda-de-31-no-lucro-no-segundo-tri-fiscal-de-2027-e-acao-cai/)
-  A companhia mantém a expectativa de que a receita no ano fiscal de 2027 recue na casa de um dígito alto (entre 7% e 9%) The post Nike frustra com queda de 31% no lucro no segundo tri fiscal de 2027 e ação cai appeared first on InfoMoney .
