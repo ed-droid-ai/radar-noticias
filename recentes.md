@@ -1,6 +1,45 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-20 06:18 UTC. 51 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-20 13:18 UTC. 55 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-20 13:00 | marketwatch | 3 | fmi_risco, cripto_mercado  
+  [Stocks just surged out of correction territory — why that’s actually bad news for the bulls](https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories)
+  Contrarian analysts continue to believe the market’s trend is down
+- 12-20 12:43 | moneytimes | 5 | fiscal_br, eleicao  
+  [Lula 4 começa sob crivo das agências, e fiscal definirá retomada de selo de bom pagador](https://www.moneytimes.com.br/lula-4-comeca-sob-crivo-das-agencias-e-fiscal-definira-retomada-de-selo-de-bom-pagador/)
+  O governo do presidente da República, Luiz Inácio Lula da Silva (PT), terá, logo no início do quarto mandato, um teste de fogo ao tentar criar as condições para que o Brasil retome o grau de investimento. No próximo ano, as três principais agências internacionais de classificação de risco deverão re
+- 12-20 12:22 | infomoney | 6 | fiscal_br, eleicao, bolsa_eua  
+  [Lula 4 começa: fiscal será fiel da balança para retomada de selo de bom pagador](https://www.infomoney.com.br/politica/lula-4-comeca-fiscal-sera-fiel-da-balanca-para-retomada-de-selo-de-bom-pagador/)
+  A S&P foi a primeira agência a retirar o grau de investimento do Brasil, em 2015; as demais fizeram o mesmo depois The post Lula 4 começa: fiscal será fiel da balança para retomada de selo de bom pagador appeared first on InfoMoney .
+- 12-20 12:00 | infomoney | 4 | fiscal_br, ia_semis  
+  [Nota fiscal pelo WhatsApp? MEIs e produtores rurais já emitem com ferramenta de IA](https://www.infomoney.com.br/minhas-financas/meis-empresas-emitir-nota-fiscal-pelo-whatsapp-ia/)
+  Serviço aceita pedidos por texto, áudio ou documento e custa a partir de R$ 29,90 por mês; governo tem emissor gratuito para notas de serviço The post Nota fiscal pelo WhatsApp? MEIs e produtores rurais já emitem com ferramenta de IA appeared first on InfoMoney .
+- 12-20 11:33 | moneytimes | 2 | fiscal_br  
+  [Adiamento da reforma tributária está sujeito a questionamentos, dizem tributaristas](https://www.moneytimes.com.br/adiamento-da-reforma-tributaria-esta-sujeito-a-questionamentos-dizem-tributaristas/)
+  A decisão do governo de adiar por dois meses o início da reforma tributária, embora considerada necessária para a preparação das empresas, estará sujeita a contestações jurídicas, segundo advogados tributaristas. O pedido de prorrogação ao Supremo Tribunal Federal (STF) foi anunciado um dia depois d
+- 12-20 11:28 | moneytimes | 2 | fiscal_br  
+  [Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março de 2027](https://www.moneytimes.com.br/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/)
+  O Ministério da Fazenda afirmou neste sábado, 19, que aceita proposta de acordo feita por entidades empresariais para adiar por dois meses o início da reforma tributária no País. A decisão caberá ao Supremo Tribunal Federal, que, na última sexta, havia mantido o calendário original, para mudança das
+- 12-20 11:26 | moneytimes | 3 | eleicao  
+  [J&F e Amil assinam patrocínio de R$ 15 milhões para festival da posse de Lula](https://www.moneytimes.com.br/jf-e-amil-assinam-patrocinio-de-r-15-milhoes-para-festival-da-posse-de-lula/)
+  A J&F, de Joesley Batista, e a Amil, de José Seripieri Filho, vão patrocinar o festival cultural marcado para o dia da posse do presidente Luiz Inácio Lula da Silva (PT), em 5 de janeiro, na Esplanada dos Ministérios, em Brasília. A J&F entra com R$ 10 milhões e a Amil, com R$ 5 milhões, […]
+- 12-20 11:08 | moneytimes | 3 | eleicao  
+  [Governo Lula publica MP para viabilizar socorro de R$ 3 bilhões da Caixa ao BRB](https://www.moneytimes.com.br/governo-lula-publica-mp-para-viabilizar-socorro-de-r-3-bilhoes-da-caixa-ao-brb/)
+  O presidente Luiz Inácio Lula da Silva assinou, neste sábado, 19, a medida provisória (MP) que cria um regime jurídico transitório para executar o acordo homologado pelo Supremo Tribunal Federal (STF) entre o Distrito Federal e a União. A MP autoriza a Caixa Econômica Federal a conceder um empréstim
+- 12-20 11:00 | infomoney | 2 | fiscal_br  
+  [Reforma tributária deve mudar mapa dos galpões logísticos no país, avalia CEO da Log](https://www.infomoney.com.br/onde-investir/reforma-tributaria-deve-mudar-mapa-dos-galpoes-logisticos-no-pais-avalia-ceo-da-log/)
+  Sergio Fischer diz que falta galpão no Brasil, aponta o Nordeste como principal oportunidade e prevê novas altas dos aluguéis em 2027 The post Reforma tributária deve mudar mapa dos galpões logísticos no país, avalia CEO da Log appeared first on InfoMoney .
+- 12-20 11:00 | infomoney | 6 | fiscal_br, ia_semis, metais  
+  [Além dos EUA: Ashmore vê valor em chips da Ásia e dívida emergente, mas não no ouro](https://www.infomoney.com.br/onde-investir/diversificacao-internacional-ashmore-alem-eua/)
+  Gustavo Medeiros, head de pesquisa global da gestora, diz que carteiras estão concentradas demais em ações americanas e cobra "choque de credibilidade fiscal" no Brasil The post Além dos EUA: Ashmore vê valor em chips da Ásia e dívida emergente, mas não no ouro appeared first on InfoMoney .
+- 12-20 11:00 | moneytimes | 5 | bolsa_br, bolsa_eua, ia_semis  
+  [IPOs multibilionários de inteligência artificial: veja as 5 ofertas de ações que movimentaram 2026](https://www.moneytimes.com.br/ipos-multibilionarios-de-inteligencia-artificial-veja-as-5-ofertas-de-acoes-que-movimentaram-2026-mlem/)
+  Enquanto o botão da B3 pareceu continuar “pegando pó” neste ano, o sino da Nasdaq pode precisar de uma manutenção por uso. Com recordes atrás de recordes, 2026 foi um ano marcante para os IPOs (Oferta Pública Inicial, em inglês) de inteligência artificial (IA). Sejam empresas relacionadas à própria 
+- 12-20 10:00 | infomoney | 3 | eleicao  
+  [Maioridade penal, STF e bets: o que pode avançar no novo Congresso em 2027?](https://www.infomoney.com.br/politica/maioridade-penal-stf-e-economia-o-que-pode-avancar-no-novo-congresso-em-2027/)
+  PL terá as maiores bancadas, mas partidos de centro continuam decisivos; eleição para o comando da Câmara e do Senado, em 1º de fevereiro, definirá as prioridades The post Maioridade penal, STF e bets: o que pode avançar no novo Congresso em 2027? appeared first on InfoMoney .
+- 12-20 09:05 | cointelegraph | 4 | eth, cripto_mercado  
+  [Ethereum wallets should be quantum-safe without moving funds in 2027](https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Developers have scheduled two upgrades for the Hegótá fork next year
 - 12-19 23:09 | infomoney | 2 | fiscal_br  
   [Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos](https://www.infomoney.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly-do-podemos/)
   "Fomos pegos de surpresa", disse o deputado Luiz Carlos Hauly, que é um dos idealizadores da Reforma The post Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos appeared first on InfoMoney .
@@ -127,30 +166,3 @@ Atualizado em 2026-12-20 06:18 UTC. 51 itens. Formato: data UTC | fonte | score 
 - 12-18 13:21 | infomoney | 2 | bolsa_br  
   [Ibovespa Hoje Ao Vivo: Bolsa cai com exterior e perde os 164 mil pontos](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/)
   Índices futuros dos EUA operam de forma mista The post Ibovespa Hoje Ao Vivo: Bolsa cai com exterior e perde os 164 mil pontos appeared first on InfoMoney .
-- 12-18 13:15 | moneytimes | 5 | fiscal_br, bolsa_br, cripto_mercado  
-  [Ibovespa cai com Orçamento de 2027 em foco; 5 coisas para saber antes de investir hoje (18)](https://www.moneytimes.com.br/ibovespa-5-coisas-18-12-26-lils/)
-  O Ibovespa (IBOV) inicia o pregão desta sexta-feira (18) em queda, interrompendo a sequência de dois dias de ganhos, com vencimento de opções e cautela sobre o cenário fiscal após a aprovação do Orçamento de 2027 pelo Congresso. Por volta de 10h10 (horário de Brasília), o principal índice da bolsa b
-- 12-18 13:00 | moneytimes | 2 | cambio  
-  [Descubra como buscar renda semanal em dólar sem precisar sair do Brasil](https://www.moneytimes.com.br/descubra-como-buscar-renda-semanal-em-dolar-sem-precisar-sair-do-brasil-lbrdgm114/)
-  Estratégia permite realizar investimentos em reais para buscar ganhos de até US$ 343 por semana; entenda
-- 12-18 12:53 | moneytimes | 9 | btc, eth, altcoins_carteira  
-  [Bitcoin (BTC) cai, volta aos US$ 44 mil e aprofunda perdas anuais para quase 50%; veja preços das criptomoedas hoje (18)](https://www.moneytimes.com.br/bitcoin-btc-cai-volta-aos-us-44-mil-e-aprofunda-perdas-anuais-para-quase-50-veja-precos-das-criptomoedas-hoje-18-rens/)
-  O bitcoin (BTC) é negociado em queda de 2,02% nas últimas 24 horas, cotado a US$ 44.230,00. As demais criptomoedas do mundo operam mistas, com o ethereum (ETH) em alta de 0,83%, a US$ 1.422,72, enquanto solana (SOL) cai 2,83%, XRP (XRP) recua 0,18% e o Tether fica praticamente estável. O movimento n
-- 12-18 12:35 | infomoney | 5 | cambio, eleicao  
-  [Estrangeiros retiram R$ 25,5 bi da Bolsa após eleições e JPMorgan vê 2027 difícil](https://www.infomoney.com.br/mercados/estrangeiros-retiram-r-255-bi-da-bolsa-apos-eleicoes-e-jpmorgan-ve-2027-dificil/)
-  Banco aponta reversão dos fluxos após início de ano recorde e prevê primeiro semestre desafiador, com juros elevados, dólar forte e desaceleração econômica The post Estrangeiros retiram R$ 25,5 bi da Bolsa após eleições e JPMorgan vê 2027 difícil appeared first on InfoMoney .
-- 12-18 12:27 | infomoney | 4 | fiscal_br, cambio  
-  [Dólar hoje ronda estabilidade com exterior e quadro fiscal no radar](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-18122026/)
-  Em Brasília, o Congresso aprovou na noite de quinta-feira as propostas da Lei de Diretrizes Orçamentárias (LDO) e do Orçamento para 2027, com previsão de despesas de R$ 7,5 trilhões The post Dólar hoje ronda estabilidade com exterior e quadro fiscal no radar appeared first on InfoMoney .
-- 12-18 12:24 | moneytimes | 3 | eleicao  
-  [Após reunião com Lula, Erika Hilton confirma que vai se filiar ao PT](https://www.moneytimes.com.br/erika-hilton-confirma-filiacao-ao-pt-apos-reuniao-com-lula-mazv/)
-  A deputada federal reeleita Erika Hilton anunciou nesta quinta-feira (17) que deixará o PSOL para se filiar ao PT. A confirmação foi feita em suas redes sociais. Na última semana, ela havia dito que aguardava um encontro com o presidente Luiz Inácio Lula da Silva (PT) para definir sua ida ao partido
-- 12-18 12:00 | cointelegraph | 8 | treasuries, fmi_risco, eth, cripto_mercado  
-  [Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum](https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.
-- 12-18 09:07 | marketwatch | 2 | bolsa_eua, cripto_mercado  
-  [Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade](https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories)
-  Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.
-- 12-18 07:24 | cointelegraph | 7 | btc, eth, cripto_mercado  
-  [Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K](https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.
