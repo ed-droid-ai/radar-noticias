@@ -1,6 +1,18 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-20 18:21 UTC. 53 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-20 22:23 UTC. 48 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-20 22:11 | infomoney | 2 | ia_semis  
+  [Financial Times elege irmãos fundadores da Anthropic como personalidades do ano](https://www.infomoney.com.br/business/financial-times-elege-irmaos-fundadores-da-anthropic-como-personalidades-do-ano/)
+  Irmãos Dario e Daniela Amodei foram reconhecidos pela influência no desenvolvimento da inteligência artificial e no debate sobre a segurança da tecnologia The post Financial Times elege irmãos fundadores da Anthropic como personalidades do ano appeared first on InfoMoney .
+- 12-20 21:30 | infomoney | 3 | eleicao  
+  [TSE admite ação contra Flávio e prefeito por reduzir ônibus no 2º turno em Salvador](https://www.infomoney.com.br/politica/tse-admite-acao-contra-flavio-e-prefeito-por-reduzir-onibus-no-2o-turno-em-salvador/)
+  Também são alvos da ação o deputado federal Alfredo Gaspar, que disputou a Vice-Presidência na chapa de Flávio, e o secretário municipal de Mobilidade de Salvador, Pablo Silva Souza The post TSE admite ação contra Flávio e prefeito por reduzir ônibus no 2º turno em Salvador appeared first on InfoMon
+- 12-20 21:12 | infomoney | 2 | ia_semis  
+  [Senado dos EUA aprova novas restrições a chips e amplia pressão sobre a China](https://www.infomoney.com.br/mundo/senado-dos-eua-aprova-novas-restricoes-a-chips-e-amplia-pressao-sobre-a-china/)
+  Medidas contrariam posição de Trump, aumentam a fiscalização sobre as exportações e podem afetar empresas de países aliados The post Senado dos EUA aprova novas restrições a chips e amplia pressão sobre a China appeared first on InfoMoney .
+- 12-20 20:12 | infomoney | 3 | eleicao  
+  [Lula descarta pandemia de Mpox e promete vacinas para grupo de risco](https://www.infomoney.com.br/politica/lula-descarta-pandemia-de-mpox-e-promete-vacinas-para-grupo-de-risco/)
+  Em balanço divulgado na última terça-feira, 15, foram confirmados 2.932 casos de Mpox em 2026 The post Lula descarta pandemia de Mpox e promete vacinas para grupo de risco appeared first on InfoMoney .
 - 12-20 18:03 | infomoney | 5 | cambio, fed  
   [Da Pimco à BlackRock, as principais apostas em emergentes para 2027, incluindo Brasil](https://www.infomoney.com.br/onde-investir/da-pimco-a-blackrock-as-principais-apostas-em-emergentes-para-2027-incluindo-brasil/)
   Juros locais do Brasil e da Colômbia aparecem entre as apostas de maior convicção, enquanto a alta de juros nos EUA e o dólar forte pesam sobre a classe de ativos The post Da Pimco à BlackRock, as principais apostas em emergentes para 2027, incluindo Brasil appeared first on InfoMoney .
@@ -133,30 +145,3 @@ Atualizado em 2026-12-20 18:21 UTC. 53 itens. Formato: data UTC | fonte | score 
 - 12-18 22:36 | infomoney | 6 | selic_copom, fed  
   [Trump diz que gostaria de demitir Lisa Cook, diretora do Fed](https://www.infomoney.com.br/mundo/trump-diz-que-gostaria-de-demitir-lisa-cook-diretora-do-fed/)
   Presidente americano já tentou afastar Cook em 2025, mas Suprema Corte estabeleceu critérios rigorosos para a destituição de dirigentes do banco central The post Trump diz que gostaria de demitir Lisa Cook, diretora do Fed appeared first on InfoMoney .
-- 12-18 22:08 | moneytimes | 2 | bolsa_eua, cripto_mercado  
-  [Bolsas de Nova York fecham no azul em sessão com volume recorde de vencimento de opções](https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-no-azul-em-sessao-com-volume-recorde-de-vencimento-de-opcoes-davs/)
-  As bolsas de Nova York fecharam em alta nesta sexta-feira (18), avançando pela terceira sessão consecutiva. Wall Street foi impulsionado pela recuperação das ações de tecnologia ao longo da sessão, apesar de resultados corporativos mistos. O dia foi marcado pelo maior triple witching da história, te
-- 12-18 22:05 | infomoney | 3 | eleicao  
-  [Quero fazer o melhor mandato da minha vida, tenho muita energia, diz Lula](https://www.infomoney.com.br/politica/quero-fazer-o-melhor-mandato-da-minha-vida-tenho-muita-energia-diz-lula/)
-  No discurso, Lula disse que terá como tarefa neste quarto mandato a geração de mais empregos e prometeu fazer mais investimentos The post Quero fazer o melhor mandato da minha vida, tenho muita energia, diz Lula appeared first on InfoMoney .
-- 12-18 21:53 | moneytimes | 4 | fiscal_br, bolsa_br  
-  [Ibovespa fecha em leve alta de 0,02% com temores fiscais no radar; confira como foi a semana do índice](https://www.moneytimes.com.br/ibovespa-fecha-em-leve-alta-de-002-com-temores-fiscais-no-radar-davs/)
-  O Ibovespa encerrou o pregão desta sexta-feira (18) no azul, estendendo os ganhos da véspera, em uma sequência de três dias de alta. Apesar de ter finalizado a sessão no campo positivo, o principal índice da bolsa brasileira passou boa parte do dia em queda, pressionado pela aprovação do Orçamento d
-- 12-18 21:47 | marketwatch | 2 | ia_semis  
-  [How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards](https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories)
-  Nvidia’s stock performance ranks second-to-last in a major chip index for the year.
-- 12-18 21:26 | moneytimes | 2 | bolsa_br  
-  [B3 (B3SA3) vai pagar quase R$ 1 bilhão em JCP em janeiro](https://www.moneytimes.com.br/b3-b3sa3-vai-pagar-quase-r-1-bilhao-em-jcp-em-janeiro/)
-  O conselho de administração da B3 (B3SA3) aprovou pagamentos de juros sobre capital próprio em janeiro que ficam perto de um valor total de R$ 925 milhões, segundo ata da reunião do colegiado divulgada nesta sexta-feira. O conselho autorizou pagamento de JCP de R$425 milhões, equivalentes a R$0,086 
-- 12-18 21:09 | cointelegraph | 7 | ia_semis, energia_utilities, btc  
-  [Texas adopts new power grid fees for Bitcoin miners, AI data centers](https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.
-- 12-18 20:54 | moneytimes | 2 | cambio  
-  [Dólar fecha em queda de 0,31%; saiba o que mexeu com o câmbio hoje](https://www.moneytimes.com.br/dolar-ignora-preocupacoes-fiscais-e-fecha-em-queda-de-031-a-r-56603-davs/)
-  O dólar à vista fechou esta sexta-feira (18) em queda de 0,31%, a R$ 5,6603, estendendo as perdas da véspera. A moeda brasileira resistiu à valorização do dólar no exterior e à cautela no cenário doméstico. “Hoje foi um dia de consolidação: o mercado digeriu o tombo de quinta-feira e não encontrou u
-- 12-18 20:47 | marketwatch | 2 | bolsa_eua, cripto_mercado  
-  [Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk](https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories)
-  You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.
-- 12-18 18:37 | infomoney | 2 | fiscal_br  
-  [Tesouro prevê que dívida pública federal crescerá para até R$ 11,5 tri em 2027](https://www.infomoney.com.br/economia/tesouro-preve-que-divida-publica-federal-crescera-para-ate-r-115-tri-em-2027/)
-  A tendência de elevação do estoque do endividamento é influenciada pelo nível elevado dos juros no país, que pressionam as despesas do governo com a dívida pública The post Tesouro prevê que dívida pública federal crescerá para até R$ 11,5 tri em 2027 appeared first on InfoMoney .
