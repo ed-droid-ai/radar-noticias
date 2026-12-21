@@ -1,33 +1,33 @@
 {
-  "coleta_utc": "2026-12-21T08:52:30+00:00",
+  "coleta_utc": "2026-12-21T18:56:24+00:00",
   "fontes": {
     "infomoney": {
       "ok": true,
       "itens_feed": 10,
-      "aceitos": 2,
-      "item_mais_recente": "2026-12-21T08:41:44+00:00",
+      "aceitos": 7,
+      "item_mais_recente": "2026-12-21T18:43:51+00:00",
       "erro": null
     },
     "moneytimes": {
       "ok": true,
       "itens_feed": 10,
-      "aceitos": 1,
-      "item_mais_recente": "2026-12-21T08:37:17+00:00",
+      "aceitos": 5,
+      "item_mais_recente": "2026-12-21T18:38:46+00:00",
       "erro": null
     },
     "marketwatch": {
       "ok": true,
       "itens_feed": 10,
-      "aceitos": 1,
-      "item_mais_recente": "2026-12-21T08:26:00+00:00",
+      "aceitos": 0,
+      "item_mais_recente": "2026-12-21T18:32:00+00:00",
       "erro": null
     },
     "fed": {
-      "ok": false,
-      "itens_feed": 0,
+      "ok": true,
+      "itens_feed": 20,
       "aceitos": 0,
-      "item_mais_recente": null,
-      "erro": "RuntimeError: <unknown>:2:0: syntax error"
+      "item_mais_recente": "2026-12-17T20:30:00+00:00",
+      "erro": null
     },
     "coindesk": {
       "ok": false,
@@ -39,8 +39,8 @@
     "cointelegraph": {
       "ok": true,
       "itens_feed": 30,
-      "aceitos": 0,
-      "item_mais_recente": "2026-12-21T06:00:00+00:00",
+      "aceitos": 3,
+      "item_mais_recente": "2026-12-21T18:26:41+00:00",
       "erro": null
     }
   }

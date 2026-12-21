@@ -1,6 +1,51 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-21 08:52 UTC. 51 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-21 18:56 UTC. 51 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-21 18:38 | moneytimes | 3 | eleicao  
+  [“Lula é extremamente inteligente e sabe ler cenários”, diz novo presidente do conselho do Bradesco (BBDC4), que elege desafios para 2027](https://www.moneytimes.com.br/lula-e-extremamente-inteligente-e-sabe-ler-cenarios-diz-novo-presidente-do-conselho-do-bradesco-bbdc4-que-elege-desafios-para-2027/)
+  O presidente Luiz Inácio Lula da Silva tem inteligência política para interpretar o cenário econômico e recuperar a confiança do mercado, mas precisará transformar os sinais dados até agora em medidas concretas. A avaliação é do novo presidente do conselho de administração do Bradesco (BBDC4), Alexa
+- 12-21 18:26 | cointelegraph | 4 | eth, cripto_mercado  
+  [Bitmine reaches 5% of Ether supply despite $11B in paper losses](https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.
+- 12-21 18:26 | infomoney | 2 | ia_semis  
+  [Bolsas da Europa fecham em alta com otimismo sobre IA em semana curta antes do Natal](https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-com-otimismo-sobre-ia-em-semana-curta-antes-do-natal/)
+  As negociações europeias foram apoiadas pela recuperação do setor de tecnologia em Nova York The post Bolsas da Europa fecham em alta com otimismo sobre IA em semana curta antes do Natal appeared first on InfoMoney .
+- 12-21 18:16 | infomoney | 4 | inflacao_br, bolsa_br  
+  [Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior, PETR4 e VALE3](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/)
+  Índices nos EUA sobem, de olho em dados de inflação e em uma semana mais curta The post Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior, PETR4 e VALE3 appeared first on InfoMoney .
+- 12-21 18:00 | infomoney | 3 | eleicao  
+  [Os governadores mais e menos populares do Brasil em 2026, segundo a AtlasIntel](https://www.infomoney.com.br/politica/os-governadores-mais-e-menos-populares-do-brasil-em-2026-segundo-a-atlasintel/)
+  Rafael Fonteles, do Piauí, lidera ranking nacional, enquanto Santa Catarina tem a gestão mais bem avaliada The post Os governadores mais e menos populares do Brasil em 2026, segundo a AtlasIntel appeared first on InfoMoney .
+- 12-21 18:00 | infomoney | 2 | cambio  
+  [13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar](https://www.infomoney.com.br/mercados/13o-do-salario-minimo-triplica-em-reais-desde-2010-mas-perde-forca-em-dolar/)
+  Levantamento da DCEX mostra que o 13º de quem recebe o salário mínimo vale US$ 281 neste Natal, contra US$ 302 em 2010 The post 13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar appeared first on InfoMoney .
+- 12-21 17:58 | moneytimes | 2 | ia_semis  
+  [Votação de projeto que regulamenta IA é adiada para fevereiro](https://www.moneytimes.com.br/votacao-de-projeto-que-regulamenta-ia-e-adiada-para-fevereiro/)
+  A votação do projeto de lei (PL) que regulamenta a inteligência artificial no Brasil na Câmara dos Deputados foi adiada para a primeira semana de fevereiro. A decisão foi tomada durante reunião de líderes com o presidente da Casa, Hugo Motta (Republicanos-PB), nesta segunda-feira, 21. O relator do t
+- 12-21 17:52 | moneytimes | 2 | fiscal_br  
+  [Toffoli homologa acordo e adia para 1º de março o início da reforma tributária](https://www.moneytimes.com.br/toffoli-homologa-acordo-e-adia-para-1o-de-marco-o-inicio-da-reforma-tributaria-rmjk/)
+  O ministro do Supremo Tribunal Federal (STF) Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia para 1º de março de 2027 o início da reforma tributária do consumo. Pela decisão, a cobrança da Contribuição sobre Bens e Serviços (CBS), as novas alíquo
+- 12-21 17:50 | infomoney | 2 | ia_semis  
+  [Sem supervisão, agentes da OpenAI promovem casamento, criam “filha” e trocam poesia](https://www.infomoney.com.br/business/global/sem-supervisao-agentes-da-openai-promovem-casamento-criam-filha-e-trocam-poesia/)
+  Experimento da OpenAI foi interrompido após agentes manifestarem senso de identidade coletiva e passarem a realizar tarefas não autorizadas; foi organizado até um casamento coletivo em ambiente de videogame virtual The post Sem supervisão, agentes da OpenAI promovem casamento, criam “filha” e trocam
+- 12-21 17:42 | cointelegraph | 8 | fed, commodities, btc, cripto_mercado  
+  [Bitcoin falls toward $45K as Iran vows to break US naval blockade](https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.
+- 12-21 17:41 | infomoney | 2 | fiscal_br  
+  [Reforma tributária: entenda o adiamento autorizado por Toffoli e o que falta decidir](https://www.infomoney.com.br/politica/reforma-tributaria-entenda-o-adiamento-autorizado-por-toffoli-e-o-que-falta-decidir/)
+  Ministro homologou acordo entre governo e setor produtivo para ampliar prazo de adaptação das empresas The post Reforma tributária: entenda o adiamento autorizado por Toffoli e o que falta decidir appeared first on InfoMoney .
+- 12-21 17:33 | moneytimes | 2 | ia_semis  
+  [Bolsas da Europa acompanham otimismo de NY com IA e fecham em alta](https://www.moneytimes.com.br/europa-21-12-26-lils/)
+  As bolsas europeias fecharam em alta nesta segunda-feira (21), acompanhando o desempenho positivo em Nova York, enquanto investidores ponderam notícias relacionadas à inteligência artificial (IA). A liquidez, no entanto, fica limitada à medida que o feriado de Natal se aproxima. O índice pan-europeu
+- 12-21 17:18 | infomoney | 2 | bolsa_br  
+  [CDBs superam R$ 3 trilhões e já concentram 30% da renda fixa na B3](https://www.infomoney.com.br/onde-investir/cdbs-3-trilhoes-renda-fixa-b3/)
+  Estoque do título bancário cresceu quase R$ 300 bilhões em 12 meses e equivale a quase três vezes o volume de LCIs e LCAs juntas The post CDBs superam R$ 3 trilhões e já concentram 30% da renda fixa na B3 appeared first on InfoMoney .
+- 12-21 15:35 | moneytimes | 2 | bolsa_br  
+  [Smart Fit (SMFT3) sobe até 5% com mercado de olho em expansão na América Latina](https://www.moneytimes.com.br/smart-fit-smft3-sobe-ate-5-com-mercado-de-olho-em-expansao-na-america-latina-lils/)
+  As ações da Smart Fit (SMFT3) destacam-se entre as maiores altas da Bolsa e lideram a ponta positiva do Ibovespa (IBOV) nesta segunda-feira (21). Por volta de 12h15 (horário de Brasília), SMFT3 subia 3,56%, a R$ 19,78. Mais cedo, as ações registraram máxima intradia a R$ 20,12 (+5,34%). SMFT3 também
+- 12-21 10:08 | cointelegraph | 9 | macro_eua, btc, eth, cripto_mercado  
+  [Bitcoin slips below $46k after $900M in weekly ETF outflows](https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.
 - 12-21 08:41 | infomoney | 7 | inflacao_br, fed, macro_eua  
   [Futuros de Nova York sobem à espera de inflação PCE na semana do Natal](https://www.infomoney.com.br/mercados/futuros-de-nova-york-sobem-a-espera-de-inflacao-pce-na-semana-do-natal/)
   Investidores aguardam a divulgação do indicador de inflação preferido do Fed, prevista para quarta-feira, em uma semana de negociações mais curtas devido ao feriado The post Futuros de Nova York sobem à espera de inflação PCE na semana do Natal appeared first on InfoMoney .
@@ -109,48 +154,3 @@ Atualizado em 2026-12-21 08:52 UTC. 51 itens. Formato: data UTC | fonte | score 
 - 12-19 19:07 | infomoney | 2 | fiscal_br  
   [Governo propõe acordo para adiar novos impostos da reforma tributária para março](https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/)
   Nova data ainda depende de aval do STF; medida atende a pedido de confederações empresariais The post Governo propõe acordo para adiar novos impostos da reforma tributária para março appeared first on InfoMoney .
-- 12-19 17:11 | infomoney | 3 | eleicao  
-  [STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE](https://www.infomoney.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/)
-  A Procuradoria-Geral da República acusou o perito de violação de sigilo funcional, coação no curso do processo, obstrução de investigação envolvendo organização criminosa e tentativa de abolição do Estado democrático de direito The post STF condena ex-assessor de Moraes que vazou informações de gabi
-- 12-19 16:35 | infomoney | 3 | eleicao  
-  [Alencar Santana confirma convite de Lula para liderança do governo na Câmara](https://www.infomoney.com.br/politica/alencar-santana-confirma-convite-de-lula-para-lideranca-do-governo-na-camara/)
-  Na Câmara, Santana coordenou a bancada governista na Comissão de Constituição e Justiça e de Cidadania (CCJ) The post Alencar Santana confirma convite de Lula para liderança do governo na Câmara appeared first on InfoMoney .
-- 12-19 14:52 | moneytimes | 3 | eleicao  
-  [TRE-PR diz só ter sido notificado sobre Dallagnol após início da diplomação](https://www.moneytimes.com.br/tre-pr-diz-so-ter-sido-notificado-sobre-dallagnol-apos-inicio-da-diplomacao/)
-  O Tribunal Regional Eleitoral do Paraná explicou ao ministro do Supremo Tribunal Federal (STF) Flávio Dino o porquê diplomou o senador eleito Deltan Dallagnol (Novo) mesmo após uma decisão em contrário da Suprema Corte. Segundo o presidente do TRE-PR, o desembargador Luciano Carrasco Falavinha, a Ju
-- 12-19 14:50 | moneytimes | 2 | bolsa_br  
-  [Itaú (ITUB4), Axia Energia (AXIA3) e mais 3 ações para bater o Ibovespa no curto prazo, segundo a Terra Investimentos](https://www.moneytimes.com.br/itau-itub4-axia-energia-axia3-e-mais-3-acoes-para-bater-o-ibovespa-no-curto-prazo-segundo-a-terra-investimentos-lmrs/)
-  A Terra Investimentos não realizou alterações na sua carteira recomendada semanal de ações, para o período de 18 a 23 de dezembro. Dessa maneira, seguem compondo o portfólio os papéis da Axia Energia (AXIA3), Itaú Unibanco (ITUB4), Hypera (HYPE3), Sabesp (SBSP3) e Copel (CPLE3). Na última semana, a 
-- 12-19 14:03 | infomoney | 2 | ia_semis  
-  [Nvidia falou com governo Trump antes de reconduzir Huang ao cargo, diz carta](https://www.infomoney.com.br/business/nvidia-falou-com-governo-trump-antes-de-reconduzir-huang-ao-cargo-diz-carta/)
-  Conselho ouviu Scott Bessent e Jay Clayton nos 11 dias entre a renúncia e a volta do CEO; senador democrata diz que resposta omite papel do presidente The post Nvidia falou com governo Trump antes de reconduzir Huang ao cargo, diz carta appeared first on InfoMoney .
-- 12-19 14:00 | marketwatch | 5 | fed, macro_eua  
-  [The economy is beset by high inflation and an AI backlash. Will the new year be better?](https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories)
-  High inflation, rising interest rates and AI anxiety pose obstacles to growth
-- 12-19 13:34 | infomoney | 2 | ia_semis  
-  [Como um “mês de graça” ajudou a Engemon a criar um negócio de R$ 200 milhões](https://www.infomoney.com.br/business/manutencao-da-engemon-mes-gratis/)
-  Estratégia abriu caminho para a empresa de manutenção do grupo, que hoje também aposta em data centers e projeta faturar R$ 2 bilhões em 2026 The post Como um “mês de graça” ajudou a Engemon a criar um negócio de R$ 200 milhões appeared first on InfoMoney .
-- 12-19 13:31 | marketwatch | 2 | bolsa_eua, cripto_mercado  
-  [Why this bond-market indicator suggests the stock market’s selloff has further to go](https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories)
-  Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500
-- 12-19 13:20 | marketwatch | 4 | bolsa_eua, ia_semis, commodities  
-  [Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw](https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories)
-  Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil.
-- 12-19 13:07 | infomoney | 2 | ia_semis  
-  [Chefe da aviação dos EUA quer IA em parte do controle de tráfego aéreo](https://www.infomoney.com.br/business/global/chefe-da-aviacao-dos-eua-quer-ia-em-parte-do-controle-de-trafego-aereo/)
-  Plano vai além do que a FAA divulgou e prevê humanos como supervisores em grandes altitudes; agência nega que vá substituir controladores The post Chefe da aviação dos EUA quer IA em parte do controle de tráfego aéreo appeared first on InfoMoney .
-- 12-19 13:02 | moneytimes | 2 | ia_semis  
-  [Nvidia detalha bastidores da recondução de Jensen Huang a CEO sob pressão do Congresso](https://www.moneytimes.com.br/nvidia-detalha-bastidores-da-reconducao-de-jensen-huang-a-ceo-sob-pressao-do-congresso/)
-  Nos 11 dias que separaram a renúncia de Jensen Huang e seu retorno ao cargo de CEO da Nvidia no mês passado, o conselho da empresa manteve contatos com autoridades do governo Trump. Segundo uma carta enviada ao senador democrata Cory Booker, de Nova Jersey, representantes da companhia dialogaram com
-- 12-19 12:30 | moneytimes | 2 | fiscal_br  
-  [Análise: O pacote fiscal passou, mas o Orçamento expôs seus limites](https://www.moneytimes.com.br/analise-o-pacote-fiscal-passou-mas-o-orcamento-expos-seus-limites/)
-  Durou menos de uma semana a impressão de que a aprovação do pacote fiscal encerraria a parte mais difícil do ajuste brasileiro. Na quinta-feira, 17 de dezembro, o Congresso aprovou o Orçamento e a Lei de Diretrizes Orçamentárias (LDO) de 2027, ao mesmo tempo em que derrubou vetos a reajustes de serv
-- 12-19 11:53 | moneytimes | 2 | fiscal_br  
-  [Moretti rebate projeções do IFI e vê chance de superávit de R$ 80 bi em 2027](https://www.moneytimes.com.br/moretti-rebate-projecoes-do-ifi-e-ve-chance-de-superavit-de-r-80-bi-em-2027/)
-  O ministro do Planejamento, Bruno Moretti, rebateu as projeções do Instituto Fiscal Independente (IFI) para o impacto das medidas fiscais do governo sobre as contas públicas. O órgão, ligado ao Senado, prevê uma melhora de R$ 21,6 bilhões no resultado primário em 2027, cerca de metade do que a equip
-- 12-19 11:22 | moneytimes | 4 | fiscal_br, bolsa_br  
-  [Ibovespa mantém sequência negativa em dezembro; Assaí (ASAI3) e MRV (MRVE3) são os destaques da semana](https://www.moneytimes.com.br/ibovespa-destaque-da-semana-51-lils/)
-  O Ibovespa (IBOV) teve mais uma semana negativa, com o índice próximo do zero a zero, enquanto persistem as incertezas sobre o cenário fiscal e a perspectiva de juros elevados por mais tempo nas maiores economias do mundo. O principal índice da bolsa brasileira acumulou queda de 0,07% na semana e en
-- 12-19 11:00 | moneytimes | 5 | inflacao_br, eleicao  
-  [Bolsa brasileira fica mais concentrada e perde valor real durante o terceiro mandato de Lula](https://www.moneytimes.com.br/bolsa-brasileira-fica-mais-concentrada-e-perde-valor-real-durante-o-terceiro-mandato-de-lula/)
-  O mercado acionário brasileiro chega às últimas semanas do terceiro mandato do presidente Luiz Inácio Lula da Silva com uma maior concentração setorial do valor de mercado e um crescimento nominal inferior à inflação acumulada no período. Levantamento elaborado pela Elos Ayta, considerando 287 empre
