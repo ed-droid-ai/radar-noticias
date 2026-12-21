@@ -1,11 +1,11 @@
 {
-  "coleta_utc": "2026-12-20T22:23:01+00:00",
+  "coleta_utc": "2026-12-21T02:02:48+00:00",
   "fontes": {
     "infomoney": {
       "ok": true,
       "itens_feed": 10,
-      "aceitos": 4,
-      "item_mais_recente": "2026-12-20T22:11:00+00:00",
+      "aceitos": 2,
+      "item_mais_recente": "2026-12-20T22:40:19+00:00",
       "erro": null
     },
     "moneytimes": {
@@ -40,7 +40,7 @@
       "ok": true,
       "itens_feed": 30,
       "aceitos": 0,
-      "item_mais_recente": "2026-12-20T19:00:00+00:00",
+      "item_mais_recente": "2026-12-21T01:32:03+00:00",
       "erro": null
     }
   }

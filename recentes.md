@@ -1,6 +1,12 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-20 22:23 UTC. 48 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-21 02:02 UTC. 47 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-20 22:40 | infomoney | 3 | eleicao  
+  [Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria](https://www.infomoney.com.br/politica/mauro-vieira-se-despede-do-itamaraty-apos-lula-anunciar-troca-na-chancelaria/)
+  Na nota, Mauro Vieira diz que participou do "exitoso esforço de tirar o Brasil do isolamento internacional" The post Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria appeared first on InfoMoney .
+- 12-20 22:23 | infomoney | 3 | eleicao  
+  [Lula deve manter Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal](https://www.infomoney.com.br/politica/lula-deve-manter-bolsonaro-e-condenados-pelo-8-de-janeiro-fora-do-indulto-de-natal/)
+  Minuta aprovada por conselho ligado ao Ministério da Justiça reproduz regras do ano passado, com alteração pontual em dispositivo sobre gestantes, mas decreto ainda pode sofrer mudanças pelo Planalto The post Lula deve manter Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal appeared
 - 12-20 22:11 | infomoney | 2 | ia_semis  
   [Financial Times elege irmãos fundadores da Anthropic como personalidades do ano](https://www.infomoney.com.br/business/financial-times-elege-irmaos-fundadores-da-anthropic-como-personalidades-do-ano/)
   Irmãos Dario e Daniela Amodei foram reconhecidos pela influência no desenvolvimento da inteligência artificial e no debate sobre a segurança da tecnologia The post Financial Times elege irmãos fundadores da Anthropic como personalidades do ano appeared first on InfoMoney .
@@ -136,12 +142,3 @@ Atualizado em 2026-12-20 22:23 UTC. 48 itens. Formato: data UTC | fonte | score 
 - 12-19 11:00 | moneytimes | 5 | inflacao_br, eleicao  
   [Bolsa brasileira fica mais concentrada e perde valor real durante o terceiro mandato de Lula](https://www.moneytimes.com.br/bolsa-brasileira-fica-mais-concentrada-e-perde-valor-real-durante-o-terceiro-mandato-de-lula/)
   O mercado acionário brasileiro chega às últimas semanas do terceiro mandato do presidente Luiz Inácio Lula da Silva com uma maior concentração setorial do valor de mercado e um crescimento nominal inferior à inflação acumulada no período. Levantamento elaborado pela Elos Ayta, considerando 287 empre
-- 12-18 22:47 | infomoney | 3 | eleicao  
-  [Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco](https://www.infomoney.com.br/business/bradesco-escolhe-alexandre-gluher-para-presidir-conselho-apos-saida-de-trabuco/)
-  Executivo com cinco décadas de atuação no banco substitui Trabuco, que deixou o cargo para assumir o Ministério da Fazenda no governo Lula The post Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco appeared first on InfoMoney .
-- 12-18 22:38 | infomoney | 2 | ia_semis  
-  [Pesquisadores da OpenAI acertam só 51% das decisões importantes tomadas por IA](https://www.infomoney.com.br/business/pesquisadores-da-openai-acertam-so-51-das-decisoes-importantes-tomadas-por-ia/)
-  Estudo revela dificuldades para acompanhar escolhas feitas pelo Codex, ferramenta que automatiza tarefas de programação e pesquisa The post Pesquisadores da OpenAI acertam só 51% das decisões importantes tomadas por IA appeared first on InfoMoney .
-- 12-18 22:36 | infomoney | 6 | selic_copom, fed  
-  [Trump diz que gostaria de demitir Lisa Cook, diretora do Fed](https://www.infomoney.com.br/mundo/trump-diz-que-gostaria-de-demitir-lisa-cook-diretora-do-fed/)
-  Presidente americano já tentou afastar Cook em 2025, mas Suprema Corte estabeleceu critérios rigorosos para a destituição de dirigentes do banco central The post Trump diz que gostaria de demitir Lisa Cook, diretora do Fed appeared first on InfoMoney .

@@ -1,5 +1,31 @@
 [
  {
+  "id": "b9abb27a7268",
+  "data": "2026-12-20T22:40:19+00:00",
+  "fonte": "infomoney",
+  "titulo": "Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria",
+  "resumo": "Na nota, Mauro Vieira diz que participou do \"exitoso esforço de tirar o Brasil do isolamento internacional\" The post Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/mauro-vieira-se-despede-do-itamaraty-apos-lula-anunciar-troca-na-chancelaria/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-21T02:02:48+00:00"
+ },
+ {
+  "id": "d70f786f1012",
+  "data": "2026-12-20T22:23:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Lula deve manter Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal",
+  "resumo": "Minuta aprovada por conselho ligado ao Ministério da Justiça reproduz regras do ano passado, com alteração pontual em dispositivo sobre gestantes, mas decreto ainda pode sofrer mudanças pelo Planalto The post Lula deve manter Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal appeared",
+  "link": "https://www.infomoney.com.br/politica/lula-deve-manter-bolsonaro-e-condenados-pelo-8-de-janeiro-fora-do-indulto-de-natal/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-21T02:02:48+00:00"
+ },
+ {
   "id": "aafaf17046e0",
   "data": "2026-12-20T22:11:00+00:00",
   "fonte": "infomoney",
@@ -605,45 +631,5 @@
   ],
   "score": 5,
   "coletado": "2026-12-19T14:09:30+00:00"
- },
- {
-  "id": "064618610e11",
-  "data": "2026-12-18T22:47:07+00:00",
-  "fonte": "infomoney",
-  "titulo": "Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco",
-  "resumo": "Executivo com cinco décadas de atuação no banco substitui Trabuco, que deixou o cargo para assumir o Ministério da Fazenda no governo Lula The post Bradesco escolhe Alexandre Glüher para presidir conselho após saída de Trabuco appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/business/bradesco-escolhe-alexandre-gluher-para-presidir-conselho-apos-saida-de-trabuco/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-19T02:08:46+00:00"
- },
- {
-  "id": "6480d9f43574",
-  "data": "2026-12-18T22:38:55+00:00",
-  "fonte": "infomoney",
-  "titulo": "Pesquisadores da OpenAI acertam só 51% das decisões importantes tomadas por IA",
-  "resumo": "Estudo revela dificuldades para acompanhar escolhas feitas pelo Codex, ferramenta que automatiza tarefas de programação e pesquisa The post Pesquisadores da OpenAI acertam só 51% das decisões importantes tomadas por IA appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/business/pesquisadores-da-openai-acertam-so-51-das-decisoes-importantes-tomadas-por-ia/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-18T22:47:01+00:00"
- },
- {
-  "id": "06c1206a23cb",
-  "data": "2026-12-18T22:36:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Trump diz que gostaria de demitir Lisa Cook, diretora do Fed",
-  "resumo": "Presidente americano já tentou afastar Cook em 2025, mas Suprema Corte estabeleceu critérios rigorosos para a destituição de dirigentes do banco central The post Trump diz que gostaria de demitir Lisa Cook, diretora do Fed appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mundo/trump-diz-que-gostaria-de-demitir-lisa-cook-diretora-do-fed/",
-  "temas": [
-   "selic_copom",
-   "fed"
-  ],
-  "score": 6,
-  "coletado": "2026-12-18T22:47:01+00:00"
  }
 ]
