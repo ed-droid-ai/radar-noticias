@@ -1,6 +1,18 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-21 02:02 UTC. 47 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-21 08:52 UTC. 51 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-21 08:41 | infomoney | 7 | inflacao_br, fed, macro_eua  
+  [Futuros de Nova York sobem à espera de inflação PCE na semana do Natal](https://www.infomoney.com.br/mercados/futuros-de-nova-york-sobem-a-espera-de-inflacao-pce-na-semana-do-natal/)
+  Investidores aguardam a divulgação do indicador de inflação preferido do Fed, prevista para quarta-feira, em uma semana de negociações mais curtas devido ao feriado The post Futuros de Nova York sobem à espera de inflação PCE na semana do Natal appeared first on InfoMoney .
+- 12-21 08:26 | marketwatch | 2 | ia_semis  
+  [OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control](https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories)
+  OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.
+- 12-21 08:05 | moneytimes | 3 | eleicao  
+  [Lula reprova submissão a líderes estrangeiros e propõe bloco regional](https://www.moneytimes.com.br/lula-reprova-submissao-a-lideres-estrangeiros-e-propoe-bloco-regional-fets/)
+  O presidente Luiz Inácio Lula da Silva criticou neste domingo (20) lideranças políticas que adotam uma postura submissa frente a governantes estrangeiros na expectativa de obter apoio político ou econômico externo. Durante uma transmissão ao vivo no Youtube, mediada pelo deputado federal André Janon
+- 12-21 08:00 | infomoney | 2 | fiscal_br  
+  [Sem fôlego para crescer, varejo entra em 2027 focado em preservar caixa e margem](https://www.infomoney.com.br/economia/sem-folego-para-crescer-varejo-entra-em-2027-focado-em-cortar-custos-e-manter-margem/)
+  Com recorde de 75,55 milhões de negativados, lojistas enfrentam consumo mais fraco, reforma tributária e custos do fim da escala 6x1 The post Sem fôlego para crescer, varejo entra em 2027 focado em preservar caixa e margem appeared first on InfoMoney .
 - 12-20 22:40 | infomoney | 3 | eleicao  
   [Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria](https://www.infomoney.com.br/politica/mauro-vieira-se-despede-do-itamaraty-apos-lula-anunciar-troca-na-chancelaria/)
   Na nota, Mauro Vieira diz que participou do "exitoso esforço de tirar o Brasil do isolamento internacional" The post Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria appeared first on InfoMoney .

@@ -1,33 +1,33 @@
 {
-  "coleta_utc": "2026-12-21T02:02:48+00:00",
+  "coleta_utc": "2026-12-21T08:52:30+00:00",
   "fontes": {
     "infomoney": {
       "ok": true,
       "itens_feed": 10,
       "aceitos": 2,
-      "item_mais_recente": "2026-12-20T22:40:19+00:00",
+      "item_mais_recente": "2026-12-21T08:41:44+00:00",
       "erro": null
     },
     "moneytimes": {
       "ok": true,
       "itens_feed": 10,
-      "aceitos": 0,
-      "item_mais_recente": "2026-12-20T15:48:19+00:00",
+      "aceitos": 1,
+      "item_mais_recente": "2026-12-21T08:37:17+00:00",
       "erro": null
     },
     "marketwatch": {
       "ok": true,
       "itens_feed": 10,
-      "aceitos": 0,
-      "item_mais_recente": "2026-12-20T17:05:00+00:00",
+      "aceitos": 1,
+      "item_mais_recente": "2026-12-21T08:26:00+00:00",
       "erro": null
     },
     "fed": {
-      "ok": true,
-      "itens_feed": 20,
+      "ok": false,
+      "itens_feed": 0,
       "aceitos": 0,
-      "item_mais_recente": "2026-12-17T20:30:00+00:00",
-      "erro": null
+      "item_mais_recente": null,
+      "erro": "RuntimeError: <unknown>:2:0: syntax error"
     },
     "coindesk": {
       "ok": false,
@@ -40,7 +40,7 @@
       "ok": true,
       "itens_feed": 30,
       "aceitos": 0,
-      "item_mais_recente": "2026-12-21T01:32:03+00:00",
+      "item_mais_recente": "2026-12-21T06:00:00+00:00",
       "erro": null
     }
   }
