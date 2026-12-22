@@ -1,6 +1,39 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-21 18:56 UTC. 51 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-22 01:24 UTC. 59 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-21 23:06 | moneytimes | 2 | fiscal_br  
+  [Fux acompanha Toffoli e endossa acordo que adia reforma tributária para 1º de março de 2027](https://www.moneytimes.com.br/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1o-de-marco-de-2027/)
+  O ministro do Supremo Tribunal Federal (STF) Luiz Fux se manifestou favoravelmente à homologação do acordo para adiar em dois meses o início da cobrança dos novos tributos da reforma tributária. Foi o primeiro voto do julgamento virtual que se iniciou nesta segunda-feira, 21, para que a Corte avalia
+- 12-21 22:53 | infomoney | 3 | eleicao  
+  [AtlasIntel: Tarcísio cai três posições em ‘ranking dos governadores’](https://www.infomoney.com.br/politica/atlasintel-tarcisio-cai-tres-posicoes-em-ranking-dos-governadores/)
+  Mandatário do Estado de São Paulo tem 53% de aprovação The post AtlasIntel: Tarcísio cai três posições em ‘ranking dos governadores’ appeared first on InfoMoney .
+- 12-21 22:07 | marketwatch | 2 | ia_semis  
+  [Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.](https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories)
+  The House approved an export-controls package after the Senate gave its OK over the weekend.
+- 12-21 22:00 | infomoney | 2 | ia_semis  
+  [Robô promete reduzir a solidão dos idosos e oferecer conforto (por R$ 50 mil)](https://www.infomoney.com.br/consumo/robo-fofo-promete-reduzir-solidao-idosos/)
+  O modelo conta com IA para identificar as emoções do usuário The post Robô promete reduzir a solidão dos idosos e oferecer conforto (por R$ 50 mil) appeared first on InfoMoney .
+- 12-21 21:56 | infomoney | 2 | bolsa_br  
+  [CSN (CSNA3): ações saltam mais de 10% e lideram alta do Ibovespa nesta segunda-feira](https://www.infomoney.com.br/mercados/csn-csna3-acoes-saltam-mais-de-10-e-lideram-alta-do-ibovespa-nesta-segunda-feira/)
+  Segundo agência, empresa está em negociações com bancos para obter um adiantamento dos recursos provenientes da venda da cimenteira do grupo The post CSN (CSNA3): ações saltam mais de 10% e lideram alta do Ibovespa nesta segunda-feira appeared first on InfoMoney .
+- 12-21 21:47 | marketwatch | 2 | bolsa_eua, cripto_mercado  
+  [Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone](https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories)
+  Anthropic’s stock pares losses but still ends lower on its first day in the Nasdaq-100.
+- 12-21 21:39 | infomoney | 2 | bolsa_br  
+  [Ibovespa: o que explica alta de 1,41% em uma sessão sem grandes catalisadores?](https://www.infomoney.com.br/mercados/ibovespa-o-que-explica-inicio-positivo-da-semana-mais-curta-na-bolsa-brasileira/)
+  Ibovespa foi influenciado principalmente pelo ambiente externo, com as bolsas subindo nos Estados Unidos, embora com liquidez reduzida na semana do Natal The post Ibovespa: o que explica alta de 1,41% em uma sessão sem grandes catalisadores? appeared first on InfoMoney .
+- 12-21 21:23 | moneytimes | 6 | fiscal_br, cambio, bolsa_br  
+  [Ibovespa sobe 1% com apetite a risco global e adiamento da Reforma Tributária; dólar cai a R$ 5,65](https://www.moneytimes.com.br/ibovespa-21-12-26-lils/)
+  Com a liquidez limitada, o Ibovespa (IBOV) acompanhou a melhora do humor externo e fechou primeiro pregão da semana de Natal no azul. Nesta segunda-feira (21), o principal índice da bolsa brasileira terminou as negociações com alta de 1,41%, aos 167.388,40 pontos. Já o dólar à vista encerrou o dia a
+- 12-21 21:00 | fed | 6 | fed  
+  [Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm)
+  Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect
+- 12-21 20:20 | moneytimes | 5 | bolsa_br, cripto_mercado, cripto_regulacao  
+  [CVM absolve Seara e dois executivos acusados em caso envolvendo suposta manipulação de preço](https://www.moneytimes.com.br/cvm-absolve-seara-e-dois-executivos-acusados-em-caso-envolvendo-suposta-manipulacao-de-preco/)
+  O colegiado da Comissão de Valores Mobiliários (CVM) absolveu a Seara Alimentos e dois executivos, Jefferson Fernandes Araújo Cardoso e Rafael Soares Marsola, acusados de manipulação de preços em contratos futuros de milho negociados na B3, entre dezembro de 2021 e agosto de 2022. Cardoso era trader
+- 12-21 20:03 | moneytimes | 6 | inflacao_br, fiscal_br, cambio  
+  [Dólar acompanha fraqueza externa e cai a R$ 5,65; fiscal fica no radar](https://www.moneytimes.com.br/dolar-21-12-26-lils/)
+  O dólar começa a semana mais curta pelo feriado de Natal em queda. O cenário fiscal e a expectativa por dados de inflação movimentaram as negociações. Nesta segunda-feira (21), a divisa encerrou a R$ 5,6565, com leve queda de 0,07%, no mercado à vista. A moeda acompanhou o desempenho do dólar global
 - 12-21 18:38 | moneytimes | 3 | eleicao  
   [“Lula é extremamente inteligente e sabe ler cenários”, diz novo presidente do conselho do Bradesco (BBDC4), que elege desafios para 2027](https://www.moneytimes.com.br/lula-e-extremamente-inteligente-e-sabe-ler-cenarios-diz-novo-presidente-do-conselho-do-bradesco-bbdc4-que-elege-desafios-para-2027/)
   O presidente Luiz Inácio Lula da Silva tem inteligência política para interpretar o cenário econômico e recuperar a confiança do mercado, mas precisará transformar os sinais dados até agora em medidas concretas. A avaliação é do novo presidente do conselho de administração do Bradesco (BBDC4), Alexa
@@ -30,6 +63,9 @@ Atualizado em 2026-12-21 18:56 UTC. 51 itens. Formato: data UTC | fonte | score 
   Experimento da OpenAI foi interrompido após agentes manifestarem senso de identidade coletiva e passarem a realizar tarefas não autorizadas; foi organizado até um casamento coletivo em ambiente de videogame virtual The post Sem supervisão, agentes da OpenAI promovem casamento, criam “filha” e trocam
 - 12-21 17:42 | cointelegraph | 8 | fed, commodities, btc, cripto_mercado  
   [Bitcoin falls toward $45K as Iran vows to break US naval blockade](https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.
+- 12-21 17:42 | cointelegraph | 8 | fed, commodities, btc, cripto_mercado  
+  [Bitcoin falls toward $45K as Iran vows to break US naval blockade](https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.
 - 12-21 17:41 | infomoney | 2 | fiscal_br  
   [Reforma tributária: entenda o adiamento autorizado por Toffoli e o que falta decidir](https://www.infomoney.com.br/politica/reforma-tributaria-entenda-o-adiamento-autorizado-por-toffoli-e-o-que-falta-decidir/)
@@ -142,15 +178,3 @@ Atualizado em 2026-12-21 18:56 UTC. 51 itens. Formato: data UTC | fonte | score 
 - 12-20 09:05 | cointelegraph | 4 | eth, cripto_mercado  
   [Ethereum wallets should be quantum-safe without moving funds in 2027](https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Developers have scheduled two upgrades for the Hegótá fork next year
-- 12-19 23:09 | infomoney | 2 | fiscal_br  
-  [Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos](https://www.infomoney.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly-do-podemos/)
-  "Fomos pegos de surpresa", disse o deputado Luiz Carlos Hauly, que é um dos idealizadores da Reforma The post Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly, do Podemos appeared first on InfoMoney .
-- 12-19 22:30 | infomoney | 3 | eleicao  
-  [Lula publica MP para viabilizar acordo de socorro ao BRB homologado pelo STF](https://www.infomoney.com.br/mercados/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf/)
-  Medida autoriza empréstimo de R$ 3 bilhões da Caixa ao banco e estabelece contrapartidas do Distrito Federal The post Lula publica MP para viabilizar acordo de socorro ao BRB homologado pelo STF appeared first on InfoMoney .
-- 12-19 20:15 | infomoney | 2 | fiscal_br  
-  [Os argumentos das empresas para convencer o governo a adiar a reforma tributária](https://www.infomoney.com.br/business/os-argumentos-das-empresas-para-convencer-o-governo-a-adiar-a-reforma-tributaria/)
-  Na quinta-feira, 18, o STF havia rejeitado o pedido das confederações para adiar o início da reforma tributária, com um placar de 7 a 3 The post Os argumentos das empresas para convencer o governo a adiar a reforma tributária appeared first on InfoMoney .
-- 12-19 19:07 | infomoney | 2 | fiscal_br  
-  [Governo propõe acordo para adiar novos impostos da reforma tributária para março](https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/)
-  Nova data ainda depende de aval do STF; medida atende a pedido de confederações empresariais The post Governo propõe acordo para adiar novos impostos da reforma tributária para março appeared first on InfoMoney .
