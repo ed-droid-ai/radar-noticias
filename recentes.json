@@ -1,5 +1,104 @@
 [
  {
+  "id": "7e09a81148e8",
+  "data": "2026-12-22T21:30:56+00:00",
+  "fonte": "infomoney",
+  "titulo": "BC atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos",
+  "resumo": "\"A cooperação busca fortalecer a atuação das duas instituições, respeitadas suas respectivas competências legais e regulatórias\", disse o BC The post BC atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/bc-atuara-com-cvm-na-regulacao-e-supervisao-de-ativos-tokenizados-e-criptoativos/",
+  "temas": [
+   "cripto_regulacao"
+  ],
+  "score": 2,
+  "coletado": "2026-12-22T21:56:58+00:00"
+ },
+ {
+  "id": "ca37b1815d64",
+  "data": "2026-12-22T21:27:57+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Ibovespa cede à pressão de NY e fecha em queda na véspera de IPCA-15; dólar cai a R$ 5,65",
+  "resumo": "Com a liquidez limitada, o Ibovespa (IBOV) acompanhou o mau humor externo e fechou em queda, devolvendo os ganhos da sessão anterior. Nesta terça-feira (22), o principal índice da bolsa brasileira terminou as negociações com queda de 0,86%, aos 165.944,87 pontos. Já o dólar à vista encerrou o dia a ",
+  "link": "https://www.moneytimes.com.br/ibovespa-22-12-26-lils/",
+  "temas": [
+   "inflacao_br",
+   "cambio",
+   "bolsa_br"
+  ],
+  "score": 6,
+  "coletado": "2026-12-22T21:56:58+00:00"
+ },
+ {
+  "id": "38abc68a93c6",
+  "data": "2026-12-22T21:04:05+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Bolsas de NY interrompem sequência de ganhos e fecham em queda com pressão de chips; Nasdaq cai 1%",
+  "resumo": "Os índices de Wall Street voltaram ao território de perdas, depois de quatro dias de ganhos consecutivos, com uma nova onda vendedora das ações de empresas de semicondutores. Confira o fechamento dos índices: O que mexe com Wall Street hoje? O setor de tecnologia, que ensaiou recuperação nas últimas",
+  "link": "https://www.moneytimes.com.br/wall-street-22-12-26-lils/",
+  "temas": [
+   "bolsa_eua",
+   "ia_semis"
+  ],
+  "score": 3,
+  "coletado": "2026-12-22T21:56:58+00:00"
+ },
+ {
+  "id": "d2d0986ff7b7",
+  "data": "2026-12-22T20:57:59+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Trabuco monta o seu time dos sonhos com Salto e Pessôa, mas ainda precisa do aval de Lula; mercado já reage",
+  "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, está montando seu time dos sonhos para o próximo governo de Luiz Inácio Lula da Silva (PT). Mas, antes de reunir o time, ainda precisa de uma última aprovação: a do presidente da República. Segundo informações da Folha de S.Paulo, Trabuco deverá emb",
+  "link": "https://www.moneytimes.com.br/trabuco-monta-o-seu-time-dos-sonhos-com-salto-e-pessoa-mas-ainda-precisa-do-aval-de-lula-mercado-ja-reage/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-22T21:56:58+00:00"
+ },
+ {
+  "id": "1da3b08edaaf",
+  "data": "2026-12-22T20:05:34+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Dólar tem ligeira queda e fecha a R$ 5,65 à espera de inflação e definições na equipe de Trabuco",
+  "resumo": "O dólar encerrou mais uma sessão em ligeira queda, em meio a liquidez enxuta dos mercados na semana do Natal. Nesta terça-feira (22), a divisa encerrou a R$ 5,6534, com leve queda de 0,05%, no mercado à vista. A moeda acompanhou o desempenho do dólar global. Por volta de 17h (horário de Brasília), o",
+  "link": "https://www.moneytimes.com.br/dolar-22-12-26-lils/",
+  "temas": [
+   "inflacao_br",
+   "cambio"
+  ],
+  "score": 4,
+  "coletado": "2026-12-22T21:56:58+00:00"
+ },
+ {
+  "id": "9d80967ed14c",
+  "data": "2026-12-22T19:18:27+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Ouro cai à espera de inflação nos EUA",
+  "resumo": "O metal foi beneficiado pela busca por ativos considerados seguros",
+  "link": "https://www.moneytimes.com.br/ouro-22-12-26-lils/",
+  "temas": [
+   "inflacao_br",
+   "metais"
+  ],
+  "score": 4,
+  "coletado": "2026-12-22T21:56:58+00:00"
+ },
+ {
+  "id": "e772293f644f",
+  "data": "2026-12-22T17:15:35+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+  "resumo": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+  "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "macro_eua",
+   "ia_semis",
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 8,
+  "coletado": "2026-12-22T21:56:58+00:00"
+ },
+ {
   "id": "eedacee53369",
   "data": "2026-12-22T16:43:16+00:00",
   "fonte": "infomoney",
@@ -803,85 +902,5 @@
   ],
   "score": 2,
   "coletado": "2026-12-20T22:23:01+00:00"
- },
- {
-  "id": "bb7ff8fa033a",
-  "data": "2026-12-20T21:30:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "TSE admite ação contra Flávio e prefeito por reduzir ônibus no 2º turno em Salvador",
-  "resumo": "Também são alvos da ação o deputado federal Alfredo Gaspar, que disputou a Vice-Presidência na chapa de Flávio, e o secretário municipal de Mobilidade de Salvador, Pablo Silva Souza The post TSE admite ação contra Flávio e prefeito por reduzir ônibus no 2º turno em Salvador appeared first on InfoMon",
-  "link": "https://www.infomoney.com.br/politica/tse-admite-acao-contra-flavio-e-prefeito-por-reduzir-onibus-no-2o-turno-em-salvador/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-20T22:23:01+00:00"
- },
- {
-  "id": "bb10c3068600",
-  "data": "2026-12-20T21:12:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Senado dos EUA aprova novas restrições a chips e amplia pressão sobre a China",
-  "resumo": "Medidas contrariam posição de Trump, aumentam a fiscalização sobre as exportações e podem afetar empresas de países aliados The post Senado dos EUA aprova novas restrições a chips e amplia pressão sobre a China appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mundo/senado-dos-eua-aprova-novas-restricoes-a-chips-e-amplia-pressao-sobre-a-china/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-20T22:23:01+00:00"
- },
- {
-  "id": "1b3c961da814",
-  "data": "2026-12-20T20:12:29+00:00",
-  "fonte": "infomoney",
-  "titulo": "Lula descarta pandemia de Mpox e promete vacinas para grupo de risco",
-  "resumo": "Em balanço divulgado na última terça-feira, 15, foram confirmados 2.932 casos de Mpox em 2026 The post Lula descarta pandemia de Mpox e promete vacinas para grupo de risco appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/lula-descarta-pandemia-de-mpox-e-promete-vacinas-para-grupo-de-risco/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-20T22:23:01+00:00"
- },
- {
-  "id": "a8630668de92",
-  "data": "2026-12-20T18:03:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Da Pimco à BlackRock, as principais apostas em emergentes para 2027, incluindo Brasil",
-  "resumo": "Juros locais do Brasil e da Colômbia aparecem entre as apostas de maior convicção, enquanto a alta de juros nos EUA e o dólar forte pesam sobre a classe de ativos The post Da Pimco à BlackRock, as principais apostas em emergentes para 2027, incluindo Brasil appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/onde-investir/da-pimco-a-blackrock-as-principais-apostas-em-emergentes-para-2027-incluindo-brasil/",
-  "temas": [
-   "cambio",
-   "fed"
-  ],
-  "score": 5,
-  "coletado": "2026-12-20T18:21:21+00:00"
- },
- {
-  "id": "df450c64596f",
-  "data": "2026-12-20T17:34:55+00:00",
-  "fonte": "infomoney",
-  "titulo": "“Se o povo confiou no torneiro, por que não posso confiar no banqueiro?”, diz Lula",
-  "resumo": "Presidente defendeu a escolha de Luiz Carlos Trabuco para a Fazenda e destacou a trajetória profissional do executivo no Bradesco The post “Se o povo confiou no torneiro, por que não posso confiar no banqueiro?”, diz Lula appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/se-o-povo-confiou-no-torneiro-por-que-nao-posso-confiar-no-banqueiro-diz-lula/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-20T18:21:21+00:00"
- },
- {
-  "id": "08a973f50b04",
-  "data": "2026-12-20T17:12:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Haddad diz ter entregado mais do que Lula esperava e deixa futuro político em aberto",
-  "resumo": "Fora do próximo governo, ex-ministro da Fazenda pretende retomar carreira acadêmica e considera prematuro discutir a sucessão presidencial de 2030 The post Haddad diz ter entregado mais do que Lula esperava e deixa futuro político em aberto appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/haddad-diz-ter-entregado-mais-do-que-lula-esperava-e-deixa-futuro-politico-em-aberto/",
-  "temas": [
-   "fiscal_br",
-   "eleicao"
-  ],
-  "score": 5,
-  "coletado": "2026-12-20T18:21:21+00:00"
  }
 ]

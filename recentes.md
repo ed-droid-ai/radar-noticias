@@ -1,6 +1,27 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-22 16:44 UTC. 65 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-22 21:56 UTC. 66 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-22 21:30 | infomoney | 2 | cripto_regulacao  
+  [BC atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos](https://www.infomoney.com.br/mercados/bc-atuara-com-cvm-na-regulacao-e-supervisao-de-ativos-tokenizados-e-criptoativos/)
+  "A cooperação busca fortalecer a atuação das duas instituições, respeitadas suas respectivas competências legais e regulatórias", disse o BC The post BC atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos appeared first on InfoMoney .
+- 12-22 21:27 | moneytimes | 6 | inflacao_br, cambio, bolsa_br  
+  [Ibovespa cede à pressão de NY e fecha em queda na véspera de IPCA-15; dólar cai a R$ 5,65](https://www.moneytimes.com.br/ibovespa-22-12-26-lils/)
+  Com a liquidez limitada, o Ibovespa (IBOV) acompanhou o mau humor externo e fechou em queda, devolvendo os ganhos da sessão anterior. Nesta terça-feira (22), o principal índice da bolsa brasileira terminou as negociações com queda de 0,86%, aos 165.944,87 pontos. Já o dólar à vista encerrou o dia a 
+- 12-22 21:04 | moneytimes | 3 | bolsa_eua, ia_semis  
+  [Bolsas de NY interrompem sequência de ganhos e fecham em queda com pressão de chips; Nasdaq cai 1%](https://www.moneytimes.com.br/wall-street-22-12-26-lils/)
+  Os índices de Wall Street voltaram ao território de perdas, depois de quatro dias de ganhos consecutivos, com uma nova onda vendedora das ações de empresas de semicondutores. Confira o fechamento dos índices: O que mexe com Wall Street hoje? O setor de tecnologia, que ensaiou recuperação nas últimas
+- 12-22 20:57 | moneytimes | 3 | eleicao  
+  [Trabuco monta o seu time dos sonhos com Salto e Pessôa, mas ainda precisa do aval de Lula; mercado já reage](https://www.moneytimes.com.br/trabuco-monta-o-seu-time-dos-sonhos-com-salto-e-pessoa-mas-ainda-precisa-do-aval-de-lula-mercado-ja-reage/)
+  O futuro ministro da Fazenda, Luiz Carlos Trabuco, está montando seu time dos sonhos para o próximo governo de Luiz Inácio Lula da Silva (PT). Mas, antes de reunir o time, ainda precisa de uma última aprovação: a do presidente da República. Segundo informações da Folha de S.Paulo, Trabuco deverá emb
+- 12-22 20:05 | moneytimes | 4 | inflacao_br, cambio  
+  [Dólar tem ligeira queda e fecha a R$ 5,65 à espera de inflação e definições na equipe de Trabuco](https://www.moneytimes.com.br/dolar-22-12-26-lils/)
+  O dólar encerrou mais uma sessão em ligeira queda, em meio a liquidez enxuta dos mercados na semana do Natal. Nesta terça-feira (22), a divisa encerrou a R$ 5,6534, com leve queda de 0,05%, no mercado à vista. A moeda acompanhou o desempenho do dólar global. Por volta de 17h (horário de Brasília), o
+- 12-22 19:18 | moneytimes | 4 | inflacao_br, metais  
+  [Ouro cai à espera de inflação nos EUA](https://www.moneytimes.com.br/ouro-22-12-26-lils/)
+  O metal foi beneficiado pela busca por ativos considerados seguros
+- 12-22 17:15 | cointelegraph | 8 | macro_eua, ia_semis, btc, cripto_mercado  
+  [Bitcoin holds near $45K as chip stocks fall, investors await US inflation data](https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.
 - 12-22 16:43 | infomoney | 3 | ia_semis, cripto_mercado  
   [Custo de vida pressiona consumo na A. Latina, mas brasileiro prioriza saúde ao preço](https://www.infomoney.com.br/consumo/custo-de-vida-pressiona-consumo-na-a-latina-mas-brasileiro-prioriza-saude-ao-preco/)
   Estudo da consultoria EY em países latino-americanos aponta desafios comuns na região, mas com brasileiros um pouco mais otimistas e abertos ao uso de IA na jornada de compra The post Custo de vida pressiona consumo na A. Latina, mas brasileiro prioriza saúde ao preço appeared first on InfoMoney .
@@ -178,21 +199,3 @@ Atualizado em 2026-12-22 16:44 UTC. 65 itens. Formato: data UTC | fonte | score 
 - 12-20 22:11 | infomoney | 2 | ia_semis  
   [Financial Times elege irmãos fundadores da Anthropic como personalidades do ano](https://www.infomoney.com.br/business/financial-times-elege-irmaos-fundadores-da-anthropic-como-personalidades-do-ano/)
   Irmãos Dario e Daniela Amodei foram reconhecidos pela influência no desenvolvimento da inteligência artificial e no debate sobre a segurança da tecnologia The post Financial Times elege irmãos fundadores da Anthropic como personalidades do ano appeared first on InfoMoney .
-- 12-20 21:30 | infomoney | 3 | eleicao  
-  [TSE admite ação contra Flávio e prefeito por reduzir ônibus no 2º turno em Salvador](https://www.infomoney.com.br/politica/tse-admite-acao-contra-flavio-e-prefeito-por-reduzir-onibus-no-2o-turno-em-salvador/)
-  Também são alvos da ação o deputado federal Alfredo Gaspar, que disputou a Vice-Presidência na chapa de Flávio, e o secretário municipal de Mobilidade de Salvador, Pablo Silva Souza The post TSE admite ação contra Flávio e prefeito por reduzir ônibus no 2º turno em Salvador appeared first on InfoMon
-- 12-20 21:12 | infomoney | 2 | ia_semis  
-  [Senado dos EUA aprova novas restrições a chips e amplia pressão sobre a China](https://www.infomoney.com.br/mundo/senado-dos-eua-aprova-novas-restricoes-a-chips-e-amplia-pressao-sobre-a-china/)
-  Medidas contrariam posição de Trump, aumentam a fiscalização sobre as exportações e podem afetar empresas de países aliados The post Senado dos EUA aprova novas restrições a chips e amplia pressão sobre a China appeared first on InfoMoney .
-- 12-20 20:12 | infomoney | 3 | eleicao  
-  [Lula descarta pandemia de Mpox e promete vacinas para grupo de risco](https://www.infomoney.com.br/politica/lula-descarta-pandemia-de-mpox-e-promete-vacinas-para-grupo-de-risco/)
-  Em balanço divulgado na última terça-feira, 15, foram confirmados 2.932 casos de Mpox em 2026 The post Lula descarta pandemia de Mpox e promete vacinas para grupo de risco appeared first on InfoMoney .
-- 12-20 18:03 | infomoney | 5 | cambio, fed  
-  [Da Pimco à BlackRock, as principais apostas em emergentes para 2027, incluindo Brasil](https://www.infomoney.com.br/onde-investir/da-pimco-a-blackrock-as-principais-apostas-em-emergentes-para-2027-incluindo-brasil/)
-  Juros locais do Brasil e da Colômbia aparecem entre as apostas de maior convicção, enquanto a alta de juros nos EUA e o dólar forte pesam sobre a classe de ativos The post Da Pimco à BlackRock, as principais apostas em emergentes para 2027, incluindo Brasil appeared first on InfoMoney .
-- 12-20 17:34 | infomoney | 3 | eleicao  
-  [“Se o povo confiou no torneiro, por que não posso confiar no banqueiro?”, diz Lula](https://www.infomoney.com.br/politica/se-o-povo-confiou-no-torneiro-por-que-nao-posso-confiar-no-banqueiro-diz-lula/)
-  Presidente defendeu a escolha de Luiz Carlos Trabuco para a Fazenda e destacou a trajetória profissional do executivo no Bradesco The post “Se o povo confiou no torneiro, por que não posso confiar no banqueiro?”, diz Lula appeared first on InfoMoney .
-- 12-20 17:12 | infomoney | 5 | fiscal_br, eleicao  
-  [Haddad diz ter entregado mais do que Lula esperava e deixa futuro político em aberto](https://www.infomoney.com.br/politica/haddad-diz-ter-entregado-mais-do-que-lula-esperava-e-deixa-futuro-politico-em-aberto/)
-  Fora do próximo governo, ex-ministro da Fazenda pretende retomar carreira acadêmica e considera prematuro discutir a sucessão presidencial de 2030 The post Haddad diz ter entregado mais do que Lula esperava e deixa futuro político em aberto appeared first on InfoMoney .
