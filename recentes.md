@@ -1,6 +1,57 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-22 08:52 UTC. 67 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-22 16:44 UTC. 65 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-22 16:43 | infomoney | 3 | ia_semis, cripto_mercado  
+  [Custo de vida pressiona consumo na A. Latina, mas brasileiro prioriza saúde ao preço](https://www.infomoney.com.br/consumo/custo-de-vida-pressiona-consumo-na-a-latina-mas-brasileiro-prioriza-saude-ao-preco/)
+  Estudo da consultoria EY em países latino-americanos aponta desafios comuns na região, mas com brasileiros um pouco mais otimistas e abertos ao uso de IA na jornada de compra The post Custo de vida pressiona consumo na A. Latina, mas brasileiro prioriza saúde ao preço appeared first on InfoMoney .
+- 12-22 16:40 | infomoney | 2 | inflacao_br  
+  [Seguro de vida movimenta R$ 33,88 bilhões até outubro e cresce acima da inflação](https://www.infomoney.com.br/minhas-financas/seguro-de-vida-movimenta-r-3388-bilhoes-ate-outubro-e-cresce-acima-da-inflacao/)
+  Modalidade responde por 48,9% da arrecadação dos seguros de pessoas, segundo relatório da Susep, autarquia que fiscaliza o mercado de seguros no país The post Seguro de vida movimenta R$ 33,88 bilhões até outubro e cresce acima da inflação appeared first on InfoMoney .
+- 12-22 16:35 | infomoney | 3 | bolsa_eua, ia_semis  
+  [Wall Street recua com restrições a exportações de chips abalando setor de IA](https://www.infomoney.com.br/mercados/wall-street-recua-com-restricoes-a-exportacoes-de-chips-abalando-setor-de-ia/)
+  Se o presidente dos EUA, Donald Trump, ‌sancionar o projeto de lei, ele dará ao Congresso poder sobre as exportações de chips avançados e imporá novos requisitos The post Wall Street recua com restrições a exportações de chips abalando setor de IA appeared first on InfoMoney .
+- 12-22 16:33 | moneytimes | 5 | inflacao_br, btc  
+  [Bitcoin (BTC) ensaia recuperação à espera de dados de inflação nos EUA; veja preços das criptomoedas hoje (22)](https://www.moneytimes.com.br/bitcoin-btc-ensaia-recuperacao-a-espera-de-dados-de-inflacao-nos-eua-veja-precos-das-criptomoedas-hoje-22-igdl/)
+  O bitcoin (BTC) é negociado na faixa dos US$ 45,2 mil nesta terça-feira (22), com alta de 1% nas últimas 24 horas, segundo dados da plataforma Coingecko. No acumulado de sete dias, a maior criptomoeda do mundo registra avanço de aproximadamente 1,1%, enquanto, em um mês, ainda apresenta desvalorizaç
+- 12-22 16:25 | marketwatch | 2 | ia_semis  
+  [What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.](https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories)
+  Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke.
+- 12-22 16:20 | infomoney | 3 | bolsa_br, commodities  
+  [Ibovespa cai mais de 1%: os fatores que fazem índice ter queda após ânimo da véspera](https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/)
+  Além do recuo do minério de ferro, a queda da maioria dos futuros de ações em Nova York recomenda cautela, enquanto o mercado doméstico segue atento às incertezas fiscais The post Ibovespa cai mais de 1%: os fatores que fazem índice ter queda após ânimo da véspera appeared first on InfoMoney .
+- 12-22 15:59 | moneytimes | 2 | bolsa_br  
+  [Ibovespa entra em zona de ‘venda excessiva’, nas contas do Itaú BBA](https://www.moneytimes.com.br/ibovespa-entra-em-zona-de-venda-excessiva-nas-contas-do-itau-bba-lils/)
+  O Ibovespa (IBOV) entrou em território de “venda excessiva” após a forte onda de vendas nos últimos meses. Nas contas do Itaú BBA, a forte reprecificação recente levou o índice a operar abaixo do nível que, historicamente, indica uma condição mais esticada para baixo. O principal índice da B3 está s
+- 12-22 15:53 | infomoney | 4 | inflacao_br, cambio  
+  [Dólar hoje sobe ante real com menor liquidez e dados no radar](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-22122026/)
+  Agentes aguardam dados de inflação dos Estados Unidos e do IPCA-15, que serão divulgados na quarta-feira The post Dólar hoje sobe ante real com menor liquidez e dados no radar appeared first on InfoMoney .
+- 12-22 15:48 | infomoney | 4 | bolsa_br, ia_semis  
+  [Ibovespa Hoje Ao Vivo: Bolsa cai mais de 1% e ronda os 165 mil pontos](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/)
+  Bolsas dos EUA operam de forma mista com preocupações sobre IA The post Ibovespa Hoje Ao Vivo: Bolsa cai mais de 1% e ronda os 165 mil pontos appeared first on InfoMoney .
+- 12-22 15:32 | moneytimes | 4 | eleicao, cripto_mercado  
+  [Presidente do MDB confirma Isnaldo, Jader e Renan Filho como ministros no 4º mandato de Lula](https://www.moneytimes.com.br/presidente-do-mdb-confirma-isnaldo-jader-e-renan-filho-como-ministros-no-4o-mandato-de-lula/)
+  O presidente do MDB, Baleia Rossi, confirmou que o partido terá três ministérios no quarto mandato do presidente Luiz Inácio Lula da Silva (PT). O deputado federal Isnaldo Bulhões (MDB-AL) assumirá a Secretaria de Relações Institucionais, responsável pela articulação política, Renan Filho (MDB-AL) c
+- 12-22 15:18 | infomoney | 3 | eleicao  
+  [Governo Lula prepara revisão de regras para proteger indústria de importações](https://www.infomoney.com.br/politica/governo-lula-prepara-revisao-de-regras-para-proteger-industria-de-importacoes/)
+  Normas em vigor há 31 anos permitem elevar tarifas ou limitar a entrada de produtos estrangeiros diante de prejuízos à produção nacional The post Governo Lula prepara revisão de regras para proteger indústria de importações appeared first on InfoMoney .
+- 12-22 14:48 | moneytimes | 2 | ia_semis  
+  [MBRF (MBRF3): mapeamento identifica 2,5 mil oportunidades para onda de eficiência global](https://www.moneytimes.com.br/mbrf-mbrf3-mapeamento-identifica-25-mil-oportunidades-para-onda-de-eficiencia-global/)
+  Um ano após a fusão que a posicionou entre as maiores empresas globais de alimentos, a MBRF (MBRF3) concluiu um mapeamento global para identificar oportunidades de produtividade, simplificação e agilidade por meio de inteligência artificial e automações. O trabalho envolveu todas as áreas da companh
+- 12-22 14:40 | moneytimes | 5 | inflacao_br, bolsa_eua, ia_semis  
+  [Wall Street cai com restrição para exportação de chips e à espera de dados de inflação](https://www.moneytimes.com.br/wall-street-abertura-22-12-26-lils/)
+  Os índices de Wall Street interrompem a sequência positiva, de quatro sessões de ganhos, enquanto os investidores avaliam a aprovação de controles mais rígidos sobre a exploração de chips de inteligência artificial. Por volta de 11h35 (horário de Brasília), logo após a abertura, Dow Jones caía 0,05%
+- 12-22 12:01 | cointelegraph | 5 | cripto_mercado, custodia_propria  
+  [Banks vs crypto: Who is more resilient to AI and quantum threats?](https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.
+- 12-22 10:53 | cointelegraph | 4 | eth, cripto_mercado  
+  [Eclipse announces wind-down 2 years after mainnet launch](https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown.
+- 12-22 10:14 | cointelegraph | 6 | ia_semis, btc, cripto_mercado  
+  [Bitcoin rebounds above $45K as Asian stocks slide on US chip bill](https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.
+- 12-22 09:27 | cointelegraph | 7 | btc, eth, cripto_mercado  
+  [Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume](https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.
 - 12-22 08:47 | infomoney | 3 | bolsa_eua, ia_semis  
   [Futuros de NY oscilam com dúvidas sobre ações de IA e trajetória dos juros](https://www.infomoney.com.br/mercados/futuros-de-ny-oscilam-com-duvidas-sobre-acoes-de-ia-e-trajetoria-dos-juros/)
   Investidores avaliam a recuperação das ações de tecnologia e novas restrições americanas ao acesso da China a chips avançados de inteligência artificial. The post Futuros de NY oscilam com dúvidas sobre ações de IA e trajetória dos juros appeared first on InfoMoney .
@@ -145,60 +196,3 @@ Atualizado em 2026-12-22 08:52 UTC. 67 itens. Formato: data UTC | fonte | score 
 - 12-20 17:12 | infomoney | 5 | fiscal_br, eleicao  
   [Haddad diz ter entregado mais do que Lula esperava e deixa futuro político em aberto](https://www.infomoney.com.br/politica/haddad-diz-ter-entregado-mais-do-que-lula-esperava-e-deixa-futuro-politico-em-aberto/)
   Fora do próximo governo, ex-ministro da Fazenda pretende retomar carreira acadêmica e considera prematuro discutir a sucessão presidencial de 2030 The post Haddad diz ter entregado mais do que Lula esperava e deixa futuro político em aberto appeared first on InfoMoney .
-- 12-20 16:10 | infomoney | 5 | eleicao, ia_semis  
-  [Lula diz que não quis se misturar com donos de big techs em jantar de Trump](https://www.infomoney.com.br/politica/lula-diz-que-nao-quis-se-misturar-com-donos-de-big-techs-em-jantar-de-trump/)
-  O presidente brasileiro criticou o Escudo das Américas, iniciativa de proteção regional promovida por Trump The post Lula diz que não quis se misturar com donos de big techs em jantar de Trump appeared first on InfoMoney .
-- 12-20 16:09 | infomoney | 5 | fed, ia_semis  
-  [Estrategistas veem caminho acidentado para ganhos em ações americanas em 2027](https://www.infomoney.com.br/onde-investir/estrategistas-veem-caminho-acidentado-para-ganhos-em-acoes-americanas-em-2027/)
-  Média de 22 estrategistas aponta o índice em 8.250 pontos no fim do próximo ano; hyperscalers são as favoritas, enquanto novas altas de juros do Fed preocupam The post Estrategistas veem caminho acidentado para ganhos em ações americanas em 2027 appeared first on InfoMoney .
-- 12-20 15:48 | moneytimes | 3 | eleicao  
-  [Lula anuncia permanência de 3 ministros e confirma Faleiro em Relações Exteriores](https://www.moneytimes.com.br/lula-anuncia-permanencia-de-3-ministros-veja-quais-rnda/)
-  O presidente Luiz Inácio Lula da Silva anunciou, neste domingo (20), a permanência de três ministros em seu próximo governo, que começa em janeiro de 2027. Durante uma transmissão ao vivo com o deputado federal André Janones (Rede-MG), o petista confirmou a continuidade de Margareth Menezes, Luiz Ma
-- 12-20 15:39 | moneytimes | 5 | eleicao, ia_semis  
-  [Lula quer investimento de até 21% do PIB e aposta em Trabuco na Fazenda: ‘surpresa extraordinária’](https://www.moneytimes.com.br/lula-quer-investimento-de-ate-21-do-pib-e-aposta-em-trabuco-na-fazenda-surpresa-extraordinaria/)
-  O presidente Luiz Inácio Lula da Silva afirmou, neste domingo (20), que o Brasil precisa alcançar uma taxa de investimento equivalente a 20% a 21% do Produto Interno Bruto (PIB) para impulsionar o crescimento econômico, com recursos destinados a novas fábricas, inteligência artificial, economia digi
-- 12-20 15:01 | marketwatch | 3 | bolsa_eua, ia_semis  
-  [How Micron morphed into one of America’s biggest moneymakers — in three charts](https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories)
-  Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.
-- 12-20 14:40 | moneytimes | 2 | inflacao_br  
-  [Ainda não acabou: IPCA-15 e inflação nos EUA; o que esperar da semana de Natal nos mercados](https://www.moneytimes.com.br/ainda-nao-acabou-ipca-15-e-inflacao-nos-eua-o-que-esperar-da-semana-de-natal-nos-mercados-jcav/)
-  A semana de Natal (21 a 25 de dezembro) será mais curta para os mercados financeiros, mas não menos importante para os investidores. Os últimos dias antes do feriado reservam divulgações relevantes para as perspectivas de juros no Brasil e nos Estados Unidos em 2027. Por aqui, o destaque da agenda e
-- 12-20 13:00 | marketwatch | 3 | fmi_risco, cripto_mercado  
-  [Stocks just surged out of correction territory — why that’s actually bad news for the bulls](https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories)
-  Contrarian analysts continue to believe the market’s trend is down
-- 12-20 12:43 | moneytimes | 5 | fiscal_br, eleicao  
-  [Lula 4 começa sob crivo das agências, e fiscal definirá retomada de selo de bom pagador](https://www.moneytimes.com.br/lula-4-comeca-sob-crivo-das-agencias-e-fiscal-definira-retomada-de-selo-de-bom-pagador/)
-  O governo do presidente da República, Luiz Inácio Lula da Silva (PT), terá, logo no início do quarto mandato, um teste de fogo ao tentar criar as condições para que o Brasil retome o grau de investimento. No próximo ano, as três principais agências internacionais de classificação de risco deverão re
-- 12-20 12:22 | infomoney | 6 | fiscal_br, eleicao, bolsa_eua  
-  [Lula 4 começa: fiscal será fiel da balança para retomada de selo de bom pagador](https://www.infomoney.com.br/politica/lula-4-comeca-fiscal-sera-fiel-da-balanca-para-retomada-de-selo-de-bom-pagador/)
-  A S&P foi a primeira agência a retirar o grau de investimento do Brasil, em 2015; as demais fizeram o mesmo depois The post Lula 4 começa: fiscal será fiel da balança para retomada de selo de bom pagador appeared first on InfoMoney .
-- 12-20 12:00 | infomoney | 4 | fiscal_br, ia_semis  
-  [Nota fiscal pelo WhatsApp? MEIs e produtores rurais já emitem com ferramenta de IA](https://www.infomoney.com.br/minhas-financas/meis-empresas-emitir-nota-fiscal-pelo-whatsapp-ia/)
-  Serviço aceita pedidos por texto, áudio ou documento e custa a partir de R$ 29,90 por mês; governo tem emissor gratuito para notas de serviço The post Nota fiscal pelo WhatsApp? MEIs e produtores rurais já emitem com ferramenta de IA appeared first on InfoMoney .
-- 12-20 11:33 | moneytimes | 2 | fiscal_br  
-  [Adiamento da reforma tributária está sujeito a questionamentos, dizem tributaristas](https://www.moneytimes.com.br/adiamento-da-reforma-tributaria-esta-sujeito-a-questionamentos-dizem-tributaristas/)
-  A decisão do governo de adiar por dois meses o início da reforma tributária, embora considerada necessária para a preparação das empresas, estará sujeita a contestações jurídicas, segundo advogados tributaristas. O pedido de prorrogação ao Supremo Tribunal Federal (STF) foi anunciado um dia depois d
-- 12-20 11:28 | moneytimes | 2 | fiscal_br  
-  [Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março de 2027](https://www.moneytimes.com.br/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/)
-  O Ministério da Fazenda afirmou neste sábado, 19, que aceita proposta de acordo feita por entidades empresariais para adiar por dois meses o início da reforma tributária no País. A decisão caberá ao Supremo Tribunal Federal, que, na última sexta, havia mantido o calendário original, para mudança das
-- 12-20 11:26 | moneytimes | 3 | eleicao  
-  [J&F e Amil assinam patrocínio de R$ 15 milhões para festival da posse de Lula](https://www.moneytimes.com.br/jf-e-amil-assinam-patrocinio-de-r-15-milhoes-para-festival-da-posse-de-lula/)
-  A J&F, de Joesley Batista, e a Amil, de José Seripieri Filho, vão patrocinar o festival cultural marcado para o dia da posse do presidente Luiz Inácio Lula da Silva (PT), em 5 de janeiro, na Esplanada dos Ministérios, em Brasília. A J&F entra com R$ 10 milhões e a Amil, com R$ 5 milhões, […]
-- 12-20 11:08 | moneytimes | 3 | eleicao  
-  [Governo Lula publica MP para viabilizar socorro de R$ 3 bilhões da Caixa ao BRB](https://www.moneytimes.com.br/governo-lula-publica-mp-para-viabilizar-socorro-de-r-3-bilhoes-da-caixa-ao-brb/)
-  O presidente Luiz Inácio Lula da Silva assinou, neste sábado, 19, a medida provisória (MP) que cria um regime jurídico transitório para executar o acordo homologado pelo Supremo Tribunal Federal (STF) entre o Distrito Federal e a União. A MP autoriza a Caixa Econômica Federal a conceder um empréstim
-- 12-20 11:00 | infomoney | 2 | fiscal_br  
-  [Reforma tributária deve mudar mapa dos galpões logísticos no país, avalia CEO da Log](https://www.infomoney.com.br/onde-investir/reforma-tributaria-deve-mudar-mapa-dos-galpoes-logisticos-no-pais-avalia-ceo-da-log/)
-  Sergio Fischer diz que falta galpão no Brasil, aponta o Nordeste como principal oportunidade e prevê novas altas dos aluguéis em 2027 The post Reforma tributária deve mudar mapa dos galpões logísticos no país, avalia CEO da Log appeared first on InfoMoney .
-- 12-20 11:00 | infomoney | 6 | fiscal_br, ia_semis, metais  
-  [Além dos EUA: Ashmore vê valor em chips da Ásia e dívida emergente, mas não no ouro](https://www.infomoney.com.br/onde-investir/diversificacao-internacional-ashmore-alem-eua/)
-  Gustavo Medeiros, head de pesquisa global da gestora, diz que carteiras estão concentradas demais em ações americanas e cobra "choque de credibilidade fiscal" no Brasil The post Além dos EUA: Ashmore vê valor em chips da Ásia e dívida emergente, mas não no ouro appeared first on InfoMoney .
-- 12-20 11:00 | moneytimes | 5 | bolsa_br, bolsa_eua, ia_semis  
-  [IPOs multibilionários de inteligência artificial: veja as 5 ofertas de ações que movimentaram 2026](https://www.moneytimes.com.br/ipos-multibilionarios-de-inteligencia-artificial-veja-as-5-ofertas-de-acoes-que-movimentaram-2026-mlem/)
-  Enquanto o botão da B3 pareceu continuar “pegando pó” neste ano, o sino da Nasdaq pode precisar de uma manutenção por uso. Com recordes atrás de recordes, 2026 foi um ano marcante para os IPOs (Oferta Pública Inicial, em inglês) de inteligência artificial (IA). Sejam empresas relacionadas à própria 
-- 12-20 10:00 | infomoney | 3 | eleicao  
-  [Maioridade penal, STF e bets: o que pode avançar no novo Congresso em 2027?](https://www.infomoney.com.br/politica/maioridade-penal-stf-e-economia-o-que-pode-avancar-no-novo-congresso-em-2027/)
-  PL terá as maiores bancadas, mas partidos de centro continuam decisivos; eleição para o comando da Câmara e do Senado, em 1º de fevereiro, definirá as prioridades The post Maioridade penal, STF e bets: o que pode avançar no novo Congresso em 2027? appeared first on InfoMoney .
-- 12-20 09:05 | cointelegraph | 4 | eth, cripto_mercado  
-  [Ethereum wallets should be quantum-safe without moving funds in 2027](https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Developers have scheduled two upgrades for the Hegótá fork next year
