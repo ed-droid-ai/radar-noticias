@@ -1,6 +1,30 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-22 01:24 UTC. 59 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-22 08:52 UTC. 67 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-22 08:47 | infomoney | 3 | bolsa_eua, ia_semis  
+  [Futuros de NY oscilam com dúvidas sobre ações de IA e trajetória dos juros](https://www.infomoney.com.br/mercados/futuros-de-ny-oscilam-com-duvidas-sobre-acoes-de-ia-e-trajetoria-dos-juros/)
+  Investidores avaliam a recuperação das ações de tecnologia e novas restrições americanas ao acesso da China a chips avançados de inteligência artificial. The post Futuros de NY oscilam com dúvidas sobre ações de IA e trajetória dos juros appeared first on InfoMoney .
+- 12-22 08:38 | moneytimes | 3 | eleicao  
+  [Tarcísio termina mandato em 12º em ranking de aprovação dos governadores; Rafael Fonteles lidera](https://www.moneytimes.com.br/tarcisio-termina-mandato-em-12o-em-ranking-de-aprovacao-dos-governadores-rafael-fonteles-lidera-fets/)
+  O governador reeleito de São Paulo Tarcísio de Freitas (Republicanos) encerra seu atual mandato em 12º lugar no ranking nacional de aprovação dos governadores, mostra pesquisa AtlasIntel divulgada nesta segunda-feira (21). Ele perdeu três posições em relação a 2025, quando estava como nono colocado.
+- 12-22 08:04 | moneytimes | 5 | fiscal_br, eleicao  
+  [Dino pede destaque, e STF levará reforma tributária ao plenário físico](https://www.moneytimes.com.br/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico-fets/)
+  Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF). O ministro Flávio Dino pediu destaque no julgamento virtual que analisa a decisão do ministro Dias Toffoli de homolo
+- 12-22 08:00 | infomoney | 3 | eleicao  
+  [Só 4 ações da Bolsa superaram o CDI em todos os anos do governo Lula 3; veja quais](https://www.infomoney.com.br/mercados/so-4-acoes-da-bolsa-superaram-o-cdi-em-todos-os-anos-do-governo-lula-3-veja-quais/)
+  Levantamento da Elos Ayta mostra que Aura, Embraer, Copasa e Caixa Seguridade acumularam ganhos de até 1.454%, ante 62,74% do CDI The post Só 4 ações da Bolsa superaram o CDI em todos os anos do governo Lula 3; veja quais appeared first on InfoMoney .
+- 12-22 08:00 | infomoney | 2 | fiscal_br  
+  [Como as Forças Armadas do Irã se tornaram um Estado dentro do Estado](https://www.infomoney.com.br/business/global/como-as-forcas-armadas-do-ira-se-tornaram-um-estado-dentro-do-estado/)
+  Embora o orçamento geral do Irã tenha aumentado modestamente na última década -- cerca de 13% , os gastos militares dispararam 78% no mesmo período The post Como as Forças Armadas do Irã se tornaram um Estado dentro do Estado appeared first on InfoMoney .
+- 12-22 08:00 | infomoney | 2 | ia_semis  
+  [Rastreador de IA da Casa Branca vê emprego em transição, sem demissões em massa](https://www.infomoney.com.br/business/global/rastreador-de-ia-da-casa-branca-ve-emprego-em-transicao-sem-demissoes-em-massa/)
+  Embora o centro de monitoramento não tenha encontrado evidências de perdas generalizadas de empregos atribuídas à IA, dois grupos têm mais risco: profissionais em início da carreira e pessoas que ocupam funções administrativas rotineiras The post Rastreador de IA da Casa Branca vê emprego em transiç
+- 12-22 08:00 | infomoney | 2 | inflacao_br  
+  [Alta dos aluguéis comerciais perde força em novembro, mas ainda supera inflação](https://www.infomoney.com.br/minhas-financas/alta-dos-alugueis-comerciais-perde-forca-em-novembro-mas-ainda-supera-inflacao/)
+  Embora os preços de venda de salas e conjuntos comerciais tenham acumulado alta de apenas 2,14% no ano até novembro, os preços de locação subiram 11,07% no mesmo período The post Alta dos aluguéis comerciais perde força em novembro, mas ainda supera inflação appeared first on InfoMoney .
+- 12-22 08:00 | infomoney | 4 | inflacao_br, fiscal_br  
+  [Debêntures isentas pagam até IPCA+8,4% após onda de resgates](https://www.infomoney.com.br/onde-investir/debentures-isentas-pagam-ate-ipca84-apos-onda-de-resgates/)
+  Saída de recursos derrubou os preços dos papéis de infraestrutura, e prêmio elevado já atrai até fundos sem isenção fiscal The post Debêntures isentas pagam até IPCA+8,4% após onda de resgates appeared first on InfoMoney .
 - 12-21 23:06 | moneytimes | 2 | fiscal_br  
   [Fux acompanha Toffoli e endossa acordo que adia reforma tributária para 1º de março de 2027](https://www.moneytimes.com.br/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1o-de-marco-de-2027/)
   O ministro do Supremo Tribunal Federal (STF) Luiz Fux se manifestou favoravelmente à homologação do acordo para adiar em dois meses o início da cobrança dos novos tributos da reforma tributária. Foi o primeiro voto do julgamento virtual que se iniciou nesta segunda-feira, 21, para que a Corte avalia
