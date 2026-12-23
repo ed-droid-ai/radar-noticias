@@ -1,6 +1,54 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-23 09:57 UTC. 79 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-23 17:16 UTC. 93 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-23 17:00 | infomoney | 4 | bolsa_br, macro_eua  
+  [Ibovespa Hoje Ao Vivo: Bolsa ganha força com atenção à equipe econômica](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/)
+  Bolsas dos EUA têm leve alta com investidores repercutindo PCE The post Ibovespa Hoje Ao Vivo: Bolsa ganha força com atenção à equipe econômica appeared first on InfoMoney .
+- 12-23 16:59 | marketwatch | 3 | ia_semis, cripto_mercado  
+  [Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war](https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories)
+  China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.
+- 12-23 16:57 | infomoney | 3 | eleicao  
+  [O que as escolhas de Trabuco mostram sobre a equipe econômica do Lula 4](https://www.infomoney.com.br/politica/o-que-as-escolhas-de-trabuco-mostram-sobre-a-equipe-economica-do-lula-4/)
+  Futuro ministro reúne economistas de diferentes correntes, especialistas em contas públicas e nomes da atual gestão The post O que as escolhas de Trabuco mostram sobre a equipe econômica do Lula 4 appeared first on InfoMoney .
+- 12-23 16:50 | infomoney | 2 | bolsa_br  
+  [Ibovespa ensaia melhora com anúncio de equipe econômica no radar](https://www.infomoney.com.br/mercados/ibovespa-tem-queda-discreta-pressionado-por-petrobras-com-dados-de-inflacao-no-radar/)
+  Não haverá negociação no mercado de renda variável na B3 nos dias 24 e 25, mas as bolsas norte-americanas ainda funcionam na quinta-feira, embora com fechamento antecipado The post Ibovespa ensaia melhora com anúncio de equipe econômica no radar appeared first on InfoMoney .
+- 12-23 16:20 | infomoney | 3 | eleicao  
+  [Trabuco confirma Felipe Salto, Samuel Pessôa e Laura Carvalho na equipe da Fazenda](https://www.infomoney.com.br/politica/trabuco-confirma-felipe-salto-samuel-pessoa-e-laura-carvalho-na-equipe-da-fazenda/)
+  Economistas assumirão o Tesouro Nacional e as secretarias de Política Econômica e de Reformas Econômicas no quarto mandato de Lula The post Trabuco confirma Felipe Salto, Samuel Pessôa e Laura Carvalho na equipe da Fazenda appeared first on InfoMoney .
+- 12-23 16:15 | infomoney | 2 | inflacao_br  
+  [UBS vê cenário difícil para Bolsa brasileira em 2027 e prefere ativos globais](https://www.infomoney.com.br/mercados/ubs-ve-cenario-dificil-para-bolsa-brasileira-em-2027-e-prefere-ativos-globais/)
+  Banco mantém posição neutra em ações brasileiras e renda fixa, diante de crescimento fraco, inflação persistente e incertezas fiscais; investimentos internacionais são os favoritos The post UBS vê cenário difícil para Bolsa brasileira em 2027 e prefere ativos globais appeared first on InfoMoney .
+- 12-23 16:12 | infomoney | 3 | eleicao  
+  [Ministros chegam ao Alvorada na expectativa de anúncio da composição do Lula 4](https://www.infomoney.com.br/politica/ministros-chegam-ao-alvorada-na-expectativa-de-anuncio-da-composicao-do-lula-4/)
+  Já estão com o presidente o futuro ministro da Fazenda, Luiz Carlos Trabuco, e o cotado para assumir a Casa Civil, Camilo Santana The post Ministros chegam ao Alvorada na expectativa de anúncio da composição do Lula 4 appeared first on InfoMoney .
+- 12-23 15:25 | moneytimes | 8 | selic_copom, inflacao_br, fed  
+  [Inflação persistente nos EUA mantém o Fed no caminho para aumentos dos juros em 2027](https://www.moneytimes.com.br/inflacao-persistente-nos-eua-mantem-o-fed-no-caminho-para-aumentos-dos-juros-em-2027-lils/)
+  O Federal Reserve (Banco Central dos Estados Unidos) deverá seguirá o aumento da taxa de juros deste mês com mais dois nos primeiros meses de 2027, segundo as apostas dos operadores nesta quarta-feira (23), depois que dados do governo mostraram que a inflação permaneceu alta no mês passado. O índice
+- 12-23 14:41 | moneytimes | 8 | selic_copom, inflacao_br, bolsa_eua, ia_semis  
+  [Wall Street tem tom misto com inflação acima do esperado e dúvidas sobre a lei de chips](https://www.moneytimes.com.br/wall-street-abertura-23-12-26-lils/)
+  Os índices de Wall Street operam sem direção única com dados de inflação reforçando a postura “mais dura” do Banco Central norte-americano e incertezas sobre a restrição de exportação de chips. Por volta de 11h40 (horário de Brasília), logo após a abertura, Dow Jones subia 0,21%, aos 49.899,79 ponto
+- 12-23 14:22 | moneytimes | 3 | btc  
+  [Bitcoin (BTC) sobe forte com alívio de ‘medo quântico’; veja preços das criptomoedas hoje (23)](https://www.moneytimes.com.br/bitcoin-btc-sobe-forte-com-alivio-de-medo-quantico-veja-precos-das-criptomoedas-hoje-23-igdl/)
+  O bitcoin (BTC) é negociado na faixa dos US$ 46,9 mil nesta quarta-feira (23), com alta de 4,4% nas últimas 24 horas, segundo dados da plataforma Coingecko. No acumulado de sete dias, a maior criptomoeda do mundo registra avanço de aproximadamente 7,5%, enquanto, em um mês, ainda apresenta desvalori
+- 12-23 13:41 | moneytimes | 3 | eleicao  
+  [Dos EUA, Tarcísio contesta TSE e defende Dallagnol: ‘não existe razão para tirar dele esse mandato’](https://www.moneytimes.com.br/dos-eua-tarcisio-contesta-tse-e-defende-dallagnol-nao-existe-razao-para-tirar-dele-esse-mandato/)
+  De férias nos Estados Unidos, o governador de São Paulo, Tarcísio de Freitas (Republicanos), saiu em defesa do senador eleito pelo Paraná Deltan Dallagnol (Novo), em meio a um embate entre ministros do Supremo Tribunal Federal (STF) e do Tribunal Superior Eleitoral (TSE) sobre a diplomação do ex-pro
+- 12-23 13:35 | moneytimes | 7 | inflacao_br, fed, macro_eua  
+  [PCE: Inflação preferida do Fed acumula alta de 3,8% no ano, acima do esperado](https://www.moneytimes.com.br/pce-inflacao-preferida-do-fed-tem-leve-alta-em-novembro-e-acumula-alta-de-38-no-ano/)
+  O índice de preços de gastos com consumo pessoal (PCE, na sigla em inglês) dos Estados Unidos subiu 0,1% em novembro na comparação com o mês anterior, segundo dados divulgados nesta quarta-feira (23) pelo Departamento de Análise Econômica (BEA, na sigla em inglês). Na comparação anual, o indicador d
+- 12-23 13:18 | moneytimes | 4 | inflacao_br, bolsa_br  
+  [Ibovespa cai com prévia de inflação e à espera de definição de equipe econômica; 5 coisas para saber antes de investir hoje (23)](https://www.moneytimes.com.br/ibovespa-5-coisas-23-12-26-lils/)
+  O Ibovespa (IBOV) estende as perdas da véspera no último pregão da semana, que é mais curta devido ao Natal. Dados de inflação e movimentações para a formação da equipe econômica dividem as atenções dos investidores locais. Por volta de 10h10 (horário de Brasília), o principal índice da bolsa brasil
+- 12-23 12:53 | moneytimes | 3 | eleicao  
+  [Lula convida vice-presidente da Argentina para posse e deixa Milei fora da cerimônia](https://www.moneytimes.com.br/lula-convida-vice-presidente-da-argentina-para-posse-e-deixa-milei-fora-da-cerimonia/)
+  A vice-presidente da Argentina, Victoria Villarruel, recebeu um convite do governo brasileiro para participar da posse do presidente Luiz Inácio Lula da Silva (PT), marcada para o dia 5 de janeiro, em Brasília. O presidente argentino, Javier Milei, não foi convidado para a cerimônia. A informação fo
+- 12-23 12:30 | cointelegraph | 4 | eth, cripto_mercado  
+  [Ethereum devs back PQ Orbit for post-quantum consensus upgrade](https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.
+- 12-23 11:00 | cointelegraph | 4 | bolsa_eua, btc  
+  [How to survive a merry little crypto interrogation this Christmas](https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.
 - 12-23 09:39 | moneytimes | 2 | ia_semis  
   [Bolsas da Ásia fecham mistas após ceticismo de Trump sobre lei para restringir exportação de chip](https://www.moneytimes.com.br/bolsas-da-asia-fecham-mistas-apos-ceticismo-de-trump-sobre-lei-para-restringir-exportacao-de-chip-fets/)
   As bolsas asiáticas fecharam com desempenhos distintos nesta quarta-feira (23), com algumas praças financeiras em tentativa de recuperação das perdas acentuadas da véspera. Após aprovação no Congresso dos EUA de projeto de lei destinado a impedir que grupos estrangeiros tenham acesso aos chips de co
@@ -232,9 +280,3 @@ Atualizado em 2026-12-23 09:57 UTC. 79 itens. Formato: data UTC | fonte | score 
 - 12-21 17:18 | infomoney | 2 | bolsa_br  
   [CDBs superam R$ 3 trilhões e já concentram 30% da renda fixa na B3](https://www.infomoney.com.br/onde-investir/cdbs-3-trilhoes-renda-fixa-b3/)
   Estoque do título bancário cresceu quase R$ 300 bilhões em 12 meses e equivale a quase três vezes o volume de LCIs e LCAs juntas The post CDBs superam R$ 3 trilhões e já concentram 30% da renda fixa na B3 appeared first on InfoMoney .
-- 12-21 15:35 | moneytimes | 2 | bolsa_br  
-  [Smart Fit (SMFT3) sobe até 5% com mercado de olho em expansão na América Latina](https://www.moneytimes.com.br/smart-fit-smft3-sobe-ate-5-com-mercado-de-olho-em-expansao-na-america-latina-lils/)
-  As ações da Smart Fit (SMFT3) destacam-se entre as maiores altas da Bolsa e lideram a ponta positiva do Ibovespa (IBOV) nesta segunda-feira (21). Por volta de 12h15 (horário de Brasília), SMFT3 subia 3,56%, a R$ 19,78. Mais cedo, as ações registraram máxima intradia a R$ 20,12 (+5,34%). SMFT3 também
-- 12-21 10:08 | cointelegraph | 9 | macro_eua, btc, eth, cripto_mercado  
-  [Bitcoin slips below $46k after $900M in weekly ETF outflows](https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.
