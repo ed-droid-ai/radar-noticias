@@ -1,5 +1,182 @@
 [
  {
+  "id": "6349ebd24388",
+  "data": "2026-12-23T09:39:00+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Bolsas da Ásia fecham mistas após ceticismo de Trump sobre lei para restringir exportação de chip",
+  "resumo": "As bolsas asiáticas fecharam com desempenhos distintos nesta quarta-feira (23), com algumas praças financeiras em tentativa de recuperação das perdas acentuadas da véspera. Após aprovação no Congresso dos EUA de projeto de lei destinado a impedir que grupos estrangeiros tenham acesso aos chips de co",
+  "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-mistas-apos-ceticismo-de-trump-sobre-lei-para-restringir-exportacao-de-chip-fets/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-23T09:57:41+00:00"
+ },
+ {
+  "id": "dce49dd91854",
+  "data": "2026-12-23T09:23:21+00:00",
+  "fonte": "infomoney",
+  "titulo": "Inflação PCE e PIB nos EUA, IPCA-15 e outros destaques desta quarta-feira",
+  "resumo": "InfoMoney reúne as principais informações que devem movimentar os mercados nesta quarta-feira (23) The post Inflação PCE e PIB nos EUA, IPCA-15 e outros destaques desta quarta-feira appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/inflacao-pce-pib-eua-ipca-15-agenda-23122026/",
+  "temas": [
+   "inflacao_br",
+   "macro_eua"
+  ],
+  "score": 4,
+  "coletado": "2026-12-23T09:57:41+00:00"
+ },
+ {
+  "id": "94d5d3e6c4de",
+  "data": "2026-12-23T09:12:28+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Corregedor do TSE aceita ação de Flávio contra chapa Lula-Alckmin por suposto abuso de poder político e econômico",
+  "resumo": "O corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva, admitiu no Tribunal Superior Eleitoral (TSE) uma ação do senador Flávio Bolsonaro (PL-RJ) contra o presidente reeleito, Luiz Inácio Lula da Silva, e o vice-presidente, Geraldo Alckmin, por suposto abuso de poder político e ",
+  "link": "https://www.moneytimes.com.br/corregedor-do-tse-aceita-acao-de-flavio-contra-chapa-lula-alckmin-por-suposto-abuso-de-poder-politico-e-economico-fets/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-23T09:57:41+00:00"
+ },
+ {
+  "id": "77134b74d0a7",
+  "data": "2026-12-23T09:00:00+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Tempo real: Ibovespa reage ao IPCA-15 e dados nos EUA",
+  "resumo": "Resumo: O Ibovespa (IBOV) reage ao dados do IPCA-15 de dezembro, considerado a prévia da inflação oficial do Brasil. No exterior, os investidores acompanham a 3ª leitura do PIB do terceiro trimestre dos EUA. Amanhã (24), a Bolsa brasileira não opera e as negociações em Wall Street serão em horário r",
+  "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-23-12-26-lils/",
+  "temas": [
+   "inflacao_br",
+   "bolsa_br",
+   "bolsa_eua"
+  ],
+  "score": 5,
+  "coletado": "2026-12-23T09:57:41+00:00"
+ },
+ {
+  "id": "c36e27a9fd60",
+  "data": "2026-12-23T08:58:00+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Carlos Bolsonaro defende fuga de Flávio aos EUA após operação da PF",
+  "resumo": "O senador eleito Carlos Bolsonaro (PL-SC) defendeu a ida do irmão Flávio Bolsonaro (PL-RJ) para os Estados Unidos (EUA) ao comentar a Operação Aposta Fugaz, da Polícia Federal (PF). Nesta terça-feira (22), a ação cumpriu mandados de busca e apreensão em endereços ligados ao candidato derrotado à Pre",
+  "link": "https://www.moneytimes.com.br/carlos-bolsonaro-defende-fuga-de-flavio-aos-eua-apos-operacao-da-pf-fets/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-23T09:57:41+00:00"
+ },
+ {
+  "id": "d3409b369c9e",
+  "data": "2026-12-23T08:49:15+00:00",
+  "fonte": "infomoney",
+  "titulo": "Dow Jones Futuro sobe à espera de indicador de inflação preferido do Fed",
+  "resumo": "Investidores acompanham o PCE, indicador preferido do Fed, além de números do PIB, bens duráveis e pedidos de auxílio-desemprego The post Dow Jones Futuro sobe à espera de indicador de inflação preferido do Fed appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-a-espera-de-indicador-de-inflacao-preferido-do-fed/",
+  "temas": [
+   "inflacao_br",
+   "fed",
+   "macro_eua",
+   "bolsa_eua"
+  ],
+  "score": 8,
+  "coletado": "2026-12-23T09:57:41+00:00"
+ },
+ {
+  "id": "dcedfa66a918",
+  "data": "2026-12-23T08:25:54+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Petróleo caí após Trump afirmar que não há planos imediatos em relação ao Irã",
+  "resumo": "Os preços do petróleo caem cerca de 2% nesta quarta-feira (23), depois que o presidente dos Estados Unidos, Donald Trump, afirmou que não há planos imediatos de ação militar contra o Irã. Ao mesmo tempo, a valorização do dólar e uma alta inesperada nos estoques de petróleo bruto dos Estados Unidos t",
+  "link": "https://www.moneytimes.com.br/petroleo-cai-apos-trump-afirmar-que-nao-ha-planos-imediatos-em-relacao-ao-ira-fets/",
+  "temas": [
+   "cambio",
+   "commodities"
+  ],
+  "score": 3,
+  "coletado": "2026-12-23T09:57:41+00:00"
+ },
+ {
+  "id": "9e5538433f16",
+  "data": "2026-12-23T08:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Costa Rica: democracia mais antiga da A. Latina enfrenta teste de resistência",
+  "resumo": "Governo tem intensificado ataques ao Judiciário, cortando seu orçamento e buscando limitar os poderes dos ministros da Suprema Corte, enquanto imprensa independente é atacada The post Costa Rica: democracia mais antiga da A. Latina enfrenta teste de resistência appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/business/global/costa-rica-democracia-mais-antiga-da-a-latina-enfrenta-teste-de-resistencia/",
+  "temas": [
+   "fiscal_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-23T09:57:41+00:00"
+ },
+ {
+  "id": "259d7104bb16",
+  "data": "2026-12-23T08:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Anúncios em mídias digitais devem ficar mais caros em 2027",
+  "resumo": "Aprovação do Cide-Digital, reforma tributária e reajustes sinalizam para aumento de preços The post Anúncios em mídias digitais devem ficar mais caros em 2027 appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/business/anuncios-em-midias-digitais-devem-ficar-mais-caros-em-2027/",
+  "temas": [
+   "fiscal_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-23T09:57:41+00:00"
+ },
+ {
+  "id": "aad6aa0d2da6",
+  "data": "2026-12-23T08:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Reforma tributária sai da fase de testes e desafia o caixa das empresas em 2027",
+  "resumo": "Após um ano de adaptações tecnológicas, início da cobrança da CBS exigirá revisão de preços, contratos e estratégias financeiras, com impactos distintos sobre os setores da economia The post Reforma tributária sai da fase de testes e desafia o caixa das empresas em 2027 appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-sai-da-fase-de-testes-e-desafia-o-caixa-das-empresas-em-2027/",
+  "temas": [
+   "fiscal_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-23T09:57:41+00:00"
+ },
+ {
+  "id": "6c3bd40eaf67",
+  "data": "2026-12-23T08:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Trump sem maioria no Congresso dos EUA: o que muda para investidores em 2027",
+  "resumo": "Bancos e gestoras veem disputa sobre a dívida já no início do ano, tarifas mantidas e mais pressão sobre data centers de IA The post Trump sem maioria no Congresso dos EUA: o que muda para investidores em 2027 appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/onde-investir/congresso-dos-eua-com-democratas-o-que-muda-nos-investimentos-em-2027/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-23T09:57:41+00:00"
+ },
+ {
+  "id": "26f8dd302d7d",
+  "data": "2026-12-23T07:58:52+00:00",
+  "fonte": "moneytimes",
+  "titulo": "BC diz que atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos",
+  "resumo": "Em nota divulgada nesta terça-feira (22), o Banco Central (BC) informou que a instituição e a Comissão de Valores Mobiliários (CVM) atuarão de forma coordenada em iniciativas relacionadas à regulação e à supervisão de ativos tokenizados e criptoativos. “A cooperação busca fortalecer a atuação das du",
+  "link": "https://www.moneytimes.com.br/bc-diz-que-atuara-com-cvm-na-regulacao-e-supervisao-de-ativos-tokenizados-e-criptoativos-fets/",
+  "temas": [
+   "selic_copom",
+   "cripto_regulacao"
+  ],
+  "score": 5,
+  "coletado": "2026-12-23T09:57:41+00:00"
+ },
+ {
+  "id": "7682325c224e",
+  "data": "2026-12-23T07:34:00+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Lula aceita embaixador dos EUA e Trump devolve visto diplomático à representante brasileira",
+  "resumo": "O governo brasileiro divulgou, nesta terça (22), que vai conceder o aval (agrément) para que o embaixador Daniel Perez, indicado pelos Estados Unidos (EUA), atue em Brasília. Com a decisão, os países entraram em acordo para que o visto diplomático da embaixadora Maria Luiza Viotti fosse restaurado p",
+  "link": "https://www.moneytimes.com.br/lula-aceita-embaixador-dos-eua-e-trump-devolve-visto-diplomatico-a-representante-brasileira-fets/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-23T09:57:41+00:00"
+ },
+ {
   "id": "4e0f27e2f976",
   "data": "2026-12-22T23:02:28+00:00",
   "fonte": "cointelegraph",
@@ -901,59 +1078,5 @@
   ],
   "score": 9,
   "coletado": "2026-12-21T18:56:24+00:00"
- },
- {
-  "id": "f2a87ae3d073",
-  "data": "2026-12-21T08:41:44+00:00",
-  "fonte": "infomoney",
-  "titulo": "Futuros de Nova York sobem à espera de inflação PCE na semana do Natal",
-  "resumo": "Investidores aguardam a divulgação do indicador de inflação preferido do Fed, prevista para quarta-feira, em uma semana de negociações mais curtas devido ao feriado The post Futuros de Nova York sobem à espera de inflação PCE na semana do Natal appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/futuros-de-nova-york-sobem-a-espera-de-inflacao-pce-na-semana-do-natal/",
-  "temas": [
-   "inflacao_br",
-   "fed",
-   "macro_eua"
-  ],
-  "score": 7,
-  "coletado": "2026-12-21T08:52:30+00:00"
- },
- {
-  "id": "64a41f29bb08",
-  "data": "2026-12-21T08:26:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
-  "resumo": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
-  "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-21T08:52:30+00:00"
- },
- {
-  "id": "245c25d2af3f",
-  "data": "2026-12-21T08:05:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
-  "resumo": "O presidente Luiz Inácio Lula da Silva criticou neste domingo (20) lideranças políticas que adotam uma postura submissa frente a governantes estrangeiros na expectativa de obter apoio político ou econômico externo. Durante uma transmissão ao vivo no Youtube, mediada pelo deputado federal André Janon",
-  "link": "https://www.moneytimes.com.br/lula-reprova-submissao-a-lideres-estrangeiros-e-propoe-bloco-regional-fets/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-21T08:52:30+00:00"
- },
- {
-  "id": "3cd877b52dba",
-  "data": "2026-12-21T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Sem fôlego para crescer, varejo entra em 2027 focado em preservar caixa e margem",
-  "resumo": "Com recorde de 75,55 milhões de negativados, lojistas enfrentam consumo mais fraco, reforma tributária e custos do fim da escala 6x1 The post Sem fôlego para crescer, varejo entra em 2027 focado em preservar caixa e margem appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/economia/sem-folego-para-crescer-varejo-entra-em-2027-focado-em-cortar-custos-e-manter-margem/",
-  "temas": [
-   "fiscal_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-21T08:52:30+00:00"
  }
 ]

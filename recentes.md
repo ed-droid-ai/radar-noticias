@@ -1,6 +1,45 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-23 02:18 UTC. 70 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-23 09:57 UTC. 79 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-23 09:39 | moneytimes | 2 | ia_semis  
+  [Bolsas da Ásia fecham mistas após ceticismo de Trump sobre lei para restringir exportação de chip](https://www.moneytimes.com.br/bolsas-da-asia-fecham-mistas-apos-ceticismo-de-trump-sobre-lei-para-restringir-exportacao-de-chip-fets/)
+  As bolsas asiáticas fecharam com desempenhos distintos nesta quarta-feira (23), com algumas praças financeiras em tentativa de recuperação das perdas acentuadas da véspera. Após aprovação no Congresso dos EUA de projeto de lei destinado a impedir que grupos estrangeiros tenham acesso aos chips de co
+- 12-23 09:23 | infomoney | 4 | inflacao_br, macro_eua  
+  [Inflação PCE e PIB nos EUA, IPCA-15 e outros destaques desta quarta-feira](https://www.infomoney.com.br/mercados/inflacao-pce-pib-eua-ipca-15-agenda-23122026/)
+  InfoMoney reúne as principais informações que devem movimentar os mercados nesta quarta-feira (23) The post Inflação PCE e PIB nos EUA, IPCA-15 e outros destaques desta quarta-feira appeared first on InfoMoney .
+- 12-23 09:12 | moneytimes | 3 | eleicao  
+  [Corregedor do TSE aceita ação de Flávio contra chapa Lula-Alckmin por suposto abuso de poder político e econômico](https://www.moneytimes.com.br/corregedor-do-tse-aceita-acao-de-flavio-contra-chapa-lula-alckmin-por-suposto-abuso-de-poder-politico-e-economico-fets/)
+  O corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva, admitiu no Tribunal Superior Eleitoral (TSE) uma ação do senador Flávio Bolsonaro (PL-RJ) contra o presidente reeleito, Luiz Inácio Lula da Silva, e o vice-presidente, Geraldo Alckmin, por suposto abuso de poder político e 
+- 12-23 09:00 | moneytimes | 5 | inflacao_br, bolsa_br, bolsa_eua  
+  [Tempo real: Ibovespa reage ao IPCA-15 e dados nos EUA](https://www.moneytimes.com.br/tempo-real-ibovespa-23-12-26-lils/)
+  Resumo: O Ibovespa (IBOV) reage ao dados do IPCA-15 de dezembro, considerado a prévia da inflação oficial do Brasil. No exterior, os investidores acompanham a 3ª leitura do PIB do terceiro trimestre dos EUA. Amanhã (24), a Bolsa brasileira não opera e as negociações em Wall Street serão em horário r
+- 12-23 08:58 | moneytimes | 3 | eleicao  
+  [Carlos Bolsonaro defende fuga de Flávio aos EUA após operação da PF](https://www.moneytimes.com.br/carlos-bolsonaro-defende-fuga-de-flavio-aos-eua-apos-operacao-da-pf-fets/)
+  O senador eleito Carlos Bolsonaro (PL-SC) defendeu a ida do irmão Flávio Bolsonaro (PL-RJ) para os Estados Unidos (EUA) ao comentar a Operação Aposta Fugaz, da Polícia Federal (PF). Nesta terça-feira (22), a ação cumpriu mandados de busca e apreensão em endereços ligados ao candidato derrotado à Pre
+- 12-23 08:49 | infomoney | 8 | inflacao_br, fed, macro_eua, bolsa_eua  
+  [Dow Jones Futuro sobe à espera de indicador de inflação preferido do Fed](https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-a-espera-de-indicador-de-inflacao-preferido-do-fed/)
+  Investidores acompanham o PCE, indicador preferido do Fed, além de números do PIB, bens duráveis e pedidos de auxílio-desemprego The post Dow Jones Futuro sobe à espera de indicador de inflação preferido do Fed appeared first on InfoMoney .
+- 12-23 08:25 | moneytimes | 3 | cambio, commodities  
+  [Petróleo caí após Trump afirmar que não há planos imediatos em relação ao Irã](https://www.moneytimes.com.br/petroleo-cai-apos-trump-afirmar-que-nao-ha-planos-imediatos-em-relacao-ao-ira-fets/)
+  Os preços do petróleo caem cerca de 2% nesta quarta-feira (23), depois que o presidente dos Estados Unidos, Donald Trump, afirmou que não há planos imediatos de ação militar contra o Irã. Ao mesmo tempo, a valorização do dólar e uma alta inesperada nos estoques de petróleo bruto dos Estados Unidos t
+- 12-23 08:00 | infomoney | 2 | fiscal_br  
+  [Costa Rica: democracia mais antiga da A. Latina enfrenta teste de resistência](https://www.infomoney.com.br/business/global/costa-rica-democracia-mais-antiga-da-a-latina-enfrenta-teste-de-resistencia/)
+  Governo tem intensificado ataques ao Judiciário, cortando seu orçamento e buscando limitar os poderes dos ministros da Suprema Corte, enquanto imprensa independente é atacada The post Costa Rica: democracia mais antiga da A. Latina enfrenta teste de resistência appeared first on InfoMoney .
+- 12-23 08:00 | infomoney | 2 | fiscal_br  
+  [Anúncios em mídias digitais devem ficar mais caros em 2027](https://www.infomoney.com.br/business/anuncios-em-midias-digitais-devem-ficar-mais-caros-em-2027/)
+  Aprovação do Cide-Digital, reforma tributária e reajustes sinalizam para aumento de preços The post Anúncios em mídias digitais devem ficar mais caros em 2027 appeared first on InfoMoney .
+- 12-23 08:00 | infomoney | 2 | fiscal_br  
+  [Reforma tributária sai da fase de testes e desafia o caixa das empresas em 2027](https://www.infomoney.com.br/minhas-financas/reforma-tributaria-sai-da-fase-de-testes-e-desafia-o-caixa-das-empresas-em-2027/)
+  Após um ano de adaptações tecnológicas, início da cobrança da CBS exigirá revisão de preços, contratos e estratégias financeiras, com impactos distintos sobre os setores da economia The post Reforma tributária sai da fase de testes e desafia o caixa das empresas em 2027 appeared first on InfoMoney .
+- 12-23 08:00 | infomoney | 2 | ia_semis  
+  [Trump sem maioria no Congresso dos EUA: o que muda para investidores em 2027](https://www.infomoney.com.br/onde-investir/congresso-dos-eua-com-democratas-o-que-muda-nos-investimentos-em-2027/)
+  Bancos e gestoras veem disputa sobre a dívida já no início do ano, tarifas mantidas e mais pressão sobre data centers de IA The post Trump sem maioria no Congresso dos EUA: o que muda para investidores em 2027 appeared first on InfoMoney .
+- 12-23 07:58 | moneytimes | 5 | selic_copom, cripto_regulacao  
+  [BC diz que atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos](https://www.moneytimes.com.br/bc-diz-que-atuara-com-cvm-na-regulacao-e-supervisao-de-ativos-tokenizados-e-criptoativos-fets/)
+  Em nota divulgada nesta terça-feira (22), o Banco Central (BC) informou que a instituição e a Comissão de Valores Mobiliários (CVM) atuarão de forma coordenada em iniciativas relacionadas à regulação e à supervisão de ativos tokenizados e criptoativos. “A cooperação busca fortalecer a atuação das du
+- 12-23 07:34 | moneytimes | 3 | eleicao  
+  [Lula aceita embaixador dos EUA e Trump devolve visto diplomático à representante brasileira](https://www.moneytimes.com.br/lula-aceita-embaixador-dos-eua-e-trump-devolve-visto-diplomatico-a-representante-brasileira-fets/)
+  O governo brasileiro divulgou, nesta terça (22), que vai conceder o aval (agrément) para que o embaixador Daniel Perez, indicado pelos Estados Unidos (EUA), atue em Brasília. Com a decisão, os países entraram em acordo para que o visto diplomático da embaixadora Maria Luiza Viotti fosse restaurado p
 - 12-22 23:02 | cointelegraph | 4 | custodia_propria  
   [Crypto exchange Paribu halts withdrawals after hot wallet incident](https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.
@@ -199,15 +238,3 @@ Atualizado em 2026-12-23 02:18 UTC. 70 itens. Formato: data UTC | fonte | score 
 - 12-21 10:08 | cointelegraph | 9 | macro_eua, btc, eth, cripto_mercado  
   [Bitcoin slips below $46k after $900M in weekly ETF outflows](https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.
-- 12-21 08:41 | infomoney | 7 | inflacao_br, fed, macro_eua  
-  [Futuros de Nova York sobem à espera de inflação PCE na semana do Natal](https://www.infomoney.com.br/mercados/futuros-de-nova-york-sobem-a-espera-de-inflacao-pce-na-semana-do-natal/)
-  Investidores aguardam a divulgação do indicador de inflação preferido do Fed, prevista para quarta-feira, em uma semana de negociações mais curtas devido ao feriado The post Futuros de Nova York sobem à espera de inflação PCE na semana do Natal appeared first on InfoMoney .
-- 12-21 08:26 | marketwatch | 2 | ia_semis  
-  [OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control](https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories)
-  OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.
-- 12-21 08:05 | moneytimes | 3 | eleicao  
-  [Lula reprova submissão a líderes estrangeiros e propõe bloco regional](https://www.moneytimes.com.br/lula-reprova-submissao-a-lideres-estrangeiros-e-propoe-bloco-regional-fets/)
-  O presidente Luiz Inácio Lula da Silva criticou neste domingo (20) lideranças políticas que adotam uma postura submissa frente a governantes estrangeiros na expectativa de obter apoio político ou econômico externo. Durante uma transmissão ao vivo no Youtube, mediada pelo deputado federal André Janon
-- 12-21 08:00 | infomoney | 2 | fiscal_br  
-  [Sem fôlego para crescer, varejo entra em 2027 focado em preservar caixa e margem](https://www.infomoney.com.br/economia/sem-folego-para-crescer-varejo-entra-em-2027-focado-em-cortar-custos-e-manter-margem/)
-  Com recorde de 75,55 milhões de negativados, lojistas enfrentam consumo mais fraco, reforma tributária e custos do fim da escala 6x1 The post Sem fôlego para crescer, varejo entra em 2027 focado em preservar caixa e margem appeared first on InfoMoney .
