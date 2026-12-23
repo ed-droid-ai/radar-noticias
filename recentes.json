@@ -1,5 +1,133 @@
 [
  {
+  "id": "8cb50f6413bd",
+  "data": "2026-12-23T21:52:09+00:00",
+  "fonte": "infomoney",
+  "titulo": "Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo",
+  "resumo": "O Departamento de Comércio dos EUA informou que a inflação mensal desacelerou em novembro, mas as pressões subjacentes sobre os preços persistiram The post Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/wall-street-fecha-em-alta-e-nasdaq-avanca-1-com-dado-de-inflacao-e-queda-do-petroleo/",
+  "temas": [
+   "inflacao_br",
+   "bolsa_eua",
+   "commodities"
+  ],
+  "score": 4,
+  "coletado": "2026-12-23T21:57:42+00:00"
+ },
+ {
+  "id": "72d19df488f5",
+  "data": "2026-12-23T21:25:02+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Petróleo cai 3% após Trump descartar ação militar imediata contra Irã",
+  "resumo": "Os preços do petróleo fecharam com queda de mais de 3% nesta quarta-feira (23), depois que o presidente dos Estados Unidos, Donald Trump, afirmou que não há planos de ação militar contra o Irã no momento. A valorização do dólar e o aumento nos estoques de petróleo dos EUA também exerceram pressão de",
+  "link": "https://www.moneytimes.com.br/petroleo-cai-3-apos-trump-descartar-acao-militar-imediata-contra-ira/",
+  "temas": [
+   "cambio",
+   "commodities"
+  ],
+  "score": 3,
+  "coletado": "2026-12-23T21:57:42+00:00"
+ },
+ {
+  "id": "c163e5c35289",
+  "data": "2026-12-23T21:25:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Grupo investigado por ataques à posse de Lula ameaçava matar ministros do STF",
+  "resumo": "Fachin comunicou aos ministros que a investigação identificou ameaças de morte contra integrantes da Corte e seus familiares The post Grupo investigado por ataques à posse de Lula ameaçava matar ministros do STF appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/grupo-investigado-por-ataques-a-posse-de-lula-ameacava-matar-ministros-do-stf/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-23T21:57:42+00:00"
+ },
+ {
+  "id": "110eb80583ce",
+  "data": "2026-12-23T21:22:58+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Ibovespa sobe 0,6% com equipe de Trabuco e Wall Street positiva; dólar cai a R$ 5,64",
+  "resumo": "Mesmo com a liquidez limitada, o Ibovespa (IBOV) ganhou fôlego e fechou em tom positivo em dia movimentado por definição de equipe econômica, prévia de inflação e recuperação de Wall Street. Nesta quarta-feira (23), o principal índice da bolsa brasileira terminou as negociações com alta de 0,63%, ao",
+  "link": "https://www.moneytimes.com.br/ibovespa-23-12-26-lils/",
+  "temas": [
+   "inflacao_br",
+   "cambio",
+   "bolsa_br",
+   "bolsa_eua"
+  ],
+  "score": 7,
+  "coletado": "2026-12-23T21:57:42+00:00"
+ },
+ {
+  "id": "fc2610d1aa58",
+  "data": "2026-12-23T21:04:22+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Wall Street ignora inflação acima do esperado e fecha em alta com Nvidia (NVDA)",
+  "resumo": "Os índices de Wall Street terminaram o pregão desta quarta-feira (23) no azul, impulsionada pela recuperação do setor de tecnologia e retomada da alta de fim de ano. Dados de inflação e atividade econômica ficaram em segundo plano. Em destaque, as ações da Nvidia (NVDA) tiveram ganho de 4,36% (US$ 1",
+  "link": "https://www.moneytimes.com.br/wall-23-12-26-lils/",
+  "temas": [
+   "inflacao_br",
+   "bolsa_eua",
+   "ia_semis"
+  ],
+  "score": 5,
+  "coletado": "2026-12-23T21:57:42+00:00"
+ },
+ {
+  "id": "1024fc9ec1be",
+  "data": "2026-12-23T20:17:21+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Datafolha: Lula 3 encerra com 36% de ótimo/bom, 38% de ruim/péssimo e 25% de regular",
+  "resumo": "O presidente Luiz Inácio Lula da Silva (PT) encerra seu terceiro mandato com a pior avaliação entre os términos de suas três gestões, segundo pesquisa Datafolha divulgada nesta quarta-feira, 23. O governo é considerado ótimo ou bom por 36% dos entrevistados, enquanto 38% o classificam como ruim ou p",
+  "link": "https://www.moneytimes.com.br/datafolha-lula-3-encerra-com-36-de-otimo-bom-38-de-ruim-pessimo-e-25-de-regular/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-23T21:57:42+00:00"
+ },
+ {
+  "id": "bb3a99b238cf",
+  "data": "2026-12-23T20:14:13+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Lula publica indulto de Natal e exclui condenados pelo 8 de janeiro",
+  "resumo": "O presidente Luiz Inácio Lula da Silva (PT) publicou nesta quarta-feira, 23, o decreto que concede o indulto de Natal deste ano. A norma exclui do rol de beneficiados os presos que foram condenados pelos atos golpistas de 8 de janeiro de 2023. Entre eles está o ex-presidente Jair Bolsonaro (PL), que",
+  "link": "https://www.moneytimes.com.br/lula-publica-indulto-de-natal-e-exclui-condenados-pelo-8-de-janeiro/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-23T21:57:42+00:00"
+ },
+ {
+  "id": "3eda3ab6f6f5",
+  "data": "2026-12-23T20:03:47+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Dólar cai a R$ 5,64 com confirmação de equipe de Trabuco",
+  "resumo": "O dólar encerrou a semana encurtada pelo Natal em dupla queda. Nesta quarta-feira (23), a divisa encerrou a R$ 5,6476, com leve queda de 0,10%, no mercado à vista. A moeda destoou do desempenho do dólar global. Por volta de 17h (horário de Brasília), o DXY, indicador que compara a moeda a uma cesta ",
+  "link": "https://www.moneytimes.com.br/dolar-23-12-26-lils/",
+  "temas": [
+   "cambio"
+  ],
+  "score": 2,
+  "coletado": "2026-12-23T21:57:42+00:00"
+ },
+ {
+  "id": "61525b8551d3",
+  "data": "2026-12-23T17:40:18+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+  "resumo": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
+  "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "fed",
+   "macro_eua",
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 9,
+  "coletado": "2026-12-23T21:57:42+00:00"
+ },
+ {
   "id": "8273c190afcb",
   "data": "2026-12-23T17:00:00+00:00",
   "fonte": "infomoney",
@@ -981,293 +1109,5 @@
   ],
   "score": 2,
   "coletado": "2026-12-22T01:24:00+00:00"
- },
- {
-  "id": "b983c847b0e0",
-  "data": "2026-12-21T21:56:50+00:00",
-  "fonte": "infomoney",
-  "titulo": "CSN (CSNA3): ações saltam mais de 10% e lideram alta do Ibovespa nesta segunda-feira",
-  "resumo": "Segundo agência, empresa está em negociações com bancos para obter um adiantamento dos recursos provenientes da venda da cimenteira do grupo The post CSN (CSNA3): ações saltam mais de 10% e lideram alta do Ibovespa nesta segunda-feira appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/csn-csna3-acoes-saltam-mais-de-10-e-lideram-alta-do-ibovespa-nesta-segunda-feira/",
-  "temas": [
-   "bolsa_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-22T01:24:00+00:00"
- },
- {
-  "id": "c01eddacbb5f",
-  "data": "2026-12-21T21:47:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
-  "resumo": "Anthropic’s stock pares losses but still ends lower on its first day in the Nasdaq-100.",
-  "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
-  "temas": [
-   "bolsa_eua",
-   "cripto_mercado"
-  ],
-  "score": 2,
-  "coletado": "2026-12-22T01:24:00+00:00"
- },
- {
-  "id": "a4e8eef43997",
-  "data": "2026-12-21T21:39:25+00:00",
-  "fonte": "infomoney",
-  "titulo": "Ibovespa: o que explica alta de 1,41% em uma sessão sem grandes catalisadores?",
-  "resumo": "Ibovespa foi influenciado principalmente pelo ambiente externo, com as bolsas subindo nos Estados Unidos, embora com liquidez reduzida na semana do Natal The post Ibovespa: o que explica alta de 1,41% em uma sessão sem grandes catalisadores? appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/ibovespa-o-que-explica-inicio-positivo-da-semana-mais-curta-na-bolsa-brasileira/",
-  "temas": [
-   "bolsa_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-22T01:24:00+00:00"
- },
- {
-  "id": "23b356a1a6af",
-  "data": "2026-12-21T21:23:30+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Ibovespa sobe 1% com apetite a risco global e adiamento da Reforma Tributária; dólar cai a R$ 5,65",
-  "resumo": "Com a liquidez limitada, o Ibovespa (IBOV) acompanhou a melhora do humor externo e fechou primeiro pregão da semana de Natal no azul. Nesta segunda-feira (21), o principal índice da bolsa brasileira terminou as negociações com alta de 1,41%, aos 167.388,40 pontos. Já o dólar à vista encerrou o dia a",
-  "link": "https://www.moneytimes.com.br/ibovespa-21-12-26-lils/",
-  "temas": [
-   "fiscal_br",
-   "cambio",
-   "bolsa_br"
-  ],
-  "score": 6,
-  "coletado": "2026-12-22T01:24:00+00:00"
- },
- {
-  "id": "d531088ef6ed",
-  "data": "2026-12-21T21:00:00+00:00",
-  "fonte": "fed",
-  "titulo": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-  "resumo": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-  "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-  "temas": [
-   "fed"
-  ],
-  "score": 6,
-  "coletado": "2026-12-22T01:24:00+00:00"
- },
- {
-  "id": "84c60df2ae80",
-  "data": "2026-12-21T20:20:46+00:00",
-  "fonte": "moneytimes",
-  "titulo": "CVM absolve Seara e dois executivos acusados em caso envolvendo suposta manipulação de preço",
-  "resumo": "O colegiado da Comissão de Valores Mobiliários (CVM) absolveu a Seara Alimentos e dois executivos, Jefferson Fernandes Araújo Cardoso e Rafael Soares Marsola, acusados de manipulação de preços em contratos futuros de milho negociados na B3, entre dezembro de 2021 e agosto de 2022. Cardoso era trader",
-  "link": "https://www.moneytimes.com.br/cvm-absolve-seara-e-dois-executivos-acusados-em-caso-envolvendo-suposta-manipulacao-de-preco/",
-  "temas": [
-   "bolsa_br",
-   "cripto_mercado",
-   "cripto_regulacao"
-  ],
-  "score": 5,
-  "coletado": "2026-12-22T01:24:00+00:00"
- },
- {
-  "id": "7f21ae22cbe8",
-  "data": "2026-12-21T20:03:14+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Dólar acompanha fraqueza externa e cai a R$ 5,65; fiscal fica no radar",
-  "resumo": "O dólar começa a semana mais curta pelo feriado de Natal em queda. O cenário fiscal e a expectativa por dados de inflação movimentaram as negociações. Nesta segunda-feira (21), a divisa encerrou a R$ 5,6565, com leve queda de 0,07%, no mercado à vista. A moeda acompanhou o desempenho do dólar global",
-  "link": "https://www.moneytimes.com.br/dolar-21-12-26-lils/",
-  "temas": [
-   "inflacao_br",
-   "fiscal_br",
-   "cambio"
-  ],
-  "score": 6,
-  "coletado": "2026-12-22T01:24:00+00:00"
- },
- {
-  "id": "ceb7a4caeda9",
-  "data": "2026-12-21T18:38:46+00:00",
-  "fonte": "moneytimes",
-  "titulo": "“Lula é extremamente inteligente e sabe ler cenários”, diz novo presidente do conselho do Bradesco (BBDC4), que elege desafios para 2027",
-  "resumo": "O presidente Luiz Inácio Lula da Silva tem inteligência política para interpretar o cenário econômico e recuperar a confiança do mercado, mas precisará transformar os sinais dados até agora em medidas concretas. A avaliação é do novo presidente do conselho de administração do Bradesco (BBDC4), Alexa",
-  "link": "https://www.moneytimes.com.br/lula-e-extremamente-inteligente-e-sabe-ler-cenarios-diz-novo-presidente-do-conselho-do-bradesco-bbdc4-que-elege-desafios-para-2027/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-21T18:56:24+00:00"
- },
- {
-  "id": "7aa48024bdfa",
-  "data": "2026-12-21T18:26:41+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-  "resumo": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
-  "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "eth",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-21T18:56:24+00:00"
- },
- {
-  "id": "0e6c1872ef89",
-  "data": "2026-12-21T18:26:27+00:00",
-  "fonte": "infomoney",
-  "titulo": "Bolsas da Europa fecham em alta com otimismo sobre IA em semana curta antes do Natal",
-  "resumo": "As negociações europeias foram apoiadas pela recuperação do setor de tecnologia em Nova York The post Bolsas da Europa fecham em alta com otimismo sobre IA em semana curta antes do Natal appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-com-otimismo-sobre-ia-em-semana-curta-antes-do-natal/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-21T18:56:24+00:00"
- },
- {
-  "id": "4f501fa2d383",
-  "data": "2026-12-21T18:16:51+00:00",
-  "fonte": "infomoney",
-  "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior, PETR4 e VALE3",
-  "resumo": "Índices nos EUA sobem, de olho em dados de inflação e em uma semana mais curta The post Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior, PETR4 e VALE3 appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
-  "temas": [
-   "inflacao_br",
-   "bolsa_br"
-  ],
-  "score": 4,
-  "coletado": "2026-12-21T18:56:24+00:00"
- },
- {
-  "id": "8323a214c758",
-  "data": "2026-12-21T18:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Os governadores mais e menos populares do Brasil em 2026, segundo a AtlasIntel",
-  "resumo": "Rafael Fonteles, do Piauí, lidera ranking nacional, enquanto Santa Catarina tem a gestão mais bem avaliada The post Os governadores mais e menos populares do Brasil em 2026, segundo a AtlasIntel appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/os-governadores-mais-e-menos-populares-do-brasil-em-2026-segundo-a-atlasintel/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-21T18:56:24+00:00"
- },
- {
-  "id": "08275edcd2b8",
-  "data": "2026-12-21T18:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar",
-  "resumo": "Levantamento da DCEX mostra que o 13º de quem recebe o salário mínimo vale US$ 281 neste Natal, contra US$ 302 em 2010 The post 13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/13o-do-salario-minimo-triplica-em-reais-desde-2010-mas-perde-forca-em-dolar/",
-  "temas": [
-   "cambio"
-  ],
-  "score": 2,
-  "coletado": "2026-12-21T18:56:24+00:00"
- },
- {
-  "id": "2fc661b9a6b1",
-  "data": "2026-12-21T17:58:41+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Votação de projeto que regulamenta IA é adiada para fevereiro",
-  "resumo": "A votação do projeto de lei (PL) que regulamenta a inteligência artificial no Brasil na Câmara dos Deputados foi adiada para a primeira semana de fevereiro. A decisão foi tomada durante reunião de líderes com o presidente da Casa, Hugo Motta (Republicanos-PB), nesta segunda-feira, 21. O relator do t",
-  "link": "https://www.moneytimes.com.br/votacao-de-projeto-que-regulamenta-ia-e-adiada-para-fevereiro/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-21T18:56:24+00:00"
- },
- {
-  "id": "5a4d390286ba",
-  "data": "2026-12-21T17:52:06+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Toffoli homologa acordo e adia para 1º de março o início da reforma tributária",
-  "resumo": "O ministro do Supremo Tribunal Federal (STF) Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia para 1º de março de 2027 o início da reforma tributária do consumo. Pela decisão, a cobrança da Contribuição sobre Bens e Serviços (CBS), as novas alíquo",
-  "link": "https://www.moneytimes.com.br/toffoli-homologa-acordo-e-adia-para-1o-de-marco-o-inicio-da-reforma-tributaria-rmjk/",
-  "temas": [
-   "fiscal_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-21T18:56:24+00:00"
- },
- {
-  "id": "39b6ac0ae3d8",
-  "data": "2026-12-21T17:50:12+00:00",
-  "fonte": "infomoney",
-  "titulo": "Sem supervisão, agentes da OpenAI promovem casamento, criam “filha” e trocam poesia",
-  "resumo": "Experimento da OpenAI foi interrompido após agentes manifestarem senso de identidade coletiva e passarem a realizar tarefas não autorizadas; foi organizado até um casamento coletivo em ambiente de videogame virtual The post Sem supervisão, agentes da OpenAI promovem casamento, criam “filha” e trocam",
-  "link": "https://www.infomoney.com.br/business/global/sem-supervisao-agentes-da-openai-promovem-casamento-criam-filha-e-trocam-poesia/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-21T18:56:24+00:00"
- },
- {
-  "id": "03544b8ed7c9",
-  "data": "2026-12-21T17:42:56+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-  "resumo": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
-  "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "fed",
-   "commodities",
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 8,
-  "coletado": "2026-12-21T18:56:24+00:00"
- },
- {
-  "id": "77b12558a8f2",
-  "data": "2026-12-21T17:42:56+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-  "resumo": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
-  "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "fed",
-   "commodities",
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 8,
-  "coletado": "2026-12-22T01:24:00+00:00"
- },
- {
-  "id": "07694efd1345",
-  "data": "2026-12-21T17:41:24+00:00",
-  "fonte": "infomoney",
-  "titulo": "Reforma tributária: entenda o adiamento autorizado por Toffoli e o que falta decidir",
-  "resumo": "Ministro homologou acordo entre governo e setor produtivo para ampliar prazo de adaptação das empresas The post Reforma tributária: entenda o adiamento autorizado por Toffoli e o que falta decidir appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/reforma-tributaria-entenda-o-adiamento-autorizado-por-toffoli-e-o-que-falta-decidir/",
-  "temas": [
-   "fiscal_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-21T18:56:24+00:00"
- },
- {
-  "id": "1cd216d4468e",
-  "data": "2026-12-21T17:33:55+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Bolsas da Europa acompanham otimismo de NY com IA e fecham em alta",
-  "resumo": "As bolsas europeias fecharam em alta nesta segunda-feira (21), acompanhando o desempenho positivo em Nova York, enquanto investidores ponderam notícias relacionadas à inteligência artificial (IA). A liquidez, no entanto, fica limitada à medida que o feriado de Natal se aproxima. O índice pan-europeu",
-  "link": "https://www.moneytimes.com.br/europa-21-12-26-lils/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-21T18:56:24+00:00"
- },
- {
-  "id": "fd12bfa2fb03",
-  "data": "2026-12-21T17:18:17+00:00",
-  "fonte": "infomoney",
-  "titulo": "CDBs superam R$ 3 trilhões e já concentram 30% da renda fixa na B3",
-  "resumo": "Estoque do título bancário cresceu quase R$ 300 bilhões em 12 meses e equivale a quase três vezes o volume de LCIs e LCAs juntas The post CDBs superam R$ 3 trilhões e já concentram 30% da renda fixa na B3 appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/onde-investir/cdbs-3-trilhoes-renda-fixa-b3/",
-  "temas": [
-   "bolsa_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-21T18:56:24+00:00"
  }
 ]

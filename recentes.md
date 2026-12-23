@@ -1,6 +1,33 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-23 17:16 UTC. 93 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-23 21:57 UTC. 81 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-23 21:52 | infomoney | 4 | inflacao_br, bolsa_eua, commodities  
+  [Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo](https://www.infomoney.com.br/mercados/wall-street-fecha-em-alta-e-nasdaq-avanca-1-com-dado-de-inflacao-e-queda-do-petroleo/)
+  O Departamento de Comércio dos EUA informou que a inflação mensal desacelerou em novembro, mas as pressões subjacentes sobre os preços persistiram The post Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo appeared first on InfoMoney .
+- 12-23 21:25 | moneytimes | 3 | cambio, commodities  
+  [Petróleo cai 3% após Trump descartar ação militar imediata contra Irã](https://www.moneytimes.com.br/petroleo-cai-3-apos-trump-descartar-acao-militar-imediata-contra-ira/)
+  Os preços do petróleo fecharam com queda de mais de 3% nesta quarta-feira (23), depois que o presidente dos Estados Unidos, Donald Trump, afirmou que não há planos de ação militar contra o Irã no momento. A valorização do dólar e o aumento nos estoques de petróleo dos EUA também exerceram pressão de
+- 12-23 21:25 | infomoney | 3 | eleicao  
+  [Grupo investigado por ataques à posse de Lula ameaçava matar ministros do STF](https://www.infomoney.com.br/politica/grupo-investigado-por-ataques-a-posse-de-lula-ameacava-matar-ministros-do-stf/)
+  Fachin comunicou aos ministros que a investigação identificou ameaças de morte contra integrantes da Corte e seus familiares The post Grupo investigado por ataques à posse de Lula ameaçava matar ministros do STF appeared first on InfoMoney .
+- 12-23 21:22 | moneytimes | 7 | inflacao_br, cambio, bolsa_br, bolsa_eua  
+  [Ibovespa sobe 0,6% com equipe de Trabuco e Wall Street positiva; dólar cai a R$ 5,64](https://www.moneytimes.com.br/ibovespa-23-12-26-lils/)
+  Mesmo com a liquidez limitada, o Ibovespa (IBOV) ganhou fôlego e fechou em tom positivo em dia movimentado por definição de equipe econômica, prévia de inflação e recuperação de Wall Street. Nesta quarta-feira (23), o principal índice da bolsa brasileira terminou as negociações com alta de 0,63%, ao
+- 12-23 21:04 | moneytimes | 5 | inflacao_br, bolsa_eua, ia_semis  
+  [Wall Street ignora inflação acima do esperado e fecha em alta com Nvidia (NVDA)](https://www.moneytimes.com.br/wall-23-12-26-lils/)
+  Os índices de Wall Street terminaram o pregão desta quarta-feira (23) no azul, impulsionada pela recuperação do setor de tecnologia e retomada da alta de fim de ano. Dados de inflação e atividade econômica ficaram em segundo plano. Em destaque, as ações da Nvidia (NVDA) tiveram ganho de 4,36% (US$ 1
+- 12-23 20:17 | moneytimes | 3 | eleicao  
+  [Datafolha: Lula 3 encerra com 36% de ótimo/bom, 38% de ruim/péssimo e 25% de regular](https://www.moneytimes.com.br/datafolha-lula-3-encerra-com-36-de-otimo-bom-38-de-ruim-pessimo-e-25-de-regular/)
+  O presidente Luiz Inácio Lula da Silva (PT) encerra seu terceiro mandato com a pior avaliação entre os términos de suas três gestões, segundo pesquisa Datafolha divulgada nesta quarta-feira, 23. O governo é considerado ótimo ou bom por 36% dos entrevistados, enquanto 38% o classificam como ruim ou p
+- 12-23 20:14 | moneytimes | 3 | eleicao  
+  [Lula publica indulto de Natal e exclui condenados pelo 8 de janeiro](https://www.moneytimes.com.br/lula-publica-indulto-de-natal-e-exclui-condenados-pelo-8-de-janeiro/)
+  O presidente Luiz Inácio Lula da Silva (PT) publicou nesta quarta-feira, 23, o decreto que concede o indulto de Natal deste ano. A norma exclui do rol de beneficiados os presos que foram condenados pelos atos golpistas de 8 de janeiro de 2023. Entre eles está o ex-presidente Jair Bolsonaro (PL), que
+- 12-23 20:03 | moneytimes | 2 | cambio  
+  [Dólar cai a R$ 5,64 com confirmação de equipe de Trabuco](https://www.moneytimes.com.br/dolar-23-12-26-lils/)
+  O dólar encerrou a semana encurtada pelo Natal em dupla queda. Nesta quarta-feira (23), a divisa encerrou a R$ 5,6476, com leve queda de 0,10%, no mercado à vista. A moeda destoou do desempenho do dólar global. Por volta de 17h (horário de Brasília), o DXY, indicador que compara a moeda a uma cesta 
+- 12-23 17:40 | cointelegraph | 9 | fed, macro_eua, btc, cripto_mercado  
+  [Bitcoin trades near $47K as US inflation fuels rate hike expectations](https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.
 - 12-23 17:00 | infomoney | 4 | bolsa_br, macro_eua  
   [Ibovespa Hoje Ao Vivo: Bolsa ganha força com atenção à equipe econômica](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/)
   Bolsas dos EUA têm leve alta com investidores repercutindo PCE The post Ibovespa Hoje Ao Vivo: Bolsa ganha força com atenção à equipe econômica appeared first on InfoMoney .
@@ -217,66 +244,3 @@ Atualizado em 2026-12-23 17:16 UTC. 93 itens. Formato: data UTC | fonte | score 
 - 12-21 22:00 | infomoney | 2 | ia_semis  
   [Robô promete reduzir a solidão dos idosos e oferecer conforto (por R$ 50 mil)](https://www.infomoney.com.br/consumo/robo-fofo-promete-reduzir-solidao-idosos/)
   O modelo conta com IA para identificar as emoções do usuário The post Robô promete reduzir a solidão dos idosos e oferecer conforto (por R$ 50 mil) appeared first on InfoMoney .
-- 12-21 21:56 | infomoney | 2 | bolsa_br  
-  [CSN (CSNA3): ações saltam mais de 10% e lideram alta do Ibovespa nesta segunda-feira](https://www.infomoney.com.br/mercados/csn-csna3-acoes-saltam-mais-de-10-e-lideram-alta-do-ibovespa-nesta-segunda-feira/)
-  Segundo agência, empresa está em negociações com bancos para obter um adiantamento dos recursos provenientes da venda da cimenteira do grupo The post CSN (CSNA3): ações saltam mais de 10% e lideram alta do Ibovespa nesta segunda-feira appeared first on InfoMoney .
-- 12-21 21:47 | marketwatch | 2 | bolsa_eua, cripto_mercado  
-  [Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone](https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories)
-  Anthropic’s stock pares losses but still ends lower on its first day in the Nasdaq-100.
-- 12-21 21:39 | infomoney | 2 | bolsa_br  
-  [Ibovespa: o que explica alta de 1,41% em uma sessão sem grandes catalisadores?](https://www.infomoney.com.br/mercados/ibovespa-o-que-explica-inicio-positivo-da-semana-mais-curta-na-bolsa-brasileira/)
-  Ibovespa foi influenciado principalmente pelo ambiente externo, com as bolsas subindo nos Estados Unidos, embora com liquidez reduzida na semana do Natal The post Ibovespa: o que explica alta de 1,41% em uma sessão sem grandes catalisadores? appeared first on InfoMoney .
-- 12-21 21:23 | moneytimes | 6 | fiscal_br, cambio, bolsa_br  
-  [Ibovespa sobe 1% com apetite a risco global e adiamento da Reforma Tributária; dólar cai a R$ 5,65](https://www.moneytimes.com.br/ibovespa-21-12-26-lils/)
-  Com a liquidez limitada, o Ibovespa (IBOV) acompanhou a melhora do humor externo e fechou primeiro pregão da semana de Natal no azul. Nesta segunda-feira (21), o principal índice da bolsa brasileira terminou as negociações com alta de 1,41%, aos 167.388,40 pontos. Já o dólar à vista encerrou o dia a
-- 12-21 21:00 | fed | 6 | fed  
-  [Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm)
-  Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect
-- 12-21 20:20 | moneytimes | 5 | bolsa_br, cripto_mercado, cripto_regulacao  
-  [CVM absolve Seara e dois executivos acusados em caso envolvendo suposta manipulação de preço](https://www.moneytimes.com.br/cvm-absolve-seara-e-dois-executivos-acusados-em-caso-envolvendo-suposta-manipulacao-de-preco/)
-  O colegiado da Comissão de Valores Mobiliários (CVM) absolveu a Seara Alimentos e dois executivos, Jefferson Fernandes Araújo Cardoso e Rafael Soares Marsola, acusados de manipulação de preços em contratos futuros de milho negociados na B3, entre dezembro de 2021 e agosto de 2022. Cardoso era trader
-- 12-21 20:03 | moneytimes | 6 | inflacao_br, fiscal_br, cambio  
-  [Dólar acompanha fraqueza externa e cai a R$ 5,65; fiscal fica no radar](https://www.moneytimes.com.br/dolar-21-12-26-lils/)
-  O dólar começa a semana mais curta pelo feriado de Natal em queda. O cenário fiscal e a expectativa por dados de inflação movimentaram as negociações. Nesta segunda-feira (21), a divisa encerrou a R$ 5,6565, com leve queda de 0,07%, no mercado à vista. A moeda acompanhou o desempenho do dólar global
-- 12-21 18:38 | moneytimes | 3 | eleicao  
-  [“Lula é extremamente inteligente e sabe ler cenários”, diz novo presidente do conselho do Bradesco (BBDC4), que elege desafios para 2027](https://www.moneytimes.com.br/lula-e-extremamente-inteligente-e-sabe-ler-cenarios-diz-novo-presidente-do-conselho-do-bradesco-bbdc4-que-elege-desafios-para-2027/)
-  O presidente Luiz Inácio Lula da Silva tem inteligência política para interpretar o cenário econômico e recuperar a confiança do mercado, mas precisará transformar os sinais dados até agora em medidas concretas. A avaliação é do novo presidente do conselho de administração do Bradesco (BBDC4), Alexa
-- 12-21 18:26 | cointelegraph | 4 | eth, cripto_mercado  
-  [Bitmine reaches 5% of Ether supply despite $11B in paper losses](https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.
-- 12-21 18:26 | infomoney | 2 | ia_semis  
-  [Bolsas da Europa fecham em alta com otimismo sobre IA em semana curta antes do Natal](https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-com-otimismo-sobre-ia-em-semana-curta-antes-do-natal/)
-  As negociações europeias foram apoiadas pela recuperação do setor de tecnologia em Nova York The post Bolsas da Europa fecham em alta com otimismo sobre IA em semana curta antes do Natal appeared first on InfoMoney .
-- 12-21 18:16 | infomoney | 4 | inflacao_br, bolsa_br  
-  [Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior, PETR4 e VALE3](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/)
-  Índices nos EUA sobem, de olho em dados de inflação e em uma semana mais curta The post Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior, PETR4 e VALE3 appeared first on InfoMoney .
-- 12-21 18:00 | infomoney | 3 | eleicao  
-  [Os governadores mais e menos populares do Brasil em 2026, segundo a AtlasIntel](https://www.infomoney.com.br/politica/os-governadores-mais-e-menos-populares-do-brasil-em-2026-segundo-a-atlasintel/)
-  Rafael Fonteles, do Piauí, lidera ranking nacional, enquanto Santa Catarina tem a gestão mais bem avaliada The post Os governadores mais e menos populares do Brasil em 2026, segundo a AtlasIntel appeared first on InfoMoney .
-- 12-21 18:00 | infomoney | 2 | cambio  
-  [13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar](https://www.infomoney.com.br/mercados/13o-do-salario-minimo-triplica-em-reais-desde-2010-mas-perde-forca-em-dolar/)
-  Levantamento da DCEX mostra que o 13º de quem recebe o salário mínimo vale US$ 281 neste Natal, contra US$ 302 em 2010 The post 13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar appeared first on InfoMoney .
-- 12-21 17:58 | moneytimes | 2 | ia_semis  
-  [Votação de projeto que regulamenta IA é adiada para fevereiro](https://www.moneytimes.com.br/votacao-de-projeto-que-regulamenta-ia-e-adiada-para-fevereiro/)
-  A votação do projeto de lei (PL) que regulamenta a inteligência artificial no Brasil na Câmara dos Deputados foi adiada para a primeira semana de fevereiro. A decisão foi tomada durante reunião de líderes com o presidente da Casa, Hugo Motta (Republicanos-PB), nesta segunda-feira, 21. O relator do t
-- 12-21 17:52 | moneytimes | 2 | fiscal_br  
-  [Toffoli homologa acordo e adia para 1º de março o início da reforma tributária](https://www.moneytimes.com.br/toffoli-homologa-acordo-e-adia-para-1o-de-marco-o-inicio-da-reforma-tributaria-rmjk/)
-  O ministro do Supremo Tribunal Federal (STF) Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia para 1º de março de 2027 o início da reforma tributária do consumo. Pela decisão, a cobrança da Contribuição sobre Bens e Serviços (CBS), as novas alíquo
-- 12-21 17:50 | infomoney | 2 | ia_semis  
-  [Sem supervisão, agentes da OpenAI promovem casamento, criam “filha” e trocam poesia](https://www.infomoney.com.br/business/global/sem-supervisao-agentes-da-openai-promovem-casamento-criam-filha-e-trocam-poesia/)
-  Experimento da OpenAI foi interrompido após agentes manifestarem senso de identidade coletiva e passarem a realizar tarefas não autorizadas; foi organizado até um casamento coletivo em ambiente de videogame virtual The post Sem supervisão, agentes da OpenAI promovem casamento, criam “filha” e trocam
-- 12-21 17:42 | cointelegraph | 8 | fed, commodities, btc, cripto_mercado  
-  [Bitcoin falls toward $45K as Iran vows to break US naval blockade](https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.
-- 12-21 17:42 | cointelegraph | 8 | fed, commodities, btc, cripto_mercado  
-  [Bitcoin falls toward $45K as Iran vows to break US naval blockade](https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.
-- 12-21 17:41 | infomoney | 2 | fiscal_br  
-  [Reforma tributária: entenda o adiamento autorizado por Toffoli e o que falta decidir](https://www.infomoney.com.br/politica/reforma-tributaria-entenda-o-adiamento-autorizado-por-toffoli-e-o-que-falta-decidir/)
-  Ministro homologou acordo entre governo e setor produtivo para ampliar prazo de adaptação das empresas The post Reforma tributária: entenda o adiamento autorizado por Toffoli e o que falta decidir appeared first on InfoMoney .
-- 12-21 17:33 | moneytimes | 2 | ia_semis  
-  [Bolsas da Europa acompanham otimismo de NY com IA e fecham em alta](https://www.moneytimes.com.br/europa-21-12-26-lils/)
-  As bolsas europeias fecharam em alta nesta segunda-feira (21), acompanhando o desempenho positivo em Nova York, enquanto investidores ponderam notícias relacionadas à inteligência artificial (IA). A liquidez, no entanto, fica limitada à medida que o feriado de Natal se aproxima. O índice pan-europeu
-- 12-21 17:18 | infomoney | 2 | bolsa_br  
-  [CDBs superam R$ 3 trilhões e já concentram 30% da renda fixa na B3](https://www.infomoney.com.br/onde-investir/cdbs-3-trilhoes-renda-fixa-b3/)
-  Estoque do título bancário cresceu quase R$ 300 bilhões em 12 meses e equivale a quase três vezes o volume de LCIs e LCAs juntas The post CDBs superam R$ 3 trilhões e já concentram 30% da renda fixa na B3 appeared first on InfoMoney .
