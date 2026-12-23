@@ -1,6 +1,27 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-22 21:56 UTC. 66 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-23 02:18 UTC. 70 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-22 23:02 | cointelegraph | 4 | custodia_propria  
+  [Crypto exchange Paribu halts withdrawals after hot wallet incident](https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.
+- 12-22 22:51 | infomoney | 3 | eleicao  
+  [Além de Dallagnol: Veja políticos que, mesmo diplomados, podem perder os mandatos](https://www.infomoney.com.br/politica/alem-de-dallagnol-veja-politicos-que-mesmo-diplomados-podem-perder-os-mandatos/)
+  A diplomação dos eleitos nas eleições de outubro oficializa o resultado do pleito e os habilita a tomar posse The post Além de Dallagnol: Veja políticos que, mesmo diplomados, podem perder os mandatos appeared first on InfoMoney .
+- 12-22 22:45 | marketwatch | 3 | ia_semis, cripto_mercado  
+  [Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.](https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories)
+  China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.
+- 12-22 22:35 | moneytimes | 3 | selic_copom  
+  [Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos](https://www.moneytimes.com.br/banco-central-comunica-ocorrencia-de-incidente-de-seguranca-na-neon-pagamentos/)
+  O Banco Central comunicou nesta terça-feira, 22, a ocorrência de um incidente de segurança envolvendo dados pessoais vinculados a chaves Pix sob a guarda e a responsabilidade da Neon Pagamentos S.A. – Instituição de Pagamento, “em razão de falhas pontuais em sistemas dessa instituição”. Em nota, o ó
+- 12-22 22:30 | infomoney | 3 | selic_copom  
+  [Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos](https://www.infomoney.com.br/brasil/banco-central-comunica-ocorrencia-de-incidente-de-seguranca-na-neon-pagamentos/)
+  Em nota, o órgão explica que não foram expostos dados sensíveis, como senhas, informações sobre movimentações ou saldos financeiros The post Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos appeared first on InfoMoney .
+- 12-22 22:20 | infomoney | 3 | eleicao  
+  [TSE aceita ação de Flávio contra Lula e Alckmin por suposto abuso de poder](https://www.infomoney.com.br/politica/tse-aceita-acao-de-flavio-contra-lula-e-alckmin-por-suposto-abuso-de-poder/)
+  Corregedor da Justiça Eleitoral determina apuração de benefícios concedidos pelo governo em ano eleitoral The post TSE aceita ação de Flávio contra Lula e Alckmin por suposto abuso de poder appeared first on InfoMoney .
+- 12-22 21:58 | infomoney | 3 | eleicao  
+  [Aliados de Flávio Bolsonaro criticam operação da PF e questionam atuação do STF](https://www.infomoney.com.br/politica/aliados-de-flavio-bolsonaro-criticam-operacao-da-pf-e-questionam-atuacao-do-stf/)
+  Rogério Marinho cobra imparcialidade nas investigações, enquanto Carlos e Eduardo Bolsonaro atribuem as buscas a uma perseguição política à família The post Aliados de Flávio Bolsonaro criticam operação da PF e questionam atuação do STF appeared first on InfoMoney .
 - 12-22 21:30 | infomoney | 2 | cripto_regulacao  
   [BC atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos](https://www.infomoney.com.br/mercados/bc-atuara-com-cvm-na-regulacao-e-supervisao-de-ativos-tokenizados-e-criptoativos/)
   "A cooperação busca fortalecer a atuação das duas instituições, respeitadas suas respectivas competências legais e regulatórias", disse o BC The post BC atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos appeared first on InfoMoney .
@@ -190,12 +211,3 @@ Atualizado em 2026-12-22 21:56 UTC. 66 itens. Formato: data UTC | fonte | score 
 - 12-21 08:00 | infomoney | 2 | fiscal_br  
   [Sem fôlego para crescer, varejo entra em 2027 focado em preservar caixa e margem](https://www.infomoney.com.br/economia/sem-folego-para-crescer-varejo-entra-em-2027-focado-em-cortar-custos-e-manter-margem/)
   Com recorde de 75,55 milhões de negativados, lojistas enfrentam consumo mais fraco, reforma tributária e custos do fim da escala 6x1 The post Sem fôlego para crescer, varejo entra em 2027 focado em preservar caixa e margem appeared first on InfoMoney .
-- 12-20 22:40 | infomoney | 3 | eleicao  
-  [Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria](https://www.infomoney.com.br/politica/mauro-vieira-se-despede-do-itamaraty-apos-lula-anunciar-troca-na-chancelaria/)
-  Na nota, Mauro Vieira diz que participou do "exitoso esforço de tirar o Brasil do isolamento internacional" The post Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria appeared first on InfoMoney .
-- 12-20 22:23 | infomoney | 3 | eleicao  
-  [Lula deve manter Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal](https://www.infomoney.com.br/politica/lula-deve-manter-bolsonaro-e-condenados-pelo-8-de-janeiro-fora-do-indulto-de-natal/)
-  Minuta aprovada por conselho ligado ao Ministério da Justiça reproduz regras do ano passado, com alteração pontual em dispositivo sobre gestantes, mas decreto ainda pode sofrer mudanças pelo Planalto The post Lula deve manter Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal appeared
-- 12-20 22:11 | infomoney | 2 | ia_semis  
-  [Financial Times elege irmãos fundadores da Anthropic como personalidades do ano](https://www.infomoney.com.br/business/financial-times-elege-irmaos-fundadores-da-anthropic-como-personalidades-do-ano/)
-  Irmãos Dario e Daniela Amodei foram reconhecidos pela influência no desenvolvimento da inteligência artificial e no debate sobre a segurança da tecnologia The post Financial Times elege irmãos fundadores da Anthropic como personalidades do ano appeared first on InfoMoney .

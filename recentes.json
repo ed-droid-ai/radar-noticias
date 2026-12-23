@@ -1,5 +1,97 @@
 [
  {
+  "id": "4e0f27e2f976",
+  "data": "2026-12-22T23:02:28+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+  "resumo": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.",
+  "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "custodia_propria"
+  ],
+  "score": 4,
+  "coletado": "2026-12-23T02:18:58+00:00"
+ },
+ {
+  "id": "42fc7622d826",
+  "data": "2026-12-22T22:51:01+00:00",
+  "fonte": "infomoney",
+  "titulo": "Além de Dallagnol: Veja políticos que, mesmo diplomados, podem perder os mandatos",
+  "resumo": "A diplomação dos eleitos nas eleições de outubro oficializa o resultado do pleito e os habilita a tomar posse The post Além de Dallagnol: Veja políticos que, mesmo diplomados, podem perder os mandatos appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/alem-de-dallagnol-veja-politicos-que-mesmo-diplomados-podem-perder-os-mandatos/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-23T02:18:58+00:00"
+ },
+ {
+  "id": "50e8de9d492e",
+  "data": "2026-12-22T22:45:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+  "resumo": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+  "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+  "temas": [
+   "ia_semis",
+   "cripto_mercado"
+  ],
+  "score": 3,
+  "coletado": "2026-12-23T02:18:58+00:00"
+ },
+ {
+  "id": "c3cdefe2435a",
+  "data": "2026-12-22T22:35:30+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos",
+  "resumo": "O Banco Central comunicou nesta terça-feira, 22, a ocorrência de um incidente de segurança envolvendo dados pessoais vinculados a chaves Pix sob a guarda e a responsabilidade da Neon Pagamentos S.A. – Instituição de Pagamento, “em razão de falhas pontuais em sistemas dessa instituição”. Em nota, o ó",
+  "link": "https://www.moneytimes.com.br/banco-central-comunica-ocorrencia-de-incidente-de-seguranca-na-neon-pagamentos/",
+  "temas": [
+   "selic_copom"
+  ],
+  "score": 3,
+  "coletado": "2026-12-23T02:18:58+00:00"
+ },
+ {
+  "id": "3d5e2d2053a8",
+  "data": "2026-12-22T22:30:57+00:00",
+  "fonte": "infomoney",
+  "titulo": "Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos",
+  "resumo": "Em nota, o órgão explica que não foram expostos dados sensíveis, como senhas, informações sobre movimentações ou saldos financeiros The post Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/brasil/banco-central-comunica-ocorrencia-de-incidente-de-seguranca-na-neon-pagamentos/",
+  "temas": [
+   "selic_copom"
+  ],
+  "score": 3,
+  "coletado": "2026-12-23T02:18:58+00:00"
+ },
+ {
+  "id": "a4dee9662f1a",
+  "data": "2026-12-22T22:20:09+00:00",
+  "fonte": "infomoney",
+  "titulo": "TSE aceita ação de Flávio contra Lula e Alckmin por suposto abuso de poder",
+  "resumo": "Corregedor da Justiça Eleitoral determina apuração de benefícios concedidos pelo governo em ano eleitoral The post TSE aceita ação de Flávio contra Lula e Alckmin por suposto abuso de poder appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/tse-aceita-acao-de-flavio-contra-lula-e-alckmin-por-suposto-abuso-de-poder/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-23T02:18:58+00:00"
+ },
+ {
+  "id": "f161be90aaa0",
+  "data": "2026-12-22T21:58:43+00:00",
+  "fonte": "infomoney",
+  "titulo": "Aliados de Flávio Bolsonaro criticam operação da PF e questionam atuação do STF",
+  "resumo": "Rogério Marinho cobra imparcialidade nas investigações, enquanto Carlos e Eduardo Bolsonaro atribuem as buscas a uma perseguição política à família The post Aliados de Flávio Bolsonaro criticam operação da PF e questionam atuação do STF appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/aliados-de-flavio-bolsonaro-criticam-operacao-da-pf-e-questionam-atuacao-do-stf/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-23T02:18:58+00:00"
+ },
+ {
   "id": "7e09a81148e8",
   "data": "2026-12-22T21:30:56+00:00",
   "fonte": "infomoney",
@@ -863,44 +955,5 @@
   ],
   "score": 2,
   "coletado": "2026-12-21T08:52:30+00:00"
- },
- {
-  "id": "b9abb27a7268",
-  "data": "2026-12-20T22:40:19+00:00",
-  "fonte": "infomoney",
-  "titulo": "Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria",
-  "resumo": "Na nota, Mauro Vieira diz que participou do \"exitoso esforço de tirar o Brasil do isolamento internacional\" The post Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/mauro-vieira-se-despede-do-itamaraty-apos-lula-anunciar-troca-na-chancelaria/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-21T02:02:48+00:00"
- },
- {
-  "id": "d70f786f1012",
-  "data": "2026-12-20T22:23:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Lula deve manter Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal",
-  "resumo": "Minuta aprovada por conselho ligado ao Ministério da Justiça reproduz regras do ano passado, com alteração pontual em dispositivo sobre gestantes, mas decreto ainda pode sofrer mudanças pelo Planalto The post Lula deve manter Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal appeared",
-  "link": "https://www.infomoney.com.br/politica/lula-deve-manter-bolsonaro-e-condenados-pelo-8-de-janeiro-fora-do-indulto-de-natal/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-21T02:02:48+00:00"
- },
- {
-  "id": "aafaf17046e0",
-  "data": "2026-12-20T22:11:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Financial Times elege irmãos fundadores da Anthropic como personalidades do ano",
-  "resumo": "Irmãos Dario e Daniela Amodei foram reconhecidos pela influência no desenvolvimento da inteligência artificial e no debate sobre a segurança da tecnologia The post Financial Times elege irmãos fundadores da Anthropic como personalidades do ano appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/business/financial-times-elege-irmaos-fundadores-da-anthropic-como-personalidades-do-ano/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-20T22:23:01+00:00"
  }
 ]
