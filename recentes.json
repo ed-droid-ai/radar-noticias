@@ -1,5 +1,19 @@
 [
  {
+  "id": "402a1558379c",
+  "data": "2026-12-24T20:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027",
+  "resumo": "A liquidez foi reduzida por causa do feriado de Natal. Amanhã, o mercado de títulos ficará fechado The post Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027 appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/treasuries-yields-ficam-mistos-com-expectativas-de-aperto-monetario-pelo-fed-em-2027/",
+  "temas": [
+   "fed",
+   "treasuries"
+  ],
+  "score": 5,
+  "coletado": "2026-12-24T22:53:29+00:00"
+ },
+ {
   "id": "09fc662e8453",
   "data": "2026-12-24T16:55:00+00:00",
   "fonte": "marketwatch",
@@ -748,167 +762,5 @@
   ],
   "score": 4,
   "coletado": "2026-12-23T02:18:58+00:00"
- },
- {
-  "id": "42fc7622d826",
-  "data": "2026-12-22T22:51:01+00:00",
-  "fonte": "infomoney",
-  "titulo": "Além de Dallagnol: Veja políticos que, mesmo diplomados, podem perder os mandatos",
-  "resumo": "A diplomação dos eleitos nas eleições de outubro oficializa o resultado do pleito e os habilita a tomar posse The post Além de Dallagnol: Veja políticos que, mesmo diplomados, podem perder os mandatos appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/alem-de-dallagnol-veja-politicos-que-mesmo-diplomados-podem-perder-os-mandatos/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-23T02:18:58+00:00"
- },
- {
-  "id": "50e8de9d492e",
-  "data": "2026-12-22T22:45:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-  "resumo": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
-  "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-  "temas": [
-   "ia_semis",
-   "cripto_mercado"
-  ],
-  "score": 3,
-  "coletado": "2026-12-23T02:18:58+00:00"
- },
- {
-  "id": "c3cdefe2435a",
-  "data": "2026-12-22T22:35:30+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos",
-  "resumo": "O Banco Central comunicou nesta terça-feira, 22, a ocorrência de um incidente de segurança envolvendo dados pessoais vinculados a chaves Pix sob a guarda e a responsabilidade da Neon Pagamentos S.A. – Instituição de Pagamento, “em razão de falhas pontuais em sistemas dessa instituição”. Em nota, o ó",
-  "link": "https://www.moneytimes.com.br/banco-central-comunica-ocorrencia-de-incidente-de-seguranca-na-neon-pagamentos/",
-  "temas": [
-   "selic_copom"
-  ],
-  "score": 3,
-  "coletado": "2026-12-23T02:18:58+00:00"
- },
- {
-  "id": "3d5e2d2053a8",
-  "data": "2026-12-22T22:30:57+00:00",
-  "fonte": "infomoney",
-  "titulo": "Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos",
-  "resumo": "Em nota, o órgão explica que não foram expostos dados sensíveis, como senhas, informações sobre movimentações ou saldos financeiros The post Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/brasil/banco-central-comunica-ocorrencia-de-incidente-de-seguranca-na-neon-pagamentos/",
-  "temas": [
-   "selic_copom"
-  ],
-  "score": 3,
-  "coletado": "2026-12-23T02:18:58+00:00"
- },
- {
-  "id": "a4dee9662f1a",
-  "data": "2026-12-22T22:20:09+00:00",
-  "fonte": "infomoney",
-  "titulo": "TSE aceita ação de Flávio contra Lula e Alckmin por suposto abuso de poder",
-  "resumo": "Corregedor da Justiça Eleitoral determina apuração de benefícios concedidos pelo governo em ano eleitoral The post TSE aceita ação de Flávio contra Lula e Alckmin por suposto abuso de poder appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/tse-aceita-acao-de-flavio-contra-lula-e-alckmin-por-suposto-abuso-de-poder/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-23T02:18:58+00:00"
- },
- {
-  "id": "f161be90aaa0",
-  "data": "2026-12-22T21:58:43+00:00",
-  "fonte": "infomoney",
-  "titulo": "Aliados de Flávio Bolsonaro criticam operação da PF e questionam atuação do STF",
-  "resumo": "Rogério Marinho cobra imparcialidade nas investigações, enquanto Carlos e Eduardo Bolsonaro atribuem as buscas a uma perseguição política à família The post Aliados de Flávio Bolsonaro criticam operação da PF e questionam atuação do STF appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/aliados-de-flavio-bolsonaro-criticam-operacao-da-pf-e-questionam-atuacao-do-stf/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-23T02:18:58+00:00"
- },
- {
-  "id": "7e09a81148e8",
-  "data": "2026-12-22T21:30:56+00:00",
-  "fonte": "infomoney",
-  "titulo": "BC atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos",
-  "resumo": "\"A cooperação busca fortalecer a atuação das duas instituições, respeitadas suas respectivas competências legais e regulatórias\", disse o BC The post BC atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/bc-atuara-com-cvm-na-regulacao-e-supervisao-de-ativos-tokenizados-e-criptoativos/",
-  "temas": [
-   "cripto_regulacao"
-  ],
-  "score": 2,
-  "coletado": "2026-12-22T21:56:58+00:00"
- },
- {
-  "id": "ca37b1815d64",
-  "data": "2026-12-22T21:27:57+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Ibovespa cede à pressão de NY e fecha em queda na véspera de IPCA-15; dólar cai a R$ 5,65",
-  "resumo": "Com a liquidez limitada, o Ibovespa (IBOV) acompanhou o mau humor externo e fechou em queda, devolvendo os ganhos da sessão anterior. Nesta terça-feira (22), o principal índice da bolsa brasileira terminou as negociações com queda de 0,86%, aos 165.944,87 pontos. Já o dólar à vista encerrou o dia a ",
-  "link": "https://www.moneytimes.com.br/ibovespa-22-12-26-lils/",
-  "temas": [
-   "inflacao_br",
-   "cambio",
-   "bolsa_br"
-  ],
-  "score": 6,
-  "coletado": "2026-12-22T21:56:58+00:00"
- },
- {
-  "id": "38abc68a93c6",
-  "data": "2026-12-22T21:04:05+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Bolsas de NY interrompem sequência de ganhos e fecham em queda com pressão de chips; Nasdaq cai 1%",
-  "resumo": "Os índices de Wall Street voltaram ao território de perdas, depois de quatro dias de ganhos consecutivos, com uma nova onda vendedora das ações de empresas de semicondutores. Confira o fechamento dos índices: O que mexe com Wall Street hoje? O setor de tecnologia, que ensaiou recuperação nas últimas",
-  "link": "https://www.moneytimes.com.br/wall-street-22-12-26-lils/",
-  "temas": [
-   "bolsa_eua",
-   "ia_semis"
-  ],
-  "score": 3,
-  "coletado": "2026-12-22T21:56:58+00:00"
- },
- {
-  "id": "d2d0986ff7b7",
-  "data": "2026-12-22T20:57:59+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Trabuco monta o seu time dos sonhos com Salto e Pessôa, mas ainda precisa do aval de Lula; mercado já reage",
-  "resumo": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, está montando seu time dos sonhos para o próximo governo de Luiz Inácio Lula da Silva (PT). Mas, antes de reunir o time, ainda precisa de uma última aprovação: a do presidente da República. Segundo informações da Folha de S.Paulo, Trabuco deverá emb",
-  "link": "https://www.moneytimes.com.br/trabuco-monta-o-seu-time-dos-sonhos-com-salto-e-pessoa-mas-ainda-precisa-do-aval-de-lula-mercado-ja-reage/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-22T21:56:58+00:00"
- },
- {
-  "id": "1da3b08edaaf",
-  "data": "2026-12-22T20:05:34+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Dólar tem ligeira queda e fecha a R$ 5,65 à espera de inflação e definições na equipe de Trabuco",
-  "resumo": "O dólar encerrou mais uma sessão em ligeira queda, em meio a liquidez enxuta dos mercados na semana do Natal. Nesta terça-feira (22), a divisa encerrou a R$ 5,6534, com leve queda de 0,05%, no mercado à vista. A moeda acompanhou o desempenho do dólar global. Por volta de 17h (horário de Brasília), o",
-  "link": "https://www.moneytimes.com.br/dolar-22-12-26-lils/",
-  "temas": [
-   "inflacao_br",
-   "cambio"
-  ],
-  "score": 4,
-  "coletado": "2026-12-22T21:56:58+00:00"
- },
- {
-  "id": "9d80967ed14c",
-  "data": "2026-12-22T19:18:27+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Ouro cai à espera de inflação nos EUA",
-  "resumo": "O metal foi beneficiado pela busca por ativos considerados seguros",
-  "link": "https://www.moneytimes.com.br/ouro-22-12-26-lils/",
-  "temas": [
-   "inflacao_br",
-   "metais"
-  ],
-  "score": 4,
-  "coletado": "2026-12-22T21:56:58+00:00"
  }
 ]

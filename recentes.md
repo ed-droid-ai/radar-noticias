@@ -1,6 +1,9 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-24 17:43 UTC. 67 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-24 22:53 UTC. 56 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-24 20:00 | infomoney | 5 | fed, treasuries  
+  [Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027](https://www.infomoney.com.br/mercados/treasuries-yields-ficam-mistos-com-expectativas-de-aperto-monetario-pelo-fed-em-2027/)
+  A liquidez foi reduzida por causa do feriado de Natal. Amanhã, o mercado de títulos ficará fechado The post Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027 appeared first on InfoMoney .
 - 12-24 16:55 | marketwatch | 2 | ia_semis  
   [An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’](https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories)
   OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”
@@ -166,39 +169,3 @@ Atualizado em 2026-12-24 17:43 UTC. 67 itens. Formato: data UTC | fonte | score 
 - 12-22 23:02 | cointelegraph | 4 | custodia_propria  
   [Crypto exchange Paribu halts withdrawals after hot wallet incident](https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.
-- 12-22 22:51 | infomoney | 3 | eleicao  
-  [Além de Dallagnol: Veja políticos que, mesmo diplomados, podem perder os mandatos](https://www.infomoney.com.br/politica/alem-de-dallagnol-veja-politicos-que-mesmo-diplomados-podem-perder-os-mandatos/)
-  A diplomação dos eleitos nas eleições de outubro oficializa o resultado do pleito e os habilita a tomar posse The post Além de Dallagnol: Veja políticos que, mesmo diplomados, podem perder os mandatos appeared first on InfoMoney .
-- 12-22 22:45 | marketwatch | 3 | ia_semis, cripto_mercado  
-  [Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.](https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories)
-  China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.
-- 12-22 22:35 | moneytimes | 3 | selic_copom  
-  [Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos](https://www.moneytimes.com.br/banco-central-comunica-ocorrencia-de-incidente-de-seguranca-na-neon-pagamentos/)
-  O Banco Central comunicou nesta terça-feira, 22, a ocorrência de um incidente de segurança envolvendo dados pessoais vinculados a chaves Pix sob a guarda e a responsabilidade da Neon Pagamentos S.A. – Instituição de Pagamento, “em razão de falhas pontuais em sistemas dessa instituição”. Em nota, o ó
-- 12-22 22:30 | infomoney | 3 | selic_copom  
-  [Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos](https://www.infomoney.com.br/brasil/banco-central-comunica-ocorrencia-de-incidente-de-seguranca-na-neon-pagamentos/)
-  Em nota, o órgão explica que não foram expostos dados sensíveis, como senhas, informações sobre movimentações ou saldos financeiros The post Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos appeared first on InfoMoney .
-- 12-22 22:20 | infomoney | 3 | eleicao  
-  [TSE aceita ação de Flávio contra Lula e Alckmin por suposto abuso de poder](https://www.infomoney.com.br/politica/tse-aceita-acao-de-flavio-contra-lula-e-alckmin-por-suposto-abuso-de-poder/)
-  Corregedor da Justiça Eleitoral determina apuração de benefícios concedidos pelo governo em ano eleitoral The post TSE aceita ação de Flávio contra Lula e Alckmin por suposto abuso de poder appeared first on InfoMoney .
-- 12-22 21:58 | infomoney | 3 | eleicao  
-  [Aliados de Flávio Bolsonaro criticam operação da PF e questionam atuação do STF](https://www.infomoney.com.br/politica/aliados-de-flavio-bolsonaro-criticam-operacao-da-pf-e-questionam-atuacao-do-stf/)
-  Rogério Marinho cobra imparcialidade nas investigações, enquanto Carlos e Eduardo Bolsonaro atribuem as buscas a uma perseguição política à família The post Aliados de Flávio Bolsonaro criticam operação da PF e questionam atuação do STF appeared first on InfoMoney .
-- 12-22 21:30 | infomoney | 2 | cripto_regulacao  
-  [BC atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos](https://www.infomoney.com.br/mercados/bc-atuara-com-cvm-na-regulacao-e-supervisao-de-ativos-tokenizados-e-criptoativos/)
-  "A cooperação busca fortalecer a atuação das duas instituições, respeitadas suas respectivas competências legais e regulatórias", disse o BC The post BC atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos appeared first on InfoMoney .
-- 12-22 21:27 | moneytimes | 6 | inflacao_br, cambio, bolsa_br  
-  [Ibovespa cede à pressão de NY e fecha em queda na véspera de IPCA-15; dólar cai a R$ 5,65](https://www.moneytimes.com.br/ibovespa-22-12-26-lils/)
-  Com a liquidez limitada, o Ibovespa (IBOV) acompanhou o mau humor externo e fechou em queda, devolvendo os ganhos da sessão anterior. Nesta terça-feira (22), o principal índice da bolsa brasileira terminou as negociações com queda de 0,86%, aos 165.944,87 pontos. Já o dólar à vista encerrou o dia a 
-- 12-22 21:04 | moneytimes | 3 | bolsa_eua, ia_semis  
-  [Bolsas de NY interrompem sequência de ganhos e fecham em queda com pressão de chips; Nasdaq cai 1%](https://www.moneytimes.com.br/wall-street-22-12-26-lils/)
-  Os índices de Wall Street voltaram ao território de perdas, depois de quatro dias de ganhos consecutivos, com uma nova onda vendedora das ações de empresas de semicondutores. Confira o fechamento dos índices: O que mexe com Wall Street hoje? O setor de tecnologia, que ensaiou recuperação nas últimas
-- 12-22 20:57 | moneytimes | 3 | eleicao  
-  [Trabuco monta o seu time dos sonhos com Salto e Pessôa, mas ainda precisa do aval de Lula; mercado já reage](https://www.moneytimes.com.br/trabuco-monta-o-seu-time-dos-sonhos-com-salto-e-pessoa-mas-ainda-precisa-do-aval-de-lula-mercado-ja-reage/)
-  O futuro ministro da Fazenda, Luiz Carlos Trabuco, está montando seu time dos sonhos para o próximo governo de Luiz Inácio Lula da Silva (PT). Mas, antes de reunir o time, ainda precisa de uma última aprovação: a do presidente da República. Segundo informações da Folha de S.Paulo, Trabuco deverá emb
-- 12-22 20:05 | moneytimes | 4 | inflacao_br, cambio  
-  [Dólar tem ligeira queda e fecha a R$ 5,65 à espera de inflação e definições na equipe de Trabuco](https://www.moneytimes.com.br/dolar-22-12-26-lils/)
-  O dólar encerrou mais uma sessão em ligeira queda, em meio a liquidez enxuta dos mercados na semana do Natal. Nesta terça-feira (22), a divisa encerrou a R$ 5,6534, com leve queda de 0,05%, no mercado à vista. A moeda acompanhou o desempenho do dólar global. Por volta de 17h (horário de Brasília), o
-- 12-22 19:18 | moneytimes | 4 | inflacao_br, metais  
-  [Ouro cai à espera de inflação nos EUA](https://www.moneytimes.com.br/ouro-22-12-26-lils/)
-  O metal foi beneficiado pela busca por ativos considerados seguros
