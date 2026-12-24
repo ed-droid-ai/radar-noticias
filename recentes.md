@@ -1,5 +1,5 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-23 21:57 UTC. 81 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-24 02:37 UTC. 77 itens. Formato: data UTC | fonte | score | temas.
 
 - 12-23 21:52 | infomoney | 4 | inflacao_br, bolsa_eua, commodities  
   [Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo](https://www.infomoney.com.br/mercados/wall-street-fecha-em-alta-e-nasdaq-avanca-1-com-dado-de-inflacao-e-queda-do-petroleo/)
@@ -232,15 +232,3 @@ Atualizado em 2026-12-23 21:57 UTC. 81 itens. Formato: data UTC | fonte | score 
 - 12-22 08:00 | infomoney | 4 | inflacao_br, fiscal_br  
   [Debêntures isentas pagam até IPCA+8,4% após onda de resgates](https://www.infomoney.com.br/onde-investir/debentures-isentas-pagam-ate-ipca84-apos-onda-de-resgates/)
   Saída de recursos derrubou os preços dos papéis de infraestrutura, e prêmio elevado já atrai até fundos sem isenção fiscal The post Debêntures isentas pagam até IPCA+8,4% após onda de resgates appeared first on InfoMoney .
-- 12-21 23:06 | moneytimes | 2 | fiscal_br  
-  [Fux acompanha Toffoli e endossa acordo que adia reforma tributária para 1º de março de 2027](https://www.moneytimes.com.br/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1o-de-marco-de-2027/)
-  O ministro do Supremo Tribunal Federal (STF) Luiz Fux se manifestou favoravelmente à homologação do acordo para adiar em dois meses o início da cobrança dos novos tributos da reforma tributária. Foi o primeiro voto do julgamento virtual que se iniciou nesta segunda-feira, 21, para que a Corte avalia
-- 12-21 22:53 | infomoney | 3 | eleicao  
-  [AtlasIntel: Tarcísio cai três posições em ‘ranking dos governadores’](https://www.infomoney.com.br/politica/atlasintel-tarcisio-cai-tres-posicoes-em-ranking-dos-governadores/)
-  Mandatário do Estado de São Paulo tem 53% de aprovação The post AtlasIntel: Tarcísio cai três posições em ‘ranking dos governadores’ appeared first on InfoMoney .
-- 12-21 22:07 | marketwatch | 2 | ia_semis  
-  [Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.](https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories)
-  The House approved an export-controls package after the Senate gave its OK over the weekend.
-- 12-21 22:00 | infomoney | 2 | ia_semis  
-  [Robô promete reduzir a solidão dos idosos e oferecer conforto (por R$ 50 mil)](https://www.infomoney.com.br/consumo/robo-fofo-promete-reduzir-solidao-idosos/)
-  O modelo conta com IA para identificar as emoções do usuário The post Robô promete reduzir a solidão dos idosos e oferecer conforto (por R$ 50 mil) appeared first on InfoMoney .
