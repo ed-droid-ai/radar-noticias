@@ -1,6 +1,42 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-24 10:21 UTC. 71 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-24 17:43 UTC. 67 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-24 16:55 | marketwatch | 2 | ia_semis  
+  [An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’](https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories)
+  OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”
+- 12-24 16:26 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks](https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.
+- 12-24 15:45 | infomoney | 2 | cripto_regulacao  
+  [Concurso da Receita Federal: inscrições estão abertas e salários chegam a R$ 22,9 mil](https://www.infomoney.com.br/brasil/receita-federal-concurso-inscricoes-abertas-salarios-22-mil/)
+  Seleção oferece oportunidades para profissionais com ensino superior; candidatos podem se inscrever até 4 de fevereiro The post Concurso da Receita Federal: inscrições estão abertas e salários chegam a R$ 22,9 mil appeared first on InfoMoney .
+- 12-24 15:41 | infomoney | 3 | selic_copom  
+  [Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim de janeiro](https://www.infomoney.com.br/mercados/presidente-do-brb-diz-que-balanco-atrasado-de-2025-sera-divulgado-ate-fim-de-janeiro/)
+  Nelson Souza explicou que o atraso na prestação de contas de 2025 ocorreu pelo cumprimento das exigências de resolução do Banco Central The post Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim de janeiro appeared first on InfoMoney .
+- 12-24 15:20 | infomoney | 2 | inflacao_br  
+  [Fazenda consolida regras e detalha normas para Estados abaterem dívidas com União](https://www.infomoney.com.br/economia/fazenda-consolida-regras-e-detalha-normas-para-estados-abaterem-dividas-com-uniao/)
+  Portaria estabelece que os saldos devedores das dívidas refinanciadas serão atualizados mensalmente pelo IPCA e mantém as garantias previstas nos contratos originais The post Fazenda consolida regras e detalha normas para Estados abaterem dívidas com União appeared first on InfoMoney .
+- 12-24 14:50 | moneytimes | 3 | eleicao  
+  [Quem é Jack Rocha, futura ministra da Igualdade Racial?](https://www.moneytimes.com.br/quem-e-jack-rocha-futura-ministra-da-igualdade-racial/)
+  Anunciada como Ministra da Igualdade Racial para o quarto mandato do presidente Luís Inácio Lula da Silva, Jackeline Rocha (PT-ES), de 43 anos de idade, foi a deputada federal mais votada pelo Espírito Santo e teve presença de destaque em pautas de repercussão nacional na Câmara dos Deputados. Filha
+- 12-24 13:20 | moneytimes | 3 | eleicao  
+  [Governo confirma valor do salário mínimo de 2027](https://www.moneytimes.com.br/governo-confirma-valor-do-salario-minimo-de-2027/)
+  O presidente Luiz Inácio Lula da Silva oficializou o salário mínimo de R$ 1.743 a partir de 1º de janeiro de 2027. O valor foi estabelecido pelo decreto 13.219 de 23 de dezembro de 2026, publicado em edição extra do Diário Oficial da União (DOU). O reajuste é de R$ 122, ou 7,53% em relação […]
+- 12-24 13:00 | moneytimes | 3 | eleicao  
+  [35% dos brasileiros esperam governo Lula 4 ruim ou péssimo, diz Datafolha, um recorde negativo](https://www.moneytimes.com.br/35-dos-brasileiros-esperam-governo-lula-4-ruim-ou-pessimo-diz-datafolha-um-recorde-negativo/)
+  O presidente Luiz Inácio Lula da Silva (PT) iniciará seu quarto mandato sob um cenário de maior desconfiança da população. Pesquisa Datafolha divulgada nesta quarta-feira, 23, mostra que 35% dos entrevistados projetam uma gestão ruim ou péssima a partir de janeiro de 2027. Apesar de o otimismo ainda
+- 12-24 12:30 | moneytimes | 3 | eleicao  
+  [Câmara do DF aprova projeto que cria empresa estatal para socorrer BRB](https://www.moneytimes.com.br/cldf-aprova-em-2o-turno-projeto-que-cria-empresa-para-socorrer-brb-com-17-votos-favoraveis/)
+  A Câmara Legislativa do Distrito Federal (CLDF) aprovou, em segundo turno, o projeto de lei enviado pelo governo de Celina Leão (PP) que autoriza a criação de uma empresa pública distrital para assumir, administrar e liquidar obrigações relacionadas aos depósitos judiciais, depósitos administrativos
+- 12-24 12:24 | cointelegraph | 6 | btc, eth  
+  [Russia’s largest bank Sberbank rolls out crypto trading](https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.
+- 12-24 11:55 | moneytimes | 2 | ia_semis  
+  [Bolsas da Ásia fecham em alta com expectativa de veto de Trump a projeto de chips](https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-alta-com-expectativa-de-veto-de-trump-a-projeto-de-chips/)
+  As bolsas da Ásia fecharam em alta generalizada nesta quinta-feira, 24, impulsionadas pela expectativa de que o presidente dos EUA, Donald Trump, vete um projeto de lei que restringiria as exportações de chips avançados e equipamentos de fabricação. Prolongamento do acordo comercial entre Estados Un
+- 12-24 10:56 | cointelegraph | 4 | treasuries, cripto_regulacao  
+  [US Treasury finalizes rules for state oversight of stablecoins](https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.
 - 12-24 10:00 | infomoney | 2 | ia_semis  
   [O que ficou para 2027? Veja os projetos que o Congresso deixou pelo caminho](https://www.infomoney.com.br/politica/o-que-ficou-para-2027-veja-os-projetos-que-o-congresso-deixou-pelo-caminho/)
   Propostas sobre IA, criminalizar a misoginia, redução da maioridade penal estão entre os temas que aguardam deliberação de deputados e senadores após mudanças na pauta de 2026 The post O que ficou para 2027? Veja os projetos que o Congresso deixou pelo caminho appeared first on InfoMoney .
@@ -166,51 +202,3 @@ Atualizado em 2026-12-24 10:21 UTC. 71 itens. Formato: data UTC | fonte | score 
 - 12-22 19:18 | moneytimes | 4 | inflacao_br, metais  
   [Ouro cai à espera de inflação nos EUA](https://www.moneytimes.com.br/ouro-22-12-26-lils/)
   O metal foi beneficiado pela busca por ativos considerados seguros
-- 12-22 17:15 | cointelegraph | 8 | macro_eua, ia_semis, btc, cripto_mercado  
-  [Bitcoin holds near $45K as chip stocks fall, investors await US inflation data](https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.
-- 12-22 16:43 | infomoney | 3 | ia_semis, cripto_mercado  
-  [Custo de vida pressiona consumo na A. Latina, mas brasileiro prioriza saúde ao preço](https://www.infomoney.com.br/consumo/custo-de-vida-pressiona-consumo-na-a-latina-mas-brasileiro-prioriza-saude-ao-preco/)
-  Estudo da consultoria EY em países latino-americanos aponta desafios comuns na região, mas com brasileiros um pouco mais otimistas e abertos ao uso de IA na jornada de compra The post Custo de vida pressiona consumo na A. Latina, mas brasileiro prioriza saúde ao preço appeared first on InfoMoney .
-- 12-22 16:40 | infomoney | 2 | inflacao_br  
-  [Seguro de vida movimenta R$ 33,88 bilhões até outubro e cresce acima da inflação](https://www.infomoney.com.br/minhas-financas/seguro-de-vida-movimenta-r-3388-bilhoes-ate-outubro-e-cresce-acima-da-inflacao/)
-  Modalidade responde por 48,9% da arrecadação dos seguros de pessoas, segundo relatório da Susep, autarquia que fiscaliza o mercado de seguros no país The post Seguro de vida movimenta R$ 33,88 bilhões até outubro e cresce acima da inflação appeared first on InfoMoney .
-- 12-22 16:35 | infomoney | 3 | bolsa_eua, ia_semis  
-  [Wall Street recua com restrições a exportações de chips abalando setor de IA](https://www.infomoney.com.br/mercados/wall-street-recua-com-restricoes-a-exportacoes-de-chips-abalando-setor-de-ia/)
-  Se o presidente dos EUA, Donald Trump, ‌sancionar o projeto de lei, ele dará ao Congresso poder sobre as exportações de chips avançados e imporá novos requisitos The post Wall Street recua com restrições a exportações de chips abalando setor de IA appeared first on InfoMoney .
-- 12-22 16:33 | moneytimes | 5 | inflacao_br, btc  
-  [Bitcoin (BTC) ensaia recuperação à espera de dados de inflação nos EUA; veja preços das criptomoedas hoje (22)](https://www.moneytimes.com.br/bitcoin-btc-ensaia-recuperacao-a-espera-de-dados-de-inflacao-nos-eua-veja-precos-das-criptomoedas-hoje-22-igdl/)
-  O bitcoin (BTC) é negociado na faixa dos US$ 45,2 mil nesta terça-feira (22), com alta de 1% nas últimas 24 horas, segundo dados da plataforma Coingecko. No acumulado de sete dias, a maior criptomoeda do mundo registra avanço de aproximadamente 1,1%, enquanto, em um mês, ainda apresenta desvalorizaç
-- 12-22 16:25 | marketwatch | 2 | ia_semis  
-  [What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.](https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories)
-  Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke.
-- 12-22 16:20 | infomoney | 3 | bolsa_br, commodities  
-  [Ibovespa cai mais de 1%: os fatores que fazem índice ter queda após ânimo da véspera](https://www.infomoney.com.br/mercados/ibovespa-recua-em-dia-de-ajustes-e-pressao-de-vale/)
-  Além do recuo do minério de ferro, a queda da maioria dos futuros de ações em Nova York recomenda cautela, enquanto o mercado doméstico segue atento às incertezas fiscais The post Ibovespa cai mais de 1%: os fatores que fazem índice ter queda após ânimo da véspera appeared first on InfoMoney .
-- 12-22 15:59 | moneytimes | 2 | bolsa_br  
-  [Ibovespa entra em zona de ‘venda excessiva’, nas contas do Itaú BBA](https://www.moneytimes.com.br/ibovespa-entra-em-zona-de-venda-excessiva-nas-contas-do-itau-bba-lils/)
-  O Ibovespa (IBOV) entrou em território de “venda excessiva” após a forte onda de vendas nos últimos meses. Nas contas do Itaú BBA, a forte reprecificação recente levou o índice a operar abaixo do nível que, historicamente, indica uma condição mais esticada para baixo. O principal índice da B3 está s
-- 12-22 15:53 | infomoney | 4 | inflacao_br, cambio  
-  [Dólar hoje sobe ante real com menor liquidez e dados no radar](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-22122026/)
-  Agentes aguardam dados de inflação dos Estados Unidos e do IPCA-15, que serão divulgados na quarta-feira The post Dólar hoje sobe ante real com menor liquidez e dados no radar appeared first on InfoMoney .
-- 12-22 15:48 | infomoney | 4 | bolsa_br, ia_semis  
-  [Ibovespa Hoje Ao Vivo: Bolsa cai mais de 1% e ronda os 165 mil pontos](https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/)
-  Bolsas dos EUA operam de forma mista com preocupações sobre IA The post Ibovespa Hoje Ao Vivo: Bolsa cai mais de 1% e ronda os 165 mil pontos appeared first on InfoMoney .
-- 12-22 15:32 | moneytimes | 4 | eleicao, cripto_mercado  
-  [Presidente do MDB confirma Isnaldo, Jader e Renan Filho como ministros no 4º mandato de Lula](https://www.moneytimes.com.br/presidente-do-mdb-confirma-isnaldo-jader-e-renan-filho-como-ministros-no-4o-mandato-de-lula/)
-  O presidente do MDB, Baleia Rossi, confirmou que o partido terá três ministérios no quarto mandato do presidente Luiz Inácio Lula da Silva (PT). O deputado federal Isnaldo Bulhões (MDB-AL) assumirá a Secretaria de Relações Institucionais, responsável pela articulação política, Renan Filho (MDB-AL) c
-- 12-22 15:18 | infomoney | 3 | eleicao  
-  [Governo Lula prepara revisão de regras para proteger indústria de importações](https://www.infomoney.com.br/politica/governo-lula-prepara-revisao-de-regras-para-proteger-industria-de-importacoes/)
-  Normas em vigor há 31 anos permitem elevar tarifas ou limitar a entrada de produtos estrangeiros diante de prejuízos à produção nacional The post Governo Lula prepara revisão de regras para proteger indústria de importações appeared first on InfoMoney .
-- 12-22 14:48 | moneytimes | 2 | ia_semis  
-  [MBRF (MBRF3): mapeamento identifica 2,5 mil oportunidades para onda de eficiência global](https://www.moneytimes.com.br/mbrf-mbrf3-mapeamento-identifica-25-mil-oportunidades-para-onda-de-eficiencia-global/)
-  Um ano após a fusão que a posicionou entre as maiores empresas globais de alimentos, a MBRF (MBRF3) concluiu um mapeamento global para identificar oportunidades de produtividade, simplificação e agilidade por meio de inteligência artificial e automações. O trabalho envolveu todas as áreas da companh
-- 12-22 14:40 | moneytimes | 5 | inflacao_br, bolsa_eua, ia_semis  
-  [Wall Street cai com restrição para exportação de chips e à espera de dados de inflação](https://www.moneytimes.com.br/wall-street-abertura-22-12-26-lils/)
-  Os índices de Wall Street interrompem a sequência positiva, de quatro sessões de ganhos, enquanto os investidores avaliam a aprovação de controles mais rígidos sobre a exploração de chips de inteligência artificial. Por volta de 11h35 (horário de Brasília), logo após a abertura, Dow Jones caía 0,05%
-- 12-22 12:01 | cointelegraph | 5 | cripto_mercado, custodia_propria  
-  [Banks vs crypto: Who is more resilient to AI and quantum threats?](https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.
-- 12-22 10:53 | cointelegraph | 4 | eth, cripto_mercado  
-  [Eclipse announces wind-down 2 years after mainnet launch](https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown.
