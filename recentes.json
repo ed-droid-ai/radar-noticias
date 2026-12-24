@@ -1,5 +1,58 @@
 [
  {
+  "id": "a561a3da094e",
+  "data": "2026-12-24T10:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "O que ficou para 2027? Veja os projetos que o Congresso deixou pelo caminho",
+  "resumo": "Propostas sobre IA, criminalizar a misoginia, redução da maioridade penal estão entre os temas que aguardam deliberação de deputados e senadores após mudanças na pauta de 2026 The post O que ficou para 2027? Veja os projetos que o Congresso deixou pelo caminho appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/o-que-ficou-para-2027-veja-os-projetos-que-o-congresso-deixou-pelo-caminho/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-24T10:21:21+00:00"
+ },
+ {
+  "id": "f296d8e35363",
+  "data": "2026-12-24T09:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Mapa da mina: quem controla os minerais do mundo?",
+  "resumo": "Banco de dados mapeia 7.104 instalações em 128 países e revela a concentração de ferro, ouro, cobre e outros minerais estratégicos The post Mapa da mina: quem controla os minerais do mundo? appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/mapa-da-mina-quem-controla-os-minerais-do-mundo/",
+  "temas": [
+   "metais",
+   "commodities"
+  ],
+  "score": 3,
+  "coletado": "2026-12-24T10:21:21+00:00"
+ },
+ {
+  "id": "6304b5bc4d00",
+  "data": "2026-12-24T08:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Ações de defesa em 2027: por que bancos e gestoras apostam no setor e como investir",
+  "resumo": "Com gastos militares em nível recorde, defesa vira tese além da IA; no Brasil, acesso é por BDRs, ETFs e Embraer, mas escolha das ações pesa The post Ações de defesa em 2027: por que bancos e gestoras apostam no setor e como investir appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/onde-investir/acoes-de-defesa-em-2027-por-que-bancos-e-gestoras-apostam-no-setor-e-como-investir/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-24T10:21:21+00:00"
+ },
+ {
+  "id": "cdd5a5b87a04",
+  "data": "2026-12-24T02:52:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+  "resumo": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
+  "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-24T10:21:21+00:00"
+ },
+ {
   "id": "8cb50f6413bd",
   "data": "2026-12-23T21:52:09+00:00",
   "fonte": "infomoney",
@@ -920,142 +973,5 @@
   ],
   "score": 4,
   "coletado": "2026-12-22T16:44:43+00:00"
- },
- {
-  "id": "e55e96b7477c",
-  "data": "2026-12-22T10:14:15+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-  "resumo": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
-  "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "ia_semis",
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 6,
-  "coletado": "2026-12-22T16:44:43+00:00"
- },
- {
-  "id": "dca92e29d827",
-  "data": "2026-12-22T09:27:56+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-  "resumo": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
-  "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "eth",
-   "cripto_mercado"
-  ],
-  "score": 7,
-  "coletado": "2026-12-22T16:44:43+00:00"
- },
- {
-  "id": "408ccc38f209",
-  "data": "2026-12-22T08:47:23+00:00",
-  "fonte": "infomoney",
-  "titulo": "Futuros de NY oscilam com dúvidas sobre ações de IA e trajetória dos juros",
-  "resumo": "Investidores avaliam a recuperação das ações de tecnologia e novas restrições americanas ao acesso da China a chips avançados de inteligência artificial. The post Futuros de NY oscilam com dúvidas sobre ações de IA e trajetória dos juros appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/futuros-de-ny-oscilam-com-duvidas-sobre-acoes-de-ia-e-trajetoria-dos-juros/",
-  "temas": [
-   "bolsa_eua",
-   "ia_semis"
-  ],
-  "score": 3,
-  "coletado": "2026-12-22T08:52:27+00:00"
- },
- {
-  "id": "a41ba3303bc1",
-  "data": "2026-12-22T08:38:04+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Tarcísio termina mandato em 12º em ranking de aprovação dos governadores; Rafael Fonteles lidera",
-  "resumo": "O governador reeleito de São Paulo Tarcísio de Freitas (Republicanos) encerra seu atual mandato em 12º lugar no ranking nacional de aprovação dos governadores, mostra pesquisa AtlasIntel divulgada nesta segunda-feira (21). Ele perdeu três posições em relação a 2025, quando estava como nono colocado.",
-  "link": "https://www.moneytimes.com.br/tarcisio-termina-mandato-em-12o-em-ranking-de-aprovacao-dos-governadores-rafael-fonteles-lidera-fets/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-22T08:52:27+00:00"
- },
- {
-  "id": "8912a9014303",
-  "data": "2026-12-22T08:04:00+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Dino pede destaque, e STF levará reforma tributária ao plenário físico",
-  "resumo": "Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF). O ministro Flávio Dino pediu destaque no julgamento virtual que analisa a decisão do ministro Dias Toffoli de homolo",
-  "link": "https://www.moneytimes.com.br/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico-fets/",
-  "temas": [
-   "fiscal_br",
-   "eleicao"
-  ],
-  "score": 5,
-  "coletado": "2026-12-22T08:52:27+00:00"
- },
- {
-  "id": "7b799fee4d7e",
-  "data": "2026-12-22T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Só 4 ações da Bolsa superaram o CDI em todos os anos do governo Lula 3; veja quais",
-  "resumo": "Levantamento da Elos Ayta mostra que Aura, Embraer, Copasa e Caixa Seguridade acumularam ganhos de até 1.454%, ante 62,74% do CDI The post Só 4 ações da Bolsa superaram o CDI em todos os anos do governo Lula 3; veja quais appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/so-4-acoes-da-bolsa-superaram-o-cdi-em-todos-os-anos-do-governo-lula-3-veja-quais/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-22T08:52:27+00:00"
- },
- {
-  "id": "d947b0698fee",
-  "data": "2026-12-22T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Como as Forças Armadas do Irã se tornaram um Estado dentro do Estado",
-  "resumo": "Embora o orçamento geral do Irã tenha aumentado modestamente na última década -- cerca de 13% , os gastos militares dispararam 78% no mesmo período The post Como as Forças Armadas do Irã se tornaram um Estado dentro do Estado appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/business/global/como-as-forcas-armadas-do-ira-se-tornaram-um-estado-dentro-do-estado/",
-  "temas": [
-   "fiscal_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-22T08:52:27+00:00"
- },
- {
-  "id": "d7141c9c68e7",
-  "data": "2026-12-22T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Rastreador de IA da Casa Branca vê emprego em transição, sem demissões em massa",
-  "resumo": "Embora o centro de monitoramento não tenha encontrado evidências de perdas generalizadas de empregos atribuídas à IA, dois grupos têm mais risco: profissionais em início da carreira e pessoas que ocupam funções administrativas rotineiras The post Rastreador de IA da Casa Branca vê emprego em transiç",
-  "link": "https://www.infomoney.com.br/business/global/rastreador-de-ia-da-casa-branca-ve-emprego-em-transicao-sem-demissoes-em-massa/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-22T08:52:27+00:00"
- },
- {
-  "id": "37228c2f4296",
-  "data": "2026-12-22T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Alta dos aluguéis comerciais perde força em novembro, mas ainda supera inflação",
-  "resumo": "Embora os preços de venda de salas e conjuntos comerciais tenham acumulado alta de apenas 2,14% no ano até novembro, os preços de locação subiram 11,07% no mesmo período The post Alta dos aluguéis comerciais perde força em novembro, mas ainda supera inflação appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/minhas-financas/alta-dos-alugueis-comerciais-perde-forca-em-novembro-mas-ainda-supera-inflacao/",
-  "temas": [
-   "inflacao_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-22T08:52:27+00:00"
- },
- {
-  "id": "5a1110fb9a40",
-  "data": "2026-12-22T08:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Debêntures isentas pagam até IPCA+8,4% após onda de resgates",
-  "resumo": "Saída de recursos derrubou os preços dos papéis de infraestrutura, e prêmio elevado já atrai até fundos sem isenção fiscal The post Debêntures isentas pagam até IPCA+8,4% após onda de resgates appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/onde-investir/debentures-isentas-pagam-ate-ipca84-apos-onda-de-resgates/",
-  "temas": [
-   "inflacao_br",
-   "fiscal_br"
-  ],
-  "score": 4,
-  "coletado": "2026-12-22T08:52:27+00:00"
  }
 ]

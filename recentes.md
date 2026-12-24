@@ -1,6 +1,18 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-24 02:37 UTC. 77 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-24 10:21 UTC. 71 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-24 10:00 | infomoney | 2 | ia_semis  
+  [O que ficou para 2027? Veja os projetos que o Congresso deixou pelo caminho](https://www.infomoney.com.br/politica/o-que-ficou-para-2027-veja-os-projetos-que-o-congresso-deixou-pelo-caminho/)
+  Propostas sobre IA, criminalizar a misoginia, redução da maioridade penal estão entre os temas que aguardam deliberação de deputados e senadores após mudanças na pauta de 2026 The post O que ficou para 2027? Veja os projetos que o Congresso deixou pelo caminho appeared first on InfoMoney .
+- 12-24 09:00 | infomoney | 3 | metais, commodities  
+  [Mapa da mina: quem controla os minerais do mundo?](https://www.infomoney.com.br/mercados/mapa-da-mina-quem-controla-os-minerais-do-mundo/)
+  Banco de dados mapeia 7.104 instalações em 128 países e revela a concentração de ferro, ouro, cobre e outros minerais estratégicos The post Mapa da mina: quem controla os minerais do mundo? appeared first on InfoMoney .
+- 12-24 08:00 | infomoney | 2 | ia_semis  
+  [Ações de defesa em 2027: por que bancos e gestoras apostam no setor e como investir](https://www.infomoney.com.br/onde-investir/acoes-de-defesa-em-2027-por-que-bancos-e-gestoras-apostam-no-setor-e-como-investir/)
+  Com gastos militares em nível recorde, defesa vira tese além da IA; no Brasil, acesso é por BDRs, ETFs e Embraer, mas escolha das ações pesa The post Ações de defesa em 2027: por que bancos e gestoras apostam no setor e como investir appeared first on InfoMoney .
+- 12-24 02:52 | marketwatch | 2 | ia_semis  
+  [AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails](https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories)
+  As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”
 - 12-23 21:52 | infomoney | 4 | inflacao_br, bolsa_eua, commodities  
   [Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo](https://www.infomoney.com.br/mercados/wall-street-fecha-em-alta-e-nasdaq-avanca-1-com-dado-de-inflacao-e-queda-do-petroleo/)
   O Departamento de Comércio dos EUA informou que a inflação mensal desacelerou em novembro, mas as pressões subjacentes sobre os preços persistiram The post Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo appeared first on InfoMoney .
@@ -202,33 +214,3 @@ Atualizado em 2026-12-24 02:37 UTC. 77 itens. Formato: data UTC | fonte | score 
 - 12-22 10:53 | cointelegraph | 4 | eth, cripto_mercado  
   [Eclipse announces wind-down 2 years after mainnet launch](https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown.
-- 12-22 10:14 | cointelegraph | 6 | ia_semis, btc, cripto_mercado  
-  [Bitcoin rebounds above $45K as Asian stocks slide on US chip bill](https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.
-- 12-22 09:27 | cointelegraph | 7 | btc, eth, cripto_mercado  
-  [Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume](https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.
-- 12-22 08:47 | infomoney | 3 | bolsa_eua, ia_semis  
-  [Futuros de NY oscilam com dúvidas sobre ações de IA e trajetória dos juros](https://www.infomoney.com.br/mercados/futuros-de-ny-oscilam-com-duvidas-sobre-acoes-de-ia-e-trajetoria-dos-juros/)
-  Investidores avaliam a recuperação das ações de tecnologia e novas restrições americanas ao acesso da China a chips avançados de inteligência artificial. The post Futuros de NY oscilam com dúvidas sobre ações de IA e trajetória dos juros appeared first on InfoMoney .
-- 12-22 08:38 | moneytimes | 3 | eleicao  
-  [Tarcísio termina mandato em 12º em ranking de aprovação dos governadores; Rafael Fonteles lidera](https://www.moneytimes.com.br/tarcisio-termina-mandato-em-12o-em-ranking-de-aprovacao-dos-governadores-rafael-fonteles-lidera-fets/)
-  O governador reeleito de São Paulo Tarcísio de Freitas (Republicanos) encerra seu atual mandato em 12º lugar no ranking nacional de aprovação dos governadores, mostra pesquisa AtlasIntel divulgada nesta segunda-feira (21). Ele perdeu três posições em relação a 2025, quando estava como nono colocado.
-- 12-22 08:04 | moneytimes | 5 | fiscal_br, eleicao  
-  [Dino pede destaque, e STF levará reforma tributária ao plenário físico](https://www.moneytimes.com.br/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico-fets/)
-  Cerca de duas horas após o início do julgamento virtual, o adiamento da cobrança dos tributos criados pela reforma tributária sofreu uma reviravolta no Supremo Tribunal Federal (STF). O ministro Flávio Dino pediu destaque no julgamento virtual que analisa a decisão do ministro Dias Toffoli de homolo
-- 12-22 08:00 | infomoney | 3 | eleicao  
-  [Só 4 ações da Bolsa superaram o CDI em todos os anos do governo Lula 3; veja quais](https://www.infomoney.com.br/mercados/so-4-acoes-da-bolsa-superaram-o-cdi-em-todos-os-anos-do-governo-lula-3-veja-quais/)
-  Levantamento da Elos Ayta mostra que Aura, Embraer, Copasa e Caixa Seguridade acumularam ganhos de até 1.454%, ante 62,74% do CDI The post Só 4 ações da Bolsa superaram o CDI em todos os anos do governo Lula 3; veja quais appeared first on InfoMoney .
-- 12-22 08:00 | infomoney | 2 | fiscal_br  
-  [Como as Forças Armadas do Irã se tornaram um Estado dentro do Estado](https://www.infomoney.com.br/business/global/como-as-forcas-armadas-do-ira-se-tornaram-um-estado-dentro-do-estado/)
-  Embora o orçamento geral do Irã tenha aumentado modestamente na última década -- cerca de 13% , os gastos militares dispararam 78% no mesmo período The post Como as Forças Armadas do Irã se tornaram um Estado dentro do Estado appeared first on InfoMoney .
-- 12-22 08:00 | infomoney | 2 | ia_semis  
-  [Rastreador de IA da Casa Branca vê emprego em transição, sem demissões em massa](https://www.infomoney.com.br/business/global/rastreador-de-ia-da-casa-branca-ve-emprego-em-transicao-sem-demissoes-em-massa/)
-  Embora o centro de monitoramento não tenha encontrado evidências de perdas generalizadas de empregos atribuídas à IA, dois grupos têm mais risco: profissionais em início da carreira e pessoas que ocupam funções administrativas rotineiras The post Rastreador de IA da Casa Branca vê emprego em transiç
-- 12-22 08:00 | infomoney | 2 | inflacao_br  
-  [Alta dos aluguéis comerciais perde força em novembro, mas ainda supera inflação](https://www.infomoney.com.br/minhas-financas/alta-dos-alugueis-comerciais-perde-forca-em-novembro-mas-ainda-supera-inflacao/)
-  Embora os preços de venda de salas e conjuntos comerciais tenham acumulado alta de apenas 2,14% no ano até novembro, os preços de locação subiram 11,07% no mesmo período The post Alta dos aluguéis comerciais perde força em novembro, mas ainda supera inflação appeared first on InfoMoney .
-- 12-22 08:00 | infomoney | 4 | inflacao_br, fiscal_br  
-  [Debêntures isentas pagam até IPCA+8,4% após onda de resgates](https://www.infomoney.com.br/onde-investir/debentures-isentas-pagam-ate-ipca84-apos-onda-de-resgates/)
-  Saída de recursos derrubou os preços dos papéis de infraestrutura, e prêmio elevado já atrai até fundos sem isenção fiscal The post Debêntures isentas pagam até IPCA+8,4% após onda de resgates appeared first on InfoMoney .

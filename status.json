@@ -1,11 +1,11 @@
 {
-  "coleta_utc": "2026-12-24T02:37:48+00:00",
+  "coleta_utc": "2026-12-24T10:21:21+00:00",
   "fontes": {
     "infomoney": {
       "ok": true,
       "itens_feed": 10,
-      "aceitos": 0,
-      "item_mais_recente": "2026-12-24T00:27:22+00:00",
+      "aceitos": 3,
+      "item_mais_recente": "2026-12-24T10:00:00+00:00",
       "erro": null
     },
     "moneytimes": {
@@ -18,8 +18,8 @@
     "marketwatch": {
       "ok": true,
       "itens_feed": 10,
-      "aceitos": 0,
-      "item_mais_recente": "2026-12-24T00:45:00+00:00",
+      "aceitos": 1,
+      "item_mais_recente": "2026-12-24T10:01:00+00:00",
       "erro": null
     },
     "fed": {
@@ -40,7 +40,7 @@
       "ok": true,
       "itens_feed": 30,
       "aceitos": 0,
-      "item_mais_recente": "2026-12-24T01:28:26+00:00",
+      "item_mais_recente": "2026-12-24T09:08:08+00:00",
       "erro": null
     }
   }
