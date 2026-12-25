@@ -1,6 +1,18 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-25 17:44 UTC. 35 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-25 22:53 UTC. 31 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-25 19:47 | infomoney | 2 | ia_semis  
+  [Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes](https://www.infomoney.com.br/mundo/coreia-do-sul-ataque-cibernetico-ia-vazamento-dados-viajantes/)
+  Invasão atingiu sistema de declarações alfandegárias e expôs informações pessoais; autoridades ainda investigam como ocorreu o vazamento The post Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes appeared first on InfoMoney .
+- 12-25 18:55 | infomoney | 2 | ia_semis  
+  [China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA](https://www.infomoney.com.br/economia/china-estimulos-economia-2027-tensoes-eua-chips/)
+  Pequim planeja ampliar gastos públicos, incentivar o consumo e recuperar investimentos, enquanto ameaça retaliar os EUA por novas restrições à exportação de chips de inteligência artificial The post China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA appeared first on 
+- 12-25 18:00 | cointelegraph | 4 | bolsa_eua, btc  
+  [Bitcoin went mainstream, but can it stay revolutionary?](https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.
+- 12-25 17:52 | infomoney | 2 | ia_semis  
+  [Na era da IA, rei Charles faz alerta de Natal: tecnologia não deve ofuscar humanidade](https://www.infomoney.com.br/mundo/rei-charles-mensagem-natal-inteligencia-artificial-humanidade/)
+  Monarca britânico destacou o potencial das novas tecnologias tanto para o progresso quanto para causar danos e defendeu a valorização da compaixão e do altruísmo The post Na era da IA, rei Charles faz alerta de Natal: tecnologia não deve ofuscar humanidade appeared first on InfoMoney .
 - 12-25 16:04 | cointelegraph | 6 | fmi_risco, btc, cripto_mercado  
   [Bitcoin taps $50K, but Glassnode warns the market bottom may not be in](https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.
@@ -82,27 +94,3 @@ Atualizado em 2026-12-25 17:44 UTC. 35 itens. Formato: data UTC | fonte | score 
 - 12-24 02:52 | marketwatch | 2 | ia_semis  
   [AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails](https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories)
   As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”
-- 12-23 21:52 | infomoney | 4 | inflacao_br, bolsa_eua, commodities  
-  [Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo](https://www.infomoney.com.br/mercados/wall-street-fecha-em-alta-e-nasdaq-avanca-1-com-dado-de-inflacao-e-queda-do-petroleo/)
-  O Departamento de Comércio dos EUA informou que a inflação mensal desacelerou em novembro, mas as pressões subjacentes sobre os preços persistiram The post Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo appeared first on InfoMoney .
-- 12-23 21:25 | moneytimes | 3 | cambio, commodities  
-  [Petróleo cai 3% após Trump descartar ação militar imediata contra Irã](https://www.moneytimes.com.br/petroleo-cai-3-apos-trump-descartar-acao-militar-imediata-contra-ira/)
-  Os preços do petróleo fecharam com queda de mais de 3% nesta quarta-feira (23), depois que o presidente dos Estados Unidos, Donald Trump, afirmou que não há planos de ação militar contra o Irã no momento. A valorização do dólar e o aumento nos estoques de petróleo dos EUA também exerceram pressão de
-- 12-23 21:25 | infomoney | 3 | eleicao  
-  [Grupo investigado por ataques à posse de Lula ameaçava matar ministros do STF](https://www.infomoney.com.br/politica/grupo-investigado-por-ataques-a-posse-de-lula-ameacava-matar-ministros-do-stf/)
-  Fachin comunicou aos ministros que a investigação identificou ameaças de morte contra integrantes da Corte e seus familiares The post Grupo investigado por ataques à posse de Lula ameaçava matar ministros do STF appeared first on InfoMoney .
-- 12-23 21:22 | moneytimes | 7 | inflacao_br, cambio, bolsa_br, bolsa_eua  
-  [Ibovespa sobe 0,6% com equipe de Trabuco e Wall Street positiva; dólar cai a R$ 5,64](https://www.moneytimes.com.br/ibovespa-23-12-26-lils/)
-  Mesmo com a liquidez limitada, o Ibovespa (IBOV) ganhou fôlego e fechou em tom positivo em dia movimentado por definição de equipe econômica, prévia de inflação e recuperação de Wall Street. Nesta quarta-feira (23), o principal índice da bolsa brasileira terminou as negociações com alta de 0,63%, ao
-- 12-23 21:04 | moneytimes | 5 | inflacao_br, bolsa_eua, ia_semis  
-  [Wall Street ignora inflação acima do esperado e fecha em alta com Nvidia (NVDA)](https://www.moneytimes.com.br/wall-23-12-26-lils/)
-  Os índices de Wall Street terminaram o pregão desta quarta-feira (23) no azul, impulsionada pela recuperação do setor de tecnologia e retomada da alta de fim de ano. Dados de inflação e atividade econômica ficaram em segundo plano. Em destaque, as ações da Nvidia (NVDA) tiveram ganho de 4,36% (US$ 1
-- 12-23 20:17 | moneytimes | 3 | eleicao  
-  [Datafolha: Lula 3 encerra com 36% de ótimo/bom, 38% de ruim/péssimo e 25% de regular](https://www.moneytimes.com.br/datafolha-lula-3-encerra-com-36-de-otimo-bom-38-de-ruim-pessimo-e-25-de-regular/)
-  O presidente Luiz Inácio Lula da Silva (PT) encerra seu terceiro mandato com a pior avaliação entre os términos de suas três gestões, segundo pesquisa Datafolha divulgada nesta quarta-feira, 23. O governo é considerado ótimo ou bom por 36% dos entrevistados, enquanto 38% o classificam como ruim ou p
-- 12-23 20:14 | moneytimes | 3 | eleicao  
-  [Lula publica indulto de Natal e exclui condenados pelo 8 de janeiro](https://www.moneytimes.com.br/lula-publica-indulto-de-natal-e-exclui-condenados-pelo-8-de-janeiro/)
-  O presidente Luiz Inácio Lula da Silva (PT) publicou nesta quarta-feira, 23, o decreto que concede o indulto de Natal deste ano. A norma exclui do rol de beneficiados os presos que foram condenados pelos atos golpistas de 8 de janeiro de 2023. Entre eles está o ex-presidente Jair Bolsonaro (PL), que
-- 12-23 20:03 | moneytimes | 2 | cambio  
-  [Dólar cai a R$ 5,64 com confirmação de equipe de Trabuco](https://www.moneytimes.com.br/dolar-23-12-26-lils/)
-  O dólar encerrou a semana encurtada pelo Natal em dupla queda. Nesta quarta-feira (23), a divisa encerrou a R$ 5,6476, com leve queda de 0,10%, no mercado à vista. A moeda destoou do desempenho do dólar global. Por volta de 17h (horário de Brasília), o DXY, indicador que compara a moeda a uma cesta 

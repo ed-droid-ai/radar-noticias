@@ -1,5 +1,58 @@
 [
  {
+  "id": "148edd7721b2",
+  "data": "2026-12-25T19:47:23+00:00",
+  "fonte": "infomoney",
+  "titulo": "Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes",
+  "resumo": "Invasão atingiu sistema de declarações alfandegárias e expôs informações pessoais; autoridades ainda investigam como ocorreu o vazamento The post Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mundo/coreia-do-sul-ataque-cibernetico-ia-vazamento-dados-viajantes/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-25T22:53:34+00:00"
+ },
+ {
+  "id": "c830c3503e16",
+  "data": "2026-12-25T18:55:10+00:00",
+  "fonte": "infomoney",
+  "titulo": "China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA",
+  "resumo": "Pequim planeja ampliar gastos públicos, incentivar o consumo e recuperar investimentos, enquanto ameaça retaliar os EUA por novas restrições à exportação de chips de inteligência artificial The post China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA appeared first on ",
+  "link": "https://www.infomoney.com.br/economia/china-estimulos-economia-2027-tensoes-eua-chips/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-25T22:53:34+00:00"
+ },
+ {
+  "id": "4d8925054fa3",
+  "data": "2026-12-25T18:00:00+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin went mainstream, but can it stay revolutionary?",
+  "resumo": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+  "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "bolsa_eua",
+   "btc"
+  ],
+  "score": 4,
+  "coletado": "2026-12-25T22:53:34+00:00"
+ },
+ {
+  "id": "9f50657644fd",
+  "data": "2026-12-25T17:52:26+00:00",
+  "fonte": "infomoney",
+  "titulo": "Na era da IA, rei Charles faz alerta de Natal: tecnologia não deve ofuscar humanidade",
+  "resumo": "Monarca britânico destacou o potencial das novas tecnologias tanto para o progresso quanto para causar danos e defendeu a valorização da compaixão e do altruísmo The post Na era da IA, rei Charles faz alerta de Natal: tecnologia não deve ofuscar humanidade appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mundo/rei-charles-mensagem-natal-inteligencia-artificial-humanidade/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-25T22:53:34+00:00"
+ },
+ {
   "id": "9ed6dc468b94",
   "data": "2026-12-25T16:04:58+00:00",
   "fonte": "cointelegraph",
@@ -360,117 +413,5 @@
   ],
   "score": 2,
   "coletado": "2026-12-24T10:21:21+00:00"
- },
- {
-  "id": "8cb50f6413bd",
-  "data": "2026-12-23T21:52:09+00:00",
-  "fonte": "infomoney",
-  "titulo": "Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo",
-  "resumo": "O Departamento de Comércio dos EUA informou que a inflação mensal desacelerou em novembro, mas as pressões subjacentes sobre os preços persistiram The post Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/wall-street-fecha-em-alta-e-nasdaq-avanca-1-com-dado-de-inflacao-e-queda-do-petroleo/",
-  "temas": [
-   "inflacao_br",
-   "bolsa_eua",
-   "commodities"
-  ],
-  "score": 4,
-  "coletado": "2026-12-23T21:57:42+00:00"
- },
- {
-  "id": "72d19df488f5",
-  "data": "2026-12-23T21:25:02+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Petróleo cai 3% após Trump descartar ação militar imediata contra Irã",
-  "resumo": "Os preços do petróleo fecharam com queda de mais de 3% nesta quarta-feira (23), depois que o presidente dos Estados Unidos, Donald Trump, afirmou que não há planos de ação militar contra o Irã no momento. A valorização do dólar e o aumento nos estoques de petróleo dos EUA também exerceram pressão de",
-  "link": "https://www.moneytimes.com.br/petroleo-cai-3-apos-trump-descartar-acao-militar-imediata-contra-ira/",
-  "temas": [
-   "cambio",
-   "commodities"
-  ],
-  "score": 3,
-  "coletado": "2026-12-23T21:57:42+00:00"
- },
- {
-  "id": "c163e5c35289",
-  "data": "2026-12-23T21:25:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Grupo investigado por ataques à posse de Lula ameaçava matar ministros do STF",
-  "resumo": "Fachin comunicou aos ministros que a investigação identificou ameaças de morte contra integrantes da Corte e seus familiares The post Grupo investigado por ataques à posse de Lula ameaçava matar ministros do STF appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/grupo-investigado-por-ataques-a-posse-de-lula-ameacava-matar-ministros-do-stf/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-23T21:57:42+00:00"
- },
- {
-  "id": "110eb80583ce",
-  "data": "2026-12-23T21:22:58+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Ibovespa sobe 0,6% com equipe de Trabuco e Wall Street positiva; dólar cai a R$ 5,64",
-  "resumo": "Mesmo com a liquidez limitada, o Ibovespa (IBOV) ganhou fôlego e fechou em tom positivo em dia movimentado por definição de equipe econômica, prévia de inflação e recuperação de Wall Street. Nesta quarta-feira (23), o principal índice da bolsa brasileira terminou as negociações com alta de 0,63%, ao",
-  "link": "https://www.moneytimes.com.br/ibovespa-23-12-26-lils/",
-  "temas": [
-   "inflacao_br",
-   "cambio",
-   "bolsa_br",
-   "bolsa_eua"
-  ],
-  "score": 7,
-  "coletado": "2026-12-23T21:57:42+00:00"
- },
- {
-  "id": "fc2610d1aa58",
-  "data": "2026-12-23T21:04:22+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Wall Street ignora inflação acima do esperado e fecha em alta com Nvidia (NVDA)",
-  "resumo": "Os índices de Wall Street terminaram o pregão desta quarta-feira (23) no azul, impulsionada pela recuperação do setor de tecnologia e retomada da alta de fim de ano. Dados de inflação e atividade econômica ficaram em segundo plano. Em destaque, as ações da Nvidia (NVDA) tiveram ganho de 4,36% (US$ 1",
-  "link": "https://www.moneytimes.com.br/wall-23-12-26-lils/",
-  "temas": [
-   "inflacao_br",
-   "bolsa_eua",
-   "ia_semis"
-  ],
-  "score": 5,
-  "coletado": "2026-12-23T21:57:42+00:00"
- },
- {
-  "id": "1024fc9ec1be",
-  "data": "2026-12-23T20:17:21+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Datafolha: Lula 3 encerra com 36% de ótimo/bom, 38% de ruim/péssimo e 25% de regular",
-  "resumo": "O presidente Luiz Inácio Lula da Silva (PT) encerra seu terceiro mandato com a pior avaliação entre os términos de suas três gestões, segundo pesquisa Datafolha divulgada nesta quarta-feira, 23. O governo é considerado ótimo ou bom por 36% dos entrevistados, enquanto 38% o classificam como ruim ou p",
-  "link": "https://www.moneytimes.com.br/datafolha-lula-3-encerra-com-36-de-otimo-bom-38-de-ruim-pessimo-e-25-de-regular/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-23T21:57:42+00:00"
- },
- {
-  "id": "bb3a99b238cf",
-  "data": "2026-12-23T20:14:13+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Lula publica indulto de Natal e exclui condenados pelo 8 de janeiro",
-  "resumo": "O presidente Luiz Inácio Lula da Silva (PT) publicou nesta quarta-feira, 23, o decreto que concede o indulto de Natal deste ano. A norma exclui do rol de beneficiados os presos que foram condenados pelos atos golpistas de 8 de janeiro de 2023. Entre eles está o ex-presidente Jair Bolsonaro (PL), que",
-  "link": "https://www.moneytimes.com.br/lula-publica-indulto-de-natal-e-exclui-condenados-pelo-8-de-janeiro/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-23T21:57:42+00:00"
- },
- {
-  "id": "3eda3ab6f6f5",
-  "data": "2026-12-23T20:03:47+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Dólar cai a R$ 5,64 com confirmação de equipe de Trabuco",
-  "resumo": "O dólar encerrou a semana encurtada pelo Natal em dupla queda. Nesta quarta-feira (23), a divisa encerrou a R$ 5,6476, com leve queda de 0,10%, no mercado à vista. A moeda destoou do desempenho do dólar global. Por volta de 17h (horário de Brasília), o DXY, indicador que compara a moeda a uma cesta ",
-  "link": "https://www.moneytimes.com.br/dolar-23-12-26-lils/",
-  "temas": [
-   "cambio"
-  ],
-  "score": 2,
-  "coletado": "2026-12-23T21:57:42+00:00"
  }
 ]
