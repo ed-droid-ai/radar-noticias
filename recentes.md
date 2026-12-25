@@ -1,6 +1,21 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-25 03:05 UTC. 55 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-25 10:30 UTC. 47 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-25 10:00 | infomoney | 2 | bolsa_br  
+  [Bolsa brasileira deve depender mais do capital estrangeiro em 2027; entenda os riscos](https://www.infomoney.com.br/mercados/bolsa-brasileira-deve-depender-mais-do-capital-estrangeiro-em-2027-entenda-os-riscos/)
+  Juros elevados, fuga de investidores locais e migração de recursos para o exterior aumentam o peso dos fluxos internacionais no Ibovespa, que pode enfrentar maior volatilidade The post Bolsa brasileira deve depender mais do capital estrangeiro em 2027; entenda os riscos appeared first on InfoMoney .
+- 12-25 10:00 | infomoney | 3 | eleicao  
+  [Lula terá um Congresso mais à direita: quais os riscos para 2027?](https://www.infomoney.com.br/politica/lula-tera-um-congresso-mais-a-direita-quais-os-riscos-para-2027/)
+  Quarto mandato do presidente poderá ser marcado por embates com a oposição e dificuldade em aprovar propostas legislativas de interesse do governo The post Lula terá um Congresso mais à direita: quais os riscos para 2027? appeared first on InfoMoney .
+- 12-25 09:42 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin taps $50K for first time in 2 weeks as Santa rally holds](https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.
+- 12-25 08:44 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows](https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.
+- 12-25 08:00 | infomoney | 7 | selic_copom, inflacao_br, curva_juros_br  
+  [Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027?](https://www.infomoney.com.br/onde-investir/tesouro-selic-bolsa-ou-exterior-onde-investir-r-1-mil-em-2027/)
+  Prefixados e IPCA+ pagam taxas altas, mas marcação a mercado pede cautela de quem ainda não tem reserva The post Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027? appeared first on InfoMoney .
 - 12-24 20:00 | infomoney | 5 | fed, treasuries  
   [Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027](https://www.infomoney.com.br/mercados/treasuries-yields-ficam-mistos-com-expectativas-de-aperto-monetario-pelo-fed-em-2027/)
   A liquidez foi reduzida por causa do feriado de Natal. Amanhã, o mercado de títulos ficará fechado The post Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027 appeared first on InfoMoney .
@@ -127,42 +142,3 @@ Atualizado em 2026-12-25 03:05 UTC. 55 itens. Formato: data UTC | fonte | score 
 - 12-23 11:00 | cointelegraph | 4 | bolsa_eua, btc  
   [How to survive a merry little crypto interrogation this Christmas](https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.
-- 12-23 09:39 | moneytimes | 2 | ia_semis  
-  [Bolsas da Ásia fecham mistas após ceticismo de Trump sobre lei para restringir exportação de chip](https://www.moneytimes.com.br/bolsas-da-asia-fecham-mistas-apos-ceticismo-de-trump-sobre-lei-para-restringir-exportacao-de-chip-fets/)
-  As bolsas asiáticas fecharam com desempenhos distintos nesta quarta-feira (23), com algumas praças financeiras em tentativa de recuperação das perdas acentuadas da véspera. Após aprovação no Congresso dos EUA de projeto de lei destinado a impedir que grupos estrangeiros tenham acesso aos chips de co
-- 12-23 09:23 | infomoney | 4 | inflacao_br, macro_eua  
-  [Inflação PCE e PIB nos EUA, IPCA-15 e outros destaques desta quarta-feira](https://www.infomoney.com.br/mercados/inflacao-pce-pib-eua-ipca-15-agenda-23122026/)
-  InfoMoney reúne as principais informações que devem movimentar os mercados nesta quarta-feira (23) The post Inflação PCE e PIB nos EUA, IPCA-15 e outros destaques desta quarta-feira appeared first on InfoMoney .
-- 12-23 09:12 | moneytimes | 3 | eleicao  
-  [Corregedor do TSE aceita ação de Flávio contra chapa Lula-Alckmin por suposto abuso de poder político e econômico](https://www.moneytimes.com.br/corregedor-do-tse-aceita-acao-de-flavio-contra-chapa-lula-alckmin-por-suposto-abuso-de-poder-politico-e-economico-fets/)
-  O corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva, admitiu no Tribunal Superior Eleitoral (TSE) uma ação do senador Flávio Bolsonaro (PL-RJ) contra o presidente reeleito, Luiz Inácio Lula da Silva, e o vice-presidente, Geraldo Alckmin, por suposto abuso de poder político e 
-- 12-23 09:00 | moneytimes | 5 | inflacao_br, bolsa_br, bolsa_eua  
-  [Tempo real: Ibovespa reage ao IPCA-15 e dados nos EUA](https://www.moneytimes.com.br/tempo-real-ibovespa-23-12-26-lils/)
-  Resumo: O Ibovespa (IBOV) reage ao dados do IPCA-15 de dezembro, considerado a prévia da inflação oficial do Brasil. No exterior, os investidores acompanham a 3ª leitura do PIB do terceiro trimestre dos EUA. Amanhã (24), a Bolsa brasileira não opera e as negociações em Wall Street serão em horário r
-- 12-23 08:58 | moneytimes | 3 | eleicao  
-  [Carlos Bolsonaro defende fuga de Flávio aos EUA após operação da PF](https://www.moneytimes.com.br/carlos-bolsonaro-defende-fuga-de-flavio-aos-eua-apos-operacao-da-pf-fets/)
-  O senador eleito Carlos Bolsonaro (PL-SC) defendeu a ida do irmão Flávio Bolsonaro (PL-RJ) para os Estados Unidos (EUA) ao comentar a Operação Aposta Fugaz, da Polícia Federal (PF). Nesta terça-feira (22), a ação cumpriu mandados de busca e apreensão em endereços ligados ao candidato derrotado à Pre
-- 12-23 08:49 | infomoney | 8 | inflacao_br, fed, macro_eua, bolsa_eua  
-  [Dow Jones Futuro sobe à espera de indicador de inflação preferido do Fed](https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-a-espera-de-indicador-de-inflacao-preferido-do-fed/)
-  Investidores acompanham o PCE, indicador preferido do Fed, além de números do PIB, bens duráveis e pedidos de auxílio-desemprego The post Dow Jones Futuro sobe à espera de indicador de inflação preferido do Fed appeared first on InfoMoney .
-- 12-23 08:25 | moneytimes | 3 | cambio, commodities  
-  [Petróleo caí após Trump afirmar que não há planos imediatos em relação ao Irã](https://www.moneytimes.com.br/petroleo-cai-apos-trump-afirmar-que-nao-ha-planos-imediatos-em-relacao-ao-ira-fets/)
-  Os preços do petróleo caem cerca de 2% nesta quarta-feira (23), depois que o presidente dos Estados Unidos, Donald Trump, afirmou que não há planos imediatos de ação militar contra o Irã. Ao mesmo tempo, a valorização do dólar e uma alta inesperada nos estoques de petróleo bruto dos Estados Unidos t
-- 12-23 08:00 | infomoney | 2 | fiscal_br  
-  [Costa Rica: democracia mais antiga da A. Latina enfrenta teste de resistência](https://www.infomoney.com.br/business/global/costa-rica-democracia-mais-antiga-da-a-latina-enfrenta-teste-de-resistencia/)
-  Governo tem intensificado ataques ao Judiciário, cortando seu orçamento e buscando limitar os poderes dos ministros da Suprema Corte, enquanto imprensa independente é atacada The post Costa Rica: democracia mais antiga da A. Latina enfrenta teste de resistência appeared first on InfoMoney .
-- 12-23 08:00 | infomoney | 2 | fiscal_br  
-  [Anúncios em mídias digitais devem ficar mais caros em 2027](https://www.infomoney.com.br/business/anuncios-em-midias-digitais-devem-ficar-mais-caros-em-2027/)
-  Aprovação do Cide-Digital, reforma tributária e reajustes sinalizam para aumento de preços The post Anúncios em mídias digitais devem ficar mais caros em 2027 appeared first on InfoMoney .
-- 12-23 08:00 | infomoney | 2 | fiscal_br  
-  [Reforma tributária sai da fase de testes e desafia o caixa das empresas em 2027](https://www.infomoney.com.br/minhas-financas/reforma-tributaria-sai-da-fase-de-testes-e-desafia-o-caixa-das-empresas-em-2027/)
-  Após um ano de adaptações tecnológicas, início da cobrança da CBS exigirá revisão de preços, contratos e estratégias financeiras, com impactos distintos sobre os setores da economia The post Reforma tributária sai da fase de testes e desafia o caixa das empresas em 2027 appeared first on InfoMoney .
-- 12-23 08:00 | infomoney | 2 | ia_semis  
-  [Trump sem maioria no Congresso dos EUA: o que muda para investidores em 2027](https://www.infomoney.com.br/onde-investir/congresso-dos-eua-com-democratas-o-que-muda-nos-investimentos-em-2027/)
-  Bancos e gestoras veem disputa sobre a dívida já no início do ano, tarifas mantidas e mais pressão sobre data centers de IA The post Trump sem maioria no Congresso dos EUA: o que muda para investidores em 2027 appeared first on InfoMoney .
-- 12-23 07:58 | moneytimes | 5 | selic_copom, cripto_regulacao  
-  [BC diz que atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos](https://www.moneytimes.com.br/bc-diz-que-atuara-com-cvm-na-regulacao-e-supervisao-de-ativos-tokenizados-e-criptoativos-fets/)
-  Em nota divulgada nesta terça-feira (22), o Banco Central (BC) informou que a instituição e a Comissão de Valores Mobiliários (CVM) atuarão de forma coordenada em iniciativas relacionadas à regulação e à supervisão de ativos tokenizados e criptoativos. “A cooperação busca fortalecer a atuação das du
-- 12-23 07:34 | moneytimes | 3 | eleicao  
-  [Lula aceita embaixador dos EUA e Trump devolve visto diplomático à representante brasileira](https://www.moneytimes.com.br/lula-aceita-embaixador-dos-eua-e-trump-devolve-visto-diplomatico-a-representante-brasileira-fets/)
-  O governo brasileiro divulgou, nesta terça (22), que vai conceder o aval (agrément) para que o embaixador Daniel Perez, indicado pelos Estados Unidos (EUA), atue em Brasília. Com a decisão, os países entraram em acordo para que o visto diplomático da embaixadora Maria Luiza Viotti fosse restaurado p
