@@ -1,5 +1,72 @@
 [
  {
+  "id": "9ed6dc468b94",
+  "data": "2026-12-25T16:04:58+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+  "resumo": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+  "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "fmi_risco",
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 6,
+  "coletado": "2026-12-25T17:44:36+00:00"
+ },
+ {
+  "id": "99b316fae932",
+  "data": "2026-12-25T15:27:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?",
+  "resumo": "Da contratação de serviços às compras feitas por agentes virtuais, cinco tendências podem mudar a forma como as empresas utilizam a inteligência artificial The post Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027? appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/business/inteligencia-artificial-2027-retorno-investimentos/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-25T17:44:36+00:00"
+ },
+ {
+  "id": "347c5c5884d1",
+  "data": "2026-12-25T13:43:11+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Em pronunciamento, Lula celebra fim da escala 6×1 e das bets",
+  "resumo": "Em pronunciamento em rede nacional de rádio e televisão na noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos, após agradecer ao povo brasileiro pela honra de presidir o país pela quarta vez. No di",
+  "link": "https://www.moneytimes.com.br/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets-lmrs/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-25T17:44:36+00:00"
+ },
+ {
+  "id": "b7668ea69177",
+  "data": "2026-12-25T12:56:55+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Trump vai sancionar lei que restringe acesso da China a chips de IA; Pequim alerta para contramedidas",
+  "resumo": "O presidente dos Estados Unidos, Donald Trump, afirmou na quinta-feira (24) que sancionará uma legislação que endurece as restrições ao acesso da China a chips avançados de inteligência artificial norte-americanos, o que provocou um alerta de contramedidas por parte de Pequim e aumentou a perspectiv",
+  "link": "https://www.moneytimes.com.br/trump-vai-sancionar-lei-que-restringe-acesso-da-china-a-chips-de-ia-pequim-alerta-para-contramedidas-lmrs/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-25T17:44:36+00:00"
+ },
+ {
+  "id": "87337b36fa98",
+  "data": "2026-12-25T11:00:00+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Empresas do Ibovespa pagaram R$ 130 bilhões em dividendos em 2026; veja ranking",
+  "resumo": "As empresas do Ibovespa fecham 2026 com R$ 130,2 bilhões em dividendos e outros proventos pagos aos acionistas, e a Petrobras (PETR3; PETR4) responde sozinha por R$ 50,4 bilhões, quase 40% do valor. Os dados são de um levantamento da Quantum, que soma dividendos, juros sobre capital próprio (JCP) e ",
+  "link": "https://www.moneytimes.com.br/empresas-do-ibovespa-pagaram-r-130-bilhoes-em-dividendos-em-2026-veja-ranking/",
+  "temas": [
+   "bolsa_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-25T17:44:36+00:00"
+ },
+ {
   "id": "38b624e15fae",
   "data": "2026-12-25T10:00:00+00:00",
   "fonte": "infomoney",
@@ -405,241 +472,5 @@
   ],
   "score": 2,
   "coletado": "2026-12-23T21:57:42+00:00"
- },
- {
-  "id": "61525b8551d3",
-  "data": "2026-12-23T17:40:18+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-  "resumo": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
-  "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "fed",
-   "macro_eua",
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 9,
-  "coletado": "2026-12-23T21:57:42+00:00"
- },
- {
-  "id": "8273c190afcb",
-  "data": "2026-12-23T17:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Ibovespa Hoje Ao Vivo: Bolsa ganha força com atenção à equipe econômica",
-  "resumo": "Bolsas dos EUA têm leve alta com investidores repercutindo PCE The post Ibovespa Hoje Ao Vivo: Bolsa ganha força com atenção à equipe econômica appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-23122026/",
-  "temas": [
-   "bolsa_br",
-   "macro_eua"
-  ],
-  "score": 4,
-  "coletado": "2026-12-23T17:16:04+00:00"
- },
- {
-  "id": "9ebfc2a82bdf",
-  "data": "2026-12-23T16:59:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
-  "resumo": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
-  "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-  "temas": [
-   "ia_semis",
-   "cripto_mercado"
-  ],
-  "score": 3,
-  "coletado": "2026-12-23T17:16:04+00:00"
- },
- {
-  "id": "a6b1574978cb",
-  "data": "2026-12-23T16:57:29+00:00",
-  "fonte": "infomoney",
-  "titulo": "O que as escolhas de Trabuco mostram sobre a equipe econômica do Lula 4",
-  "resumo": "Futuro ministro reúne economistas de diferentes correntes, especialistas em contas públicas e nomes da atual gestão The post O que as escolhas de Trabuco mostram sobre a equipe econômica do Lula 4 appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/o-que-as-escolhas-de-trabuco-mostram-sobre-a-equipe-economica-do-lula-4/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-23T17:16:04+00:00"
- },
- {
-  "id": "69bc701675cc",
-  "data": "2026-12-23T16:50:10+00:00",
-  "fonte": "infomoney",
-  "titulo": "Ibovespa ensaia melhora com anúncio de equipe econômica no radar",
-  "resumo": "Não haverá negociação no mercado de renda variável na B3 nos dias 24 e 25, mas as bolsas norte-americanas ainda funcionam na quinta-feira, embora com fechamento antecipado The post Ibovespa ensaia melhora com anúncio de equipe econômica no radar appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/ibovespa-tem-queda-discreta-pressionado-por-petrobras-com-dados-de-inflacao-no-radar/",
-  "temas": [
-   "bolsa_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-23T17:16:04+00:00"
- },
- {
-  "id": "862b596cbbdb",
-  "data": "2026-12-23T16:20:50+00:00",
-  "fonte": "infomoney",
-  "titulo": "Trabuco confirma Felipe Salto, Samuel Pessôa e Laura Carvalho na equipe da Fazenda",
-  "resumo": "Economistas assumirão o Tesouro Nacional e as secretarias de Política Econômica e de Reformas Econômicas no quarto mandato de Lula The post Trabuco confirma Felipe Salto, Samuel Pessôa e Laura Carvalho na equipe da Fazenda appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/trabuco-confirma-felipe-salto-samuel-pessoa-e-laura-carvalho-na-equipe-da-fazenda/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-23T17:16:04+00:00"
- },
- {
-  "id": "9b3705fc05b0",
-  "data": "2026-12-23T16:15:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "UBS vê cenário difícil para Bolsa brasileira em 2027 e prefere ativos globais",
-  "resumo": "Banco mantém posição neutra em ações brasileiras e renda fixa, diante de crescimento fraco, inflação persistente e incertezas fiscais; investimentos internacionais são os favoritos The post UBS vê cenário difícil para Bolsa brasileira em 2027 e prefere ativos globais appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/ubs-ve-cenario-dificil-para-bolsa-brasileira-em-2027-e-prefere-ativos-globais/",
-  "temas": [
-   "inflacao_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-23T17:16:04+00:00"
- },
- {
-  "id": "d80060766b00",
-  "data": "2026-12-23T16:12:15+00:00",
-  "fonte": "infomoney",
-  "titulo": "Ministros chegam ao Alvorada na expectativa de anúncio da composição do Lula 4",
-  "resumo": "Já estão com o presidente o futuro ministro da Fazenda, Luiz Carlos Trabuco, e o cotado para assumir a Casa Civil, Camilo Santana The post Ministros chegam ao Alvorada na expectativa de anúncio da composição do Lula 4 appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/politica/ministros-chegam-ao-alvorada-na-expectativa-de-anuncio-da-composicao-do-lula-4/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-23T17:16:04+00:00"
- },
- {
-  "id": "77afcd66d16f",
-  "data": "2026-12-23T15:25:19+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Inflação persistente nos EUA mantém o Fed no caminho para aumentos dos juros em 2027",
-  "resumo": "O Federal Reserve (Banco Central dos Estados Unidos) deverá seguirá o aumento da taxa de juros deste mês com mais dois nos primeiros meses de 2027, segundo as apostas dos operadores nesta quarta-feira (23), depois que dados do governo mostraram que a inflação permaneceu alta no mês passado. O índice",
-  "link": "https://www.moneytimes.com.br/inflacao-persistente-nos-eua-mantem-o-fed-no-caminho-para-aumentos-dos-juros-em-2027-lils/",
-  "temas": [
-   "selic_copom",
-   "inflacao_br",
-   "fed"
-  ],
-  "score": 8,
-  "coletado": "2026-12-23T17:16:04+00:00"
- },
- {
-  "id": "613ad501dbd3",
-  "data": "2026-12-23T14:41:14+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Wall Street tem tom misto com inflação acima do esperado e dúvidas sobre a lei de chips",
-  "resumo": "Os índices de Wall Street operam sem direção única com dados de inflação reforçando a postura “mais dura” do Banco Central norte-americano e incertezas sobre a restrição de exportação de chips. Por volta de 11h40 (horário de Brasília), logo após a abertura, Dow Jones subia 0,21%, aos 49.899,79 ponto",
-  "link": "https://www.moneytimes.com.br/wall-street-abertura-23-12-26-lils/",
-  "temas": [
-   "selic_copom",
-   "inflacao_br",
-   "bolsa_eua",
-   "ia_semis"
-  ],
-  "score": 8,
-  "coletado": "2026-12-23T17:16:04+00:00"
- },
- {
-  "id": "f150f4f2a250",
-  "data": "2026-12-23T14:22:46+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Bitcoin (BTC) sobe forte com alívio de ‘medo quântico’; veja preços das criptomoedas hoje (23)",
-  "resumo": "O bitcoin (BTC) é negociado na faixa dos US$ 46,9 mil nesta quarta-feira (23), com alta de 4,4% nas últimas 24 horas, segundo dados da plataforma Coingecko. No acumulado de sete dias, a maior criptomoeda do mundo registra avanço de aproximadamente 7,5%, enquanto, em um mês, ainda apresenta desvalori",
-  "link": "https://www.moneytimes.com.br/bitcoin-btc-sobe-forte-com-alivio-de-medo-quantico-veja-precos-das-criptomoedas-hoje-23-igdl/",
-  "temas": [
-   "btc"
-  ],
-  "score": 3,
-  "coletado": "2026-12-23T17:16:04+00:00"
- },
- {
-  "id": "ca48ab3c8c45",
-  "data": "2026-12-23T13:41:36+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Dos EUA, Tarcísio contesta TSE e defende Dallagnol: ‘não existe razão para tirar dele esse mandato’",
-  "resumo": "De férias nos Estados Unidos, o governador de São Paulo, Tarcísio de Freitas (Republicanos), saiu em defesa do senador eleito pelo Paraná Deltan Dallagnol (Novo), em meio a um embate entre ministros do Supremo Tribunal Federal (STF) e do Tribunal Superior Eleitoral (TSE) sobre a diplomação do ex-pro",
-  "link": "https://www.moneytimes.com.br/dos-eua-tarcisio-contesta-tse-e-defende-dallagnol-nao-existe-razao-para-tirar-dele-esse-mandato/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-23T17:16:04+00:00"
- },
- {
-  "id": "00d42608f8cb",
-  "data": "2026-12-23T13:35:36+00:00",
-  "fonte": "moneytimes",
-  "titulo": "PCE: Inflação preferida do Fed acumula alta de 3,8% no ano, acima do esperado",
-  "resumo": "O índice de preços de gastos com consumo pessoal (PCE, na sigla em inglês) dos Estados Unidos subiu 0,1% em novembro na comparação com o mês anterior, segundo dados divulgados nesta quarta-feira (23) pelo Departamento de Análise Econômica (BEA, na sigla em inglês). Na comparação anual, o indicador d",
-  "link": "https://www.moneytimes.com.br/pce-inflacao-preferida-do-fed-tem-leve-alta-em-novembro-e-acumula-alta-de-38-no-ano/",
-  "temas": [
-   "inflacao_br",
-   "fed",
-   "macro_eua"
-  ],
-  "score": 7,
-  "coletado": "2026-12-23T17:16:04+00:00"
- },
- {
-  "id": "118930912b59",
-  "data": "2026-12-23T13:18:34+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Ibovespa cai com prévia de inflação e à espera de definição de equipe econômica; 5 coisas para saber antes de investir hoje (23)",
-  "resumo": "O Ibovespa (IBOV) estende as perdas da véspera no último pregão da semana, que é mais curta devido ao Natal. Dados de inflação e movimentações para a formação da equipe econômica dividem as atenções dos investidores locais. Por volta de 10h10 (horário de Brasília), o principal índice da bolsa brasil",
-  "link": "https://www.moneytimes.com.br/ibovespa-5-coisas-23-12-26-lils/",
-  "temas": [
-   "inflacao_br",
-   "bolsa_br"
-  ],
-  "score": 4,
-  "coletado": "2026-12-23T17:16:04+00:00"
- },
- {
-  "id": "d60aaf1d57aa",
-  "data": "2026-12-23T12:53:27+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Lula convida vice-presidente da Argentina para posse e deixa Milei fora da cerimônia",
-  "resumo": "A vice-presidente da Argentina, Victoria Villarruel, recebeu um convite do governo brasileiro para participar da posse do presidente Luiz Inácio Lula da Silva (PT), marcada para o dia 5 de janeiro, em Brasília. O presidente argentino, Javier Milei, não foi convidado para a cerimônia. A informação fo",
-  "link": "https://www.moneytimes.com.br/lula-convida-vice-presidente-da-argentina-para-posse-e-deixa-milei-fora-da-cerimonia/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-23T17:16:04+00:00"
- },
- {
-  "id": "7f845f8cbb8c",
-  "data": "2026-12-23T12:30:44+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-  "resumo": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
-  "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "eth",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-23T17:16:04+00:00"
- },
- {
-  "id": "fc9b6a1efeb7",
-  "data": "2026-12-23T11:00:00+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "How to survive a merry little crypto interrogation this Christmas",
-  "resumo": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
-  "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "bolsa_eua",
-   "btc"
-  ],
-  "score": 4,
-  "coletado": "2026-12-23T17:16:04+00:00"
  }
 ]
