@@ -1,5 +1,5 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-24 22:53 UTC. 56 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-25 03:05 UTC. 55 itens. Formato: data UTC | fonte | score | temas.
 
 - 12-24 20:00 | infomoney | 5 | fed, treasuries  
   [Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027](https://www.infomoney.com.br/mercados/treasuries-yields-ficam-mistos-com-expectativas-de-aperto-monetario-pelo-fed-em-2027/)
@@ -166,6 +166,3 @@ Atualizado em 2026-12-24 22:53 UTC. 56 itens. Formato: data UTC | fonte | score 
 - 12-23 07:34 | moneytimes | 3 | eleicao  
   [Lula aceita embaixador dos EUA e Trump devolve visto diplomático à representante brasileira](https://www.moneytimes.com.br/lula-aceita-embaixador-dos-eua-e-trump-devolve-visto-diplomatico-a-representante-brasileira-fets/)
   O governo brasileiro divulgou, nesta terça (22), que vai conceder o aval (agrément) para que o embaixador Daniel Perez, indicado pelos Estados Unidos (EUA), atue em Brasília. Com a decisão, os países entraram em acordo para que o visto diplomático da embaixadora Maria Luiza Viotti fosse restaurado p
-- 12-22 23:02 | cointelegraph | 4 | custodia_propria  
-  [Crypto exchange Paribu halts withdrawals after hot wallet incident](https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.
