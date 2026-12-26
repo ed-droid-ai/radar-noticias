@@ -1,6 +1,9 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-26 02:59 UTC. 30 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-26 09:57 UTC. 29 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-26 08:00 | infomoney | 2 | ia_semis  
+  [Reese Witherspoon diz que sua carreira “não seria possível” na era da IA](https://www.infomoney.com.br/business/global/reese-witherspoon-diz-que-sua-carreira-nao-seria-possivel-na-era-da-ia/)
+  Atriz, que tem um patrimônio estimado em US$ 440 mi, diz ter sido recompensada por sua "ansiedade" e perfeccionismo, mas que hoje todos precisam ser seus produtores e fazer seu próprio marketing The post Reese Witherspoon diz que sua carreira “não seria possível” na era da IA appeared first on InfoM
 - 12-25 19:47 | infomoney | 2 | ia_semis  
   [Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes](https://www.infomoney.com.br/mundo/coreia-do-sul-ataque-cibernetico-ia-vazamento-dados-viajantes/)
   Invasão atingiu sistema de declarações alfandegárias e expôs informações pessoais; autoridades ainda investigam como ocorreu o vazamento The post Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes appeared first on InfoMoney .
@@ -85,9 +88,3 @@ Atualizado em 2026-12-26 02:59 UTC. 30 itens. Formato: data UTC | fonte | score 
 - 12-24 10:00 | infomoney | 2 | ia_semis  
   [O que ficou para 2027? Veja os projetos que o Congresso deixou pelo caminho](https://www.infomoney.com.br/politica/o-que-ficou-para-2027-veja-os-projetos-que-o-congresso-deixou-pelo-caminho/)
   Propostas sobre IA, criminalizar a misoginia, redução da maioridade penal estão entre os temas que aguardam deliberação de deputados e senadores após mudanças na pauta de 2026 The post O que ficou para 2027? Veja os projetos que o Congresso deixou pelo caminho appeared first on InfoMoney .
-- 12-24 09:00 | infomoney | 3 | metais, commodities  
-  [Mapa da mina: quem controla os minerais do mundo?](https://www.infomoney.com.br/mercados/mapa-da-mina-quem-controla-os-minerais-do-mundo/)
-  Banco de dados mapeia 7.104 instalações em 128 países e revela a concentração de ferro, ouro, cobre e outros minerais estratégicos The post Mapa da mina: quem controla os minerais do mundo? appeared first on InfoMoney .
-- 12-24 08:00 | infomoney | 2 | ia_semis  
-  [Ações de defesa em 2027: por que bancos e gestoras apostam no setor e como investir](https://www.infomoney.com.br/onde-investir/acoes-de-defesa-em-2027-por-que-bancos-e-gestoras-apostam-no-setor-e-como-investir/)
-  Com gastos militares em nível recorde, defesa vira tese além da IA; no Brasil, acesso é por BDRs, ETFs e Embraer, mas escolha das ações pesa The post Ações de defesa em 2027: por que bancos e gestoras apostam no setor e como investir appeared first on InfoMoney .
