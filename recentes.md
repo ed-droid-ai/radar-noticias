@@ -1,5 +1,5 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-25 22:53 UTC. 31 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-26 02:59 UTC. 30 itens. Formato: data UTC | fonte | score | temas.
 
 - 12-25 19:47 | infomoney | 2 | ia_semis  
   [Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes](https://www.infomoney.com.br/mundo/coreia-do-sul-ataque-cibernetico-ia-vazamento-dados-viajantes/)
@@ -91,6 +91,3 @@ Atualizado em 2026-12-25 22:53 UTC. 31 itens. Formato: data UTC | fonte | score 
 - 12-24 08:00 | infomoney | 2 | ia_semis  
   [Ações de defesa em 2027: por que bancos e gestoras apostam no setor e como investir](https://www.infomoney.com.br/onde-investir/acoes-de-defesa-em-2027-por-que-bancos-e-gestoras-apostam-no-setor-e-como-investir/)
   Com gastos militares em nível recorde, defesa vira tese além da IA; no Brasil, acesso é por BDRs, ETFs e Embraer, mas escolha das ações pesa The post Ações de defesa em 2027: por que bancos e gestoras apostam no setor e como investir appeared first on InfoMoney .
-- 12-24 02:52 | marketwatch | 2 | ia_semis  
-  [AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails](https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories)
-  As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”
