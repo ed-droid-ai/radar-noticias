@@ -1,6 +1,18 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-26 16:23 UTC. 28 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-26 20:52 UTC. 29 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-26 20:34 | infomoney | 3 | eleicao  
+  [Lula diz que Neymar é único craque do Brasil e detona nível atual da seleção](https://www.infomoney.com.br/politica/lula-diz-que-neymar-e-unico-craque-do-brasil-e-detona-nivel-atual-da-selecao/)
+  Presidente esteve em transmissão ao vivo com o deputado federal André Janones (Rede) The post Lula diz que Neymar é único craque do Brasil e detona nível atual da seleção appeared first on InfoMoney .
+- 12-26 20:04 | infomoney | 3 | eleicao  
+  [Lula retorna a Davos após 20 anos para defender multilateralismo](https://www.infomoney.com.br/politica/lula-retorna-a-davos-apos-20-anos-para-defender-multilateralismo/)
+  Presidente planeja defender multilateralismo, efeitos da guerra e falta de liderança para coordenar a paz no mundo The post Lula retorna a Davos após 20 anos para defender multilateralismo appeared first on InfoMoney .
+- 12-26 19:06 | infomoney | 3 | eleicao  
+  [Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades](https://www.infomoney.com.br/politica/kassab-diz-estar-ciente-da-grande-responsabilidade-de-comandar-ministerio-das-cidades/)
+  Lula havia anunciado o presidente nacional do PSD em transmissão ao vivo na manhã deste sábado (26) The post Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades appeared first on InfoMoney .
+- 12-26 18:21 | moneytimes | 3 | eleicao  
+  [Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades](https://www.moneytimes.com.br/kassab-diz-estar-ciente-da-grande-responsabilidade-de-comandar-ministerio-das-cidades/)
+  O presidente nacional do Partido Social Democrático (PSD), Gilberto Kassab, disse que recebeu com alegria e ciente da grande responsabilidade o convite para comandar o ministério das Cidades. O anúncio foi realizado neste sábado, 26, pelo presidente Luiz Inácio Lula da Silva durante transmissão ao v
 - 12-26 16:17 | moneytimes | 3 | eleicao  
   [Lula confirma Kassab, Domingos Neto e Fátima Bezerra e promete anunciar todos os ministros até dia 31; veja como ficou a equipe](https://www.moneytimes.com.br/lula-confirma-kassab-domingos-neto-e-fatima-bezerra-e-promete-anunciar-todos-os-ministros-ate-dia-31-veja-como-ficou-a-equipe/)
   O presidente Luiz Inácio Lula da Silva (PT) confirmou neste sábado (26) mais três nomes para a Esplanada dos Ministérios de seu quarto governo, que terá início em janeiro de 2027. As novidades são Gilberto Kassab, Domingos Neto e Fátima Bezerra. Presidente nacional do PSD, Kassab assumirá o Ministér
@@ -76,12 +88,3 @@ Atualizado em 2026-12-26 16:23 UTC. 28 itens. Formato: data UTC | fonte | score 
 - 12-25 08:00 | infomoney | 7 | selic_copom, inflacao_br, curva_juros_br  
   [Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027?](https://www.infomoney.com.br/onde-investir/tesouro-selic-bolsa-ou-exterior-onde-investir-r-1-mil-em-2027/)
   Prefixados e IPCA+ pagam taxas altas, mas marcação a mercado pede cautela de quem ainda não tem reserva The post Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027? appeared first on InfoMoney .
-- 12-24 20:00 | infomoney | 5 | fed, treasuries  
-  [Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027](https://www.infomoney.com.br/mercados/treasuries-yields-ficam-mistos-com-expectativas-de-aperto-monetario-pelo-fed-em-2027/)
-  A liquidez foi reduzida por causa do feriado de Natal. Amanhã, o mercado de títulos ficará fechado The post Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027 appeared first on InfoMoney .
-- 12-24 16:55 | marketwatch | 2 | ia_semis  
-  [An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’](https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories)
-  OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”
-- 12-24 16:26 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks](https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.

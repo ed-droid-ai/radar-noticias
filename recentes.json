@@ -1,5 +1,57 @@
 [
  {
+  "id": "e4776c835203",
+  "data": "2026-12-26T20:34:05+00:00",
+  "fonte": "infomoney",
+  "titulo": "Lula diz que Neymar é único craque do Brasil e detona nível atual da seleção",
+  "resumo": "Presidente esteve em transmissão ao vivo com o deputado federal André Janones (Rede) The post Lula diz que Neymar é único craque do Brasil e detona nível atual da seleção appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/lula-diz-que-neymar-e-unico-craque-do-brasil-e-detona-nivel-atual-da-selecao/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-26T20:52:52+00:00"
+ },
+ {
+  "id": "c8c58681335d",
+  "data": "2026-12-26T20:04:44+00:00",
+  "fonte": "infomoney",
+  "titulo": "Lula retorna a Davos após 20 anos para defender multilateralismo",
+  "resumo": "Presidente planeja defender multilateralismo, efeitos da guerra e falta de liderança para coordenar a paz no mundo The post Lula retorna a Davos após 20 anos para defender multilateralismo appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/lula-retorna-a-davos-apos-20-anos-para-defender-multilateralismo/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-26T20:52:52+00:00"
+ },
+ {
+  "id": "2264d50b2c78",
+  "data": "2026-12-26T19:06:17+00:00",
+  "fonte": "infomoney",
+  "titulo": "Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades",
+  "resumo": "Lula havia anunciado o presidente nacional do PSD em transmissão ao vivo na manhã deste sábado (26) The post Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/kassab-diz-estar-ciente-da-grande-responsabilidade-de-comandar-ministerio-das-cidades/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-26T20:52:52+00:00"
+ },
+ {
+  "id": "b1d292a1cf3a",
+  "data": "2026-12-26T18:21:29+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades",
+  "resumo": "O presidente nacional do Partido Social Democrático (PSD), Gilberto Kassab, disse que recebeu com alegria e ciente da grande responsabilidade o convite para comandar o ministério das Cidades. O anúncio foi realizado neste sábado, 26, pelo presidente Luiz Inácio Lula da Silva durante transmissão ao v",
+  "link": "https://www.moneytimes.com.br/kassab-diz-estar-ciente-da-grande-responsabilidade-de-comandar-ministerio-das-cidades/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-26T20:52:52+00:00"
+ },
+ {
   "id": "c7d3be17ead1",
   "data": "2026-12-26T16:17:03+00:00",
   "fonte": "moneytimes",
@@ -331,46 +383,5 @@
   ],
   "score": 7,
   "coletado": "2026-12-25T10:30:15+00:00"
- },
- {
-  "id": "402a1558379c",
-  "data": "2026-12-24T20:00:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027",
-  "resumo": "A liquidez foi reduzida por causa do feriado de Natal. Amanhã, o mercado de títulos ficará fechado The post Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027 appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/treasuries-yields-ficam-mistos-com-expectativas-de-aperto-monetario-pelo-fed-em-2027/",
-  "temas": [
-   "fed",
-   "treasuries"
-  ],
-  "score": 5,
-  "coletado": "2026-12-24T22:53:29+00:00"
- },
- {
-  "id": "09fc662e8453",
-  "data": "2026-12-24T16:55:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-  "resumo": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
-  "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-24T17:43:46+00:00"
- },
- {
-  "id": "b2ad6af2d975",
-  "data": "2026-12-24T16:26:00+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-  "resumo": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-  "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-24T17:43:46+00:00"
  }
 ]
