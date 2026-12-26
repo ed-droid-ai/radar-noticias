@@ -1,6 +1,36 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-26 09:57 UTC. 29 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-26 16:23 UTC. 28 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-26 16:17 | moneytimes | 3 | eleicao  
+  [Lula confirma Kassab, Domingos Neto e Fátima Bezerra e promete anunciar todos os ministros até dia 31; veja como ficou a equipe](https://www.moneytimes.com.br/lula-confirma-kassab-domingos-neto-e-fatima-bezerra-e-promete-anunciar-todos-os-ministros-ate-dia-31-veja-como-ficou-a-equipe/)
+  O presidente Luiz Inácio Lula da Silva (PT) confirmou neste sábado (26) mais três nomes para a Esplanada dos Ministérios de seu quarto governo, que terá início em janeiro de 2027. As novidades são Gilberto Kassab, Domingos Neto e Fátima Bezerra. Presidente nacional do PSD, Kassab assumirá o Ministér
+- 12-26 15:46 | infomoney | 3 | eleicao  
+  [Incêndio em SC: Lula diz em live que Ministério do Idoso fiscalizará casas de repouso](https://www.infomoney.com.br/politica/incendio-em-sc-lula-diz-em-live-que-ministerio-do-idoso-fiscalizara-casas-de-repouso/)
+  "Uma coisa que nós temos que começar a fazer é vistoriar todas as casas de repouso do Brasil para ver se elas estão atendendo aquilo que diz o Estatuto do Idoso", disse o presidente em live neste sábado The post Incêndio em SC: Lula diz em live que Ministério do Idoso fiscalizará casas de repouso ap
+- 12-26 15:41 | moneytimes | 3 | eleicao  
+  [Lula confirma retorno ao Fórum de Davos após 20 anos: ‘estou voltando ao fórum dos grã-finos’](https://www.moneytimes.com.br/lula-confirma-retorno-ao-forum-de-davos-apos-20-anos-estou-voltando-ao-forum-dos-gra-finos/)
+  O presidente Luiz Inácio Lula da Silva confirmou neste sábado (26) que voltará ao Fórum Econômico Mundial, em Davos, na Suíça, após 20 anos. O evento reúne líderes políticos, empresários e investidores para discutir os rumos da economia global. A confirmação ocorreu durante uma transmissão ao vivo c
+- 12-26 14:45 | infomoney | 2 | energia_utilities  
+  [Em meio ao calor recorde, Justiça manda concessionária restabelecer energia no Rio](https://www.infomoney.com.br/brasil/em-meio-ao-calor-recorde-justica-manda-concessionaria-restabelecer-energia-no-rio/)
+  Defensoria Pública do Rio de Janeiro determina à concessionária Light o restabelecimento do fornecimento de energia elétrica em até 24 horas The post Em meio ao calor recorde, Justiça manda concessionária restabelecer energia no Rio appeared first on InfoMoney .
+- 12-26 14:37 | moneytimes | 3 | eleicao  
+  [Datafolha: Rejeição ao STF recua, mas 4 em cada 10 brasileiros ainda avaliam ministros negativamente](https://www.moneytimes.com.br/datafolha-40-consideram-trabalho-dos-ministros-do-stf-ruim-ou-pessimo-lils/)
+  A imagem dos ministros do Supremo Tribunal Federal (STF) junto aos brasileiros melhorou, mas continua amplamente negativa, segundo o Datafolha. Em setembro, 47% dos entrevistados consideravam o trabalho dos magistrados ruim ou péssimo. Na pesquisa divulgada na sexta, 25, o indicador foi a 40%, com r
+- 12-26 14:30 | infomoney | 3 | eleicao  
+  [Datafolha: 40% consideram trabalho dos ministros do STF ruim ou péssimo](https://www.infomoney.com.br/politica/datafolha-40-consideram-trabalho-dos-ministros-do-stf-ruim-ou-pessimo/)
+  Percepção negativa do Supremo entre os brasileiros ainda prevalece, mas índice de "ruim ou péssimo" recuou de 47%, em setembro, para 40%, em dezembro The post Datafolha: 40% consideram trabalho dos ministros do STF ruim ou péssimo appeared first on InfoMoney .
+- 12-26 14:00 | moneytimes | 3 | eleicao  
+  [Como apresentar um podcast em 2026](https://www.moneytimes.com.br/como-apresentar-um-podcast-em-2026/)
+  Se alguém tivesse lançado um livro com o título que dou a essa coluna lá em janeiro, provavelmente eu leria. Não que eu não soubesse como apresentar um podcast, mas é que 2026 especificamente se desenhava para ser um ano daqueles: desafios no mercado, geopolítica em colapso, eleições no Brasil. Uma 
+- 12-26 13:01 | marketwatch | 3 | bolsa_eua, ia_semis  
+  [The S&P 500’s earnings growth runs through Nvidia and Micron — for now](https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories)
+  Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.
+- 12-26 11:49 | moneytimes | 2 | fiscal_br  
+  [China planeja aumentar gastos em 2027 para impulsionar economia](https://www.moneytimes.com.br/china-planeja-aumentar-gastos-em-2027-para-impulsionar-economia/)
+  O Ministério das Finanças da China planeja aumentar os gastos em 2027 para oferecer “forte apoio” ao crescimento econômico, de acordo com comunicado divulgado após uma conferência de dois dias sobre questões fiscais. No comunicado, o ministério defendeu uma política fiscal “mais proativa e eficaz” e
+- 12-26 11:42 | moneytimes | 2 | bolsa_br  
+  [Ibovespa quebra sequência negativa de dezembro e sobe 1% na semana do Natal; Vamos (VAMO3) e Assaí (ASAI3) são destaques](https://www.moneytimes.com.br/ibovespa-destaques-da-semana-52-lils/)
+  O Ibovespa (IBOV) quebrou a sequência negativa e encerrou a semana em tom positivo pela primeira vez em dezembro, mesmo com a liquidez reduzida pelo feriado de Natal. Com apenas três pregões, o principal índice da bolsa brasileira acumulou alta de 1,17% na semana e encerrou a última sessão aos 166.9
 - 12-26 08:00 | infomoney | 2 | ia_semis  
   [Reese Witherspoon diz que sua carreira “não seria possível” na era da IA](https://www.infomoney.com.br/business/global/reese-witherspoon-diz-que-sua-carreira-nao-seria-possivel-na-era-da-ia/)
   Atriz, que tem um patrimônio estimado em US$ 440 mi, diz ter sido recompensada por sua "ansiedade" e perfeccionismo, mas que hoje todos precisam ser seus produtores e fazer seu próprio marketing The post Reese Witherspoon diz que sua carreira “não seria possível” na era da IA appeared first on InfoM
@@ -55,36 +85,3 @@ Atualizado em 2026-12-26 09:57 UTC. 29 itens. Formato: data UTC | fonte | score 
 - 12-24 16:26 | cointelegraph | 4 | btc, cripto_mercado  
   [Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks](https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.
-- 12-24 15:45 | infomoney | 2 | cripto_regulacao  
-  [Concurso da Receita Federal: inscrições estão abertas e salários chegam a R$ 22,9 mil](https://www.infomoney.com.br/brasil/receita-federal-concurso-inscricoes-abertas-salarios-22-mil/)
-  Seleção oferece oportunidades para profissionais com ensino superior; candidatos podem se inscrever até 4 de fevereiro The post Concurso da Receita Federal: inscrições estão abertas e salários chegam a R$ 22,9 mil appeared first on InfoMoney .
-- 12-24 15:41 | infomoney | 3 | selic_copom  
-  [Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim de janeiro](https://www.infomoney.com.br/mercados/presidente-do-brb-diz-que-balanco-atrasado-de-2025-sera-divulgado-ate-fim-de-janeiro/)
-  Nelson Souza explicou que o atraso na prestação de contas de 2025 ocorreu pelo cumprimento das exigências de resolução do Banco Central The post Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim de janeiro appeared first on InfoMoney .
-- 12-24 15:20 | infomoney | 2 | inflacao_br  
-  [Fazenda consolida regras e detalha normas para Estados abaterem dívidas com União](https://www.infomoney.com.br/economia/fazenda-consolida-regras-e-detalha-normas-para-estados-abaterem-dividas-com-uniao/)
-  Portaria estabelece que os saldos devedores das dívidas refinanciadas serão atualizados mensalmente pelo IPCA e mantém as garantias previstas nos contratos originais The post Fazenda consolida regras e detalha normas para Estados abaterem dívidas com União appeared first on InfoMoney .
-- 12-24 14:50 | moneytimes | 3 | eleicao  
-  [Quem é Jack Rocha, futura ministra da Igualdade Racial?](https://www.moneytimes.com.br/quem-e-jack-rocha-futura-ministra-da-igualdade-racial/)
-  Anunciada como Ministra da Igualdade Racial para o quarto mandato do presidente Luís Inácio Lula da Silva, Jackeline Rocha (PT-ES), de 43 anos de idade, foi a deputada federal mais votada pelo Espírito Santo e teve presença de destaque em pautas de repercussão nacional na Câmara dos Deputados. Filha
-- 12-24 13:20 | moneytimes | 3 | eleicao  
-  [Governo confirma valor do salário mínimo de 2027](https://www.moneytimes.com.br/governo-confirma-valor-do-salario-minimo-de-2027/)
-  O presidente Luiz Inácio Lula da Silva oficializou o salário mínimo de R$ 1.743 a partir de 1º de janeiro de 2027. O valor foi estabelecido pelo decreto 13.219 de 23 de dezembro de 2026, publicado em edição extra do Diário Oficial da União (DOU). O reajuste é de R$ 122, ou 7,53% em relação […]
-- 12-24 13:00 | moneytimes | 3 | eleicao  
-  [35% dos brasileiros esperam governo Lula 4 ruim ou péssimo, diz Datafolha, um recorde negativo](https://www.moneytimes.com.br/35-dos-brasileiros-esperam-governo-lula-4-ruim-ou-pessimo-diz-datafolha-um-recorde-negativo/)
-  O presidente Luiz Inácio Lula da Silva (PT) iniciará seu quarto mandato sob um cenário de maior desconfiança da população. Pesquisa Datafolha divulgada nesta quarta-feira, 23, mostra que 35% dos entrevistados projetam uma gestão ruim ou péssima a partir de janeiro de 2027. Apesar de o otimismo ainda
-- 12-24 12:30 | moneytimes | 3 | eleicao  
-  [Câmara do DF aprova projeto que cria empresa estatal para socorrer BRB](https://www.moneytimes.com.br/cldf-aprova-em-2o-turno-projeto-que-cria-empresa-para-socorrer-brb-com-17-votos-favoraveis/)
-  A Câmara Legislativa do Distrito Federal (CLDF) aprovou, em segundo turno, o projeto de lei enviado pelo governo de Celina Leão (PP) que autoriza a criação de uma empresa pública distrital para assumir, administrar e liquidar obrigações relacionadas aos depósitos judiciais, depósitos administrativos
-- 12-24 12:24 | cointelegraph | 6 | btc, eth  
-  [Russia’s largest bank Sberbank rolls out crypto trading](https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.
-- 12-24 11:55 | moneytimes | 2 | ia_semis  
-  [Bolsas da Ásia fecham em alta com expectativa de veto de Trump a projeto de chips](https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-alta-com-expectativa-de-veto-de-trump-a-projeto-de-chips/)
-  As bolsas da Ásia fecharam em alta generalizada nesta quinta-feira, 24, impulsionadas pela expectativa de que o presidente dos EUA, Donald Trump, vete um projeto de lei que restringiria as exportações de chips avançados e equipamentos de fabricação. Prolongamento do acordo comercial entre Estados Un
-- 12-24 10:56 | cointelegraph | 4 | treasuries, cripto_regulacao  
-  [US Treasury finalizes rules for state oversight of stablecoins](https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.
-- 12-24 10:00 | infomoney | 2 | ia_semis  
-  [O que ficou para 2027? Veja os projetos que o Congresso deixou pelo caminho](https://www.infomoney.com.br/politica/o-que-ficou-para-2027-veja-os-projetos-que-o-congresso-deixou-pelo-caminho/)
-  Propostas sobre IA, criminalizar a misoginia, redução da maioridade penal estão entre os temas que aguardam deliberação de deputados e senadores após mudanças na pauta de 2026 The post O que ficou para 2027? Veja os projetos que o Congresso deixou pelo caminho appeared first on InfoMoney .
