@@ -1,6 +1,18 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-27 14:35 UTC. 29 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-27 19:45 UTC. 28 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-27 18:01 | infomoney | 2 | energia_utilities  
+  [Irã diz que manterá programa nuclear e afirma estar mais forte após ataques](https://www.infomoney.com.br/mundo/ira-diz-que-mantera-programa-nuclear-e-afirma-estar-mais-forte-apos-ataques/)
+  Governo iraniano sustenta que atividades nucleares mantêm o mesmo ritmo, apesar dos danos provocados pela ofensiva de Israel e dos Estados Unidos The post Irã diz que manterá programa nuclear e afirma estar mais forte após ataques appeared first on InfoMoney .
+- 12-27 18:00 | cointelegraph | 4 | custodia_propria  
+  [The $10B question: Where is crypto safe after 2026?](https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.
+- 12-27 15:25 | marketwatch | 2 | bolsa_eua, cripto_mercado  
+  [Why history gives the stock market a 74.1% chance of rising again in 2027](https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories)
+  Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.
+- 12-27 14:45 | moneytimes | 2 | inflacao_br  
+  [Última semana de 2026 tem dados de emprego, contas públicas e inflação; confira a agenda](https://www.moneytimes.com.br/ultima-semana-de-2026-tem-dados-de-emprego-contas-publicas-e-inflacao-confira-a-agenda-jcav/)
+  A última semana de 2026 será mais curta para o mercado financeiro, mas ainda reserva uma bateria de indicadores econômicos importantes para os investidores calibrarem as expectativas para 2027. No Brasil, as atenções estarão voltadas principalmente para as contas públicas e o mercado de trabalho, em
 - 12-27 14:31 | infomoney | 3 | eleicao  
   [PF prende advogado investigado por incitar ataques contra Lula e apoiadores na posse](https://www.infomoney.com.br/politica/pf-prende-advogado-investigado-por-incitar-ataques-contra-lula-e-apoiadores-na-posse/)
   Garcia publicou vídeos nas redes sociais em que pede que pessoas armadas atirem contra Lula e as demais pessoas que estiverem no ato The post PF prende advogado investigado por incitar ataques contra Lula e apoiadores na posse appeared first on InfoMoney .
@@ -73,18 +85,3 @@ Atualizado em 2026-12-27 14:35 UTC. 29 itens. Formato: data UTC | fonte | score 
 - 12-25 19:47 | infomoney | 2 | ia_semis  
   [Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes](https://www.infomoney.com.br/mundo/coreia-do-sul-ataque-cibernetico-ia-vazamento-dados-viajantes/)
   Invasão atingiu sistema de declarações alfandegárias e expôs informações pessoais; autoridades ainda investigam como ocorreu o vazamento The post Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes appeared first on InfoMoney .
-- 12-25 18:55 | infomoney | 2 | ia_semis  
-  [China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA](https://www.infomoney.com.br/economia/china-estimulos-economia-2027-tensoes-eua-chips/)
-  Pequim planeja ampliar gastos públicos, incentivar o consumo e recuperar investimentos, enquanto ameaça retaliar os EUA por novas restrições à exportação de chips de inteligência artificial The post China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA appeared first on 
-- 12-25 18:00 | cointelegraph | 4 | bolsa_eua, btc  
-  [Bitcoin went mainstream, but can it stay revolutionary?](https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.
-- 12-25 17:52 | infomoney | 2 | ia_semis  
-  [Na era da IA, rei Charles faz alerta de Natal: tecnologia não deve ofuscar humanidade](https://www.infomoney.com.br/mundo/rei-charles-mensagem-natal-inteligencia-artificial-humanidade/)
-  Monarca britânico destacou o potencial das novas tecnologias tanto para o progresso quanto para causar danos e defendeu a valorização da compaixão e do altruísmo The post Na era da IA, rei Charles faz alerta de Natal: tecnologia não deve ofuscar humanidade appeared first on InfoMoney .
-- 12-25 16:04 | cointelegraph | 6 | fmi_risco, btc, cripto_mercado  
-  [Bitcoin taps $50K, but Glassnode warns the market bottom may not be in](https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.
-- 12-25 15:27 | infomoney | 2 | ia_semis  
-  [Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?](https://www.infomoney.com.br/business/inteligencia-artificial-2027-retorno-investimentos/)
-  Da contratação de serviços às compras feitas por agentes virtuais, cinco tendências podem mudar a forma como as empresas utilizam a inteligência artificial The post Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027? appeared first on InfoMoney .

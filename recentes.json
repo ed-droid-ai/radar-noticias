@@ -1,5 +1,58 @@
 [
  {
+  "id": "c9d6c7482f02",
+  "data": "2026-12-27T18:01:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Irã diz que manterá programa nuclear e afirma estar mais forte após ataques",
+  "resumo": "Governo iraniano sustenta que atividades nucleares mantêm o mesmo ritmo, apesar dos danos provocados pela ofensiva de Israel e dos Estados Unidos The post Irã diz que manterá programa nuclear e afirma estar mais forte após ataques appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mundo/ira-diz-que-mantera-programa-nuclear-e-afirma-estar-mais-forte-apos-ataques/",
+  "temas": [
+   "energia_utilities"
+  ],
+  "score": 2,
+  "coletado": "2026-12-27T19:45:37+00:00"
+ },
+ {
+  "id": "f64776b4d164",
+  "data": "2026-12-27T18:00:00+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "The $10B question: Where is crypto safe after 2026?",
+  "resumo": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
+  "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "custodia_propria"
+  ],
+  "score": 4,
+  "coletado": "2026-12-27T19:45:37+00:00"
+ },
+ {
+  "id": "bad8578ea932",
+  "data": "2026-12-27T15:25:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+  "resumo": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
+  "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+  "temas": [
+   "bolsa_eua",
+   "cripto_mercado"
+  ],
+  "score": 2,
+  "coletado": "2026-12-27T19:45:37+00:00"
+ },
+ {
+  "id": "d60ad2860bbd",
+  "data": "2026-12-27T14:45:00+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Última semana de 2026 tem dados de emprego, contas públicas e inflação; confira a agenda",
+  "resumo": "A última semana de 2026 será mais curta para o mercado financeiro, mas ainda reserva uma bateria de indicadores econômicos importantes para os investidores calibrarem as expectativas para 2027. No Brasil, as atenções estarão voltadas principalmente para as contas públicas e o mercado de trabalho, em",
+  "link": "https://www.moneytimes.com.br/ultima-semana-de-2026-tem-dados-de-emprego-contas-publicas-e-inflacao-confira-a-agenda-jcav/",
+  "temas": [
+   "inflacao_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-27T19:45:37+00:00"
+ },
+ {
   "id": "dcb771a201c1",
   "data": "2026-12-27T14:31:47+00:00",
   "fonte": "infomoney",
@@ -316,73 +369,5 @@
   ],
   "score": 2,
   "coletado": "2026-12-25T22:53:34+00:00"
- },
- {
-  "id": "c830c3503e16",
-  "data": "2026-12-25T18:55:10+00:00",
-  "fonte": "infomoney",
-  "titulo": "China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA",
-  "resumo": "Pequim planeja ampliar gastos públicos, incentivar o consumo e recuperar investimentos, enquanto ameaça retaliar os EUA por novas restrições à exportação de chips de inteligência artificial The post China prepara mais estímulos para 2027 em meio a consumo fraco e tensão com os EUA appeared first on ",
-  "link": "https://www.infomoney.com.br/economia/china-estimulos-economia-2027-tensoes-eua-chips/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-25T22:53:34+00:00"
- },
- {
-  "id": "4d8925054fa3",
-  "data": "2026-12-25T18:00:00+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin went mainstream, but can it stay revolutionary?",
-  "resumo": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
-  "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "bolsa_eua",
-   "btc"
-  ],
-  "score": 4,
-  "coletado": "2026-12-25T22:53:34+00:00"
- },
- {
-  "id": "9f50657644fd",
-  "data": "2026-12-25T17:52:26+00:00",
-  "fonte": "infomoney",
-  "titulo": "Na era da IA, rei Charles faz alerta de Natal: tecnologia não deve ofuscar humanidade",
-  "resumo": "Monarca britânico destacou o potencial das novas tecnologias tanto para o progresso quanto para causar danos e defendeu a valorização da compaixão e do altruísmo The post Na era da IA, rei Charles faz alerta de Natal: tecnologia não deve ofuscar humanidade appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mundo/rei-charles-mensagem-natal-inteligencia-artificial-humanidade/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-25T22:53:34+00:00"
- },
- {
-  "id": "9ed6dc468b94",
-  "data": "2026-12-25T16:04:58+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-  "resumo": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
-  "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "fmi_risco",
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 6,
-  "coletado": "2026-12-25T17:44:36+00:00"
- },
- {
-  "id": "99b316fae932",
-  "data": "2026-12-25T15:27:00+00:00",
-  "fonte": "infomoney",
-  "titulo": "Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?",
-  "resumo": "Da contratação de serviços às compras feitas por agentes virtuais, cinco tendências podem mudar a forma como as empresas utilizam a inteligência artificial The post Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027? appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/business/inteligencia-artificial-2027-retorno-investimentos/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-25T17:44:36+00:00"
  }
 ]
