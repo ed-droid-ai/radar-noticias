@@ -1,6 +1,30 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-27 07:13 UTC. 29 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-27 14:35 UTC. 29 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-27 14:31 | infomoney | 3 | eleicao  
+  [PF prende advogado investigado por incitar ataques contra Lula e apoiadores na posse](https://www.infomoney.com.br/politica/pf-prende-advogado-investigado-por-incitar-ataques-contra-lula-e-apoiadores-na-posse/)
+  Garcia publicou vídeos nas redes sociais em que pede que pessoas armadas atirem contra Lula e as demais pessoas que estiverem no ato The post PF prende advogado investigado por incitar ataques contra Lula e apoiadores na posse appeared first on InfoMoney .
+- 12-27 14:10 | moneytimes | 3 | eleicao  
+  [Justiça manda EBC esclarecer transmissão do show de Roger Waters na posse de Lula](https://www.moneytimes.com.br/justica-manda-ebc-esclarecer-transmissao-do-show-de-roger-waters-na-posse-de-lula/)
+  A Justiça Federal deu um prazo de 72 horas para que a Empresa Brasil de Comunicação (EBC), companhia criada pelo governo para gerir os meios de comunicação públicos do País, preste esclarecimentos sobre a apresentação do cantor Roger Waters na posse do presidente Luiz Inácio Lula da Silva, programad
+- 12-27 14:00 | marketwatch | 2 | bolsa_eua, cripto_mercado  
+  [Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?](https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories)
+  The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?
+- 12-27 13:50 | infomoney | 3 | eleicao  
+  [Justiça manda EBC esclarecer transmissão do show de Roger Waters na posse de Lula](https://www.infomoney.com.br/politica/justica-manda-ebc-esclarecer-transmissao-do-show-de-roger-waters-na-posse-de-lula/)
+  A Empresa Brasil de Comunicação (EBC) ressaltou que não é ré no processo e apresentará os esclarecimentos à Justiça Federal dentro do prazo The post Justiça manda EBC esclarecer transmissão do show de Roger Waters na posse de Lula appeared first on InfoMoney .
+- 12-27 13:15 | marketwatch | 3 | metais, commodities  
+  [Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.](https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories)
+  Oil and gold industries look particularly vulnerable to crashing, according to this research
+- 12-27 12:40 | infomoney | 3 | eleicao  
+  [Sérvia: eleições podem consolidar poder de movimento estudantil em meio a explosões](https://www.infomoney.com.br/mundo/servia-eleicoes-podem-consolidar-poder-de-movimento-estudantil-em-meio-a-explosoes/)
+  O movimento estudantil promete restaurar a democracia e o Estado de Direito, mantendo, por ora, a política externa de equilíbrio entre o Ocidente, a Rússia e a China The post Sérvia: eleições podem consolidar poder de movimento estudantil em meio a explosões appeared first on InfoMoney .
+- 12-27 12:00 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin’s government adoption came with a hefty price tag in 2026](https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.
+- 12-27 11:00 | moneytimes | 7 | bolsa_br, metais, btc  
+  [Retrospectiva 2026: o ano que começou sem dúvidas e terminou sem certezas](https://www.moneytimes.com.br/retrospectiva-2026-ano-em-que-certezas-acabaram-primeiro-rsgp/)
+  Parecia haver pouco espaço para dúvidas quando 2026 começou. Economistas projetavam cortes de juros nos Estados Unidos. Gestores falavam em ouro acima de US$ 5 mil por onça. Analistas enxergavam o bitcoin em direção aos US$ 150 mil, talvez US$ 200 mil. Bancos e corretoras anteviam o Ibovespa acima d
 - 12-26 20:34 | infomoney | 3 | eleicao  
   [Lula diz que Neymar é único craque do Brasil e detona nível atual da seleção](https://www.infomoney.com.br/politica/lula-diz-que-neymar-e-unico-craque-do-brasil-e-detona-nivel-atual-da-selecao/)
   Presidente esteve em transmissão ao vivo com o deputado federal André Janones (Rede) The post Lula diz que Neymar é único craque do Brasil e detona nível atual da seleção appeared first on InfoMoney .
@@ -64,27 +88,3 @@ Atualizado em 2026-12-27 07:13 UTC. 29 itens. Formato: data UTC | fonte | score 
 - 12-25 15:27 | infomoney | 2 | ia_semis  
   [Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?](https://www.infomoney.com.br/business/inteligencia-artificial-2027-retorno-investimentos/)
   Da contratação de serviços às compras feitas por agentes virtuais, cinco tendências podem mudar a forma como as empresas utilizam a inteligência artificial The post Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027? appeared first on InfoMoney .
-- 12-25 13:43 | moneytimes | 3 | eleicao  
-  [Em pronunciamento, Lula celebra fim da escala 6×1 e das bets](https://www.moneytimes.com.br/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets-lmrs/)
-  Em pronunciamento em rede nacional de rádio e televisão na noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos, após agradecer ao povo brasileiro pela honra de presidir o país pela quarta vez. No di
-- 12-25 12:56 | moneytimes | 2 | ia_semis  
-  [Trump vai sancionar lei que restringe acesso da China a chips de IA; Pequim alerta para contramedidas](https://www.moneytimes.com.br/trump-vai-sancionar-lei-que-restringe-acesso-da-china-a-chips-de-ia-pequim-alerta-para-contramedidas-lmrs/)
-  O presidente dos Estados Unidos, Donald Trump, afirmou na quinta-feira (24) que sancionará uma legislação que endurece as restrições ao acesso da China a chips avançados de inteligência artificial norte-americanos, o que provocou um alerta de contramedidas por parte de Pequim e aumentou a perspectiv
-- 12-25 11:00 | moneytimes | 2 | bolsa_br  
-  [Empresas do Ibovespa pagaram R$ 130 bilhões em dividendos em 2026; veja ranking](https://www.moneytimes.com.br/empresas-do-ibovespa-pagaram-r-130-bilhoes-em-dividendos-em-2026-veja-ranking/)
-  As empresas do Ibovespa fecham 2026 com R$ 130,2 bilhões em dividendos e outros proventos pagos aos acionistas, e a Petrobras (PETR3; PETR4) responde sozinha por R$ 50,4 bilhões, quase 40% do valor. Os dados são de um levantamento da Quantum, que soma dividendos, juros sobre capital próprio (JCP) e 
-- 12-25 10:00 | infomoney | 2 | bolsa_br  
-  [Bolsa brasileira deve depender mais do capital estrangeiro em 2027; entenda os riscos](https://www.infomoney.com.br/mercados/bolsa-brasileira-deve-depender-mais-do-capital-estrangeiro-em-2027-entenda-os-riscos/)
-  Juros elevados, fuga de investidores locais e migração de recursos para o exterior aumentam o peso dos fluxos internacionais no Ibovespa, que pode enfrentar maior volatilidade The post Bolsa brasileira deve depender mais do capital estrangeiro em 2027; entenda os riscos appeared first on InfoMoney .
-- 12-25 10:00 | infomoney | 3 | eleicao  
-  [Lula terá um Congresso mais à direita: quais os riscos para 2027?](https://www.infomoney.com.br/politica/lula-tera-um-congresso-mais-a-direita-quais-os-riscos-para-2027/)
-  Quarto mandato do presidente poderá ser marcado por embates com a oposição e dificuldade em aprovar propostas legislativas de interesse do governo The post Lula terá um Congresso mais à direita: quais os riscos para 2027? appeared first on InfoMoney .
-- 12-25 09:42 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin taps $50K for first time in 2 weeks as Santa rally holds](https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.
-- 12-25 08:44 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows](https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.
-- 12-25 08:00 | infomoney | 7 | selic_copom, inflacao_br, curva_juros_br  
-  [Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027?](https://www.infomoney.com.br/onde-investir/tesouro-selic-bolsa-ou-exterior-onde-investir-r-1-mil-em-2027/)
-  Prefixados e IPCA+ pagam taxas altas, mas marcação a mercado pede cautela de quem ainda não tem reserva The post Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027? appeared first on InfoMoney .
