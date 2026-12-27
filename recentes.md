@@ -1,5 +1,5 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-26 20:52 UTC. 29 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-27 00:46 UTC. 29 itens. Formato: data UTC | fonte | score | temas.
 
 - 12-26 20:34 | infomoney | 3 | eleicao  
   [Lula diz que Neymar é único craque do Brasil e detona nível atual da seleção](https://www.infomoney.com.br/politica/lula-diz-que-neymar-e-unico-craque-do-brasil-e-detona-nivel-atual-da-selecao/)
