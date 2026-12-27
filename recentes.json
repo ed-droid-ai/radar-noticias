@@ -1,5 +1,70 @@
 [
  {
+  "id": "19800f42c6d2",
+  "data": "2026-12-27T23:03:21+00:00",
+  "fonte": "infomoney",
+  "titulo": "Trump não assina lei de controle de chips para preservar relação com China",
+  "resumo": "O ato de modernização de controles de exportação de 2026 é um projeto de lei pelo Congresso dos EUA em dezembro de 2026 The post Trump não assina lei de controle de chips para preservar relação com China appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mundo/trump-nao-assina-lei-de-controle-de-chips-para-preservar-relacao-com-china/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-27T23:51:48+00:00"
+ },
+ {
+  "id": "b053ac841ca8",
+  "data": "2026-12-27T22:59:22+00:00",
+  "fonte": "infomoney",
+  "titulo": "Trump aponta Fed como inimigo principal dos EUA, superando China e Rússia",
+  "resumo": "O presidente afirmou que o Fed destrói a riqueza nacional e impede que a economia atinja seu pleno potencial The post Trump aponta Fed como inimigo principal dos EUA, superando China e Rússia appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mundo/trump-aponta-fed-como-inimigo-principal-dos-eua-superando-china-e-russia/",
+  "temas": [
+   "fed"
+  ],
+  "score": 3,
+  "coletado": "2026-12-27T23:51:48+00:00"
+ },
+ {
+  "id": "0547860a5a25",
+  "data": "2026-12-27T22:03:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Onix, Polo e Kwid podem perder IPI zero em janeiro; entenda",
+  "resumo": "Incentivo fiscal termina em 31 de dezembro, enquanto entrada em vigor do Imposto Seletivo foi adiada para março The post Onix, Polo e Kwid podem perder IPI zero em janeiro; entenda appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/brasil/onix-polo-e-kwid-podem-perder-ipi-zero-em-janeiro-entenda/",
+  "temas": [
+   "fiscal_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-27T23:51:48+00:00"
+ },
+ {
+  "id": "72d7bc682b9c",
+  "data": "2026-12-27T20:13:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Onda global de ataques cibernéticos com IA coloca bancos em alerta",
+  "resumo": "Invasões atingem instituições financeiras de diferentes continentes, elevam custos de segurança e preocupam bancos centrais pelo risco de interrupção de pagamentos The post Onda global de ataques cibernéticos com IA coloca bancos em alerta appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mundo/onda-global-de-ataques-ciberneticos-com-ia-coloca-bancos-em-alerta/",
+  "temas": [
+   "ia_semis"
+  ],
+  "score": 2,
+  "coletado": "2026-12-27T23:51:48+00:00"
+ },
+ {
+  "id": "e10f031979ec",
+  "data": "2026-12-27T20:00:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026",
+  "resumo": "Tudo o que o investidor precisa saber antes de operar na semana The post Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026 appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-fomc-emprego-e-mais-destaques-da-ultima-semana-de-2026/",
+  "temas": [
+   "fed"
+  ],
+  "score": 3,
+  "coletado": "2026-12-27T23:51:48+00:00"
+ },
+ {
   "id": "c9d6c7482f02",
   "data": "2026-12-27T18:01:00+00:00",
   "fonte": "infomoney",
@@ -356,18 +421,5 @@
   ],
   "score": 2,
   "coletado": "2026-12-26T09:57:04+00:00"
- },
- {
-  "id": "148edd7721b2",
-  "data": "2026-12-25T19:47:23+00:00",
-  "fonte": "infomoney",
-  "titulo": "Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes",
-  "resumo": "Invasão atingiu sistema de declarações alfandegárias e expôs informações pessoais; autoridades ainda investigam como ocorreu o vazamento The post Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mundo/coreia-do-sul-ataque-cibernetico-ia-vazamento-dados-viajantes/",
-  "temas": [
-   "ia_semis"
-  ],
-  "score": 2,
-  "coletado": "2026-12-25T22:53:34+00:00"
  }
 ]

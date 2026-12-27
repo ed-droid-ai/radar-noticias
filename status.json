@@ -1,25 +1,25 @@
 {
-  "coleta_utc": "2026-12-27T19:45:37+00:00",
+  "coleta_utc": "2026-12-27T23:51:48+00:00",
   "fontes": {
     "infomoney": {
       "ok": true,
       "itens_feed": 10,
-      "aceitos": 1,
-      "item_mais_recente": "2026-12-27T19:34:25+00:00",
+      "aceitos": 5,
+      "item_mais_recente": "2026-12-27T23:03:21+00:00",
       "erro": null
     },
     "moneytimes": {
       "ok": true,
       "itens_feed": 10,
-      "aceitos": 1,
+      "aceitos": 0,
       "item_mais_recente": "2026-12-27T15:48:42+00:00",
       "erro": null
     },
     "marketwatch": {
       "ok": true,
       "itens_feed": 10,
-      "aceitos": 1,
-      "item_mais_recente": "2026-12-27T18:29:00+00:00",
+      "aceitos": 0,
+      "item_mais_recente": "2026-12-27T22:56:00+00:00",
       "erro": null
     },
     "fed": {
@@ -39,7 +39,7 @@
     "cointelegraph": {
       "ok": true,
       "itens_feed": 30,
-      "aceitos": 1,
+      "aceitos": 0,
       "item_mais_recente": "2026-12-27T18:00:00+00:00",
       "erro": null
     }

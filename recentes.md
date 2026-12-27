@@ -1,6 +1,21 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-27 19:45 UTC. 28 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-27 23:51 UTC. 32 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-27 23:03 | infomoney | 2 | ia_semis  
+  [Trump não assina lei de controle de chips para preservar relação com China](https://www.infomoney.com.br/mundo/trump-nao-assina-lei-de-controle-de-chips-para-preservar-relacao-com-china/)
+  O ato de modernização de controles de exportação de 2026 é um projeto de lei pelo Congresso dos EUA em dezembro de 2026 The post Trump não assina lei de controle de chips para preservar relação com China appeared first on InfoMoney .
+- 12-27 22:59 | infomoney | 3 | fed  
+  [Trump aponta Fed como inimigo principal dos EUA, superando China e Rússia](https://www.infomoney.com.br/mundo/trump-aponta-fed-como-inimigo-principal-dos-eua-superando-china-e-russia/)
+  O presidente afirmou que o Fed destrói a riqueza nacional e impede que a economia atinja seu pleno potencial The post Trump aponta Fed como inimigo principal dos EUA, superando China e Rússia appeared first on InfoMoney .
+- 12-27 22:03 | infomoney | 2 | fiscal_br  
+  [Onix, Polo e Kwid podem perder IPI zero em janeiro; entenda](https://www.infomoney.com.br/brasil/onix-polo-e-kwid-podem-perder-ipi-zero-em-janeiro-entenda/)
+  Incentivo fiscal termina em 31 de dezembro, enquanto entrada em vigor do Imposto Seletivo foi adiada para março The post Onix, Polo e Kwid podem perder IPI zero em janeiro; entenda appeared first on InfoMoney .
+- 12-27 20:13 | infomoney | 2 | ia_semis  
+  [Onda global de ataques cibernéticos com IA coloca bancos em alerta](https://www.infomoney.com.br/mundo/onda-global-de-ataques-ciberneticos-com-ia-coloca-bancos-em-alerta/)
+  Invasões atingem instituições financeiras de diferentes continentes, elevam custos de segurança e preocupam bancos centrais pelo risco de interrupção de pagamentos The post Onda global de ataques cibernéticos com IA coloca bancos em alerta appeared first on InfoMoney .
+- 12-27 20:00 | infomoney | 3 | fed  
+  [Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026](https://www.infomoney.com.br/mercados/calendario-economico-ata-do-fomc-emprego-e-mais-destaques-da-ultima-semana-de-2026/)
+  Tudo o que o investidor precisa saber antes de operar na semana The post Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026 appeared first on InfoMoney .
 - 12-27 18:01 | infomoney | 2 | energia_utilities  
   [Irã diz que manterá programa nuclear e afirma estar mais forte após ataques](https://www.infomoney.com.br/mundo/ira-diz-que-mantera-programa-nuclear-e-afirma-estar-mais-forte-apos-ataques/)
   Governo iraniano sustenta que atividades nucleares mantêm o mesmo ritmo, apesar dos danos provocados pela ofensiva de Israel e dos Estados Unidos The post Irã diz que manterá programa nuclear e afirma estar mais forte após ataques appeared first on InfoMoney .
@@ -82,6 +97,3 @@ Atualizado em 2026-12-27 19:45 UTC. 28 itens. Formato: data UTC | fonte | score 
 - 12-26 08:00 | infomoney | 2 | ia_semis  
   [Reese Witherspoon diz que sua carreira “não seria possível” na era da IA](https://www.infomoney.com.br/business/global/reese-witherspoon-diz-que-sua-carreira-nao-seria-possivel-na-era-da-ia/)
   Atriz, que tem um patrimônio estimado em US$ 440 mi, diz ter sido recompensada por sua "ansiedade" e perfeccionismo, mas que hoje todos precisam ser seus produtores e fazer seu próprio marketing The post Reese Witherspoon diz que sua carreira “não seria possível” na era da IA appeared first on InfoM
-- 12-25 19:47 | infomoney | 2 | ia_semis  
-  [Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes](https://www.infomoney.com.br/mundo/coreia-do-sul-ataque-cibernetico-ia-vazamento-dados-viajantes/)
-  Invasão atingiu sistema de declarações alfandegárias e expôs informações pessoais; autoridades ainda investigam como ocorreu o vazamento The post Coreia do Sul investiga uso de IA em ataque que expôs dados de 860 mil viajantes appeared first on InfoMoney .
