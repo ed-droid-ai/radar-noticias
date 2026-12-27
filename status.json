@@ -1,5 +1,5 @@
 {
-  "coleta_utc": "2026-12-27T00:46:31+00:00",
+  "coleta_utc": "2026-12-27T07:13:23+00:00",
   "fontes": {
     "infomoney": {
       "ok": true,
@@ -19,7 +19,7 @@
       "ok": true,
       "itens_feed": 10,
       "aceitos": 0,
-      "item_mais_recente": "2026-12-26T19:58:00+00:00",
+      "item_mais_recente": "2026-12-27T06:27:00+00:00",
       "erro": null
     },
     "fed": {
