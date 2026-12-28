@@ -1,6 +1,45 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-28 06:29 UTC. 34 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-28 17:47 UTC. 36 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-28 17:32 | infomoney | 2 | ia_semis  
+  [SK Hynix antecipa produção de nova geração de chips de memória para IA](https://www.infomoney.com.br/business/sk-hynix-antecipa-producao-de-nova-geracao-de-chips-de-memoria-para-ia/)
+  O novo produto é uma evolução da memória de alta largura de banda (HBM, na sigla em inglês), tecnologia essencial para alimentar o processamento de grandes volumes de dados exigido pelos modelos de IA The post SK Hynix antecipa produção de nova geração de chips de memória para IA appeared first on I
+- 12-28 17:17 | infomoney | 2 | ia_semis  
+  [Empresa ligada à investigação sobre chips da Nvidia é acusada de fraude em Singapura](https://www.infomoney.com.br/mundo/empresa-ligada-a-investigacao-sobre-chips-da-nvidia-e-acusada-de-fraude-em-singapura/)
+  Megaspeed é acusada de transferir 576 servidores com chips de IA, avaliados em US$ 161,8 milhões; nos EUA, ela também é investigada por suposto envio de chips para a China The post Empresa ligada à investigação sobre chips da Nvidia é acusada de fraude em Singapura appeared first on InfoMoney .
+- 12-28 16:43 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks](https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.
+- 12-28 15:48 | moneytimes | 3 | bolsa_eua, ia_semis  
+  [Wall Street recua com restrições de chips para a China e crise entre EUA e Cuba](https://www.moneytimes.com.br/wall-street-recua-com-restricoes-de-chips-para-a-china-e-crise-entre-eua-e-cuba-davs/)
+  Nem mesmo as festas de fim de ano foram suficientes para aliviar as tensões geopolíticas, e os mercados internacionais continuam sob pressão. Nesta segunda-feira (28), o presidente Donald Trump afirmou que os EUA realizaram ataques contra Cuba, após semanas de ameaças à liderança comunista da ilha. 
+- 12-28 15:39 | marketwatch | 2 | ia_semis  
+  [Markets face two new threats as a wild year draws to a close](https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories)
+  New export controls on chips and a U.S. strike against Cuba rattled investors on Monday.
+- 12-28 15:20 | moneytimes | 2 | bolsa_br  
+  [Crise entre EUA e Cuba chega à bolsa brasileira: entenda o impacto sobre o Ibovespa](https://www.moneytimes.com.br/crise-entre-eua-e-cuba-chega-a-bolsa-brasileira-entenda-o-impacto-sobre-o-ibovespa-davs/)
+  Os investidores mal voltaram do recesso do Natal e já sentem a pressão de novas tensões geopolíticas. Após os ataques dos EUA a Cuba nesta segunda-feira (28), o Ibovespa retornou ao campo negativo. Com o aumento da aversão ao risco nos mercados internacionais, o principal índice da bolsa brasileira 
+- 12-28 15:01 | marketwatch | 3 | fed  
+  [Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.](https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories)
+  Goldman Sachs expects the Fed will squeeze in a rate cut by the end of 2027, but the bank is less cheery about the labor and housing markets.
+- 12-28 15:00 | moneytimes | 2 | bolsa_br  
+  [Do recorde ao circuit breaker: cinco fatores que ditaram o rumo do Ibovespa em 2026](https://www.moneytimes.com.br/fluxo-estrangeiro-guerra-e-eleicao-os-cinco-fatores-que-ditaram-o-rumo-do-ibovespa-em-2026-lils/)
+  O Ibovespa (IBOV) começou 2026 em ritmo de euforia, embalado pela entrada de capital estrangeiro e por uma rotação global de investimentos que levou recursos para mercados emergentes. O principal índice da B3 chegou a superar os 199 mil pontos, mas a trajetória não foi linear: a guerra no Oriente Mé
+- 12-28 14:56 | moneytimes | 2 | cripto_regulacao  
+  [CVM manda Fintana suspender ofertas no Brasil após alertas sobre plataforma de investimentos](https://www.moneytimes.com.br/cvm-manda-fintana-suspender-ofertas-no-brasil-apos-alertas-sobre-plataforma-de-investimentos-miql/)
+  A Comissão de Valores Mobiliários (CVM) determinou nesta segunda-feira (28) a suspensão imediata das ofertas de investimento da Fintana Trading a brasileiros. Segundo a autarquia, há indícios de que a plataforma captava clientes no país para operações com valores mobiliários sem autorização para atu
+- 12-28 14:24 | moneytimes | 3 | eleicao  
+  [Lula 3 termina 2026 com 49% de aprovação e 47% de desaprovação, aponta Nexus](https://www.moneytimes.com.br/governo-lula-termina-2026-com-49-de-aprovacao-e-47-de-desaprovacao-aponta-nexus-mlim/)
+  O governo do presidente Luiz Inácio Lula da Silva (PT) chega ao fim de 2026 com 49% de aprovação e 47% de desaprovação, segundo pesquisa da Nexus divulgada nesta segunda-feira (28). Os percentuais ficaram estáveis em relação ao levantamento de novembro e indicam um cenário de divisão na avaliação da
+- 12-28 12:16 | cointelegraph | 4 | custodia_propria  
+  [eCash warns Cashtab breach may have exposed users’ seed phrases](https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets.
+- 12-28 12:00 | cointelegraph | 5 | cripto_mercado, custodia_propria  
+  [Can crypto self-custody survive the next decade?](https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phrases.
+- 12-28 10:36 | cointelegraph | 4 | btc, cripto_mercado  
+  [Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week](https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.
 - 12-28 03:28 | cointelegraph | 4 | btc, cripto_mercado  
   [Bitcoin slips to $48.5K as Christmas rally loses steam again](https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.
@@ -70,36 +109,3 @@ Atualizado em 2026-12-28 06:29 UTC. 34 itens. Formato: data UTC | fonte | score 
 - 12-26 18:21 | moneytimes | 3 | eleicao  
   [Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades](https://www.moneytimes.com.br/kassab-diz-estar-ciente-da-grande-responsabilidade-de-comandar-ministerio-das-cidades/)
   O presidente nacional do Partido Social Democrático (PSD), Gilberto Kassab, disse que recebeu com alegria e ciente da grande responsabilidade o convite para comandar o ministério das Cidades. O anúncio foi realizado neste sábado, 26, pelo presidente Luiz Inácio Lula da Silva durante transmissão ao v
-- 12-26 16:17 | moneytimes | 3 | eleicao  
-  [Lula confirma Kassab, Domingos Neto e Fátima Bezerra e promete anunciar todos os ministros até dia 31; veja como ficou a equipe](https://www.moneytimes.com.br/lula-confirma-kassab-domingos-neto-e-fatima-bezerra-e-promete-anunciar-todos-os-ministros-ate-dia-31-veja-como-ficou-a-equipe/)
-  O presidente Luiz Inácio Lula da Silva (PT) confirmou neste sábado (26) mais três nomes para a Esplanada dos Ministérios de seu quarto governo, que terá início em janeiro de 2027. As novidades são Gilberto Kassab, Domingos Neto e Fátima Bezerra. Presidente nacional do PSD, Kassab assumirá o Ministér
-- 12-26 15:46 | infomoney | 3 | eleicao  
-  [Incêndio em SC: Lula diz em live que Ministério do Idoso fiscalizará casas de repouso](https://www.infomoney.com.br/politica/incendio-em-sc-lula-diz-em-live-que-ministerio-do-idoso-fiscalizara-casas-de-repouso/)
-  "Uma coisa que nós temos que começar a fazer é vistoriar todas as casas de repouso do Brasil para ver se elas estão atendendo aquilo que diz o Estatuto do Idoso", disse o presidente em live neste sábado The post Incêndio em SC: Lula diz em live que Ministério do Idoso fiscalizará casas de repouso ap
-- 12-26 15:41 | moneytimes | 3 | eleicao  
-  [Lula confirma retorno ao Fórum de Davos após 20 anos: ‘estou voltando ao fórum dos grã-finos’](https://www.moneytimes.com.br/lula-confirma-retorno-ao-forum-de-davos-apos-20-anos-estou-voltando-ao-forum-dos-gra-finos/)
-  O presidente Luiz Inácio Lula da Silva confirmou neste sábado (26) que voltará ao Fórum Econômico Mundial, em Davos, na Suíça, após 20 anos. O evento reúne líderes políticos, empresários e investidores para discutir os rumos da economia global. A confirmação ocorreu durante uma transmissão ao vivo c
-- 12-26 14:45 | infomoney | 2 | energia_utilities  
-  [Em meio ao calor recorde, Justiça manda concessionária restabelecer energia no Rio](https://www.infomoney.com.br/brasil/em-meio-ao-calor-recorde-justica-manda-concessionaria-restabelecer-energia-no-rio/)
-  Defensoria Pública do Rio de Janeiro determina à concessionária Light o restabelecimento do fornecimento de energia elétrica em até 24 horas The post Em meio ao calor recorde, Justiça manda concessionária restabelecer energia no Rio appeared first on InfoMoney .
-- 12-26 14:37 | moneytimes | 3 | eleicao  
-  [Datafolha: Rejeição ao STF recua, mas 4 em cada 10 brasileiros ainda avaliam ministros negativamente](https://www.moneytimes.com.br/datafolha-40-consideram-trabalho-dos-ministros-do-stf-ruim-ou-pessimo-lils/)
-  A imagem dos ministros do Supremo Tribunal Federal (STF) junto aos brasileiros melhorou, mas continua amplamente negativa, segundo o Datafolha. Em setembro, 47% dos entrevistados consideravam o trabalho dos magistrados ruim ou péssimo. Na pesquisa divulgada na sexta, 25, o indicador foi a 40%, com r
-- 12-26 14:30 | infomoney | 3 | eleicao  
-  [Datafolha: 40% consideram trabalho dos ministros do STF ruim ou péssimo](https://www.infomoney.com.br/politica/datafolha-40-consideram-trabalho-dos-ministros-do-stf-ruim-ou-pessimo/)
-  Percepção negativa do Supremo entre os brasileiros ainda prevalece, mas índice de "ruim ou péssimo" recuou de 47%, em setembro, para 40%, em dezembro The post Datafolha: 40% consideram trabalho dos ministros do STF ruim ou péssimo appeared first on InfoMoney .
-- 12-26 14:00 | moneytimes | 3 | eleicao  
-  [Como apresentar um podcast em 2026](https://www.moneytimes.com.br/como-apresentar-um-podcast-em-2026/)
-  Se alguém tivesse lançado um livro com o título que dou a essa coluna lá em janeiro, provavelmente eu leria. Não que eu não soubesse como apresentar um podcast, mas é que 2026 especificamente se desenhava para ser um ano daqueles: desafios no mercado, geopolítica em colapso, eleições no Brasil. Uma 
-- 12-26 13:01 | marketwatch | 3 | bolsa_eua, ia_semis  
-  [The S&P 500’s earnings growth runs through Nvidia and Micron — for now](https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories)
-  Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.
-- 12-26 11:49 | moneytimes | 2 | fiscal_br  
-  [China planeja aumentar gastos em 2027 para impulsionar economia](https://www.moneytimes.com.br/china-planeja-aumentar-gastos-em-2027-para-impulsionar-economia/)
-  O Ministério das Finanças da China planeja aumentar os gastos em 2027 para oferecer “forte apoio” ao crescimento econômico, de acordo com comunicado divulgado após uma conferência de dois dias sobre questões fiscais. No comunicado, o ministério defendeu uma política fiscal “mais proativa e eficaz” e
-- 12-26 11:42 | moneytimes | 2 | bolsa_br  
-  [Ibovespa quebra sequência negativa de dezembro e sobe 1% na semana do Natal; Vamos (VAMO3) e Assaí (ASAI3) são destaques](https://www.moneytimes.com.br/ibovespa-destaques-da-semana-52-lils/)
-  O Ibovespa (IBOV) quebrou a sequência negativa e encerrou a semana em tom positivo pela primeira vez em dezembro, mesmo com a liquidez reduzida pelo feriado de Natal. Com apenas três pregões, o principal índice da bolsa brasileira acumulou alta de 1,17% na semana e encerrou a última sessão aos 166.9
-- 12-26 08:00 | infomoney | 2 | ia_semis  
-  [Reese Witherspoon diz que sua carreira “não seria possível” na era da IA](https://www.infomoney.com.br/business/global/reese-witherspoon-diz-que-sua-carreira-nao-seria-possivel-na-era-da-ia/)
-  Atriz, que tem um patrimônio estimado em US$ 440 mi, diz ter sido recompensada por sua "ansiedade" e perfeccionismo, mas que hoje todos precisam ser seus produtores e fazer seu próprio marketing The post Reese Witherspoon diz que sua carreira “não seria possível” na era da IA appeared first on InfoM
