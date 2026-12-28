@@ -1,6 +1,12 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-27 23:51 UTC. 32 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-28 06:29 UTC. 34 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-28 03:28 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin slips to $48.5K as Christmas rally loses steam again](https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.
+- 12-28 01:41 | cointelegraph | 7 | btc, eth, cripto_mercado  
+  [Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest](https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.
 - 12-27 23:03 | infomoney | 2 | ia_semis  
   [Trump não assina lei de controle de chips para preservar relação com China](https://www.infomoney.com.br/mundo/trump-nao-assina-lei-de-controle-de-chips-para-preservar-relacao-com-china/)
   O ato de modernização de controles de exportação de 2026 é um projeto de lei pelo Congresso dos EUA em dezembro de 2026 The post Trump não assina lei de controle de chips para preservar relação com China appeared first on InfoMoney .
