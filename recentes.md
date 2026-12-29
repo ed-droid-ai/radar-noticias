@@ -1,6 +1,54 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-29 17:59 UTC. 60 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-29 23:36 UTC. 69 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-29 23:02 | cointelegraph | 6 | eth, altcoins_carteira  
+  [21Shares to shutter 9 US crypto ETFs in January](https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.
+- 12-29 22:12 | cointelegraph | 4 | btc, cripto_mercado  
+  [Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%](https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.
+- 12-29 22:10 | moneytimes | 4 | treasuries, ia_semis  
+  [Bolsas de Nova York fecham no vermelho com pressão do setor de tecnologia](https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-no-vermelho-com-pressao-do-setor-de-tecnologia-davs/)
+  As bolsas de Nova York fecharam em queda nesta terça-feira (29), pressionadas pelas preocupações com a aposta em inteligência artificial (IA). A alta nos yields (rendimentos) dos títulos do Tesouro e os recentes ataques militares dos EUA em Cuba também adicionaram cautela nos mercados hoje. O Dow Jo
+- 12-29 21:58 | infomoney | 2 | ia_semis  
+  [Ações nos EUA fecham em baixa, com IA e alta dos rendimentos gerando cautela](https://www.infomoney.com.br/mercados/acoes-nos-eua-fecham-em-baixa-com-ia-e-alta-dos-rendimentos-gerando-cautela/)
+  O mais recente obstáculo para o setor de IA surgiu depois que o presidente Donald Trump afirmou, no domingo, que permitiria que a legislação que impõe restrições ao acesso da China à tecnologia avançada dos EUA entrasse em vigor sem sua sanção The post Ações nos EUA fecham em baixa, com IA e alta do
+- 12-29 21:52 | infomoney | 2 | bolsa_br  
+  [Os melhores e os piores pregões do Ibovespa em 2026; veja lista](https://www.infomoney.com.br/mercados/os-melhores-e-os-piores-pregoes-do-ibovespa-em-2026-veja-lista/)
+  Um levantamento elaborado pela Elos Ayta Consultoria, com as cinco maiores altas e as cinco maiores quedas diárias do índice no ano, mostra como fatores domésticos e turbulência internacional afetaram o índice brasileiro The post Os melhores e os piores pregões do Ibovespa em 2026; veja lista appear
+- 12-29 21:49 | infomoney | 2 | ia_semis  
+  [Comandante das forças de drones da Ucrânia se preocupa com uso da IA na guerra](https://www.infomoney.com.br/mundo/comandante-das-forcas-de-drones-da-ucrania-se-preocupa-com-uso-da-ia-na-guerra/)
+  Robert Brovdi alerta que sistemas militares com inteligência artificial podem escolher alvos e tomar decisões sem controle humano, tornando os drones uma ameaça ainda mais imprevisível no campo de batalha The post Comandante das forças de drones da Ucrânia se preocupa com uso da IA na guerra appeare
+- 12-29 21:47 | moneytimes | 3 | bolsa_br, bolsa_eua  
+  [Ibovespa fecha em alta de 0,74% com mudança de comando do Banco do Brasil (BBAS3) e indicadores econômicos](https://www.moneytimes.com.br/ibovespa-fecha-em-alta-de-074-com-mudanca-de-comando-do-banco-do-brasil-bbas3-e-indicadores-economicos-davs/)
+  O Ibovespa descolou de Wall Street na reta final de 2026 e recuperou os 168 mil pontos nesta terça-feira (29). O principal índice da B3 fechou o penúltimo pregão do ano em alta de 0,74%, aos 168.224,93 pontos, em um pregão com liquidez reduzida. A bolsa brasileira foi sustentada pelo desempenho posi
+- 12-29 21:43 | infomoney | 3 | metais, commodities  
+  [Ações de empresas de commodities ligadas a Cuba disparam após ataque dos EUA](https://www.infomoney.com.br/mercados/acoes-de-empresas-de-commodities-ligadas-a-cuba-disparam-apos-ataque-dos-eua/)
+  Ações da Sherritt, da Antilles Gold e da Melbana Energy dispararam após ataques dos EUA a Cuba, em meio a apostas de que uma mudança nas relações entre os países possa reabrir oportunidades de negócios na ilha The post Ações de empresas de commodities ligadas a Cuba disparam após ataque dos EUA appe
+- 12-29 21:35 | infomoney | 2 | bolsa_br  
+  [Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido](https://www.infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido/)
+  Índice de referência do mercado acionário brasileiro, o Ibovespa avançou 0,82%, a 168.361,06 pontos The post Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido appeared first on InfoMoney .
+- 12-29 20:35 | cointelegraph | 4 | eth, cripto_mercado  
+  [Ethereum to pause attester slashing amid AI security concerns](https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.
+- 12-29 20:23 | moneytimes | 2 | cambio  
+  [Dólar fecha em queda de 0,03%; entenda o que mexeu com a moeda hoje](https://www.moneytimes.com.br/dolar-perde-folego-e-fecha-em-queda-de-003-a-r-56778-entenda-o-que-mexeu-com-a-moeda-hoje-davs/)
+  O penúltimo pregão do dólar em 2026 foi marcado pela volatilidade. A moeda norte-americana perdeu o fôlego, oscilando entre ganhos e perdas, em meio à ausência de novos desdobramentos na crise entre Estados Unidos e Cuba. Contudo, o real resistiu a pressão de um dólar global mais firme e ficou entre
+- 12-29 19:29 | moneytimes | 10 | selic_copom, cambio, fed, metais  
+  [Ouro fecha em queda de 1% com dólar forte e de olho na ata do Fed](https://www.moneytimes.com.br/ouro-fecha-em-queda-com-dolar-forte-e-de-olho-na-ata-do-fed-davs/)
+  O ouro fechou novamente em queda nesta terça-feira (29), estendendo as perdas da véspera, em meio ao fortalecimento do dólar no exterior. O movimento ocorre enquanto investidores aguardam a divulgação da ata da reunião de dezembro do Federal Reserve (Fed, o banco central dos Estados Unidos), previst
+- 12-29 19:07 | cointelegraph | 5 | macro_eua, btc  
+  [Argentina rules out crypto payments for citizenship amid economic recession](https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.
+- 12-29 18:59 | moneytimes | 3 | eleicao  
+  [Kassab anuncia novos nomes que integrarão o Ministério das Cidades em 2027](https://www.moneytimes.com.br/kassab-anuncia-novos-nomes-que-integrarao-o-ministerio-das-cidades-em-2027-laml/)
+  Presidente nacional do PSD e futuro chefe do Ministério das Cidades no quarto mandato de Luiz Inácio Lula da Silva, Gilberto Kassab anunciou nesta terça-feira (29) os novos nomes que farão parte de sua equipe a partir de janeiro de 2027. Entre os escolhidos confirmados até agora estão: Os nomes fora
+- 12-29 18:59 | moneytimes | 5 | eleicao, cripto_regulacao  
+  [Lula troca CEO do Banco do Brasil (BBAS3): Rossano Maranhão terá missão indigesta; saiba o que está em jogo](https://www.moneytimes.com.br/lula-troca-ceo-do-banco-do-brasil-bbas3-rossano-maranhao-tera-missao-indigesta-saiba-o-que-esta-em-jogo-miql/)
+  O presidente Luiz Inácio Lula da Silva confirmou nesta terça-feira (29) a saída de Tarciana Medeiros do comando do Banco do Brasil (BBAS3 ) e escolheu Rossano Maranhão, ex-presidente da instituição, para assumir o cargo. De acordo com fato relevante enviado à Comissão de Valores Mobiliários (CVM), a
+- 12-29 18:43 | marketwatch | 2 | macro_eua  
+  [Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.](https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories)
+  After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.
 - 12-29 17:48 | infomoney | 2 | fiscal_br  
   [Governo central tem déficit primário de R$ 9,06 bilhões em novembro](https://www.infomoney.com.br/economia/governo-central-tem-deficit-primario-de-r-906-bilhoes-em-novembro/)
   Resultado ficou próximo do esperado pelo mercado e é menor que o rombo de R$ 20,15 bilhões registrado em novembro de 2025, informou o Tesouro The post Governo central tem déficit primário de R$ 9,06 bilhões em novembro appeared first on InfoMoney .
@@ -160,24 +208,3 @@ Atualizado em 2026-12-29 17:59 UTC. 60 itens. Formato: data UTC | fonte | score 
 - 12-28 01:41 | cointelegraph | 7 | btc, eth, cripto_mercado  
   [Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest](https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.
-- 12-27 23:03 | infomoney | 2 | ia_semis  
-  [Trump não assina lei de controle de chips para preservar relação com China](https://www.infomoney.com.br/mundo/trump-nao-assina-lei-de-controle-de-chips-para-preservar-relacao-com-china/)
-  O ato de modernização de controles de exportação de 2026 é um projeto de lei pelo Congresso dos EUA em dezembro de 2026 The post Trump não assina lei de controle de chips para preservar relação com China appeared first on InfoMoney .
-- 12-27 22:59 | infomoney | 3 | fed  
-  [Trump aponta Fed como inimigo principal dos EUA, superando China e Rússia](https://www.infomoney.com.br/mundo/trump-aponta-fed-como-inimigo-principal-dos-eua-superando-china-e-russia/)
-  O presidente afirmou que o Fed destrói a riqueza nacional e impede que a economia atinja seu pleno potencial The post Trump aponta Fed como inimigo principal dos EUA, superando China e Rússia appeared first on InfoMoney .
-- 12-27 22:03 | infomoney | 2 | fiscal_br  
-  [Onix, Polo e Kwid podem perder IPI zero em janeiro; entenda](https://www.infomoney.com.br/brasil/onix-polo-e-kwid-podem-perder-ipi-zero-em-janeiro-entenda/)
-  Incentivo fiscal termina em 31 de dezembro, enquanto entrada em vigor do Imposto Seletivo foi adiada para março The post Onix, Polo e Kwid podem perder IPI zero em janeiro; entenda appeared first on InfoMoney .
-- 12-27 20:13 | infomoney | 2 | ia_semis  
-  [Onda global de ataques cibernéticos com IA coloca bancos em alerta](https://www.infomoney.com.br/mundo/onda-global-de-ataques-ciberneticos-com-ia-coloca-bancos-em-alerta/)
-  Invasões atingem instituições financeiras de diferentes continentes, elevam custos de segurança e preocupam bancos centrais pelo risco de interrupção de pagamentos The post Onda global de ataques cibernéticos com IA coloca bancos em alerta appeared first on InfoMoney .
-- 12-27 20:00 | infomoney | 3 | fed  
-  [Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026](https://www.infomoney.com.br/mercados/calendario-economico-ata-do-fomc-emprego-e-mais-destaques-da-ultima-semana-de-2026/)
-  Tudo o que o investidor precisa saber antes de operar na semana The post Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026 appeared first on InfoMoney .
-- 12-27 18:01 | infomoney | 2 | energia_utilities  
-  [Irã diz que manterá programa nuclear e afirma estar mais forte após ataques](https://www.infomoney.com.br/mundo/ira-diz-que-mantera-programa-nuclear-e-afirma-estar-mais-forte-apos-ataques/)
-  Governo iraniano sustenta que atividades nucleares mantêm o mesmo ritmo, apesar dos danos provocados pela ofensiva de Israel e dos Estados Unidos The post Irã diz que manterá programa nuclear e afirma estar mais forte após ataques appeared first on InfoMoney .
-- 12-27 18:00 | cointelegraph | 4 | custodia_propria  
-  [The $10B question: Where is crypto safe after 2026?](https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.
