@@ -1,6 +1,48 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-28 17:47 UTC. 36 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-29 01:53 UTC. 46 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-28 23:23 | infomoney | 3 | eleicao  
+  [Lula diz que ações militares dos EUA contra Cuba são “inaceitáveis” e afrontam paz](https://www.infomoney.com.br/mundo/lula-diz-que-acoes-militares-dos-eua-contra-cuba-sao-inaceitaveis-e-afrontam-paz/)
+  Aeronaves de guerra dos Estados Unidos bombardearam instalações militares na capital cubana, ​Havana, na madrugada desta segunda-feira The post Lula diz que ações militares dos EUA contra Cuba são “inaceitáveis” e afrontam paz appeared first on InfoMoney .
+- 12-28 23:15 | moneytimes | 3 | eleicao  
+  [Em carta, Lula chama ataque dos EUA a Cuba de ‘inaceitável’ e critica grandes potências](https://www.moneytimes.com.br/em-carta-lula-chama-ataque-dos-eua-a-cuba-de-inaceitavel-e-critica-grandes-potencias/)
+  O presidente Luiz Inácio Lula da Silva (PT) divulgou nesta segunda-feira (28) uma carta aberta aos membros permanentes do Conselho de Segurança da Organização das Nações Unidas (ONU) em que critica o ataque dos Estados Unidos a Cuba. “As inaceitáveis ações militares dos Estados Unidos contra Cuba, r
+- 12-28 22:03 | moneytimes | 2 | ia_semis  
+  [Bolsas de Nova York fecham em queda na esteira do ataque dos EUA a Cuba](https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-em-queda-apos-ataque-dos-eua-contra-cuba-davs/)
+  As bolsas de Nova York fecharam em queda nesta segunda-feira (28), após o ataque dos Estados Unidos contra Cuba ampliar a busca por segurança. Os investidores também acompanham os desdobramentos das novas restrições dos EUA à exportação de chips avançados, o que eleva as tensões comerciais com a Chi
+- 12-28 21:53 | infomoney | 3 | bolsa_eua, ia_semis  
+  [Wall Street fecha em baixa com tensão entre EUA e Cuba e incerteza sobre chips](https://www.infomoney.com.br/mercados/wall-street-fecha-em-baixa-com-tensao-entre-eua-e-cuba-e-incerteza-sobre-chips/)
+  Dow Jones, S&P 500 e Nasdaq recuaram, enquanto investidores acompanharam as tensões geopolíticas e as novas restrições à exportação de chips avançados The post Wall Street fecha em baixa com tensão entre EUA e Cuba e incerteza sobre chips appeared first on InfoMoney .
+- 12-28 21:47 | moneytimes | 2 | bolsa_br  
+  [Ibovespa supera ataque dos EUA a Cuba e fecha em leve alta com ajuda do Magazine Luiza (MGLU3)](https://www.moneytimes.com.br/ibovespa-ganha-impulso-com-magazine-luiza-mglu3-e-fecha-em-leve-alta-de-001-apesar-do-ataque-dos-eua-a-cuba-davs/)
+  O Ibovespa passou boa parte do pregão desta segunda-feira (28) no vermelho, mas conseguiu reverter o sinal nos últimos minutos, em meio a uma sessão marcada pela forte aversão ao risco nos mercados globais. O principal índice da B3 fechou em alta de 0,01%, aos 166.996,88 pontos. A escalada das tensõ
+- 12-28 20:59 | marketwatch | 4 | fed, bolsa_eua  
+  [Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.](https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories)
+  President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.
+- 12-28 20:56 | cointelegraph | 6 | treasuries, eth, cripto_mercado  
+  [Aave approves up to $63M to settle Kelp exploit debt on Ethereum](https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.
+- 12-28 20:40 | moneytimes | 2 | bolsa_br  
+  [Ações do Magazine Luiza (MGLU3) disparam mais de 9% após varejista entrar na mira de gigante chinesa; entenda](https://www.moneytimes.com.br/acoes-do-magazine-luiza-mglu3-disparam-ao-entrar-na-mira-de-gigante-chinesa-mlem/)
+  Após abrir o dia com uma queda de 7%, as ações do Magazine Luiza (MGLU3) reverteram as perdas para ocupar o topo das maiores alta do Ibovespa nesta segunda-feira (28). Os ativos chegaram a entrar em leilão duas vezes por oscilação máxima permitida, com alta de 9,15%. O “empurrãozinho” que levou a mo
+- 12-28 20:29 | moneytimes | 2 | cambio  
+  [Dólar sobe a R$ 5,6796 após ataque dos EUA contra Cuba](https://www.moneytimes.com.br/dolar-sobe-a-r-56796-apos-ataque-dos-eua-contra-cuba-davs/)
+  O dólar encerrou a última segunda-feira do ano no azul. A divisa norte-americana fechou a sessão de hoje (28) a R$ 5,6796, com alta de 0,57%, no mercado à vista. A moeda acompanhou o desempenho do dólar global. Por volta de 17h20 (horário de Brasília), o DXY, indicador que compara a moeda a uma cest
+- 12-28 19:55 | moneytimes | 2 | fiscal_br  
+  [Tesouro Nacional piora projeções para dívida pública e prevê trajetória de alta até 2031](https://www.moneytimes.com.br/tesouro-piora-projecoes-para-divida-publica-e-ve-trajetoria-de-alta-ate-2031-mazv/)
+  O Tesouro Nacional piorou suas projeções para a dívida pública bruta do Brasil, em meio ao nível elevado dos juros no país, prevendo uma trajetória de alta no endividamento até 2031, quando chegaria a 92,1% do PIB, segundo novas estimativas divulgadas nesta segunda-feira (28). A previsão anterior, d
+- 12-28 19:40 | cointelegraph | 4 | eth, cripto_mercado  
+  [Ethereum L2 HPP to shut down mainnet, migrate to Base](https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.
+- 12-28 19:31 | marketwatch | 3 | bolsa_eua, ia_semis  
+  [The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.](https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories)
+  When picking dividend stocks, look beyond simply the yield
+- 12-28 19:17 | cointelegraph | 6 | metais, btc, cripto_mercado  
+  [Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses](https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.
+- 12-28 18:13 | marketwatch | 3 | ia_semis, cripto_mercado  
+  [It’s not just chips — how new controls on exports to China could hit the broader AI trade](https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories)
+  Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.
 - 12-28 17:32 | infomoney | 2 | ia_semis  
   [SK Hynix antecipa produção de nova geração de chips de memória para IA](https://www.infomoney.com.br/business/sk-hynix-antecipa-producao-de-nova-geracao-de-chips-de-memoria-para-ia/)
   O novo produto é uma evolução da memória de alta largura de banda (HBM, na sigla em inglês), tecnologia essencial para alimentar o processamento de grandes volumes de dados exigido pelos modelos de IA The post SK Hynix antecipa produção de nova geração de chips de memória para IA appeared first on I
@@ -97,15 +139,3 @@ Atualizado em 2026-12-28 17:47 UTC. 36 itens. Formato: data UTC | fonte | score 
 - 12-27 11:00 | moneytimes | 7 | bolsa_br, metais, btc  
   [Retrospectiva 2026: o ano que começou sem dúvidas e terminou sem certezas](https://www.moneytimes.com.br/retrospectiva-2026-ano-em-que-certezas-acabaram-primeiro-rsgp/)
   Parecia haver pouco espaço para dúvidas quando 2026 começou. Economistas projetavam cortes de juros nos Estados Unidos. Gestores falavam em ouro acima de US$ 5 mil por onça. Analistas enxergavam o bitcoin em direção aos US$ 150 mil, talvez US$ 200 mil. Bancos e corretoras anteviam o Ibovespa acima d
-- 12-26 20:34 | infomoney | 3 | eleicao  
-  [Lula diz que Neymar é único craque do Brasil e detona nível atual da seleção](https://www.infomoney.com.br/politica/lula-diz-que-neymar-e-unico-craque-do-brasil-e-detona-nivel-atual-da-selecao/)
-  Presidente esteve em transmissão ao vivo com o deputado federal André Janones (Rede) The post Lula diz que Neymar é único craque do Brasil e detona nível atual da seleção appeared first on InfoMoney .
-- 12-26 20:04 | infomoney | 3 | eleicao  
-  [Lula retorna a Davos após 20 anos para defender multilateralismo](https://www.infomoney.com.br/politica/lula-retorna-a-davos-apos-20-anos-para-defender-multilateralismo/)
-  Presidente planeja defender multilateralismo, efeitos da guerra e falta de liderança para coordenar a paz no mundo The post Lula retorna a Davos após 20 anos para defender multilateralismo appeared first on InfoMoney .
-- 12-26 19:06 | infomoney | 3 | eleicao  
-  [Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades](https://www.infomoney.com.br/politica/kassab-diz-estar-ciente-da-grande-responsabilidade-de-comandar-ministerio-das-cidades/)
-  Lula havia anunciado o presidente nacional do PSD em transmissão ao vivo na manhã deste sábado (26) The post Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades appeared first on InfoMoney .
-- 12-26 18:21 | moneytimes | 3 | eleicao  
-  [Kassab diz estar ciente da grande responsabilidade de comandar Ministério das Cidades](https://www.moneytimes.com.br/kassab-diz-estar-ciente-da-grande-responsabilidade-de-comandar-ministerio-das-cidades/)
-  O presidente nacional do Partido Social Democrático (PSD), Gilberto Kassab, disse que recebeu com alegria e ciente da grande responsabilidade o convite para comandar o ministério das Cidades. O anúncio foi realizado neste sábado, 26, pelo presidente Luiz Inácio Lula da Silva durante transmissão ao v
