@@ -1,6 +1,48 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-29 09:34 UTC. 56 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-29 17:59 UTC. 60 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-29 17:48 | infomoney | 2 | fiscal_br  
+  [Governo central tem déficit primário de R$ 9,06 bilhões em novembro](https://www.infomoney.com.br/economia/governo-central-tem-deficit-primario-de-r-906-bilhoes-em-novembro/)
+  Resultado ficou próximo do esperado pelo mercado e é menor que o rombo de R$ 20,15 bilhões registrado em novembro de 2025, informou o Tesouro The post Governo central tem déficit primário de R$ 9,06 bilhões em novembro appeared first on InfoMoney .
+- 12-29 17:43 | infomoney | 3 | selic_copom  
+  [Calendário Econômico de 2027: confira as principais datas para o investidor](https://www.infomoney.com.br/mercados/calendario-economico-de-2027-confira-as-principais-datas-para-o-investidor/)
+  No centro das atenções estarão as decisões de política monetária dos principais bancos centrais do mundo The post Calendário Econômico de 2027: confira as principais datas para o investidor appeared first on InfoMoney .
+- 12-29 17:33 | infomoney | 2 | fiscal_br  
+  [China prorroga subsídios a empréstimos até 2027 para estimular economia](https://www.infomoney.com.br/economia/china-prorroga-subsidios-a-emprestimos-ate-2027-para-estimular-economia/)
+  Medidas ampliam o acesso ao crédito para empresas e consumidores e incluem aporte de 10 bilhões de yuans em fundo de garantias The post China prorroga subsídios a empréstimos até 2027 para estimular economia appeared first on InfoMoney .
+- 12-29 17:27 | infomoney | 4 | ia_semis, cripto_regulacao  
+  [Câmara dos EUA convocará CEOs de empresas de IA para audiência em fevereiro](https://www.infomoney.com.br/mundo/camara-dos-eua-convocara-ceos-de-empresas-de-ia-para-audiencia-em-fevereiro/)
+  Executivos da Anthropic, Alphabet, Meta, OpenAI e SpaceX devem prestar esclarecimentos ao Congresso em meio a discussões sobre a regulamentação da inteligência artificial The post Câmara dos EUA convocará CEOs de empresas de IA para audiência em fevereiro appeared first on InfoMoney .
+- 12-29 17:26 | marketwatch | 2 | bolsa_eua, cripto_mercado  
+  [Aptiv investors get more bad news. Wall Street still thinks the stock can take off.](https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories)
+  Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.
+- 12-29 17:08 | moneytimes | 5 | fiscal_br, eleicao  
+  [Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro](https://www.moneytimes.com.br/governo-planeja-retirar-gradualmente-subsidio-a-gasolina-a-partir-de-janeiro-jcav/)
+  O governo do presidente Luiz Inácio Lula da Silva planeja iniciar um processo de retirada do subsídio à gasolina, reduzindo a desoneração tributária de R$ 0,89 para R$ 0,79 por litro do combustível a partir de janeiro, disse uma fonte da área econômica. Já o incentivo concedido ao etanol deverá ser 
+- 12-29 16:52 | cointelegraph | 6 | treasuries, btc, cripto_mercado  
+  [Bitcoin faces $45K downside risk as US Treasury yields climb](https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.
+- 12-29 15:28 | moneytimes | 8 | fed, treasuries, bolsa_eua, ia_semis  
+  [Wall Street oscila de olho na ata do Fed e na crise entre EUA e Cuba](https://www.moneytimes.com.br/wall-street-oscila-de-olho-na-ata-do-fed-e-na-crise-entre-eua-e-cuba-davs/)
+  Após uma sessão marcada pela pressão geopolítica na véspera, Wall Street começou a terça-feira (29) em tom misto, ainda digerindo os resultados do ataque dos EUA a Cuba. Além disso, as iminentes restrições à exportação de chips para a China e o aumento dos yields (rendimentos) dos Treasuries pesam s
+- 12-29 15:26 | moneytimes | 3 | eleicao  
+  [Banco do Brasil (BBAS3) lidera altas entre os bancos após notícia de troca de comando](https://www.moneytimes.com.br/banco-do-brasil-bbas3-lidera-altas-entre-os-bancos-apos-noticia-de-troca-de-comando-mazv/)
+  As ações do Banco do Brasil (BBAS3) têm o melhor desempenho entre os grandes bancos nesta terça-feira (29), após a Folha de S.Paulo noticiar que o presidente Luiz Inácio Lula da Silva já informou Tarciana Medeiros de que ela deixará a presidência da instituição. Por volta das 12h, os papéis subiam 1
+- 12-29 14:50 | moneytimes | 2 | bolsa_br  
+  [Fora do radar do Ibovespa: 32 ativos mais que dobram volume de negociação na B3 em 2026](https://www.moneytimes.com.br/fora-do-radar-do-ibovespa-32-ativos-mais-que-dobram-volume-de-negociacao-na-b3-em-2026-jcav/)
+  Enquanto boa parte das atenções dos investidores está voltada para as ações que compõem o Ibovespa (IBOV), alguns papéis fora do principal índice da bolsa brasileira ganharam espaço nas negociações ao longo de 2026. Um levantamento da Elos Ayta Consultoria mostra que 32 ativos negociados na B3 (B3SA
+- 12-29 13:46 | cointelegraph | 5 | btc, cripto_regulacao  
+  [Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card](https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.
+- 12-29 13:33 | moneytimes | 4 | inflacao_br, bolsa_br  
+  [Ibovespa sobe de olho na ‘inflação do aluguel’ e dados do mercado de trabalho; 5 coisas para saber antes de investir hoje (29)](https://www.moneytimes.com.br/ibovespa-sobe-de-olho-de-olho-na-inflacao-do-aluguel-e-dados-do-mercado-de-trabalho-5-coisas-para-saber-antes-de-investir-hoje-29-davs/)
+  O Ibovespa (IBOV) se mantém no campo positivo nesta terça-feira (29), ampliando o movimento de recuperação após fechar a sessão anterior praticamente estável, com leve alta de 0,01%. Na véspera, os ataques dos Estados Unidos a Cuba adicionaram pressão aos ativos de risco, mas não impediram o avanço 
+- 12-29 11:00 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%](https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.
+- 12-29 11:00 | cointelegraph | 6 | btc, altcoins_carteira  
+  [Crypto’s biggest market winners and losers of 2026](https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.
 - 12-29 09:24 | infomoney | 2 | inflacao_br  
   [Mercado de trabalho e inflação no Brasil; confira os destaques desta terça-feira](https://www.infomoney.com.br/mercados/mercado-de-trabalho-e-inflacao-no-brasil-confira-os-destaques-desta-terca-feira/)
   InfoMoney reúne as principais informações que devem movimentar os mercados nesta terça-feira (29) The post Mercado de trabalho e inflação no Brasil; confira os destaques desta terça-feira appeared first on InfoMoney .
@@ -139,33 +181,3 @@ Atualizado em 2026-12-29 09:34 UTC. 56 itens. Formato: data UTC | fonte | score 
 - 12-27 18:00 | cointelegraph | 4 | custodia_propria  
   [The $10B question: Where is crypto safe after 2026?](https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.
-- 12-27 15:25 | marketwatch | 2 | bolsa_eua, cripto_mercado  
-  [Why history gives the stock market a 74.1% chance of rising again in 2027](https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories)
-  Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.
-- 12-27 14:45 | moneytimes | 2 | inflacao_br  
-  [Última semana de 2026 tem dados de emprego, contas públicas e inflação; confira a agenda](https://www.moneytimes.com.br/ultima-semana-de-2026-tem-dados-de-emprego-contas-publicas-e-inflacao-confira-a-agenda-jcav/)
-  A última semana de 2026 será mais curta para o mercado financeiro, mas ainda reserva uma bateria de indicadores econômicos importantes para os investidores calibrarem as expectativas para 2027. No Brasil, as atenções estarão voltadas principalmente para as contas públicas e o mercado de trabalho, em
-- 12-27 14:31 | infomoney | 3 | eleicao  
-  [PF prende advogado investigado por incitar ataques contra Lula e apoiadores na posse](https://www.infomoney.com.br/politica/pf-prende-advogado-investigado-por-incitar-ataques-contra-lula-e-apoiadores-na-posse/)
-  Garcia publicou vídeos nas redes sociais em que pede que pessoas armadas atirem contra Lula e as demais pessoas que estiverem no ato The post PF prende advogado investigado por incitar ataques contra Lula e apoiadores na posse appeared first on InfoMoney .
-- 12-27 14:10 | moneytimes | 3 | eleicao  
-  [Justiça manda EBC esclarecer transmissão do show de Roger Waters na posse de Lula](https://www.moneytimes.com.br/justica-manda-ebc-esclarecer-transmissao-do-show-de-roger-waters-na-posse-de-lula/)
-  A Justiça Federal deu um prazo de 72 horas para que a Empresa Brasil de Comunicação (EBC), companhia criada pelo governo para gerir os meios de comunicação públicos do País, preste esclarecimentos sobre a apresentação do cantor Roger Waters na posse do presidente Luiz Inácio Lula da Silva, programad
-- 12-27 14:00 | marketwatch | 2 | bolsa_eua, cripto_mercado  
-  [Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?](https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories)
-  The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?
-- 12-27 13:50 | infomoney | 3 | eleicao  
-  [Justiça manda EBC esclarecer transmissão do show de Roger Waters na posse de Lula](https://www.infomoney.com.br/politica/justica-manda-ebc-esclarecer-transmissao-do-show-de-roger-waters-na-posse-de-lula/)
-  A Empresa Brasil de Comunicação (EBC) ressaltou que não é ré no processo e apresentará os esclarecimentos à Justiça Federal dentro do prazo The post Justiça manda EBC esclarecer transmissão do show de Roger Waters na posse de Lula appeared first on InfoMoney .
-- 12-27 13:15 | marketwatch | 3 | metais, commodities  
-  [Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.](https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories)
-  Oil and gold industries look particularly vulnerable to crashing, according to this research
-- 12-27 12:40 | infomoney | 3 | eleicao  
-  [Sérvia: eleições podem consolidar poder de movimento estudantil em meio a explosões](https://www.infomoney.com.br/mundo/servia-eleicoes-podem-consolidar-poder-de-movimento-estudantil-em-meio-a-explosoes/)
-  O movimento estudantil promete restaurar a democracia e o Estado de Direito, mantendo, por ora, a política externa de equilíbrio entre o Ocidente, a Rússia e a China The post Sérvia: eleições podem consolidar poder de movimento estudantil em meio a explosões appeared first on InfoMoney .
-- 12-27 12:00 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin’s government adoption came with a hefty price tag in 2026](https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.
-- 12-27 11:00 | moneytimes | 7 | bolsa_br, metais, btc  
-  [Retrospectiva 2026: o ano que começou sem dúvidas e terminou sem certezas](https://www.moneytimes.com.br/retrospectiva-2026-ano-em-que-certezas-acabaram-primeiro-rsgp/)
-  Parecia haver pouco espaço para dúvidas quando 2026 começou. Economistas projetavam cortes de juros nos Estados Unidos. Gestores falavam em ouro acima de US$ 5 mil por onça. Analistas enxergavam o bitcoin em direção aos US$ 150 mil, talvez US$ 200 mil. Bancos e corretoras anteviam o Ibovespa acima d
