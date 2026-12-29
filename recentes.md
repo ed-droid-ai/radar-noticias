@@ -1,6 +1,36 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-29 01:53 UTC. 46 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-29 09:34 UTC. 56 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-29 09:24 | infomoney | 2 | inflacao_br  
+  [Mercado de trabalho e inflação no Brasil; confira os destaques desta terça-feira](https://www.infomoney.com.br/mercados/mercado-de-trabalho-e-inflacao-no-brasil-confira-os-destaques-desta-terca-feira/)
+  InfoMoney reúne as principais informações que devem movimentar os mercados nesta terça-feira (29) The post Mercado de trabalho e inflação no Brasil; confira os destaques desta terça-feira appeared first on InfoMoney .
+- 12-29 09:16 | moneytimes | 2 | fiscal_br  
+  [Governo propõe avaliação de R$ 547 bilhões em benefícios tributários](https://www.moneytimes.com.br/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios-fets/)
+  O governo federal pretende submeter os benefícios tributários a um sistema de monitoramento e avaliação periódica de resultados. A proposta consta de relatório divulgado nesta segunda-feira (28) por um grupo de trabalho dos ministérios da Fazenda e do Planejamento e Orçamento. Em 2024, esses benefíc
+- 12-29 09:06 | moneytimes | 2 | ia_semis  
+  [Bolsas da Ásia fecham em alta com expectativa de que tensão entre EUA e Cuba não escale](https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-alta-com-expectativa-de-que-tensao-entre-eua-e-cuba-nao-escale-fets/)
+  As bolsas asiáticas fecharam em alta nesta terça-feira (29), em meio à expectativa de que o ataque dos Estados Unidos a Cuba não resulte em um conflito mais amplo. No Japão, o Nikkei 225 subiu 1,35%, para 60.755,81 pontos. As ações da Tokyo Electron, fabricante de equipamentos para chips, avançaram 
+- 12-29 09:00 | moneytimes | 4 | inflacao_br, bolsa_br  
+  [Tempo real: Ibovespa reage à ‘inflação do aluguel’ e dados do mercado de trabalho](https://www.moneytimes.com.br/tempo-real-ibovespa-29-12-26-davs/)
+  Resumo: Na reta final do ano, Ibovespa (IBOV) reage a novos dados econômicos. Entre eles, o IGP-M, considerado a “inflação do aluguel” de dezembro e a taxa de desemprego de novembro. Destaques: Confira os principais temas do Ibovespa e dos mercados em tempo real:
+- 12-29 08:49 | moneytimes | 2 | energia_utilities  
+  [CCEE projeta bandeira verde até 2028; em cenário pessimista cobrança volta em outubro de 2027](https://www.moneytimes.com.br/ccee-projeta-bandeira-verde-ate-2028-em-cenario-pessimista-cobranca-volta-em-outubro-de-2027-fets/)
+  O consumidor de energia elétrica brasileiro deve conviver com a bandeira tarifária verde ao longo de todo ano de 2027 e até o início de 2028, de acordo com projeções da Câmara de Comercialização de Energia Elétrica (CCEE) apresentadas nesta segunda-feira (28). Durante evento em que analisa o comport
+- 12-29 08:33 | moneytimes | 2 | fiscal_br  
+  [Procuradores espreitam descapitalização e asfixia financeira do crime organizado em 2027](https://www.moneytimes.com.br/procuradores-espreitam-descapitalizacao-e-asfixia-financeira-do-crime-organizado-em-2027-fets/)
+  O Ministério Público Federal divulgou nesta segunda (28), que, ao longo de 2026, deflagrou 63 operações contra o crime organizado e requereu à Justiça Federal o bloqueio de um total de R$ 17 bilhões do tráfico internacional de drogas e de armas, crimes financeiros, sonegação fiscal, contrabando, cor
+- 12-29 08:29 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows](https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.
+- 12-29 08:19 | moneytimes | 3 | eleicao  
+  [Kassab diz que convite a Trabuco e ao PSD mostra que novo governo Lula será mais amplo](https://www.moneytimes.com.br/kassab-diz-que-convite-a-trabuco-e-ao-psd-mostra-que-novo-governo-lula-sera-mais-amplo-fets/)
+  O presidente nacional do PSD e futuro ministro das Cidades, Gilberto Kassab, afirmou que o próximo governo do presidente Luiz Inácio Lula da Silva (PT) será “mais amplo” e terá mais “tranquilidade”, devido à iniciativa do petista de fazer uma “concertação” com partidos políticos na sua reforma minis
+- 12-29 08:00 | infomoney | 2 | bolsa_br  
+  [Ibovespa a 160 mil ou 210 mil pontos? O que os bancos esperam para a Bolsa em 2027](https://www.infomoney.com.br/mercados/ibovespa-a-160-mil-ou-210-mil-pontos-o-que-os-bancos-esperam-para-a-bolsa-em-2027/)
+  Maior parte dos estrategistas projetam valorização, embora o cenário exija cautela diante das incertezas fiscais e da trajetória dos juros The post Ibovespa a 160 mil ou 210 mil pontos? O que os bancos esperam para a Bolsa em 2027 appeared first on InfoMoney .
+- 12-29 02:00 | infomoney | 3 | eleicao  
+  [STJ tem 78 desembargadores na disputa por três vagas de ministro; SP lidera lista](https://www.infomoney.com.br/politica/stj-tem-78-desembargadores-na-disputa-por-tres-vagas-de-ministro-sp-lidera-lista/)
+  Número de candidatos supera em 37% o da seleção anterior; tribunal define finalistas até abril de 2027, e escolha final cabe a Lula The post STJ tem 78 desembargadores na disputa por três vagas de ministro; SP lidera lista appeared first on InfoMoney .
 - 12-28 23:23 | infomoney | 3 | eleicao  
   [Lula diz que ações militares dos EUA contra Cuba são “inaceitáveis” e afrontam paz](https://www.infomoney.com.br/mundo/lula-diz-que-acoes-militares-dos-eua-contra-cuba-sao-inaceitaveis-e-afrontam-paz/)
   Aeronaves de guerra dos Estados Unidos bombardearam instalações militares na capital cubana, ​Havana, na madrugada desta segunda-feira The post Lula diz que ações militares dos EUA contra Cuba são “inaceitáveis” e afrontam paz appeared first on InfoMoney .
