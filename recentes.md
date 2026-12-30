@@ -1,6 +1,36 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-30 06:23 UTC. 68 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-30 15:08 UTC. 71 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-30 14:55 | infomoney | 2 | ia_semis  
+  [Bancos belgas e holandeses continuam limitando serviços devido a ameaças cibernéticas](https://www.infomoney.com.br/business/bancos-belgas-e-holandeses-continuam-limitando-servicos-devido-a-ameacas-ciberneticas/)
+  Os ataques ​cibernéticos a bancos, outras instituições e empresas vêm aumentando, à medida ​que ferramentas de IA tornam mais fácil e rápido para hackers e outros agentes mal-intencionados encontrar e explorar vulnerabilidades de software The post Bancos belgas e holandeses continuam limitando servi
+- 12-30 14:33 | moneytimes | 3 | selic_copom  
+  [Juros empurram dívida do Brasil ao maior nível desde março de 2021](https://www.moneytimes.com.br/divida-bruta-brasileira-sobe-a-836-do-pib-em-novembro-maior-nivel-desde-marco-de-2021-jcav/)
+  A dívida bruta do Brasil avançou para 83,6% do Produto Interno Bruto (PIB) em novembro, uma alta de 0,3 ponto percentual em relação ao mês anterior sob pressão dos gastos do governo com juros, conforme dados do Banco Central divulgados nesta quarta-feira. O patamar é o mais alto desde março de 2021,
+- 12-30 14:10 | moneytimes | 5 | bolsa_br, fed  
+  [Ibovespa sobe no último pregão do ano com ata do Fed no radar; 5 coisas para saber antes de investir hoje (30)](https://www.moneytimes.com.br/ibovespa-sobe-no-ultimo-pregao-do-ano-com-ata-do-fed-no-radar-5-coisas-para-saber-antes-de-investir-hoje-30-davs/)
+  O Ibovespa (IBOV) se mantém no campo positivo no último pregão do ano, ampliando os ganhos da véspera. A sessão desta quarta-feira (30) será marcada pela baixa liquidez. O principal índice da B3 caminha para fechar o ano com valorização na casa dos 4%, mas segue longe dos 200 mil pontos testados em 
+- 12-30 14:08 | moneytimes | 5 | eleicao, bolsa_br  
+  [Banco do Brasil (BBAS3) ganha fôlego na B3 com Rossano Maranhão; mas o que fazer com a ação agora?](https://www.moneytimes.com.br/banco-do-brasil-bbas3-ganha-folego-na-b3-com-rossano-maranhao-mas-o-que-fazer-com-a-acao-agora-miql/)
+  A escolha de Rossano Maranhão para substituir Tarciana Medeiros no comando do Banco do Brasil (BBAS3) teve recepção positiva na bolsa. Por volta das 10h50, as ações do banco subiam 0,54%, negociadas a R$ 15,00. A troca foi confirmada pelo presidente Luiz Inácio Lula da Silva na terça-feira (29). A i
+- 12-30 12:55 | moneytimes | 2 | fiscal_br  
+  [China anuncia subsídios de até US$ 1,9 mil para veículos elétricos em 2027](https://www.moneytimes.com.br/china-anuncia-subsidios-de-ate-us-19-mil-para-veiculos-eletricos-em-2027-rens/)
+  A China oferecerá novos subsídios para a compra de veículos elétricos e híbridos plug-in em 2027, numa tentativa de reanimar a demanda no maior mercado de carros elétricos do mundo. Consumidores que comprarem veículos novos dessas categorias poderão receber até 13 mil yuans, o equivalente a US$ 1.94
+- 12-30 12:01 | marketwatch | 2 | bolsa_eua, cripto_mercado  
+  [Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?](https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories)
+  The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.
+- 12-30 12:00 | marketwatch | 3 | altcoins_carteira  
+  [The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.](https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories)
+  In 2027, investors will be looking for Tesla to achieve milestones and not just bank on a nice “narrative.”
+- 12-30 11:47 | marketwatch | 3 | fed  
+  [The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.](https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories)
+  Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy.
+- 12-30 11:00 | cointelegraph | 4 | bolsa_eua, btc  
+  [Three ways crypto could deepen its ties with Wall Street in 2027](https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.
+- 12-30 10:25 | cointelegraph | 7 | inflacao_br, btc, cripto_regulacao  
+  [Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play](https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.
 - 12-30 00:38 | infomoney | 3 | eleicao  
   [Lula liga para presidente de Cuba após ataque dos EUA e critica omissão da ONU](https://www.infomoney.com.br/politica/lula-liga-para-presidente-de-cuba-apos-ataque-dos-eua-e-critica-omissao-da-onu/)
   Em telefonema, presidente expressou solidariedade a Miguel Díaz-Canel; Estados Unidos dizem ter mirado drones e outras armas The post Lula liga para presidente de Cuba após ataque dos EUA e critica omissão da ONU appeared first on InfoMoney .
@@ -184,24 +214,3 @@ Atualizado em 2026-12-30 06:23 UTC. 68 itens. Formato: data UTC | fonte | score 
 - 12-28 15:20 | moneytimes | 2 | bolsa_br  
   [Crise entre EUA e Cuba chega à bolsa brasileira: entenda o impacto sobre o Ibovespa](https://www.moneytimes.com.br/crise-entre-eua-e-cuba-chega-a-bolsa-brasileira-entenda-o-impacto-sobre-o-ibovespa-davs/)
   Os investidores mal voltaram do recesso do Natal e já sentem a pressão de novas tensões geopolíticas. Após os ataques dos EUA a Cuba nesta segunda-feira (28), o Ibovespa retornou ao campo negativo. Com o aumento da aversão ao risco nos mercados internacionais, o principal índice da bolsa brasileira 
-- 12-28 15:01 | marketwatch | 3 | fed  
-  [Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.](https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories)
-  Goldman Sachs expects the Fed will squeeze in a rate cut by the end of 2027, but the bank is less cheery about the labor and housing markets.
-- 12-28 15:00 | moneytimes | 2 | bolsa_br  
-  [Do recorde ao circuit breaker: cinco fatores que ditaram o rumo do Ibovespa em 2026](https://www.moneytimes.com.br/fluxo-estrangeiro-guerra-e-eleicao-os-cinco-fatores-que-ditaram-o-rumo-do-ibovespa-em-2026-lils/)
-  O Ibovespa (IBOV) começou 2026 em ritmo de euforia, embalado pela entrada de capital estrangeiro e por uma rotação global de investimentos que levou recursos para mercados emergentes. O principal índice da B3 chegou a superar os 199 mil pontos, mas a trajetória não foi linear: a guerra no Oriente Mé
-- 12-28 14:56 | moneytimes | 2 | cripto_regulacao  
-  [CVM manda Fintana suspender ofertas no Brasil após alertas sobre plataforma de investimentos](https://www.moneytimes.com.br/cvm-manda-fintana-suspender-ofertas-no-brasil-apos-alertas-sobre-plataforma-de-investimentos-miql/)
-  A Comissão de Valores Mobiliários (CVM) determinou nesta segunda-feira (28) a suspensão imediata das ofertas de investimento da Fintana Trading a brasileiros. Segundo a autarquia, há indícios de que a plataforma captava clientes no país para operações com valores mobiliários sem autorização para atu
-- 12-28 14:24 | moneytimes | 3 | eleicao  
-  [Lula 3 termina 2026 com 49% de aprovação e 47% de desaprovação, aponta Nexus](https://www.moneytimes.com.br/governo-lula-termina-2026-com-49-de-aprovacao-e-47-de-desaprovacao-aponta-nexus-mlim/)
-  O governo do presidente Luiz Inácio Lula da Silva (PT) chega ao fim de 2026 com 49% de aprovação e 47% de desaprovação, segundo pesquisa da Nexus divulgada nesta segunda-feira (28). Os percentuais ficaram estáveis em relação ao levantamento de novembro e indicam um cenário de divisão na avaliação da
-- 12-28 12:16 | cointelegraph | 4 | custodia_propria  
-  [eCash warns Cashtab breach may have exposed users’ seed phrases](https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets.
-- 12-28 12:00 | cointelegraph | 5 | cripto_mercado, custodia_propria  
-  [Can crypto self-custody survive the next decade?](https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phrases.
-- 12-28 10:36 | cointelegraph | 4 | btc, cripto_mercado  
-  [Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week](https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.
