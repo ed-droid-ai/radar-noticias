@@ -1,5 +1,18 @@
 [
  {
+  "id": "8e8fc6fdf54d",
+  "data": "2026-12-30T00:38:17+00:00",
+  "fonte": "infomoney",
+  "titulo": "Lula liga para presidente de Cuba após ataque dos EUA e critica omissão da ONU",
+  "resumo": "Em telefonema, presidente expressou solidariedade a Miguel Díaz-Canel; Estados Unidos dizem ter mirado drones e outras armas The post Lula liga para presidente de Cuba após ataque dos EUA e critica omissão da ONU appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/lula-liga-para-presidente-de-cuba-apos-ataque-dos-eua-e-critica-omissao-da-onu/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-30T06:23:54+00:00"
+ },
+ {
   "id": "4a0304f6d128",
   "data": "2026-12-29T23:02:40+00:00",
   "fonte": "cointelegraph",
@@ -907,34 +920,5 @@
   ],
   "score": 4,
   "coletado": "2026-12-28T17:47:49+00:00"
- },
- {
-  "id": "4dd1b6da5b5d",
-  "data": "2026-12-28T03:28:24+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-  "resumo": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
-  "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-28T06:29:33+00:00"
- },
- {
-  "id": "814a5ef0e974",
-  "data": "2026-12-28T01:41:23+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-  "resumo": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
-  "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "eth",
-   "cripto_mercado"
-  ],
-  "score": 7,
-  "coletado": "2026-12-28T06:29:33+00:00"
  }
 ]

@@ -1,6 +1,9 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-29 23:36 UTC. 69 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-30 06:23 UTC. 68 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-30 00:38 | infomoney | 3 | eleicao  
+  [Lula liga para presidente de Cuba após ataque dos EUA e critica omissão da ONU](https://www.infomoney.com.br/politica/lula-liga-para-presidente-de-cuba-apos-ataque-dos-eua-e-critica-omissao-da-onu/)
+  Em telefonema, presidente expressou solidariedade a Miguel Díaz-Canel; Estados Unidos dizem ter mirado drones e outras armas The post Lula liga para presidente de Cuba após ataque dos EUA e critica omissão da ONU appeared first on InfoMoney .
 - 12-29 23:02 | cointelegraph | 6 | eth, altcoins_carteira  
   [21Shares to shutter 9 US crypto ETFs in January](https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.
@@ -202,9 +205,3 @@ Atualizado em 2026-12-29 23:36 UTC. 69 itens. Formato: data UTC | fonte | score 
 - 12-28 10:36 | cointelegraph | 4 | btc, cripto_mercado  
   [Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week](https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.
-- 12-28 03:28 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin slips to $48.5K as Christmas rally loses steam again](https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.
-- 12-28 01:41 | cointelegraph | 7 | btc, eth, cripto_mercado  
-  [Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest](https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.
