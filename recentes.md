@@ -1,6 +1,60 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-30 15:08 UTC. 71 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-30 21:22 UTC. 74 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-30 21:14 | infomoney | 2 | bolsa_br  
+  [Ibovespa fecha em queda, mas garante alta em 2026 com força da Petrobras no ano](https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/)
+  O desempenho assegura um encerramento positivo em 2026, com alta de 4,45% acumulada até o momento, mas distante dos recordes registrados em outubro The post Ibovespa fecha em queda, mas garante alta em 2026 com força da Petrobras no ano appeared first on InfoMoney .
+- 12-30 21:11 | infomoney | 2 | ia_semis  
+  [Chefe de IA da Microsoft prevê grande incidente com IA fora de controle em 2027](https://www.infomoney.com.br/business/chefe-de-ia-da-microsoft-preve-grande-incidente-com-ia-fora-de-controle-em-2027/)
+  Segundo o executivo, um desastre levará líderes mundiais a concordar com uma pausa no desenvolvimento da IA. Ele também prevê um ataque digital a infraestruturas críticas The post Chefe de IA da Microsoft prevê grande incidente com IA fora de controle em 2027 appeared first on InfoMoney .
+- 12-30 20:44 | infomoney | 2 | cripto_regulacao  
+  [ANP autoriza Petrobras a vender combustível de navio com até 30% de biodiesel](https://www.infomoney.com.br/mercados/anp-autoriza-petrobras-a-vender-combustivel-de-navio-com-ate-30-de-biodiesel/)
+  Óleo combustível marítimo, conhecido como “bunker”, terá limite seis pontos percentuais maior; mistura é voluntária e autorização vale até nova regulamentação The post ANP autoriza Petrobras a vender combustível de navio com até 30% de biodiesel appeared first on InfoMoney .
+- 12-30 20:35 | infomoney | 3 | eleicao  
+  [Juíza dá 48 horas para governo Lula explicar transmissão de Roger Waters na posse](https://www.infomoney.com.br/politica/juiza-cobra-governo-lula-sobre-transmissao-de-roger-waters-na-posse/)
+  Magistrada do TRF-3 quer saber quem captará, transmitirá e gravará o show de 5 de janeiro e quais poderes a União terá sobre o material, após EBC dizer que não produzirá o sinal The post Juíza dá 48 horas para governo Lula explicar transmissão de Roger Waters na posse appeared first on InfoMoney .
+- 12-30 20:30 | moneytimes | 8 | selic_copom, cambio, fed  
+  [Dólar fecha último pregão do ano em alta e acumula ganho de 4,39% em 2026](https://www.moneytimes.com.br/dolar-fecha-ultimo-pregao-do-ano-em-alta-de-093-e-acumula-ganhos-de-439-em-2026-davs/)
+  O dólar à vista encerrou esta quarta-feira (30), último pregão de 2026, no azul, em meio à cautela global após a divulgação da ata da última reunião do Federal Reserve (Fed), quando o banco central dos EUA optou por elevar os juros em 0,25 ponto percentual, para uma faixa entre 4,00% e 4,25%. A moed
+- 12-30 20:21 | infomoney | 7 | fiscal_br, cambio, eleicao  
+  [Dólar encerra 2026 a R$ 5,72, e sobe 4,34% em ano de guerra, eleição e temor fiscal](https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/)
+  No exterior a moeda norte-americana encerrou sessão em alta também The post Dólar encerra 2026 a R$ 5,72, e sobe 4,34% em ano de guerra, eleição e temor fiscal appeared first on InfoMoney .
+- 12-30 20:21 | marketwatch | 2 | bolsa_eua, cripto_mercado  
+  [Stocks got cheaper in 2026 without falling. But don’t get too excited yet.](https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories)
+  Surprisingly, the stock market became more overvalued this year despite posting a decent gain
+- 12-30 20:06 | infomoney | 3 | fed  
+  [DIs fecham última sessão do ano em leve baixa após Caged fraco e ata do Fed](https://www.infomoney.com.br/mercados/dis-fecham-ultima-sessao-do-ano-em-leve-baixa-apos-caged-fraco-e-ata-do-fed/)
+  DI para janeiro de 2028 caiu 5 pontos-base, a 13,365%, e o de 2035 ficou estável; no ano, taxas acumularam altas de 19 e 16 pontos-base, respectivamente The post DIs fecham última sessão do ano em leve baixa após Caged fraco e ata do Fed appeared first on InfoMoney .
+- 12-30 20:01 | infomoney | 2 | ia_semis  
+  [Funcionários acusam IA de escolher demissões na Meta; juiz nega reintegração](https://www.infomoney.com.br/business/funcionarios-acusam-ia-de-escolher-demissoes-na-meta-juiz-nega-reintegracao/)
+  Grupo de 25 trabalhadores diz que sistemas internos pontuavam produtividade e uso de IA e prejudicaram quem estava de licença médica ou férias; juiz não viu prova de discriminação e negou liminar The post Funcionários acusam IA de escolher demissões na Meta; juiz nega reintegração appeared first on 
+- 12-30 19:45 | moneytimes | 6 | cambio, treasuries, metais  
+  [Ouro fecha dia em queda pressionado por dólar forte e encerra ano com perda de 18%](https://www.moneytimes.com.br/ouro-fecha-em-queda-de-086-pressionado-por-dolar-forte-e-rendimentos-dos-treasuries-davs/)
+  O brilho visto no ouro em 2025 se apagou. O metal precioso encerrou a sessão desta quarta-feira (30) em baixa e acumulou perda de quase 20% em 2026. Hoje, a pressão veio da alta dos yields (rendimentos) longos dos Treasuries e do dólar mais valorizado. Na Comex, divisão de metais da bolsa de Nova Yo
+- 12-30 19:42 | marketwatch | 5 | fed, macro_eua  
+  [Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’](https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories)
+  The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow the rise in prices.
+- 12-30 19:41 | marketwatch | 2 | treasuries  
+  [The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.](https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories)
+  10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.
+- 12-30 19:37 | moneytimes | 2 | macro_eua  
+  [Marinho diz não enxergar recessão em 2027 e diz que emprego não deve ser diferente de 2026](https://www.moneytimes.com.br/marinho-diz-nao-enxergar-recessao-em-2027-e-diz-que-emprego-nao-deve-ser-diferente-de-2026-jcav/)
+  O ministro do Trabalho e Emprego, Luiz Marinho, disse nesta quarta-feira, 30, que não acredita em uma recessão em 2027. Segundo ele, o mercado de trabalho deve ter comportamento parecido com o de 2026. Já a macroeconomia deve reagir ao cenário atual de altos juros, mas sem um agravamento da atual de
+- 12-30 19:34 | moneytimes | 8 | selic_copom, inflacao_br, fed  
+  [Ata: Fed teme que inflação esteja criando raízes nos EUA e abre espaço para altas maiores dos juros](https://www.moneytimes.com.br/ata-fed-teme-que-inflacao-esteja-criando-raizes-nos-eua-e-abre-espaco-para-altas-maiores-dos-juros-jcav/)
+  O Federal Reserve (Fed) chegou a discutir uma alta mais agressiva dos juros nos Estados Unidos na última reunião de política monetária de 2026, diante da persistência da inflação e dos riscos de novas pressões sobre os preços, e não desconsidera mais ajustes a partir de agora. A ata do encontro dos 
+- 12-30 19:09 | cointelegraph | 6 | btc, eth  
+  [Ethereum researcher claims AI advance that could weaken crypto wallet security](https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.
+- 12-30 19:00 | fed | 3 | fed  
+  [Minutes of the Federal Open Market Committee, December 8-9, 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm)
+  Minutes of the Federal Open Market Committee, December 8-9, 2026
+- 12-30 17:21 | moneytimes | 4 | fed, commodities  
+  [Bolsas da Europa fecham em leve alta com tecnologia e petróleo em queda à espera do Fed](https://www.moneytimes.com.br/bolsas-da-europa-fecham-em-leve-alta-com-tecnologia-e-petroleo-em-queda-a-espera-do-fed-jcav/)
+  As bolsas europeias fecharam em alta modesta nesta quarta-feira, 30, sustentadas pelo avanço das ações de tecnologia e pela queda dos preços do petróleo, que favorece setores intensivos em energia. Em pregão marcado pela liquidez reduzida típica do fim de ano, investidores mantiveram a cautela antes
+- 12-30 15:59 | cointelegraph | 7 | fed, btc, cripto_mercado  
+  [Bitcoin price tests $49K as markets brace for Fed minutes](https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.
 - 12-30 14:55 | infomoney | 2 | ia_semis  
   [Bancos belgas e holandeses continuam limitando serviços devido a ameaças cibernéticas](https://www.infomoney.com.br/business/bancos-belgas-e-holandeses-continuam-limitando-servicos-devido-a-ameacas-ciberneticas/)
   Os ataques ​cibernéticos a bancos, outras instituições e empresas vêm aumentando, à medida ​que ferramentas de IA tornam mais fácil e rápido para hackers e outros agentes mal-intencionados encontrar e explorar vulnerabilidades de software The post Bancos belgas e holandeses continuam limitando servi
@@ -169,48 +223,3 @@ Atualizado em 2026-12-30 15:08 UTC. 71 itens. Formato: data UTC | fonte | score 
 - 12-28 21:47 | moneytimes | 2 | bolsa_br  
   [Ibovespa supera ataque dos EUA a Cuba e fecha em leve alta com ajuda do Magazine Luiza (MGLU3)](https://www.moneytimes.com.br/ibovespa-ganha-impulso-com-magazine-luiza-mglu3-e-fecha-em-leve-alta-de-001-apesar-do-ataque-dos-eua-a-cuba-davs/)
   O Ibovespa passou boa parte do pregão desta segunda-feira (28) no vermelho, mas conseguiu reverter o sinal nos últimos minutos, em meio a uma sessão marcada pela forte aversão ao risco nos mercados globais. O principal índice da B3 fechou em alta de 0,01%, aos 166.996,88 pontos. A escalada das tensõ
-- 12-28 20:59 | marketwatch | 4 | fed, bolsa_eua  
-  [Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.](https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories)
-  President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.
-- 12-28 20:56 | cointelegraph | 6 | treasuries, eth, cripto_mercado  
-  [Aave approves up to $63M to settle Kelp exploit debt on Ethereum](https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.
-- 12-28 20:40 | moneytimes | 2 | bolsa_br  
-  [Ações do Magazine Luiza (MGLU3) disparam mais de 9% após varejista entrar na mira de gigante chinesa; entenda](https://www.moneytimes.com.br/acoes-do-magazine-luiza-mglu3-disparam-ao-entrar-na-mira-de-gigante-chinesa-mlem/)
-  Após abrir o dia com uma queda de 7%, as ações do Magazine Luiza (MGLU3) reverteram as perdas para ocupar o topo das maiores alta do Ibovespa nesta segunda-feira (28). Os ativos chegaram a entrar em leilão duas vezes por oscilação máxima permitida, com alta de 9,15%. O “empurrãozinho” que levou a mo
-- 12-28 20:29 | moneytimes | 2 | cambio  
-  [Dólar sobe a R$ 5,6796 após ataque dos EUA contra Cuba](https://www.moneytimes.com.br/dolar-sobe-a-r-56796-apos-ataque-dos-eua-contra-cuba-davs/)
-  O dólar encerrou a última segunda-feira do ano no azul. A divisa norte-americana fechou a sessão de hoje (28) a R$ 5,6796, com alta de 0,57%, no mercado à vista. A moeda acompanhou o desempenho do dólar global. Por volta de 17h20 (horário de Brasília), o DXY, indicador que compara a moeda a uma cest
-- 12-28 19:55 | moneytimes | 2 | fiscal_br  
-  [Tesouro Nacional piora projeções para dívida pública e prevê trajetória de alta até 2031](https://www.moneytimes.com.br/tesouro-piora-projecoes-para-divida-publica-e-ve-trajetoria-de-alta-ate-2031-mazv/)
-  O Tesouro Nacional piorou suas projeções para a dívida pública bruta do Brasil, em meio ao nível elevado dos juros no país, prevendo uma trajetória de alta no endividamento até 2031, quando chegaria a 92,1% do PIB, segundo novas estimativas divulgadas nesta segunda-feira (28). A previsão anterior, d
-- 12-28 19:40 | cointelegraph | 4 | eth, cripto_mercado  
-  [Ethereum L2 HPP to shut down mainnet, migrate to Base](https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.
-- 12-28 19:31 | marketwatch | 3 | bolsa_eua, ia_semis  
-  [The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.](https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories)
-  When picking dividend stocks, look beyond simply the yield
-- 12-28 19:17 | cointelegraph | 6 | metais, btc, cripto_mercado  
-  [Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses](https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.
-- 12-28 18:13 | marketwatch | 3 | ia_semis, cripto_mercado  
-  [It’s not just chips — how new controls on exports to China could hit the broader AI trade](https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories)
-  Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.
-- 12-28 17:32 | infomoney | 2 | ia_semis  
-  [SK Hynix antecipa produção de nova geração de chips de memória para IA](https://www.infomoney.com.br/business/sk-hynix-antecipa-producao-de-nova-geracao-de-chips-de-memoria-para-ia/)
-  O novo produto é uma evolução da memória de alta largura de banda (HBM, na sigla em inglês), tecnologia essencial para alimentar o processamento de grandes volumes de dados exigido pelos modelos de IA The post SK Hynix antecipa produção de nova geração de chips de memória para IA appeared first on I
-- 12-28 17:17 | infomoney | 2 | ia_semis  
-  [Empresa ligada à investigação sobre chips da Nvidia é acusada de fraude em Singapura](https://www.infomoney.com.br/mundo/empresa-ligada-a-investigacao-sobre-chips-da-nvidia-e-acusada-de-fraude-em-singapura/)
-  Megaspeed é acusada de transferir 576 servidores com chips de IA, avaliados em US$ 161,8 milhões; nos EUA, ela também é investigada por suposto envio de chips para a China The post Empresa ligada à investigação sobre chips da Nvidia é acusada de fraude em Singapura appeared first on InfoMoney .
-- 12-28 16:43 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks](https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.
-- 12-28 15:48 | moneytimes | 3 | bolsa_eua, ia_semis  
-  [Wall Street recua com restrições de chips para a China e crise entre EUA e Cuba](https://www.moneytimes.com.br/wall-street-recua-com-restricoes-de-chips-para-a-china-e-crise-entre-eua-e-cuba-davs/)
-  Nem mesmo as festas de fim de ano foram suficientes para aliviar as tensões geopolíticas, e os mercados internacionais continuam sob pressão. Nesta segunda-feira (28), o presidente Donald Trump afirmou que os EUA realizaram ataques contra Cuba, após semanas de ameaças à liderança comunista da ilha. 
-- 12-28 15:39 | marketwatch | 2 | ia_semis  
-  [Markets face two new threats as a wild year draws to a close](https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories)
-  New export controls on chips and a U.S. strike against Cuba rattled investors on Monday.
-- 12-28 15:20 | moneytimes | 2 | bolsa_br  
-  [Crise entre EUA e Cuba chega à bolsa brasileira: entenda o impacto sobre o Ibovespa](https://www.moneytimes.com.br/crise-entre-eua-e-cuba-chega-a-bolsa-brasileira-entenda-o-impacto-sobre-o-ibovespa-davs/)
-  Os investidores mal voltaram do recesso do Natal e já sentem a pressão de novas tensões geopolíticas. Após os ataques dos EUA a Cuba nesta segunda-feira (28), o Ibovespa retornou ao campo negativo. Com o aumento da aversão ao risco nos mercados internacionais, o principal índice da bolsa brasileira 
