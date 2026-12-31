@@ -1,6 +1,21 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-31 10:53 UTC. 79 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-31 18:44 UTC. 69 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-31 17:32 | cointelegraph | 5 | bolsa_eua, btc, cripto_mercado  
+  [Bitcoin battles for $50K as US stocks fall in last 2026 trading session](https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.
+- 12-31 16:52 | marketwatch | 2 | macro_eua  
+  [Three big things that will shape the U.S. economy in 2027](https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories)
+  Will inflation slow? Is the AI boom over? What about the “low-hire, low-fire” labor market?
+- 12-31 16:06 | infomoney | 3 | eleicao  
+  [Murilo Galdino: ‘meta é transformar vocação do Brasil para pesca em desenvolvimento’](https://www.infomoney.com.br/politica/murilo-galdino-meta-e-transformar-vocacao-do-brasil-para-pesca-em-desenvolvimento/)
+  Deputado do Republicanos será o ministro da Pesca e Aquicultura no governo Lula 4 The post Murilo Galdino: ‘meta é transformar vocação do Brasil para pesca em desenvolvimento’ appeared first on InfoMoney .
+- 12-31 15:55 | infomoney | 3 | eleicao  
+  [Marina rebate Lula: ‘Concordar que estou cansada seria concordar que cansei de viver’](https://www.infomoney.com.br/politica/marina-rebate-lula-concordar-que-estou-cansada-seria-concordar-que-cansei-de-viver/)
+  Manifestação, feita em uma rede social, ocorreu após ex-ministra ficar de fora da equipe do quarto governo Lula The post Marina rebate Lula: ‘Concordar que estou cansada seria concordar que cansei de viver’ appeared first on InfoMoney .
+- 12-31 11:31 | moneytimes | 2 | fiscal_br  
+  [Governo prorroga desoneração da gasolina até 31 de janeiro, mas altera valor da redução](https://www.moneytimes.com.br/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-mas-altera-valor/)
+  O Governo Federal prorrogará até 31 de janeiro a desoneração dos tributos federais sobre a gasolina, informou o Ministério da Fazenda nesta quinta-feira (31). A prorrogação, no entanto, terá alteração no valor: o desconto passará a ser R$ 0,79 por litro. De acordo com a pasta, o impacto fiscal com a
 - 12-31 10:25 | cointelegraph | 4 | btc, cripto_mercado  
   [Bitcoin active addresses fall 11% in a week to lowest since 2019](https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.
@@ -193,48 +208,3 @@ Atualizado em 2026-12-31 10:53 UTC. 79 itens. Formato: data UTC | fonte | score 
 - 12-29 18:59 | moneytimes | 5 | eleicao, cripto_regulacao  
   [Lula troca CEO do Banco do Brasil (BBAS3): Rossano Maranhão terá missão indigesta; saiba o que está em jogo](https://www.moneytimes.com.br/lula-troca-ceo-do-banco-do-brasil-bbas3-rossano-maranhao-tera-missao-indigesta-saiba-o-que-esta-em-jogo-miql/)
   O presidente Luiz Inácio Lula da Silva confirmou nesta terça-feira (29) a saída de Tarciana Medeiros do comando do Banco do Brasil (BBAS3 ) e escolheu Rossano Maranhão, ex-presidente da instituição, para assumir o cargo. De acordo com fato relevante enviado à Comissão de Valores Mobiliários (CVM), a
-- 12-29 18:43 | marketwatch | 2 | macro_eua  
-  [Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.](https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories)
-  After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.
-- 12-29 17:48 | infomoney | 2 | fiscal_br  
-  [Governo central tem déficit primário de R$ 9,06 bilhões em novembro](https://www.infomoney.com.br/economia/governo-central-tem-deficit-primario-de-r-906-bilhoes-em-novembro/)
-  Resultado ficou próximo do esperado pelo mercado e é menor que o rombo de R$ 20,15 bilhões registrado em novembro de 2025, informou o Tesouro The post Governo central tem déficit primário de R$ 9,06 bilhões em novembro appeared first on InfoMoney .
-- 12-29 17:43 | infomoney | 3 | selic_copom  
-  [Calendário Econômico de 2027: confira as principais datas para o investidor](https://www.infomoney.com.br/mercados/calendario-economico-de-2027-confira-as-principais-datas-para-o-investidor/)
-  No centro das atenções estarão as decisões de política monetária dos principais bancos centrais do mundo The post Calendário Econômico de 2027: confira as principais datas para o investidor appeared first on InfoMoney .
-- 12-29 17:33 | infomoney | 2 | fiscal_br  
-  [China prorroga subsídios a empréstimos até 2027 para estimular economia](https://www.infomoney.com.br/economia/china-prorroga-subsidios-a-emprestimos-ate-2027-para-estimular-economia/)
-  Medidas ampliam o acesso ao crédito para empresas e consumidores e incluem aporte de 10 bilhões de yuans em fundo de garantias The post China prorroga subsídios a empréstimos até 2027 para estimular economia appeared first on InfoMoney .
-- 12-29 17:27 | infomoney | 4 | ia_semis, cripto_regulacao  
-  [Câmara dos EUA convocará CEOs de empresas de IA para audiência em fevereiro](https://www.infomoney.com.br/mundo/camara-dos-eua-convocara-ceos-de-empresas-de-ia-para-audiencia-em-fevereiro/)
-  Executivos da Anthropic, Alphabet, Meta, OpenAI e SpaceX devem prestar esclarecimentos ao Congresso em meio a discussões sobre a regulamentação da inteligência artificial The post Câmara dos EUA convocará CEOs de empresas de IA para audiência em fevereiro appeared first on InfoMoney .
-- 12-29 17:26 | marketwatch | 2 | bolsa_eua, cripto_mercado  
-  [Aptiv investors get more bad news. Wall Street still thinks the stock can take off.](https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories)
-  Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.
-- 12-29 17:08 | moneytimes | 5 | fiscal_br, eleicao  
-  [Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro](https://www.moneytimes.com.br/governo-planeja-retirar-gradualmente-subsidio-a-gasolina-a-partir-de-janeiro-jcav/)
-  O governo do presidente Luiz Inácio Lula da Silva planeja iniciar um processo de retirada do subsídio à gasolina, reduzindo a desoneração tributária de R$ 0,89 para R$ 0,79 por litro do combustível a partir de janeiro, disse uma fonte da área econômica. Já o incentivo concedido ao etanol deverá ser 
-- 12-29 16:52 | cointelegraph | 6 | treasuries, btc, cripto_mercado  
-  [Bitcoin faces $45K downside risk as US Treasury yields climb](https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.
-- 12-29 15:28 | moneytimes | 8 | fed, treasuries, bolsa_eua, ia_semis  
-  [Wall Street oscila de olho na ata do Fed e na crise entre EUA e Cuba](https://www.moneytimes.com.br/wall-street-oscila-de-olho-na-ata-do-fed-e-na-crise-entre-eua-e-cuba-davs/)
-  Após uma sessão marcada pela pressão geopolítica na véspera, Wall Street começou a terça-feira (29) em tom misto, ainda digerindo os resultados do ataque dos EUA a Cuba. Além disso, as iminentes restrições à exportação de chips para a China e o aumento dos yields (rendimentos) dos Treasuries pesam s
-- 12-29 15:26 | moneytimes | 3 | eleicao  
-  [Banco do Brasil (BBAS3) lidera altas entre os bancos após notícia de troca de comando](https://www.moneytimes.com.br/banco-do-brasil-bbas3-lidera-altas-entre-os-bancos-apos-noticia-de-troca-de-comando-mazv/)
-  As ações do Banco do Brasil (BBAS3) têm o melhor desempenho entre os grandes bancos nesta terça-feira (29), após a Folha de S.Paulo noticiar que o presidente Luiz Inácio Lula da Silva já informou Tarciana Medeiros de que ela deixará a presidência da instituição. Por volta das 12h, os papéis subiam 1
-- 12-29 14:50 | moneytimes | 2 | bolsa_br  
-  [Fora do radar do Ibovespa: 32 ativos mais que dobram volume de negociação na B3 em 2026](https://www.moneytimes.com.br/fora-do-radar-do-ibovespa-32-ativos-mais-que-dobram-volume-de-negociacao-na-b3-em-2026-jcav/)
-  Enquanto boa parte das atenções dos investidores está voltada para as ações que compõem o Ibovespa (IBOV), alguns papéis fora do principal índice da bolsa brasileira ganharam espaço nas negociações ao longo de 2026. Um levantamento da Elos Ayta Consultoria mostra que 32 ativos negociados na B3 (B3SA
-- 12-29 13:46 | cointelegraph | 5 | btc, cripto_regulacao  
-  [Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card](https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.
-- 12-29 13:33 | moneytimes | 4 | inflacao_br, bolsa_br  
-  [Ibovespa sobe de olho na ‘inflação do aluguel’ e dados do mercado de trabalho; 5 coisas para saber antes de investir hoje (29)](https://www.moneytimes.com.br/ibovespa-sobe-de-olho-de-olho-na-inflacao-do-aluguel-e-dados-do-mercado-de-trabalho-5-coisas-para-saber-antes-de-investir-hoje-29-davs/)
-  O Ibovespa (IBOV) se mantém no campo positivo nesta terça-feira (29), ampliando o movimento de recuperação após fechar a sessão anterior praticamente estável, com leve alta de 0,01%. Na véspera, os ataques dos Estados Unidos a Cuba adicionaram pressão aos ativos de risco, mas não impediram o avanço 
-- 12-29 11:00 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%](https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.
-- 12-29 11:00 | cointelegraph | 6 | btc, altcoins_carteira  
-  [Crypto’s biggest market winners and losers of 2026](https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.

@@ -1,5 +1,72 @@
 [
  {
+  "id": "4ff0f9dbeaa6",
+  "data": "2026-12-31T17:32:01+00:00",
+  "fonte": "cointelegraph",
+  "titulo": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+  "resumo": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
+  "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "temas": [
+   "bolsa_eua",
+   "btc",
+   "cripto_mercado"
+  ],
+  "score": 5,
+  "coletado": "2026-12-31T18:44:40+00:00"
+ },
+ {
+  "id": "754f42e12a42",
+  "data": "2026-12-31T16:52:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Three big things that will shape the U.S. economy in 2027",
+  "resumo": "Will inflation slow? Is the AI boom over? What about the “low-hire, low-fire” labor market?",
+  "link": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
+  "temas": [
+   "macro_eua"
+  ],
+  "score": 2,
+  "coletado": "2026-12-31T18:44:40+00:00"
+ },
+ {
+  "id": "e2a9b4d11833",
+  "data": "2026-12-31T16:06:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Murilo Galdino: ‘meta é transformar vocação do Brasil para pesca em desenvolvimento’",
+  "resumo": "Deputado do Republicanos será o ministro da Pesca e Aquicultura no governo Lula 4 The post Murilo Galdino: ‘meta é transformar vocação do Brasil para pesca em desenvolvimento’ appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/murilo-galdino-meta-e-transformar-vocacao-do-brasil-para-pesca-em-desenvolvimento/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-31T18:44:40+00:00"
+ },
+ {
+  "id": "1d3b99175ab1",
+  "data": "2026-12-31T15:55:00+00:00",
+  "fonte": "infomoney",
+  "titulo": "Marina rebate Lula: ‘Concordar que estou cansada seria concordar que cansei de viver’",
+  "resumo": "Manifestação, feita em uma rede social, ocorreu após ex-ministra ficar de fora da equipe do quarto governo Lula The post Marina rebate Lula: ‘Concordar que estou cansada seria concordar que cansei de viver’ appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/politica/marina-rebate-lula-concordar-que-estou-cansada-seria-concordar-que-cansei-de-viver/",
+  "temas": [
+   "eleicao"
+  ],
+  "score": 3,
+  "coletado": "2026-12-31T18:44:40+00:00"
+ },
+ {
+  "id": "341e38faa236",
+  "data": "2026-12-31T11:31:17+00:00",
+  "fonte": "moneytimes",
+  "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro, mas altera valor da redução",
+  "resumo": "O Governo Federal prorrogará até 31 de janeiro a desoneração dos tributos federais sobre a gasolina, informou o Ministério da Fazenda nesta quinta-feira (31). A prorrogação, no entanto, terá alteração no valor: o desconto passará a ser R$ 0,79 por litro. De acordo com a pasta, o impacto fiscal com a",
+  "link": "https://www.moneytimes.com.br/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-mas-altera-valor/",
+  "temas": [
+   "fiscal_br"
+  ],
+  "score": 2,
+  "coletado": "2026-12-31T18:44:40+00:00"
+ },
+ {
   "id": "35bb8fe9c1ef",
   "data": "2026-12-31T10:25:50+00:00",
   "fonte": "cointelegraph",
@@ -880,212 +947,5 @@
   ],
   "score": 5,
   "coletado": "2026-12-29T23:36:48+00:00"
- },
- {
-  "id": "a3e719bb194f",
-  "data": "2026-12-29T18:43:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-  "resumo": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
-  "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-  "temas": [
-   "macro_eua"
-  ],
-  "score": 2,
-  "coletado": "2026-12-29T23:36:48+00:00"
- },
- {
-  "id": "af0fd3481dbe",
-  "data": "2026-12-29T17:48:41+00:00",
-  "fonte": "infomoney",
-  "titulo": "Governo central tem déficit primário de R$ 9,06 bilhões em novembro",
-  "resumo": "Resultado ficou próximo do esperado pelo mercado e é menor que o rombo de R$ 20,15 bilhões registrado em novembro de 2025, informou o Tesouro The post Governo central tem déficit primário de R$ 9,06 bilhões em novembro appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/economia/governo-central-tem-deficit-primario-de-r-906-bilhoes-em-novembro/",
-  "temas": [
-   "fiscal_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-29T17:59:53+00:00"
- },
- {
-  "id": "0430bb2788aa",
-  "data": "2026-12-29T17:43:06+00:00",
-  "fonte": "infomoney",
-  "titulo": "Calendário Econômico de 2027: confira as principais datas para o investidor",
-  "resumo": "No centro das atenções estarão as decisões de política monetária dos principais bancos centrais do mundo The post Calendário Econômico de 2027: confira as principais datas para o investidor appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/calendario-economico-de-2027-confira-as-principais-datas-para-o-investidor/",
-  "temas": [
-   "selic_copom"
-  ],
-  "score": 3,
-  "coletado": "2026-12-29T17:59:53+00:00"
- },
- {
-  "id": "9149a048aae9",
-  "data": "2026-12-29T17:33:09+00:00",
-  "fonte": "infomoney",
-  "titulo": "China prorroga subsídios a empréstimos até 2027 para estimular economia",
-  "resumo": "Medidas ampliam o acesso ao crédito para empresas e consumidores e incluem aporte de 10 bilhões de yuans em fundo de garantias The post China prorroga subsídios a empréstimos até 2027 para estimular economia appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/economia/china-prorroga-subsidios-a-emprestimos-ate-2027-para-estimular-economia/",
-  "temas": [
-   "fiscal_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-29T17:59:53+00:00"
- },
- {
-  "id": "850d31efbd0a",
-  "data": "2026-12-29T17:27:50+00:00",
-  "fonte": "infomoney",
-  "titulo": "Câmara dos EUA convocará CEOs de empresas de IA para audiência em fevereiro",
-  "resumo": "Executivos da Anthropic, Alphabet, Meta, OpenAI e SpaceX devem prestar esclarecimentos ao Congresso em meio a discussões sobre a regulamentação da inteligência artificial The post Câmara dos EUA convocará CEOs de empresas de IA para audiência em fevereiro appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mundo/camara-dos-eua-convocara-ceos-de-empresas-de-ia-para-audiencia-em-fevereiro/",
-  "temas": [
-   "ia_semis",
-   "cripto_regulacao"
-  ],
-  "score": 4,
-  "coletado": "2026-12-29T17:59:53+00:00"
- },
- {
-  "id": "5542abd7ea3d",
-  "data": "2026-12-29T17:26:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
-  "resumo": "Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.",
-  "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
-  "temas": [
-   "bolsa_eua",
-   "cripto_mercado"
-  ],
-  "score": 2,
-  "coletado": "2026-12-29T17:59:53+00:00"
- },
- {
-  "id": "d8fbf07f5c61",
-  "data": "2026-12-29T17:08:16+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro",
-  "resumo": "O governo do presidente Luiz Inácio Lula da Silva planeja iniciar um processo de retirada do subsídio à gasolina, reduzindo a desoneração tributária de R$ 0,89 para R$ 0,79 por litro do combustível a partir de janeiro, disse uma fonte da área econômica. Já o incentivo concedido ao etanol deverá ser ",
-  "link": "https://www.moneytimes.com.br/governo-planeja-retirar-gradualmente-subsidio-a-gasolina-a-partir-de-janeiro-jcav/",
-  "temas": [
-   "fiscal_br",
-   "eleicao"
-  ],
-  "score": 5,
-  "coletado": "2026-12-29T17:59:53+00:00"
- },
- {
-  "id": "8ca12687ae47",
-  "data": "2026-12-29T16:52:31+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-  "resumo": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
-  "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "treasuries",
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 6,
-  "coletado": "2026-12-29T17:59:53+00:00"
- },
- {
-  "id": "426f400743e6",
-  "data": "2026-12-29T15:28:22+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Wall Street oscila de olho na ata do Fed e na crise entre EUA e Cuba",
-  "resumo": "Após uma sessão marcada pela pressão geopolítica na véspera, Wall Street começou a terça-feira (29) em tom misto, ainda digerindo os resultados do ataque dos EUA a Cuba. Além disso, as iminentes restrições à exportação de chips para a China e o aumento dos yields (rendimentos) dos Treasuries pesam s",
-  "link": "https://www.moneytimes.com.br/wall-street-oscila-de-olho-na-ata-do-fed-e-na-crise-entre-eua-e-cuba-davs/",
-  "temas": [
-   "fed",
-   "treasuries",
-   "bolsa_eua",
-   "ia_semis"
-  ],
-  "score": 8,
-  "coletado": "2026-12-29T17:59:53+00:00"
- },
- {
-  "id": "083357212841",
-  "data": "2026-12-29T15:26:31+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Banco do Brasil (BBAS3) lidera altas entre os bancos após notícia de troca de comando",
-  "resumo": "As ações do Banco do Brasil (BBAS3) têm o melhor desempenho entre os grandes bancos nesta terça-feira (29), após a Folha de S.Paulo noticiar que o presidente Luiz Inácio Lula da Silva já informou Tarciana Medeiros de que ela deixará a presidência da instituição. Por volta das 12h, os papéis subiam 1",
-  "link": "https://www.moneytimes.com.br/banco-do-brasil-bbas3-lidera-altas-entre-os-bancos-apos-noticia-de-troca-de-comando-mazv/",
-  "temas": [
-   "eleicao"
-  ],
-  "score": 3,
-  "coletado": "2026-12-29T17:59:53+00:00"
- },
- {
-  "id": "395d68905423",
-  "data": "2026-12-29T14:50:38+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Fora do radar do Ibovespa: 32 ativos mais que dobram volume de negociação na B3 em 2026",
-  "resumo": "Enquanto boa parte das atenções dos investidores está voltada para as ações que compõem o Ibovespa (IBOV), alguns papéis fora do principal índice da bolsa brasileira ganharam espaço nas negociações ao longo de 2026. Um levantamento da Elos Ayta Consultoria mostra que 32 ativos negociados na B3 (B3SA",
-  "link": "https://www.moneytimes.com.br/fora-do-radar-do-ibovespa-32-ativos-mais-que-dobram-volume-de-negociacao-na-b3-em-2026-jcav/",
-  "temas": [
-   "bolsa_br"
-  ],
-  "score": 2,
-  "coletado": "2026-12-29T17:59:53+00:00"
- },
- {
-  "id": "d46ee2f14957",
-  "data": "2026-12-29T13:46:45+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-  "resumo": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
-  "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_regulacao"
-  ],
-  "score": 5,
-  "coletado": "2026-12-29T17:59:53+00:00"
- },
- {
-  "id": "c8000fe4a6d6",
-  "data": "2026-12-29T13:33:47+00:00",
-  "fonte": "moneytimes",
-  "titulo": "Ibovespa sobe de olho na ‘inflação do aluguel’ e dados do mercado de trabalho; 5 coisas para saber antes de investir hoje (29)",
-  "resumo": "O Ibovespa (IBOV) se mantém no campo positivo nesta terça-feira (29), ampliando o movimento de recuperação após fechar a sessão anterior praticamente estável, com leve alta de 0,01%. Na véspera, os ataques dos Estados Unidos a Cuba adicionaram pressão aos ativos de risco, mas não impediram o avanço ",
-  "link": "https://www.moneytimes.com.br/ibovespa-sobe-de-olho-de-olho-na-inflacao-do-aluguel-e-dados-do-mercado-de-trabalho-5-coisas-para-saber-antes-de-investir-hoje-29-davs/",
-  "temas": [
-   "inflacao_br",
-   "bolsa_br"
-  ],
-  "score": 4,
-  "coletado": "2026-12-29T17:59:53+00:00"
- },
- {
-  "id": "fb1eafbfd871",
-  "data": "2026-12-29T11:00:20+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
-  "resumo": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
-  "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 4,
-  "coletado": "2026-12-29T17:59:53+00:00"
- },
- {
-  "id": "943033d6655a",
-  "data": "2026-12-29T11:00:00+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Crypto’s biggest market winners and losers of 2026",
-  "resumo": "Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.",
-  "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "btc",
-   "altcoins_carteira"
-  ],
-  "score": 6,
-  "coletado": "2026-12-29T17:59:53+00:00"
  }
 ]
