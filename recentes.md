@@ -1,6 +1,42 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-30 21:22 UTC. 74 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-31 02:41 UTC. 80 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-31 02:14 | cointelegraph | 7 | fed, btc, cripto_mercado  
+  [Bitcoin briefly tops $51K as $350M in BTC shorts liquidated](https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.
+- 12-30 23:48 | infomoney | 3 | bolsa_br, commodities  
+  [As 10 ações que mais subiram no Ibovespa em 2026](https://www.infomoney.com.br/mercados/maiores-altas-ibovespa-2026/)
+  Petróleo, combustíveis e privatização estão entre os gatilhos para as maiores altas de 2026 The post As 10 ações que mais subiram no Ibovespa em 2026 appeared first on InfoMoney .
+- 12-30 23:34 | moneytimes | 2 | bolsa_br  
+  [Gringos na bolsa: estrangeiros sacam R$ 533 milhões em um dia; saldo do ano é de R$ 8 bilhões](https://www.moneytimes.com.br/b3-investidores-estrangeiros-retiram-r-533-mi-da-bolsa-em-28-12-saldo-do-ano-e-de-r-8-bi/)
+  Os investidores estrangeiros retiraram R$ 533,183 milhões da B3 na sessão de segunda-feira (28). Naquele dia, o Ibovespa fechou em 166.996,88 pontos, e o giro financeiro foi de R$ 12,6 bilhões. No mês de dezembro, até o momento, houve retirada de R$ 18,59 bilhões por parte de estrangeiros, resultado
+- 12-30 23:31 | infomoney | 3 | eleicao  
+  [Quem é Jorge Viana, indicado por Lula para o Ministério do Meio Ambiente](https://www.infomoney.com.br/politica/quem-e-jorge-viana-indicado-por-lula-para-o-ministerio-do-meio-ambiente/)
+  Engenheiro florestal e ex-governador do Acre, petista tem origem no movimento dos seringueiros e trânsito com o agro The post Quem é Jorge Viana, indicado por Lula para o Ministério do Meio Ambiente appeared first on InfoMoney .
+- 12-30 23:30 | moneytimes | 4 | inflacao_br, fmi_risco  
+  [IPTU mais caro em São Paulo: Prefeitura reajusta cálculo do imposto em 5% para 2027](https://www.moneytimes.com.br/prefeitura-de-sp-reajusta-calculo-do-iptu-em-5-para-2027/)
+  A Prefeitura de São Paulo atualizou em 5% os valores do metro quadrado de construção e de terreno utilizados para calcular o Imposto Predial e Territorial Urbano (IPTU) de 2027. Segundo a Prefeitura, a correção é inferior à inflação estimada para o período, entre 5,2% e 5,6%. O decreto do prefeito R
+- 12-30 23:22 | infomoney | 2 | bolsa_br  
+  [7 ações caem mais de 40% em 2026; confira os destaques de baixa do Ibovespa no ano](https://www.infomoney.com.br/mercados/maiores-quedas-ibovespa-2026/)
+  Saúde, varejo e construção estão entre os setores que mais perderam no Ibovespa em 2026 The post 7 ações caem mais de 40% em 2026; confira os destaques de baixa do Ibovespa no ano appeared first on InfoMoney .
+- 12-30 22:28 | infomoney | 2 | bolsa_br  
+  [Só 10 ações sobem em dezembro e 7 caem mais de 14%: os destaques do mês no Ibovespa](https://www.infomoney.com.br/mercados/so-10-acoes-sobem-em-dezembro-e-7-caem-mais-de-14-os-destaques-do-mes-no-ibovespa/)
+  O índice brasileiro terminou o último pregão de 2026 com queda de 0,07%, a 168.104,04 pontos, mas com alta de 4,3% no acumulado do ano The post Só 10 ações sobem em dezembro e 7 caem mais de 14%: os destaques do mês no Ibovespa appeared first on InfoMoney .
+- 12-30 22:23 | moneytimes | 3 | eleicao  
+  [Lula anuncia novos ministros e completa Esplanada de seu próximo governo; veja quem comanda cada pasta](https://www.moneytimes.com.br/lula-anuncia-novos-ministros-e-completa-esplanada-de-seu-proximo-governo-veja-quem-comanda-cada-pasta-mazv/)
+  O presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quarta-feira (30) João Campos (PSB) como ministro da Ciência, Tecnologia e Inovação do seu quarto mandato. Outros 20 ministros foram confirmados no mesmo dia, via Secom, o que fecha a composição do primeiro escalão, com 41 pastas. Nenhum gov
+- 12-30 22:01 | moneytimes | 9 | selic_copom, curva_juros_br, bolsa_br, metais  
+  [Tesouro Selic bate Ibovespa, FIIs e ouro no ranking dos melhores investimentos de 2026; veja a lista](https://www.moneytimes.com.br/tesouro-selic-bate-ibovespa-fiis-e-ouro-no-ranking-dos-melhores-investimentos-de-2026-mlim/)
+  O Tesouro Selic 2031 foi o investimento mais rentável de 2026, com valorização acumulada de 14,09%, segundo levantamento do Money Times. O título público superou por pouco o CDI, que rendeu 13,93% até 29 de dezembro, e deixou para trás o Ibovespa, títulos prefixados e investimentos atrelados à infla
+- 12-30 22:01 | moneytimes | 6 | selic_copom, fed  
+  [Bolsas de Nova York recuam após ata do Fed, mas caminham para fechar 2026 no azul](https://www.moneytimes.com.br/bolsas-de-nova-york-recuam-apos-ata-do-fed-mas-fecham-2026-no-azul-davs/)
+  As bolsas de Nova York fecharam em queda nesta quarta-feira (30), recuando pela terceira sessão consecutiva, após a ata do Federal Reserve (Fed, banco central norte-americano) manter as expectativas de novas altas nas taxas de juros dos Estados Unidos. Além disso, as ações ligadas à tecnologia conti
+- 12-30 21:46 | cointelegraph | 8 | fed, macro_eua, btc  
+  [Fed officials float larger rate hikes as inflation progress stalls](https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.
+- 12-30 21:39 | moneytimes | 6 | bolsa_br, fed, bolsa_eua  
+  [Ibovespa fecha em queda de 0,07% com cautela após ata do Fed, mas acumula alta de 4,33% em 2026](https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-007-com-cautela-apos-ata-do-fed-e-acumula-alta-de-433-davs/)
+  O Ibovespa pegou carona com Wall Street na reta final de 2026 e fechou a sessão desta quarta-feira (30), último pregão do ano, no vermelho. O principal índice da B3 encerrou o dia em queda de 0,07%, aos 168.104,04 pontos. A bolsa brasileira foi pressionada principalmente pela baixa liquidez, típica 
 - 12-30 21:14 | infomoney | 2 | bolsa_br  
   [Ibovespa fecha em queda, mas garante alta em 2026 com força da Petrobras no ano](https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/)
   O desempenho assegura um encerramento positivo em 2026, com alta de 4,45% acumulada até o momento, mas distante dos recordes registrados em outubro The post Ibovespa fecha em queda, mas garante alta em 2026 com força da Petrobras no ano appeared first on InfoMoney .
@@ -205,21 +241,3 @@ Atualizado em 2026-12-30 21:22 UTC. 74 itens. Formato: data UTC | fonte | score 
 - 12-29 08:00 | infomoney | 2 | bolsa_br  
   [Ibovespa a 160 mil ou 210 mil pontos? O que os bancos esperam para a Bolsa em 2027](https://www.infomoney.com.br/mercados/ibovespa-a-160-mil-ou-210-mil-pontos-o-que-os-bancos-esperam-para-a-bolsa-em-2027/)
   Maior parte dos estrategistas projetam valorização, embora o cenário exija cautela diante das incertezas fiscais e da trajetória dos juros The post Ibovespa a 160 mil ou 210 mil pontos? O que os bancos esperam para a Bolsa em 2027 appeared first on InfoMoney .
-- 12-29 02:00 | infomoney | 3 | eleicao  
-  [STJ tem 78 desembargadores na disputa por três vagas de ministro; SP lidera lista](https://www.infomoney.com.br/politica/stj-tem-78-desembargadores-na-disputa-por-tres-vagas-de-ministro-sp-lidera-lista/)
-  Número de candidatos supera em 37% o da seleção anterior; tribunal define finalistas até abril de 2027, e escolha final cabe a Lula The post STJ tem 78 desembargadores na disputa por três vagas de ministro; SP lidera lista appeared first on InfoMoney .
-- 12-28 23:23 | infomoney | 3 | eleicao  
-  [Lula diz que ações militares dos EUA contra Cuba são “inaceitáveis” e afrontam paz](https://www.infomoney.com.br/mundo/lula-diz-que-acoes-militares-dos-eua-contra-cuba-sao-inaceitaveis-e-afrontam-paz/)
-  Aeronaves de guerra dos Estados Unidos bombardearam instalações militares na capital cubana, ​Havana, na madrugada desta segunda-feira The post Lula diz que ações militares dos EUA contra Cuba são “inaceitáveis” e afrontam paz appeared first on InfoMoney .
-- 12-28 23:15 | moneytimes | 3 | eleicao  
-  [Em carta, Lula chama ataque dos EUA a Cuba de ‘inaceitável’ e critica grandes potências](https://www.moneytimes.com.br/em-carta-lula-chama-ataque-dos-eua-a-cuba-de-inaceitavel-e-critica-grandes-potencias/)
-  O presidente Luiz Inácio Lula da Silva (PT) divulgou nesta segunda-feira (28) uma carta aberta aos membros permanentes do Conselho de Segurança da Organização das Nações Unidas (ONU) em que critica o ataque dos Estados Unidos a Cuba. “As inaceitáveis ações militares dos Estados Unidos contra Cuba, r
-- 12-28 22:03 | moneytimes | 2 | ia_semis  
-  [Bolsas de Nova York fecham em queda na esteira do ataque dos EUA a Cuba](https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-em-queda-apos-ataque-dos-eua-contra-cuba-davs/)
-  As bolsas de Nova York fecharam em queda nesta segunda-feira (28), após o ataque dos Estados Unidos contra Cuba ampliar a busca por segurança. Os investidores também acompanham os desdobramentos das novas restrições dos EUA à exportação de chips avançados, o que eleva as tensões comerciais com a Chi
-- 12-28 21:53 | infomoney | 3 | bolsa_eua, ia_semis  
-  [Wall Street fecha em baixa com tensão entre EUA e Cuba e incerteza sobre chips](https://www.infomoney.com.br/mercados/wall-street-fecha-em-baixa-com-tensao-entre-eua-e-cuba-e-incerteza-sobre-chips/)
-  Dow Jones, S&P 500 e Nasdaq recuaram, enquanto investidores acompanharam as tensões geopolíticas e as novas restrições à exportação de chips avançados The post Wall Street fecha em baixa com tensão entre EUA e Cuba e incerteza sobre chips appeared first on InfoMoney .
-- 12-28 21:47 | moneytimes | 2 | bolsa_br  
-  [Ibovespa supera ataque dos EUA a Cuba e fecha em leve alta com ajuda do Magazine Luiza (MGLU3)](https://www.moneytimes.com.br/ibovespa-ganha-impulso-com-magazine-luiza-mglu3-e-fecha-em-leve-alta-de-001-apesar-do-ataque-dos-eua-a-cuba-davs/)
-  O Ibovespa passou boa parte do pregão desta segunda-feira (28) no vermelho, mas conseguiu reverter o sinal nos últimos minutos, em meio a uma sessão marcada pela forte aversão ao risco nos mercados globais. O principal índice da B3 fechou em alta de 0,01%, aos 166.996,88 pontos. A escalada das tensõ
