@@ -1,6 +1,30 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-31 02:41 UTC. 80 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2026-12-31 10:53 UTC. 79 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-31 10:25 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin active addresses fall 11% in a week to lowest since 2019](https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.
+- 12-31 10:00 | moneytimes | 2 | bolsa_br  
+  [As melhores e piores ações de 2026: Petrobras aparece na ponta positiva, mas não está sozinha; CSN e Hapvida afundam](https://www.moneytimes.com.br/as-melhores-e-piores-acoes-de-2026-petrobras-aparece-na-ponta-positiva-mas-nao-esta-sozinha-csn-e-hapvida-afundam-miql/)
+  O Ibovespa caminha para fechar 2026 em alta, mas o saldo positivo da bolsa brasileira esconde trajetórias bem diferentes entre as empresas listadas na B3. Enquanto algumas ações chegaram a saltar quase 60%, outras viram seus valores de mercado encolherem pela metade. No acumulado do ano, a liderança
+- 12-31 09:30 | moneytimes | 2 | bolsa_br  
+  [B3 abre no Ano-Novo? Saiba como ficam as negociações na Bolsa, atendimento dos bancos e mais](https://www.moneytimes.com.br/b3-abre-no-ano-novo-saiba-como-ficam-as-negociacoes-na-bolsa-atendimento-dos-bancos-e-mais-mlem/)
+  O Ano-Novo altera o funcionamento de bancos, Bolsa de Valores (B3), Correios, Instituto Nacional do Seguro Social (INSS) e outros serviços em todo o Brasil. Enquanto algumas atividades serão suspensas, outras, como o Pix, operam normalmente. Confira como será o atendimento dos principais serviços br
+- 12-31 08:38 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026](https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.
+- 12-31 08:00 | infomoney | 8 | cambio, metais, commodities, btc  
+  [Ouro de campeão a vice-lanterna: veja o ranking dos investimentos em 2026](https://www.infomoney.com.br/onde-investir/ouro-de-campeao-a-vice-lanterna-veja-o-ranking-dos-investimentos-em-2026/)
+  Metal caiu mais de 19% em dólar após subir 65% em 2025; petróleo liderou o levantamento da Elos Ayta, seguido pelo CDI, e Bitcoin ficou em último The post Ouro de campeão a vice-lanterna: veja o ranking dos investimentos em 2026 appeared first on InfoMoney .
+- 12-31 08:00 | infomoney | 3 | ia_semis, commodities  
+  [Juros, IA e petróleo: as grandes perguntas que vão mover os mercados em 2027](https://www.infomoney.com.br/business/global/juros-ia-e-petroleo-as-grandes-perguntas-que-vao-mover-os-mercados-em-2027/)
+  Até onde os juros vão subir? A inteligência artificial vai virar de cabeça para baixo o mercado de trabalho e a segurança digital? Eis o que o DealBook estará observando The post Juros, IA e petróleo: as grandes perguntas que vão mover os mercados em 2027 appeared first on InfoMoney .
+- 12-31 08:00 | infomoney | 3 | btc  
+  [Criptomoeda da família Trump é a pior de 2026; veja maiores altas e baixas do ano](https://www.infomoney.com.br/onde-investir/criptomoeda-da-familia-trump-e-a-pior-de-2026-veja-maiores-altas-e-baixas-do-ano/)
+  Quem colocou R$ 1.000 na WLFI no início do ano tem hoje R$ 49, a maior perda entre as grandes moedas digitais; ano foi ruim para quase todas, e até o Bitcoin caiu 43% The post Criptomoeda da família Trump é a pior de 2026; veja maiores altas e baixas do ano appeared first on InfoMoney .
+- 12-31 05:01 | marketwatch | 2 | bolsa_eua, cripto_mercado  
+  [Is the stock market open on New Year’s Eve and New Year’s Day?](https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories)
+  Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.
 - 12-31 02:14 | cointelegraph | 7 | fed, btc, cripto_mercado  
   [Bitcoin briefly tops $51K as $350M in BTC shorts liquidated](https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.
@@ -214,30 +238,3 @@ Atualizado em 2026-12-31 02:41 UTC. 80 itens. Formato: data UTC | fonte | score 
 - 12-29 11:00 | cointelegraph | 6 | btc, altcoins_carteira  
   [Crypto’s biggest market winners and losers of 2026](https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.
-- 12-29 09:24 | infomoney | 2 | inflacao_br  
-  [Mercado de trabalho e inflação no Brasil; confira os destaques desta terça-feira](https://www.infomoney.com.br/mercados/mercado-de-trabalho-e-inflacao-no-brasil-confira-os-destaques-desta-terca-feira/)
-  InfoMoney reúne as principais informações que devem movimentar os mercados nesta terça-feira (29) The post Mercado de trabalho e inflação no Brasil; confira os destaques desta terça-feira appeared first on InfoMoney .
-- 12-29 09:16 | moneytimes | 2 | fiscal_br  
-  [Governo propõe avaliação de R$ 547 bilhões em benefícios tributários](https://www.moneytimes.com.br/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios-fets/)
-  O governo federal pretende submeter os benefícios tributários a um sistema de monitoramento e avaliação periódica de resultados. A proposta consta de relatório divulgado nesta segunda-feira (28) por um grupo de trabalho dos ministérios da Fazenda e do Planejamento e Orçamento. Em 2024, esses benefíc
-- 12-29 09:06 | moneytimes | 2 | ia_semis  
-  [Bolsas da Ásia fecham em alta com expectativa de que tensão entre EUA e Cuba não escale](https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-alta-com-expectativa-de-que-tensao-entre-eua-e-cuba-nao-escale-fets/)
-  As bolsas asiáticas fecharam em alta nesta terça-feira (29), em meio à expectativa de que o ataque dos Estados Unidos a Cuba não resulte em um conflito mais amplo. No Japão, o Nikkei 225 subiu 1,35%, para 60.755,81 pontos. As ações da Tokyo Electron, fabricante de equipamentos para chips, avançaram 
-- 12-29 09:00 | moneytimes | 4 | inflacao_br, bolsa_br  
-  [Tempo real: Ibovespa reage à ‘inflação do aluguel’ e dados do mercado de trabalho](https://www.moneytimes.com.br/tempo-real-ibovespa-29-12-26-davs/)
-  Resumo: Na reta final do ano, Ibovespa (IBOV) reage a novos dados econômicos. Entre eles, o IGP-M, considerado a “inflação do aluguel” de dezembro e a taxa de desemprego de novembro. Destaques: Confira os principais temas do Ibovespa e dos mercados em tempo real:
-- 12-29 08:49 | moneytimes | 2 | energia_utilities  
-  [CCEE projeta bandeira verde até 2028; em cenário pessimista cobrança volta em outubro de 2027](https://www.moneytimes.com.br/ccee-projeta-bandeira-verde-ate-2028-em-cenario-pessimista-cobranca-volta-em-outubro-de-2027-fets/)
-  O consumidor de energia elétrica brasileiro deve conviver com a bandeira tarifária verde ao longo de todo ano de 2027 e até o início de 2028, de acordo com projeções da Câmara de Comercialização de Energia Elétrica (CCEE) apresentadas nesta segunda-feira (28). Durante evento em que analisa o comport
-- 12-29 08:33 | moneytimes | 2 | fiscal_br  
-  [Procuradores espreitam descapitalização e asfixia financeira do crime organizado em 2027](https://www.moneytimes.com.br/procuradores-espreitam-descapitalizacao-e-asfixia-financeira-do-crime-organizado-em-2027-fets/)
-  O Ministério Público Federal divulgou nesta segunda (28), que, ao longo de 2026, deflagrou 63 operações contra o crime organizado e requereu à Justiça Federal o bloqueio de um total de R$ 17 bilhões do tráfico internacional de drogas e de armas, crimes financeiros, sonegação fiscal, contrabando, cor
-- 12-29 08:29 | cointelegraph | 4 | btc, cripto_mercado  
-  [Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows](https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.
-- 12-29 08:19 | moneytimes | 3 | eleicao  
-  [Kassab diz que convite a Trabuco e ao PSD mostra que novo governo Lula será mais amplo](https://www.moneytimes.com.br/kassab-diz-que-convite-a-trabuco-e-ao-psd-mostra-que-novo-governo-lula-sera-mais-amplo-fets/)
-  O presidente nacional do PSD e futuro ministro das Cidades, Gilberto Kassab, afirmou que o próximo governo do presidente Luiz Inácio Lula da Silva (PT) será “mais amplo” e terá mais “tranquilidade”, devido à iniciativa do petista de fazer uma “concertação” com partidos políticos na sua reforma minis
-- 12-29 08:00 | infomoney | 2 | bolsa_br  
-  [Ibovespa a 160 mil ou 210 mil pontos? O que os bancos esperam para a Bolsa em 2027](https://www.infomoney.com.br/mercados/ibovespa-a-160-mil-ou-210-mil-pontos-o-que-os-bancos-esperam-para-a-bolsa-em-2027/)
-  Maior parte dos estrategistas projetam valorização, embora o cenário exija cautela diante das incertezas fiscais e da trajetória dos juros The post Ibovespa a 160 mil ou 210 mil pontos? O que os bancos esperam para a Bolsa em 2027 appeared first on InfoMoney .
