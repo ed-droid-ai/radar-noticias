@@ -1,6 +1,21 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2026-12-31 18:44 UTC. 69 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2027-01-01 00:33 UTC. 59 itens. Formato: data UTC | fonte | score | temas.
 
+- 12-31 23:20 | infomoney | 3 | eleicao  
+  [Fonteles diz que recebeu ‘chamado’ para justificar troca do governo do Piauí pelo MEC](https://www.infomoney.com.br/politica/fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec/)
+  Governo foi reeleito com mais de 70% dos votos, mas aceitou convite de Lula para integrar ministério The post Fonteles diz que recebeu ‘chamado’ para justificar troca do governo do Piauí pelo MEC appeared first on InfoMoney .
+- 12-31 21:08 | infomoney | 2 | fiscal_br  
+  [Governo de São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027](https://www.infomoney.com.br/politica/governo-de-sao-paulo-sanciona-orcamento-de-r-4112-bilhoes-para-2027/)
+  Legislação estima as receitas e prevê despesas de R$ 411,2 bilhões The post Governo de São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027 appeared first on InfoMoney .
+- 12-31 20:37 | infomoney | 2 | metais  
+  [Ouro fecha dia em alta, mas encerra 2026 como o pior ano desde 2013](https://www.infomoney.com.br/mercados/ouro-fecha-dia-em-alta-mas-encerra-2026-como-o-pior-ano-desde-2013/)
+  Para 2027, o World Gold Council (WGC) avalia que o ouro deve oscilar em torno dos níveis atuais The post Ouro fecha dia em alta, mas encerra 2026 como o pior ano desde 2013 appeared first on InfoMoney .
+- 12-31 20:35 | marketwatch | 2 | ia_semis  
+  [Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.](https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories)
+  The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.
+- 12-31 20:17 | infomoney | 4 | btc, cripto_mercado  
+  [Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas](https://www.infomoney.com.br/mercados/apos-ano-dificil-bitcoin-pode-seguir-em-baixa-em-2027-dizem-analistas/)
+  Embora se espere que cripto se recupere no próximo ano, metas otimistas de preço para 2027 foram reduzidas drasticamente The post Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas appeared first on InfoMoney .
 - 12-31 17:32 | cointelegraph | 5 | bolsa_eua, btc, cripto_mercado  
   [Bitcoin battles for $50K as US stocks fall in last 2026 trading session](https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.
@@ -163,48 +178,3 @@ Atualizado em 2026-12-31 18:44 UTC. 69 itens. Formato: data UTC | fonte | score 
 - 12-30 00:38 | infomoney | 3 | eleicao  
   [Lula liga para presidente de Cuba após ataque dos EUA e critica omissão da ONU](https://www.infomoney.com.br/politica/lula-liga-para-presidente-de-cuba-apos-ataque-dos-eua-e-critica-omissao-da-onu/)
   Em telefonema, presidente expressou solidariedade a Miguel Díaz-Canel; Estados Unidos dizem ter mirado drones e outras armas The post Lula liga para presidente de Cuba após ataque dos EUA e critica omissão da ONU appeared first on InfoMoney .
-- 12-29 23:02 | cointelegraph | 6 | eth, altcoins_carteira  
-  [21Shares to shutter 9 US crypto ETFs in January](https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.
-- 12-29 22:12 | cointelegraph | 4 | btc, cripto_mercado  
-  [Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%](https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.
-- 12-29 22:10 | moneytimes | 4 | treasuries, ia_semis  
-  [Bolsas de Nova York fecham no vermelho com pressão do setor de tecnologia](https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-no-vermelho-com-pressao-do-setor-de-tecnologia-davs/)
-  As bolsas de Nova York fecharam em queda nesta terça-feira (29), pressionadas pelas preocupações com a aposta em inteligência artificial (IA). A alta nos yields (rendimentos) dos títulos do Tesouro e os recentes ataques militares dos EUA em Cuba também adicionaram cautela nos mercados hoje. O Dow Jo
-- 12-29 21:58 | infomoney | 2 | ia_semis  
-  [Ações nos EUA fecham em baixa, com IA e alta dos rendimentos gerando cautela](https://www.infomoney.com.br/mercados/acoes-nos-eua-fecham-em-baixa-com-ia-e-alta-dos-rendimentos-gerando-cautela/)
-  O mais recente obstáculo para o setor de IA surgiu depois que o presidente Donald Trump afirmou, no domingo, que permitiria que a legislação que impõe restrições ao acesso da China à tecnologia avançada dos EUA entrasse em vigor sem sua sanção The post Ações nos EUA fecham em baixa, com IA e alta do
-- 12-29 21:52 | infomoney | 2 | bolsa_br  
-  [Os melhores e os piores pregões do Ibovespa em 2026; veja lista](https://www.infomoney.com.br/mercados/os-melhores-e-os-piores-pregoes-do-ibovespa-em-2026-veja-lista/)
-  Um levantamento elaborado pela Elos Ayta Consultoria, com as cinco maiores altas e as cinco maiores quedas diárias do índice no ano, mostra como fatores domésticos e turbulência internacional afetaram o índice brasileiro The post Os melhores e os piores pregões do Ibovespa em 2026; veja lista appear
-- 12-29 21:49 | infomoney | 2 | ia_semis  
-  [Comandante das forças de drones da Ucrânia se preocupa com uso da IA na guerra](https://www.infomoney.com.br/mundo/comandante-das-forcas-de-drones-da-ucrania-se-preocupa-com-uso-da-ia-na-guerra/)
-  Robert Brovdi alerta que sistemas militares com inteligência artificial podem escolher alvos e tomar decisões sem controle humano, tornando os drones uma ameaça ainda mais imprevisível no campo de batalha The post Comandante das forças de drones da Ucrânia se preocupa com uso da IA na guerra appeare
-- 12-29 21:47 | moneytimes | 3 | bolsa_br, bolsa_eua  
-  [Ibovespa fecha em alta de 0,74% com mudança de comando do Banco do Brasil (BBAS3) e indicadores econômicos](https://www.moneytimes.com.br/ibovespa-fecha-em-alta-de-074-com-mudanca-de-comando-do-banco-do-brasil-bbas3-e-indicadores-economicos-davs/)
-  O Ibovespa descolou de Wall Street na reta final de 2026 e recuperou os 168 mil pontos nesta terça-feira (29). O principal índice da B3 fechou o penúltimo pregão do ano em alta de 0,74%, aos 168.224,93 pontos, em um pregão com liquidez reduzida. A bolsa brasileira foi sustentada pelo desempenho posi
-- 12-29 21:43 | infomoney | 3 | metais, commodities  
-  [Ações de empresas de commodities ligadas a Cuba disparam após ataque dos EUA](https://www.infomoney.com.br/mercados/acoes-de-empresas-de-commodities-ligadas-a-cuba-disparam-apos-ataque-dos-eua/)
-  Ações da Sherritt, da Antilles Gold e da Melbana Energy dispararam após ataques dos EUA a Cuba, em meio a apostas de que uma mudança nas relações entre os países possa reabrir oportunidades de negócios na ilha The post Ações de empresas de commodities ligadas a Cuba disparam após ataque dos EUA appe
-- 12-29 21:35 | infomoney | 2 | bolsa_br  
-  [Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido](https://www.infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido/)
-  Índice de referência do mercado acionário brasileiro, o Ibovespa avançou 0,82%, a 168.361,06 pontos The post Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido appeared first on InfoMoney .
-- 12-29 20:35 | cointelegraph | 4 | eth, cripto_mercado  
-  [Ethereum to pause attester slashing amid AI security concerns](https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.
-- 12-29 20:23 | moneytimes | 2 | cambio  
-  [Dólar fecha em queda de 0,03%; entenda o que mexeu com a moeda hoje](https://www.moneytimes.com.br/dolar-perde-folego-e-fecha-em-queda-de-003-a-r-56778-entenda-o-que-mexeu-com-a-moeda-hoje-davs/)
-  O penúltimo pregão do dólar em 2026 foi marcado pela volatilidade. A moeda norte-americana perdeu o fôlego, oscilando entre ganhos e perdas, em meio à ausência de novos desdobramentos na crise entre Estados Unidos e Cuba. Contudo, o real resistiu a pressão de um dólar global mais firme e ficou entre
-- 12-29 19:29 | moneytimes | 10 | selic_copom, cambio, fed, metais  
-  [Ouro fecha em queda de 1% com dólar forte e de olho na ata do Fed](https://www.moneytimes.com.br/ouro-fecha-em-queda-com-dolar-forte-e-de-olho-na-ata-do-fed-davs/)
-  O ouro fechou novamente em queda nesta terça-feira (29), estendendo as perdas da véspera, em meio ao fortalecimento do dólar no exterior. O movimento ocorre enquanto investidores aguardam a divulgação da ata da reunião de dezembro do Federal Reserve (Fed, o banco central dos Estados Unidos), previst
-- 12-29 19:07 | cointelegraph | 5 | macro_eua, btc  
-  [Argentina rules out crypto payments for citizenship amid economic recession](https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.
-- 12-29 18:59 | moneytimes | 3 | eleicao  
-  [Kassab anuncia novos nomes que integrarão o Ministério das Cidades em 2027](https://www.moneytimes.com.br/kassab-anuncia-novos-nomes-que-integrarao-o-ministerio-das-cidades-em-2027-laml/)
-  Presidente nacional do PSD e futuro chefe do Ministério das Cidades no quarto mandato de Luiz Inácio Lula da Silva, Gilberto Kassab anunciou nesta terça-feira (29) os novos nomes que farão parte de sua equipe a partir de janeiro de 2027. Entre os escolhidos confirmados até agora estão: Os nomes fora
-- 12-29 18:59 | moneytimes | 5 | eleicao, cripto_regulacao  
-  [Lula troca CEO do Banco do Brasil (BBAS3): Rossano Maranhão terá missão indigesta; saiba o que está em jogo](https://www.moneytimes.com.br/lula-troca-ceo-do-banco-do-brasil-bbas3-rossano-maranhao-tera-missao-indigesta-saiba-o-que-esta-em-jogo-miql/)
-  O presidente Luiz Inácio Lula da Silva confirmou nesta terça-feira (29) a saída de Tarciana Medeiros do comando do Banco do Brasil (BBAS3 ) e escolheu Rossano Maranhão, ex-presidente da instituição, para assumir o cargo. De acordo com fato relevante enviado à Comissão de Valores Mobiliários (CVM), a
