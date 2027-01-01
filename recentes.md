@@ -1,6 +1,21 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2027-01-01 08:17 UTC. 58 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2027-01-01 17:23 UTC. 51 itens. Formato: data UTC | fonte | score | temas.
 
+- 01-01 16:14 | cointelegraph | 4 | btc, cripto_mercado  
+  [Bitcoin mining difficulty posts first annual decline as AI reshapes the industry](https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.
+- 01-01 13:33 | cointelegraph | 4 | btc, cripto_mercado  
+  [US Bitcoin ETFs post first annual net outflows as investors pull $7.3B](https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
+  US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.
+- 01-01 12:15 | moneytimes | 2 | ia_semis  
+  [China divulga projeto de lei sobre IA e pede controles rígidos para conter ‘riscos extremos’](https://www.moneytimes.com.br/china-pede-controles-rigidos-sobre-ia-para-conter-riscos-extremos-em-novo-projeto-de-lei-mazv/)
+  A China divulgou nesta sexta-feira (1°) uma proposta preliminar de uma nova lei abrangente para tratar do uso de inteligência artificial, que prevê penalidades legais e financeiras para provedores de IA e exige que eles mantenham seus modelos sob controle, ao mesmo tempo em que promove o desenvolvim
+- 01-01 11:49 | moneytimes | 8 | selic_copom, treasuries, bolsa_eua, ia_semis  
+  [Índices de ações em Wall Street encerram ano com menores ganhos desde 2022](https://www.moneytimes.com.br/indices-de-acoes-caem-pelo-quarto-dia-em-wall-street-e-encerram-ano-com-menores-ganhos-desde-2022-mazv/)
+  Os principais índices de ações em Wall Street fecharam 2026 em baixa na quinta-feira (31), pela quarta sessão consecutiva, concluindo um ano marcado pela incerteza em torno da IA e pela política monetária mais restritiva nos EUA. O aumento dos rendimentos dos títulos do Tesouro dos EUA também pressi
+- 01-01 10:00 | moneytimes | 2 | ia_semis  
+  [Do El Niño à inteligência artificial: os riscos que podem mexer com o agro em 2027, segundo a FGV](https://www.moneytimes.com.br/do-el-nino-a-inteligencia-artificial-os-riscos-que-podem-mexer-com-o-agro-em-2027-segundo-a-fgv/)
+  O agronegócio brasileiro pode enfrentar um 2027 marcado por uma combinação de riscos climáticos, juros elevados e maior volatilidade nos mercados internacionais. E, entre os fatores capazes de afetar o setor, está até mesmo uma eventual turbulência na indústria de inteligência artificial dos Estados
 - 12-31 23:20 | infomoney | 3 | eleicao  
   [Fonteles diz que recebeu ‘chamado’ para justificar troca do governo do Piauí pelo MEC](https://www.infomoney.com.br/politica/fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec/)
   Governo foi reeleito com mais de 70% dos votos, mas aceitou convite de Lula para integrar ministério The post Fonteles diz que recebeu ‘chamado’ para justificar troca do governo do Piauí pelo MEC appeared first on InfoMoney .
@@ -139,39 +154,3 @@ Atualizado em 2027-01-01 08:17 UTC. 58 itens. Formato: data UTC | fonte | score 
 - 12-30 19:00 | fed | 3 | fed  
   [Minutes of the Federal Open Market Committee, December 8-9, 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm)
   Minutes of the Federal Open Market Committee, December 8-9, 2026
-- 12-30 17:21 | moneytimes | 4 | fed, commodities  
-  [Bolsas da Europa fecham em leve alta com tecnologia e petróleo em queda à espera do Fed](https://www.moneytimes.com.br/bolsas-da-europa-fecham-em-leve-alta-com-tecnologia-e-petroleo-em-queda-a-espera-do-fed-jcav/)
-  As bolsas europeias fecharam em alta modesta nesta quarta-feira, 30, sustentadas pelo avanço das ações de tecnologia e pela queda dos preços do petróleo, que favorece setores intensivos em energia. Em pregão marcado pela liquidez reduzida típica do fim de ano, investidores mantiveram a cautela antes
-- 12-30 15:59 | cointelegraph | 7 | fed, btc, cripto_mercado  
-  [Bitcoin price tests $49K as markets brace for Fed minutes](https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.
-- 12-30 14:55 | infomoney | 2 | ia_semis  
-  [Bancos belgas e holandeses continuam limitando serviços devido a ameaças cibernéticas](https://www.infomoney.com.br/business/bancos-belgas-e-holandeses-continuam-limitando-servicos-devido-a-ameacas-ciberneticas/)
-  Os ataques ​cibernéticos a bancos, outras instituições e empresas vêm aumentando, à medida ​que ferramentas de IA tornam mais fácil e rápido para hackers e outros agentes mal-intencionados encontrar e explorar vulnerabilidades de software The post Bancos belgas e holandeses continuam limitando servi
-- 12-30 14:33 | moneytimes | 3 | selic_copom  
-  [Juros empurram dívida do Brasil ao maior nível desde março de 2021](https://www.moneytimes.com.br/divida-bruta-brasileira-sobe-a-836-do-pib-em-novembro-maior-nivel-desde-marco-de-2021-jcav/)
-  A dívida bruta do Brasil avançou para 83,6% do Produto Interno Bruto (PIB) em novembro, uma alta de 0,3 ponto percentual em relação ao mês anterior sob pressão dos gastos do governo com juros, conforme dados do Banco Central divulgados nesta quarta-feira. O patamar é o mais alto desde março de 2021,
-- 12-30 14:10 | moneytimes | 5 | bolsa_br, fed  
-  [Ibovespa sobe no último pregão do ano com ata do Fed no radar; 5 coisas para saber antes de investir hoje (30)](https://www.moneytimes.com.br/ibovespa-sobe-no-ultimo-pregao-do-ano-com-ata-do-fed-no-radar-5-coisas-para-saber-antes-de-investir-hoje-30-davs/)
-  O Ibovespa (IBOV) se mantém no campo positivo no último pregão do ano, ampliando os ganhos da véspera. A sessão desta quarta-feira (30) será marcada pela baixa liquidez. O principal índice da B3 caminha para fechar o ano com valorização na casa dos 4%, mas segue longe dos 200 mil pontos testados em 
-- 12-30 14:08 | moneytimes | 5 | eleicao, bolsa_br  
-  [Banco do Brasil (BBAS3) ganha fôlego na B3 com Rossano Maranhão; mas o que fazer com a ação agora?](https://www.moneytimes.com.br/banco-do-brasil-bbas3-ganha-folego-na-b3-com-rossano-maranhao-mas-o-que-fazer-com-a-acao-agora-miql/)
-  A escolha de Rossano Maranhão para substituir Tarciana Medeiros no comando do Banco do Brasil (BBAS3) teve recepção positiva na bolsa. Por volta das 10h50, as ações do banco subiam 0,54%, negociadas a R$ 15,00. A troca foi confirmada pelo presidente Luiz Inácio Lula da Silva na terça-feira (29). A i
-- 12-30 12:55 | moneytimes | 2 | fiscal_br  
-  [China anuncia subsídios de até US$ 1,9 mil para veículos elétricos em 2027](https://www.moneytimes.com.br/china-anuncia-subsidios-de-ate-us-19-mil-para-veiculos-eletricos-em-2027-rens/)
-  A China oferecerá novos subsídios para a compra de veículos elétricos e híbridos plug-in em 2027, numa tentativa de reanimar a demanda no maior mercado de carros elétricos do mundo. Consumidores que comprarem veículos novos dessas categorias poderão receber até 13 mil yuans, o equivalente a US$ 1.94
-- 12-30 12:01 | marketwatch | 2 | bolsa_eua, cripto_mercado  
-  [Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?](https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories)
-  The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.
-- 12-30 12:00 | marketwatch | 3 | altcoins_carteira  
-  [The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.](https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories)
-  In 2027, investors will be looking for Tesla to achieve milestones and not just bank on a nice “narrative.”
-- 12-30 11:47 | marketwatch | 3 | fed  
-  [The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.](https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories)
-  Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy.
-- 12-30 11:00 | cointelegraph | 4 | bolsa_eua, btc  
-  [Three ways crypto could deepen its ties with Wall Street in 2027](https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.
-- 12-30 10:25 | cointelegraph | 7 | inflacao_br, btc, cripto_regulacao  
-  [Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play](https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.
