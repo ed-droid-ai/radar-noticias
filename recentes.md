@@ -1,6 +1,9 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2027-01-01 17:23 UTC. 51 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2027-01-01 23:36 UTC. 26 itens. Formato: data UTC | fonte | score | temas.
 
+- 01-01 20:36 | infomoney | 2 | ia_semis  
+  [Futuro presidente da Câmara dos EUA pede pausa no avanço da IA, diz jornal](https://www.infomoney.com.br/mundo/futuro-presidente-da-camara-dos-eua-pede-pausa-no-avanco-da-ia-diz-jornal/)
+  Hakeem Jeffries defende frear modelos avançados até que a segurança da população seja prioridade e diz acompanhar temores de bolha, segundo o Financial Times The post Futuro presidente da Câmara dos EUA pede pausa no avanço da IA, diz jornal appeared first on InfoMoney .
 - 01-01 16:14 | cointelegraph | 4 | btc, cripto_mercado  
   [Bitcoin mining difficulty posts first annual decline as AI reshapes the industry](https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.
@@ -76,81 +79,3 @@ Atualizado em 2027-01-01 17:23 UTC. 51 itens. Formato: data UTC | fonte | score 
 - 12-30 23:48 | infomoney | 3 | bolsa_br, commodities  
   [As 10 ações que mais subiram no Ibovespa em 2026](https://www.infomoney.com.br/mercados/maiores-altas-ibovespa-2026/)
   Petróleo, combustíveis e privatização estão entre os gatilhos para as maiores altas de 2026 The post As 10 ações que mais subiram no Ibovespa em 2026 appeared first on InfoMoney .
-- 12-30 23:34 | moneytimes | 2 | bolsa_br  
-  [Gringos na bolsa: estrangeiros sacam R$ 533 milhões em um dia; saldo do ano é de R$ 8 bilhões](https://www.moneytimes.com.br/b3-investidores-estrangeiros-retiram-r-533-mi-da-bolsa-em-28-12-saldo-do-ano-e-de-r-8-bi/)
-  Os investidores estrangeiros retiraram R$ 533,183 milhões da B3 na sessão de segunda-feira (28). Naquele dia, o Ibovespa fechou em 166.996,88 pontos, e o giro financeiro foi de R$ 12,6 bilhões. No mês de dezembro, até o momento, houve retirada de R$ 18,59 bilhões por parte de estrangeiros, resultado
-- 12-30 23:31 | infomoney | 3 | eleicao  
-  [Quem é Jorge Viana, indicado por Lula para o Ministério do Meio Ambiente](https://www.infomoney.com.br/politica/quem-e-jorge-viana-indicado-por-lula-para-o-ministerio-do-meio-ambiente/)
-  Engenheiro florestal e ex-governador do Acre, petista tem origem no movimento dos seringueiros e trânsito com o agro The post Quem é Jorge Viana, indicado por Lula para o Ministério do Meio Ambiente appeared first on InfoMoney .
-- 12-30 23:30 | moneytimes | 4 | inflacao_br, fmi_risco  
-  [IPTU mais caro em São Paulo: Prefeitura reajusta cálculo do imposto em 5% para 2027](https://www.moneytimes.com.br/prefeitura-de-sp-reajusta-calculo-do-iptu-em-5-para-2027/)
-  A Prefeitura de São Paulo atualizou em 5% os valores do metro quadrado de construção e de terreno utilizados para calcular o Imposto Predial e Territorial Urbano (IPTU) de 2027. Segundo a Prefeitura, a correção é inferior à inflação estimada para o período, entre 5,2% e 5,6%. O decreto do prefeito R
-- 12-30 23:22 | infomoney | 2 | bolsa_br  
-  [7 ações caem mais de 40% em 2026; confira os destaques de baixa do Ibovespa no ano](https://www.infomoney.com.br/mercados/maiores-quedas-ibovespa-2026/)
-  Saúde, varejo e construção estão entre os setores que mais perderam no Ibovespa em 2026 The post 7 ações caem mais de 40% em 2026; confira os destaques de baixa do Ibovespa no ano appeared first on InfoMoney .
-- 12-30 22:28 | infomoney | 2 | bolsa_br  
-  [Só 10 ações sobem em dezembro e 7 caem mais de 14%: os destaques do mês no Ibovespa](https://www.infomoney.com.br/mercados/so-10-acoes-sobem-em-dezembro-e-7-caem-mais-de-14-os-destaques-do-mes-no-ibovespa/)
-  O índice brasileiro terminou o último pregão de 2026 com queda de 0,07%, a 168.104,04 pontos, mas com alta de 4,3% no acumulado do ano The post Só 10 ações sobem em dezembro e 7 caem mais de 14%: os destaques do mês no Ibovespa appeared first on InfoMoney .
-- 12-30 22:23 | moneytimes | 3 | eleicao  
-  [Lula anuncia novos ministros e completa Esplanada de seu próximo governo; veja quem comanda cada pasta](https://www.moneytimes.com.br/lula-anuncia-novos-ministros-e-completa-esplanada-de-seu-proximo-governo-veja-quem-comanda-cada-pasta-mazv/)
-  O presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quarta-feira (30) João Campos (PSB) como ministro da Ciência, Tecnologia e Inovação do seu quarto mandato. Outros 20 ministros foram confirmados no mesmo dia, via Secom, o que fecha a composição do primeiro escalão, com 41 pastas. Nenhum gov
-- 12-30 22:01 | moneytimes | 9 | selic_copom, curva_juros_br, bolsa_br, metais  
-  [Tesouro Selic bate Ibovespa, FIIs e ouro no ranking dos melhores investimentos de 2026; veja a lista](https://www.moneytimes.com.br/tesouro-selic-bate-ibovespa-fiis-e-ouro-no-ranking-dos-melhores-investimentos-de-2026-mlim/)
-  O Tesouro Selic 2031 foi o investimento mais rentável de 2026, com valorização acumulada de 14,09%, segundo levantamento do Money Times. O título público superou por pouco o CDI, que rendeu 13,93% até 29 de dezembro, e deixou para trás o Ibovespa, títulos prefixados e investimentos atrelados à infla
-- 12-30 22:01 | moneytimes | 6 | selic_copom, fed  
-  [Bolsas de Nova York recuam após ata do Fed, mas caminham para fechar 2026 no azul](https://www.moneytimes.com.br/bolsas-de-nova-york-recuam-apos-ata-do-fed-mas-fecham-2026-no-azul-davs/)
-  As bolsas de Nova York fecharam em queda nesta quarta-feira (30), recuando pela terceira sessão consecutiva, após a ata do Federal Reserve (Fed, banco central norte-americano) manter as expectativas de novas altas nas taxas de juros dos Estados Unidos. Além disso, as ações ligadas à tecnologia conti
-- 12-30 21:46 | cointelegraph | 8 | fed, macro_eua, btc  
-  [Fed officials float larger rate hikes as inflation progress stalls](https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.
-- 12-30 21:39 | moneytimes | 6 | bolsa_br, fed, bolsa_eua  
-  [Ibovespa fecha em queda de 0,07% com cautela após ata do Fed, mas acumula alta de 4,33% em 2026](https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-007-com-cautela-apos-ata-do-fed-e-acumula-alta-de-433-davs/)
-  O Ibovespa pegou carona com Wall Street na reta final de 2026 e fechou a sessão desta quarta-feira (30), último pregão do ano, no vermelho. O principal índice da B3 encerrou o dia em queda de 0,07%, aos 168.104,04 pontos. A bolsa brasileira foi pressionada principalmente pela baixa liquidez, típica 
-- 12-30 21:14 | infomoney | 2 | bolsa_br  
-  [Ibovespa fecha em queda, mas garante alta em 2026 com força da Petrobras no ano](https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/)
-  O desempenho assegura um encerramento positivo em 2026, com alta de 4,45% acumulada até o momento, mas distante dos recordes registrados em outubro The post Ibovespa fecha em queda, mas garante alta em 2026 com força da Petrobras no ano appeared first on InfoMoney .
-- 12-30 21:11 | infomoney | 2 | ia_semis  
-  [Chefe de IA da Microsoft prevê grande incidente com IA fora de controle em 2027](https://www.infomoney.com.br/business/chefe-de-ia-da-microsoft-preve-grande-incidente-com-ia-fora-de-controle-em-2027/)
-  Segundo o executivo, um desastre levará líderes mundiais a concordar com uma pausa no desenvolvimento da IA. Ele também prevê um ataque digital a infraestruturas críticas The post Chefe de IA da Microsoft prevê grande incidente com IA fora de controle em 2027 appeared first on InfoMoney .
-- 12-30 20:44 | infomoney | 2 | cripto_regulacao  
-  [ANP autoriza Petrobras a vender combustível de navio com até 30% de biodiesel](https://www.infomoney.com.br/mercados/anp-autoriza-petrobras-a-vender-combustivel-de-navio-com-ate-30-de-biodiesel/)
-  Óleo combustível marítimo, conhecido como “bunker”, terá limite seis pontos percentuais maior; mistura é voluntária e autorização vale até nova regulamentação The post ANP autoriza Petrobras a vender combustível de navio com até 30% de biodiesel appeared first on InfoMoney .
-- 12-30 20:35 | infomoney | 3 | eleicao  
-  [Juíza dá 48 horas para governo Lula explicar transmissão de Roger Waters na posse](https://www.infomoney.com.br/politica/juiza-cobra-governo-lula-sobre-transmissao-de-roger-waters-na-posse/)
-  Magistrada do TRF-3 quer saber quem captará, transmitirá e gravará o show de 5 de janeiro e quais poderes a União terá sobre o material, após EBC dizer que não produzirá o sinal The post Juíza dá 48 horas para governo Lula explicar transmissão de Roger Waters na posse appeared first on InfoMoney .
-- 12-30 20:30 | moneytimes | 8 | selic_copom, cambio, fed  
-  [Dólar fecha último pregão do ano em alta e acumula ganho de 4,39% em 2026](https://www.moneytimes.com.br/dolar-fecha-ultimo-pregao-do-ano-em-alta-de-093-e-acumula-ganhos-de-439-em-2026-davs/)
-  O dólar à vista encerrou esta quarta-feira (30), último pregão de 2026, no azul, em meio à cautela global após a divulgação da ata da última reunião do Federal Reserve (Fed), quando o banco central dos EUA optou por elevar os juros em 0,25 ponto percentual, para uma faixa entre 4,00% e 4,25%. A moed
-- 12-30 20:21 | infomoney | 7 | fiscal_br, cambio, eleicao  
-  [Dólar encerra 2026 a R$ 5,72, e sobe 4,34% em ano de guerra, eleição e temor fiscal](https://www.infomoney.com.br/mercados/dolar-hoje-abre-em-alta-mas-recua-em-dia-de-disputa-pela-ptax/)
-  No exterior a moeda norte-americana encerrou sessão em alta também The post Dólar encerra 2026 a R$ 5,72, e sobe 4,34% em ano de guerra, eleição e temor fiscal appeared first on InfoMoney .
-- 12-30 20:21 | marketwatch | 2 | bolsa_eua, cripto_mercado  
-  [Stocks got cheaper in 2026 without falling. But don’t get too excited yet.](https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories)
-  Surprisingly, the stock market became more overvalued this year despite posting a decent gain
-- 12-30 20:06 | infomoney | 3 | fed  
-  [DIs fecham última sessão do ano em leve baixa após Caged fraco e ata do Fed](https://www.infomoney.com.br/mercados/dis-fecham-ultima-sessao-do-ano-em-leve-baixa-apos-caged-fraco-e-ata-do-fed/)
-  DI para janeiro de 2028 caiu 5 pontos-base, a 13,365%, e o de 2035 ficou estável; no ano, taxas acumularam altas de 19 e 16 pontos-base, respectivamente The post DIs fecham última sessão do ano em leve baixa após Caged fraco e ata do Fed appeared first on InfoMoney .
-- 12-30 20:01 | infomoney | 2 | ia_semis  
-  [Funcionários acusam IA de escolher demissões na Meta; juiz nega reintegração](https://www.infomoney.com.br/business/funcionarios-acusam-ia-de-escolher-demissoes-na-meta-juiz-nega-reintegracao/)
-  Grupo de 25 trabalhadores diz que sistemas internos pontuavam produtividade e uso de IA e prejudicaram quem estava de licença médica ou férias; juiz não viu prova de discriminação e negou liminar The post Funcionários acusam IA de escolher demissões na Meta; juiz nega reintegração appeared first on 
-- 12-30 19:45 | moneytimes | 6 | cambio, treasuries, metais  
-  [Ouro fecha dia em queda pressionado por dólar forte e encerra ano com perda de 18%](https://www.moneytimes.com.br/ouro-fecha-em-queda-de-086-pressionado-por-dolar-forte-e-rendimentos-dos-treasuries-davs/)
-  O brilho visto no ouro em 2025 se apagou. O metal precioso encerrou a sessão desta quarta-feira (30) em baixa e acumulou perda de quase 20% em 2026. Hoje, a pressão veio da alta dos yields (rendimentos) longos dos Treasuries e do dólar mais valorizado. Na Comex, divisão de metais da bolsa de Nova Yo
-- 12-30 19:42 | marketwatch | 5 | fed, macro_eua  
-  [Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’](https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories)
-  The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to the public they were determined to slow the rise in prices.
-- 12-30 19:41 | marketwatch | 2 | treasuries  
-  [The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.](https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories)
-  10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.
-- 12-30 19:37 | moneytimes | 2 | macro_eua  
-  [Marinho diz não enxergar recessão em 2027 e diz que emprego não deve ser diferente de 2026](https://www.moneytimes.com.br/marinho-diz-nao-enxergar-recessao-em-2027-e-diz-que-emprego-nao-deve-ser-diferente-de-2026-jcav/)
-  O ministro do Trabalho e Emprego, Luiz Marinho, disse nesta quarta-feira, 30, que não acredita em uma recessão em 2027. Segundo ele, o mercado de trabalho deve ter comportamento parecido com o de 2026. Já a macroeconomia deve reagir ao cenário atual de altos juros, mas sem um agravamento da atual de
-- 12-30 19:34 | moneytimes | 8 | selic_copom, inflacao_br, fed  
-  [Ata: Fed teme que inflação esteja criando raízes nos EUA e abre espaço para altas maiores dos juros](https://www.moneytimes.com.br/ata-fed-teme-que-inflacao-esteja-criando-raizes-nos-eua-e-abre-espaco-para-altas-maiores-dos-juros-jcav/)
-  O Federal Reserve (Fed) chegou a discutir uma alta mais agressiva dos juros nos Estados Unidos na última reunião de política monetária de 2026, diante da persistência da inflação e dos riscos de novas pressões sobre os preços, e não desconsidera mais ajustes a partir de agora. A ata do encontro dos 
-- 12-30 19:09 | cointelegraph | 6 | btc, eth  
-  [Ethereum researcher claims AI advance that could weaken crypto wallet security](https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.
-- 12-30 19:00 | fed | 3 | fed  
-  [Minutes of the Federal Open Market Committee, December 8-9, 2026](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm)
-  Minutes of the Federal Open Market Committee, December 8-9, 2026
