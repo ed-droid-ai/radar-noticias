@@ -1,5 +1,5 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2027-01-01 00:33 UTC. 59 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2027-01-01 08:17 UTC. 58 itens. Formato: data UTC | fonte | score | temas.
 
 - 12-31 23:20 | infomoney | 3 | eleicao  
   [Fonteles diz que recebeu ‘chamado’ para justificar troca do governo do Piauí pelo MEC](https://www.infomoney.com.br/politica/fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec/)
@@ -175,6 +175,3 @@ Atualizado em 2027-01-01 00:33 UTC. 59 itens. Formato: data UTC | fonte | score 
 - 12-30 10:25 | cointelegraph | 7 | inflacao_br, btc, cripto_regulacao  
   [Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play](https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
   Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.
-- 12-30 00:38 | infomoney | 3 | eleicao  
-  [Lula liga para presidente de Cuba após ataque dos EUA e critica omissão da ONU](https://www.infomoney.com.br/politica/lula-liga-para-presidente-de-cuba-apos-ataque-dos-eua-e-critica-omissao-da-onu/)
-  Em telefonema, presidente expressou solidariedade a Miguel Díaz-Canel; Estados Unidos dizem ter mirado drones e outras armas The post Lula liga para presidente de Cuba após ataque dos EUA e critica omissão da ONU appeared first on InfoMoney .
