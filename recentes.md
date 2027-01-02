@@ -1,6 +1,12 @@
 # Radar de notícias: últimas 48h
-Atualizado em 2027-01-01 23:36 UTC. 26 itens. Formato: data UTC | fonte | score | temas.
+Atualizado em 2027-01-02 06:11 UTC. 25 itens. Formato: data UTC | fonte | score | temas.
 
+- 01-02 02:26 | marketwatch | 8 | commodities, btc, altcoins_carteira, cripto_mercado  
+  [Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran](https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories)
+  Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.
+- 01-02 00:28 | infomoney | 3 | btc  
+  [Com mercados fechados, Bitcoin cai 5% após novos ataques ao Irã](https://www.infomoney.com.br/onde-investir/com-mercados-fechados-bitcoin-cai-5-apos-novos-ataques-ao-ira/)
+  Criptomoeda, que é negociada sem interrupção, já recuava com a expectativa de uma ofensiva e perdeu os US$ 47 mil depois dos bombardeios The post Com mercados fechados, Bitcoin cai 5% após novos ataques ao Irã appeared first on InfoMoney .
 - 01-01 20:36 | infomoney | 2 | ia_semis  
   [Futuro presidente da Câmara dos EUA pede pausa no avanço da IA, diz jornal](https://www.infomoney.com.br/mundo/futuro-presidente-da-camara-dos-eua-pede-pausa-no-avanco-da-ia-diz-jornal/)
   Hakeem Jeffries defende frear modelos avançados até que a segurança da população seja prioridade e diz acompanhar temores de bolha, segundo o Financial Times The post Futuro presidente da Câmara dos EUA pede pausa no avanço da IA, diz jornal appeared first on InfoMoney .
@@ -70,12 +76,3 @@ Atualizado em 2027-01-01 23:36 UTC. 26 itens. Formato: data UTC | fonte | score 
 - 12-31 08:00 | infomoney | 3 | btc  
   [Criptomoeda da família Trump é a pior de 2026; veja maiores altas e baixas do ano](https://www.infomoney.com.br/onde-investir/criptomoeda-da-familia-trump-e-a-pior-de-2026-veja-maiores-altas-e-baixas-do-ano/)
   Quem colocou R$ 1.000 na WLFI no início do ano tem hoje R$ 49, a maior perda entre as grandes moedas digitais; ano foi ruim para quase todas, e até o Bitcoin caiu 43% The post Criptomoeda da família Trump é a pior de 2026; veja maiores altas e baixas do ano appeared first on InfoMoney .
-- 12-31 05:01 | marketwatch | 2 | bolsa_eua, cripto_mercado  
-  [Is the stock market open on New Year’s Eve and New Year’s Day?](https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories)
-  Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.
-- 12-31 02:14 | cointelegraph | 7 | fed, btc, cripto_mercado  
-  [Bitcoin briefly tops $51K as $350M in BTC shorts liquidated](https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound)
-  Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.
-- 12-30 23:48 | infomoney | 3 | bolsa_br, commodities  
-  [As 10 ações que mais subiram no Ibovespa em 2026](https://www.infomoney.com.br/mercados/maiores-altas-ibovespa-2026/)
-  Petróleo, combustíveis e privatização estão entre os gatilhos para as maiores altas de 2026 The post As 10 ações que mais subiram no Ibovespa em 2026 appeared first on InfoMoney .

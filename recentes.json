@@ -1,5 +1,34 @@
 [
  {
+  "id": "159422d1460e",
+  "data": "2027-01-02T02:26:00+00:00",
+  "fonte": "marketwatch",
+  "titulo": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+  "resumo": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+  "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+  "temas": [
+   "commodities",
+   "btc",
+   "altcoins_carteira",
+   "cripto_mercado"
+  ],
+  "score": 8,
+  "coletado": "2027-01-02T06:11:06+00:00"
+ },
+ {
+  "id": "868f9cdd1724",
+  "data": "2027-01-02T00:28:21+00:00",
+  "fonte": "infomoney",
+  "titulo": "Com mercados fechados, Bitcoin cai 5% após novos ataques ao Irã",
+  "resumo": "Criptomoeda, que é negociada sem interrupção, já recuava com a expectativa de uma ofensiva e perdeu os US$ 47 mil depois dos bombardeios The post Com mercados fechados, Bitcoin cai 5% após novos ataques ao Irã appeared first on InfoMoney .",
+  "link": "https://www.infomoney.com.br/onde-investir/com-mercados-fechados-bitcoin-cai-5-apos-novos-ataques-ao-ira/",
+  "temas": [
+   "btc"
+  ],
+  "score": 3,
+  "coletado": "2027-01-02T06:11:06+00:00"
+ },
+ {
   "id": "315a8dd54f87",
   "data": "2027-01-01T20:36:00+00:00",
   "fonte": "infomoney",
@@ -311,48 +340,5 @@
   ],
   "score": 3,
   "coletado": "2026-12-31T10:53:20+00:00"
- },
- {
-  "id": "f1cb3f32596a",
-  "data": "2026-12-31T05:01:00+00:00",
-  "fonte": "marketwatch",
-  "titulo": "Is the stock market open on New Year’s Eve and New Year’s Day?",
-  "resumo": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
-  "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
-  "temas": [
-   "bolsa_eua",
-   "cripto_mercado"
-  ],
-  "score": 2,
-  "coletado": "2026-12-31T10:53:20+00:00"
- },
- {
-  "id": "dbba660915ff",
-  "data": "2026-12-31T02:14:05+00:00",
-  "fonte": "cointelegraph",
-  "titulo": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-  "resumo": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
-  "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "temas": [
-   "fed",
-   "btc",
-   "cripto_mercado"
-  ],
-  "score": 7,
-  "coletado": "2026-12-31T02:41:09+00:00"
- },
- {
-  "id": "7787569caab6",
-  "data": "2026-12-30T23:48:09+00:00",
-  "fonte": "infomoney",
-  "titulo": "As 10 ações que mais subiram no Ibovespa em 2026",
-  "resumo": "Petróleo, combustíveis e privatização estão entre os gatilhos para as maiores altas de 2026 The post As 10 ações que mais subiram no Ibovespa em 2026 appeared first on InfoMoney .",
-  "link": "https://www.infomoney.com.br/mercados/maiores-altas-ibovespa-2026/",
-  "temas": [
-   "bolsa_br",
-   "commodities"
-  ],
-  "score": 3,
-  "coletado": "2026-12-31T02:41:09+00:00"
  }
 ]
